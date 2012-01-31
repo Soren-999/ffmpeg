@@ -12,7 +12,7 @@ for target in Chromium ChromiumOS Chrome ChromeOS; do
   for arch in ia32 x64; do
     for f in config.h config.asm; do
       FROM="build.$arch.linux/$target/$f"
-      TO="source/config/$target/linux/$arch/$f"
+      TO="chromium/config/$target/linux/$arch/$f"
       [ -e $FROM ] && cp -u -v $FROM $TO
     done
   done
@@ -20,7 +20,7 @@ for target in Chromium ChromiumOS Chrome ChromeOS; do
   # arm/arm-neon only have a config.h.
   for arch in arm arm-neon; do
     FROM="build.$arch.linux/$target/config.h"
-    TO="source/config/$target/linux/$arch/config.h"
+    TO="chromium/config/$target/linux/$arch/config.h"
     [ -e $FROM ] && cp -u -v $FROM $TO
   done
 done
@@ -30,7 +30,7 @@ for os in mac win; do
   for target in Chromium Chrome ; do
     for f in config.h config.asm; do
       FROM="build.ia32.$os/$target/$f"
-      TO="source/config/$target/$os/ia32/$f"
+      TO="chromium/config/$target/$os/ia32/$f"
       [ -e $FROM ] && cp -u -v $FROM $TO
     done
   done
