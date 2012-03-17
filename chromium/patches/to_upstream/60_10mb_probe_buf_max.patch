@@ -1,0 +1,13 @@
+diff --git a/libavformat/utils.c b/libavformat/utils.c
+index 8833a0b..1d9036c 100644
+--- a/libavformat/utils.c
++++ b/libavformat/utils.c
+@@ -442,7 +442,7 @@ int av_demuxer_open(AVFormatContext *ic){
+ 
+ /** size of probe buffer, for guessing file type from file contents */
+ #define PROBE_BUF_MIN 2048
+-#define PROBE_BUF_MAX (1<<20)
++#define PROBE_BUF_MAX (10<<20)
+ 
+ int av_probe_input_buffer(AVIOContext *pb, AVInputFormat **fmt,
+                           const char *filename, void *logctx,

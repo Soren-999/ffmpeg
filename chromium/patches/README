@@ -107,6 +107,9 @@ to_upstream/
   dalecurtis: partially upstreamed already. updated patch file with non-upstream
   bits.
 
+60_10mb_probe_buf_max.patch
+  fischman: Bump PROBE_BUF_MAX to 10MB (from 1MB) to support large ID3 artwork.
+
 ugly/
 
 41_matroska_cluster_incremental.patch
