@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAK3//23s\u003d",
+        "filename": "chromium/avcodec-54.sigs",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2012-06-04T20:56:31Z",
+      "side": 1,
+      "message": "Added so I can finally do the switch over w/o another FFmpeg roll.",
+      "revId": "94285cb6fc8d62efd29960a3c4042d5240305712",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAK3//23Y\u003d",
+        "filename": "chromium/scripts/build_ffmpeg.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 265,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2012-06-04T20:56:31Z",
+      "side": 1,
+      "message": "Parsers added per discussion with rbultje.",
+      "revId": "94285cb6fc8d62efd29960a3c4042d5240305712",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAK3//23Q\u003d",
+        "filename": "chromium/scripts/build_ffmpeg.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 406,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2012-06-04T20:56:31Z",
+      "side": 1,
+      "message": "h263 b/c mpeg4 ~ h263 per rbultje.",
+      "revId": "94285cb6fc8d62efd29960a3c4042d5240305712",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
