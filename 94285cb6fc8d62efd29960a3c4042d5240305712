@@ -36,6 +36,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAK3//20s\u003d",
+        "filename": "chromium/config/Chrome/linux/arm/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 1189,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2012-06-04T21:27:59Z",
+      "side": 1,
+      "message": "Better time stamping essentially. The docs state they\u0027re for more precisely reconstructing a single frame from raw packets.\n\nRonald can provide more technical details.",
+      "parentUuid": "AAAAK3//21Y\u003d",
+      "revId": "94285cb6fc8d62efd29960a3c4042d5240305712",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAK3//23Y\u003d",
         "filename": "chromium/scripts/build_ffmpeg.sh",
         "patchSetId": 1
@@ -71,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAK3//200\u003d",
+        "filename": "chromium/scripts/build_ffmpeg.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 265,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2012-06-04T21:27:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAK3//21E\u003d",
+      "revId": "94285cb6fc8d62efd29960a3c4042d5240305712",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAK3//23Q\u003d",
         "filename": "chromium/scripts/build_ffmpeg.sh",
         "patchSetId": 1
@@ -100,6 +136,24 @@
       "side": 1,
       "message": "the parser or the codec?",
       "parentUuid": "AAAAK3//23Q\u003d",
+      "revId": "94285cb6fc8d62efd29960a3c4042d5240305712",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAK3//20w\u003d",
+        "filename": "chromium/scripts/build_ffmpeg.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 406,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2012-06-04T21:27:59Z",
+      "side": 1,
+      "message": "Both. mpeg4 decoder hooks into the h263 decoder. If you take a look at ffmpeg_generated.gypi you\u0027ll notice the ChromeOS config pulls in the h263 decoder code.",
+      "parentUuid": "AAAAK3//21I\u003d",
       "revId": "94285cb6fc8d62efd29960a3c4042d5240305712",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
