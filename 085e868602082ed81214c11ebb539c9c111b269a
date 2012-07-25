@@ -16,6 +16,24 @@
       "revId": "085e868602082ed81214c11ebb539c9c111b269a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAMX//+ko\u003d",
+        "filename": "chromium/config/Chromium/linux/arm/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 213,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2012-07-25T22:57:03Z",
+      "side": 1,
+      "message": "Seems to be the default now. Should I manually disable? Ditto for swresample and avdevice?",
+      "parentUuid": "AAAAMX//+l8\u003d",
+      "revId": "085e868602082ed81214c11ebb539c9c111b269a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
