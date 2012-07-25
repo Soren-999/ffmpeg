@@ -261,6 +261,7 @@ fi
 # Common codecs.
 add_flag_common --enable-decoder=theora,vorbis,vp8
 add_flag_common --enable-decoder=pcm_u8,pcm_s16le,pcm_s24le,pcm_f32le
+add_flag_common --enable-decoder=pcm_s16be,pcm_s24be
 add_flag_common --enable-demuxer=ogg,matroska,wav
 add_flag_common --enable-parser=vp3,vorbis,vp8
 
@@ -374,13 +375,6 @@ if [ "$TARGET_OS" = "mac" ]; then
   # Configure seems to enable VDA despite --disable-everything if you have
   # XCode installed, so force disable it.
   add_flag_common --disable-vda
-
-  # TODO(ihf): Remove --enable-memalign-hack when
-  # DEPLOYMENT_TARGET >= 10.7. Background: If MACOSX_DEPLOYMENT_TARGET < 10.7
-  # we have to disable posix_memalign by hand, as it was introduced somewhere
-  # in OSX 10.6 (configure finds it) but we can't use it yet. Just check
-  # common.gypi for 'mac_deployment_target%': '10.5'.
-  add_flag_common --enable-memalign-hack
 fi
 
 # Chromium & ChromiumOS specific configuration.
@@ -414,8 +408,10 @@ add_flag_chromeos --enable-demuxer=flac
 add_flag_chromeos --enable-decoder=flac
 add_flag_chromeos --enable-parser=flac
 # Wav files for playing phone messages.
-# Maybe later: gsm_ms,adpcm_ima_wav
 add_flag_chromeos --enable-decoder=pcm_mulaw
+add_flag_chromeos --enable-decoder=gsm_ms
+add_flag_chromeos --enable-demuxer=gsm
+add_flag_chromeos --enable-parser=gsm
 
 echo "Chromium configure/build:"
 build Chromium $FLAGS_COMMON $FLAGS_CHROMIUM
