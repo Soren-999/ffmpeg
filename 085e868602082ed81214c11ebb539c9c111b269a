@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "AAAAMX//+i8\u003d",
+        "filename": "chromium/config/ChromeOS/linux/ia32/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000221
+      },
+      "writtenOn": "2012-07-25T23:04:02Z",
+      "side": 1,
+      "message": "gsm demuxer/parser are missing in all CrOS configs.",
+      "revId": "085e868602082ed81214c11ebb539c9c111b269a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAMX//+l8\u003d",
         "filename": "chromium/config/Chromium/linux/arm/config.h",
         "patchSetId": 2
@@ -49,6 +66,23 @@
       "side": 1,
       "message": "Yes please. :).",
       "parentUuid": "AAAAMX//+ko\u003d",
+      "revId": "085e868602082ed81214c11ebb539c9c111b269a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAMX//+jU\u003d",
+        "filename": "chromium/scripts/build_ffmpeg.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 415,
+      "author": {
+        "id": 1000221
+      },
+      "writtenOn": "2012-07-25T23:04:02Z",
+      "side": 1,
+      "message": "You either didn\u0027t rerun the build or the copy config script after adding the last two lines as it does not show up in the CrOS config files.",
       "revId": "085e868602082ed81214c11ebb539c9c111b269a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
