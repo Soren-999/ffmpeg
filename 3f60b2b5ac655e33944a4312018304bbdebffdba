@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAMX//+VQ\u003d",
+        "filename": "chromium/scripts/build_ffmpeg.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 245,
+      "author": {
+        "id": 1121125
+      },
+      "writtenOn": "2012-07-26T00:40:44Z",
+      "side": 0,
+      "message": "disable filter stuff too?\n\n--disable-everything is misleading :|",
+      "revId": "3f60b2b5ac655e33944a4312018304bbdebffdba",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAMX//+VM\u003d",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1121125
+      },
+      "writtenOn": "2012-07-26T00:40:44Z",
+      "side": 0,
+      "message": "I wonder whether we should remove this function -- it can lead to nasty errors",
+      "revId": "3f60b2b5ac655e33944a4312018304bbdebffdba",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
