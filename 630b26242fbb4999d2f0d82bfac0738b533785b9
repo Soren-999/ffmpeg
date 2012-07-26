@@ -2,6 +2,57 @@
   "comments": [
     {
       "key": {
+        "uuid": "AAAAMX//91I\u003d",
+        "filename": "chromium/config/Chrome/linux/x64/config.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1000885
+      },
+      "writtenOn": "2012-07-26T16:07:11Z",
+      "side": 1,
+      "message": "See mac for getaddrinfo() question, this breaks IPv6 support.",
+      "revId": "630b26242fbb4999d2f0d82bfac0738b533785b9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAMX//91Q\u003d",
+        "filename": "chromium/config/Chrome/mac/ia32/config.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1000885
+      },
+      "writtenOn": "2012-07-26T16:07:11Z",
+      "side": 1,
+      "message": "Why did this one go from 1 to 0? Is configure broken? Mac certainly has getaddrinfo(), this will break IPv6 support and fallback to a IPv4-only workaround.",
+      "revId": "630b26242fbb4999d2f0d82bfac0738b533785b9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAMX//91M\u003d",
+        "filename": "chromium/config/Chrome/mac/ia32/config.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 272,
+      "author": {
+        "id": 1000885
+      },
+      "writtenOn": "2012-07-26T16:07:11Z",
+      "side": 1,
+      "message": "In response to Ilja, no, we don\u0027t need this, asan will catch similar errors for us already.",
+      "revId": "630b26242fbb4999d2f0d82bfac0738b533785b9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAMX//+Qg\u003d",
         "filename": "chromium/config/ChromeOS/linux/arm/config.h",
         "patchSetId": 3
