@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAMX//+Q4\u003d",
+        "filename": "chromium/scripts/build_ffmpeg.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 245,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2012-07-26T01:25:33Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "AAAAMX//+VQ\u003d",
+      "revId": "3f60b2b5ac655e33944a4312018304bbdebffdba",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAMX//+VM\u003d",
         "filename": "chromium/scripts/generate_gyp.py",
         "patchSetId": 2
@@ -30,6 +48,24 @@
       "writtenOn": "2012-07-26T00:40:44Z",
       "side": 0,
       "message": "I wonder whether we should remove this function -- it can lead to nasty errors",
+      "revId": "3f60b2b5ac655e33944a4312018304bbdebffdba",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAMX//+Qs\u003d",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2012-07-26T01:25:33Z",
+      "side": 0,
+      "message": "Yeah, it\u0027s sketchy to say the least. It causes at least one problem every time I roll. It saves only ~25k. WDYT?\n\n-rwxrwxrwx 1 dalecurtis eng 3414384 2012-07-25 17:45 ../../out/Release/libffmpegsumo.so\n\n-rwxrwxrwx 1 dalecurtis eng 3438976 2012-07-25 18:19 ../../out/Release/libffmpegsumo.so",
+      "parentUuid": "AAAAMX//+VM\u003d",
       "revId": "3f60b2b5ac655e33944a4312018304bbdebffdba",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
