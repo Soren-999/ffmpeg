@@ -1,0 +1,9 @@
+Code-Review+2: Andrew Scherkus <scherkus@chromium.org>
+Verified+1: Dale Curtis <dalecurtis@chromium.org>
+Code-Review+1: Ilja H. Friedel <ihf@chromium.org>
+Code-Review+1: Ronald S. Bultje <rbultje@google.com>
+Submitted-by: Dale Curtis <dalecurtis@chromium.org>
+Submitted-at: Thu, 26 Jul 2012 10:52:12 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/28433
+Project: chromium/third_party/ffmpeg
+Branch: refs/heads/master
