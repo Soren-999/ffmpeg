@@ -72,6 +72,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAMX//9sA\u003d",
+        "filename": "chromium/config/Chrome/mac/ia32/config.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2012-07-26T17:52:16Z",
+      "side": 1,
+      "message": "Looks like configure is disabling it based on whether network is disabled or not, so this is the expected value.",
+      "parentUuid": "AAAAMX//9zk\u003d",
+      "revId": "630b26242fbb4999d2f0d82bfac0738b533785b9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAMX//91M\u003d",
         "filename": "chromium/config/Chrome/mac/ia32/config.h",
         "patchSetId": 3
