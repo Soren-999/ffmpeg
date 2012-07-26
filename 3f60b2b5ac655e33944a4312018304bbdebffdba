@@ -37,6 +37,23 @@
     },
     {
       "key": {
+        "uuid": "AAAAMX//+Qc\u003d",
+        "filename": "chromium/scripts/build_ffmpeg.sh",
+        "patchSetId": 3
+      },
+      "lineNbr": 172,
+      "author": {
+        "id": 1121125
+      },
+      "writtenOn": "2012-07-26T01:42:08Z",
+      "side": 0,
+      "message": "wha?\n\nwon\u0027t $1 (which is $CONFIG) end up getting passed to configure in $*?",
+      "revId": "3f60b2b5ac655e33944a4312018304bbdebffdba",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAMX//+VM\u003d",
         "filename": "chromium/scripts/generate_gyp.py",
         "patchSetId": 2
