@@ -2,6 +2,15 @@ Change-Id: I397d91af63a415e8e2087328b91d821660137175
 Code-Review+2: Dale Curtis <dalecurtis@chromium.org>
 Verified+1: Dale Curtis <dalecurtis@chromium.org>
 Submitted-by: Dale Curtis <dalecurtis@chromium.org>
+Submitted-at: Fri, 03 Feb 2012 17:09:03 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/15276
+Project: chromium/third_party/ffmpeg
+Branch: refs/heads/master
+
+Change-Id: I397d91af63a415e8e2087328b91d821660137175
+Code-Review+2: Dale Curtis <dalecurtis@chromium.org>
+Verified+1: Dale Curtis <dalecurtis@chromium.org>
+Submitted-by: Dale Curtis <dalecurtis@chromium.org>
 Submitted-at: Fri, 03 Feb 2012 16:09:03 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/15276
 Project: chromium/third_party/ffmpeg
