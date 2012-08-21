@@ -1,0 +1,179 @@
+diff --git a/libavformat/matroska.h b/libavformat/matroska.h
+index 6f6ab1e..2535a87 100644
+--- a/libavformat/matroska.h
++++ b/libavformat/matroska.h
+@@ -136,6 +136,15 @@
+ #define MATROSKA_ID_ENCODINGCOMPALGO 0x4254
+ #define MATROSKA_ID_ENCODINGCOMPSETTINGS 0x4255
+ 
++#define MATROSKA_ID_ENCODINGENCRYPTION 0x5035
++#define MATROSKA_ID_ENCODINGENCAESSETTINGS 0x47E7
++#define MATROSKA_ID_ENCODINGENCALGO 0x47E1
++#define MATROSKA_ID_ENCODINGENCKEYID 0x47E2
++#define MATROSKA_ID_ENCODINGSIGALGO 0x47E5
++#define MATROSKA_ID_ENCODINGSIGHASHALGO 0x47E6
++#define MATROSKA_ID_ENCODINGSIGKEYID 0x47E4
++#define MATROSKA_ID_ENCODINGSIGNATURE 0x47E3
++
+ /* ID in the cues master */
+ #define MATROSKA_ID_POINTENTRY 0xBB
+ 
+diff --git a/libavformat/matroskadec.c b/libavformat/matroskadec.c
+index cd24699..fed8aa5 100644
+--- a/libavformat/matroskadec.c
++++ b/libavformat/matroskadec.c
+@@ -40,6 +40,7 @@
+ #endif
+ #include "matroska.h"
+ #include "libavcodec/mpeg4audio.h"
++#include "libavutil/base64.h"
+ #include "libavutil/intfloat.h"
+ #include "libavutil/intreadwrite.h"
+ #include "libavutil/avstring.h"
+@@ -105,9 +106,15 @@ typedef struct {
+ } MatroskaTrackCompression;
+ 
+ typedef struct {
++    uint64_t algo;
++    EbmlBin  key_id;
++} MatroskaTrackEncryption;
++
++typedef struct {
+     uint64_t scope;
+     uint64_t type;
+     MatroskaTrackCompression compression;
++    MatroskaTrackEncryption encryption;
+ } MatroskaTrackEncoding;
+ 
+ typedef struct {
+@@ -343,10 +350,21 @@ static EbmlSyntax matroska_track_encoding_compression[] = {
+     { 0 }
+ };
+ 
++static EbmlSyntax matroska_track_encoding_encryption[] = {
++    { MATROSKA_ID_ENCODINGENCALGO,        EBML_UINT, 0, offsetof(MatroskaTrackEncryption,algo), {.u=0} },
++    { MATROSKA_ID_ENCODINGENCKEYID,       EBML_BIN, 0, offsetof(MatroskaTrackEncryption,key_id) },
++    { MATROSKA_ID_ENCODINGENCAESSETTINGS, EBML_NONE },
++    { MATROSKA_ID_ENCODINGSIGALGO,        EBML_NONE },
++    { MATROSKA_ID_ENCODINGSIGHASHALGO,    EBML_NONE },
++    { MATROSKA_ID_ENCODINGSIGKEYID,       EBML_NONE },
++    { MATROSKA_ID_ENCODINGSIGNATURE,      EBML_NONE },
++    { 0 }
++};
+ static EbmlSyntax matroska_track_encoding[] = {
+     { MATROSKA_ID_ENCODINGSCOPE,      EBML_UINT, 0, offsetof(MatroskaTrackEncoding,scope), {.u=1} },
+     { MATROSKA_ID_ENCODINGTYPE,       EBML_UINT, 0, offsetof(MatroskaTrackEncoding,type), {.u=0} },
+     { MATROSKA_ID_ENCODINGCOMPRESSION,EBML_NEST, 0, offsetof(MatroskaTrackEncoding,compression), {.n=matroska_track_encoding_compression} },
++    { MATROSKA_ID_ENCODINGENCRYPTION, EBML_NEST, 0, offsetof(MatroskaTrackEncoding,encryption), {.n=matroska_track_encoding_encryption} },
+     { MATROSKA_ID_ENCODINGORDER,      EBML_NONE },
+     { 0 }
+ };
+@@ -1479,6 +1497,7 @@ static int matroska_read_header(AVFormatContext *s)
+         int extradata_offset = 0;
+         uint32_t fourcc = 0;
+         AVIOContext b;
++        char* key_id_base64 = NULL;
+ 
+         /* Apply some sanity checks. */
+         if (track->type != MATROSKA_TRACK_TYPE_VIDEO &&
+@@ -1509,41 +1528,52 @@ static int matroska_read_header(AVFormatContext *s)
+             av_log(matroska->ctx, AV_LOG_ERROR,
+                    "Multiple combined encodings not supported");
+         } else if (encodings_list->nb_elem == 1) {
+-            if (encodings[0].type ||
+-                (encodings[0].compression.algo != MATROSKA_TRACK_ENCODING_COMP_HEADERSTRIP
++            if (encodings[0].type) {
++                if (encodings[0].encryption.key_id.size > 0) {
++                    int b64_size = AV_BASE64_SIZE(encodings[0].encryption.key_id.size);
++                    key_id_base64 = (char*)av_malloc(b64_size);
++                    if(key_id_base64 == NULL)
++                        return AVERROR(ENOMEM);
++
++                    av_base64_encode(key_id_base64, b64_size, encodings[0].encryption.key_id.data, encodings[0].encryption.key_id.size);
++                    //av_dict_set(&st->metadata, "enc_key_id", key_id, 0);
++                }
++            } else {
++                if (encodings[0].compression.algo != MATROSKA_TRACK_ENCODING_COMP_HEADERSTRIP
+ #if CONFIG_ZLIB
+-                 && encodings[0].compression.algo != MATROSKA_TRACK_ENCODING_COMP_ZLIB
++                    && encodings[0].compression.algo != MATROSKA_TRACK_ENCODING_COMP_ZLIB
+ #endif
+ #if CONFIG_BZLIB
+-                 && encodings[0].compression.algo != MATROSKA_TRACK_ENCODING_COMP_BZLIB
++                    && encodings[0].compression.algo != MATROSKA_TRACK_ENCODING_COMP_BZLIB
+ #endif
+ #if HAVE_LZO1X_999_COMPRESS
+-                 && encodings[0].compression.algo != MATROSKA_TRACK_ENCODING_COMP_LZO
++                    && encodings[0].compression.algo != MATROSKA_TRACK_ENCODING_COMP_LZO
+ #endif
+-               )) {
+-                encodings[0].scope = 0;
+-                av_log(matroska->ctx, AV_LOG_ERROR,
+-                       "Unsupported encoding type");
+-            } else if (track->codec_priv.size && encodings[0].scope&2) {
+-                uint8_t *codec_priv = track->codec_priv.data;
+-                int offset = matroska_decode_buffer(&track->codec_priv.data,
+-                                                    &track->codec_priv.size,
+-                                                    track);
+-                if (offset < 0) {
+-                    track->codec_priv.data = NULL;
+-                    track->codec_priv.size = 0;
++                    ) {
++                    encodings[0].scope = 0;
+                     av_log(matroska->ctx, AV_LOG_ERROR,
+-                           "Failed to decode codec private data\n");
+-                } else if (offset > 0) {
+-                    track->codec_priv.data = av_malloc(track->codec_priv.size + offset);
+-                    memcpy(track->codec_priv.data,
+-                           encodings[0].compression.settings.data, offset);
+-                    memcpy(track->codec_priv.data+offset, codec_priv,
+-                           track->codec_priv.size);
+-                    track->codec_priv.size += offset;
++                           "Unsupported encoding type");
++                } else if (track->codec_priv.size && encodings[0].scope&2) {
++                    uint8_t *codec_priv = track->codec_priv.data;
++                    int offset = matroska_decode_buffer(&track->codec_priv.data,
++                                                        &track->codec_priv.size,
++                                                        track);
++                    if (offset < 0) {
++                        track->codec_priv.data = NULL;
++                        track->codec_priv.size = 0;
++                        av_log(matroska->ctx, AV_LOG_ERROR,
++                               "Failed to decode codec private data\n");
++                    } else if (offset > 0) {
++                        track->codec_priv.data = av_malloc(track->codec_priv.size + offset);
++                        memcpy(track->codec_priv.data,
++                               encodings[0].compression.settings.data, offset);
++                        memcpy(track->codec_priv.data+offset, codec_priv,
++                               track->codec_priv.size);
++                        track->codec_priv.size += offset;
++                    }
++                    if (codec_priv != track->codec_priv.data)
++                        av_free(codec_priv);
+                 }
+-                if (codec_priv != track->codec_priv.data)
+-                    av_free(codec_priv);
+             }
+         }
+ 
+@@ -1701,6 +1731,11 @@ static int matroska_read_header(AVFormatContext *s)
+             }
+         }
+ 
++        if (key_id_base64) {
++           av_dict_set(&st->metadata, "enc_key_id", key_id_base64, 0);
++           av_free(key_id_base64);
++        }
++
+         if (track->type == MATROSKA_TRACK_TYPE_VIDEO) {
+             MatroskaTrackPlane *planes = track->operation.combine_planes.elem;
+ 
+@@ -2068,7 +2103,7 @@ static int matroska_parse_block(MatroskaDemuxContext *matroska, uint8_t *data,
+                 uint32_t pkt_size = lace_size[n];
+                 uint8_t *pkt_data = data;
+ 
+-                if (encodings && encodings->scope & 1) {
++                if (encodings && !encodings->type && encodings->scope & 1) {
+                     offset = matroska_decode_buffer(&pkt_data,&pkt_size, track);
+                     if (offset < 0)
+                         continue;
