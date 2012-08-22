@@ -1,0 +1,106 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAPn///78\u003d",
+        "filename": "libavformat/matroskadec.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 1545,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2012-08-22T00:13:57Z",
+      "side": 1,
+      "message": "I know Chromium has a limit on key ID size. Should we limit it here too or is this okay?",
+      "revId": "d3995a139aff27ec14a9a7460e567783fe75f64d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAPn///74\u003d",
+        "filename": "libavformat/matroskadec.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 1546,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2012-08-22T00:13:57Z",
+      "side": 1,
+      "message": "What is this?",
+      "revId": "d3995a139aff27ec14a9a7460e567783fe75f64d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAPn///8I\u003d",
+        "filename": "libavformat/matroskadec.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 1547,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2012-08-22T00:13:57Z",
+      "side": 1,
+      "message": "Do nothing on error? (invalid key size).",
+      "revId": "d3995a139aff27ec14a9a7460e567783fe75f64d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAPn///7k\u003d",
+        "filename": "libavformat/matroskadec.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 1548,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2012-08-22T00:13:57Z",
+      "side": 1,
+      "message": "Need to somehow error out if type is not 0 or 1. Change this to else if (type\u003d\u003d0) then add an else below? That\u0027s the cleanest but you duplicate 1561-2.\n\nAlso, seems better to handle 0 then 1. Other values can be handled last.",
+      "revId": "d3995a139aff27ec14a9a7460e567783fe75f64d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAPn///7g\u003d",
+        "filename": "libavformat/matroskadec.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 1742,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2012-08-22T00:13:57Z",
+      "side": 1,
+      "message": "Why Base64? Can FFmpeg only store Base64 and not raw bytes?",
+      "revId": "d3995a139aff27ec14a9a7460e567783fe75f64d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAPn///7c\u003d",
+        "filename": "libavformat/matroskadec.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 2113,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2012-08-22T00:13:57Z",
+      "side": 1,
+      "message": "type\u003d\u003d0 might be better here since it\u0027s a value and not a pointer or Boolean. Not sure of FFmpeg style, though.",
+      "revId": "d3995a139aff27ec14a9a7460e567783fe75f64d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
