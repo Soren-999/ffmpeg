@@ -1535,17 +1535,7 @@ static int matroska_read_header(AVFormatContext *s)
             av_log(matroska->ctx, AV_LOG_ERROR,
                    "Multiple combined encodings not supported");
         } else if (encodings_list->nb_elem == 1) {
-            if (encodings[0].type) {
-                if (encodings[0].encryption.key_id.size > 0) {
-                    int b64_size = AV_BASE64_SIZE(encodings[0].encryption.key_id.size);
-                    key_id_base64 = (char*)av_malloc(b64_size);
-                    if(key_id_base64 == NULL)
-                        return AVERROR(ENOMEM);
-
-                    av_base64_encode(key_id_base64, b64_size, encodings[0].encryption.key_id.data, encodings[0].encryption.key_id.size);
-                    //av_dict_set(&st->metadata, "enc_key_id", key_id, 0);
-                }
-            } else {
+             if (encodings[0].type == 0) {
                 if (encodings[0].compression.algo != MATROSKA_TRACK_ENCODING_COMP_HEADERSTRIP
 #if CONFIG_ZLIB
                     && encodings[0].compression.algo != MATROSKA_TRACK_ENCODING_COMP_ZLIB
@@ -1581,6 +1571,21 @@ static int matroska_read_header(AVFormatContext *s)
                     if (codec_priv != track->codec_priv.data)
                         av_free(codec_priv);
                 }
+            } else if (encodings[0].type == 1) {
+                /* Apply some sanity checks to ContentEncKeyID size. */
+                if (encodings[0].encryption.key_id.size > 0
+                    && encodings[0].encryption.key_id.size < 2048) {
+                    int b64_size = AV_BASE64_SIZE(encodings[0].encryption.key_id.size);
+                    key_id_base64 = (char*)av_malloc(b64_size);
+                    if(key_id_base64 == NULL)
+                        return AVERROR(ENOMEM);
+
+                    av_base64_encode(key_id_base64, b64_size, encodings[0].encryption.key_id.data, encodings[0].encryption.key_id.size);
+                }
+            } else {
+                encodings[0].scope = 0;
+                av_log(matroska->ctx, AV_LOG_ERROR,
+                           "Unsupported encoding type");
             }
         }
 
@@ -2110,7 +2115,7 @@ static int matroska_parse_block(MatroskaDemuxContext *matroska, uint8_t *data,
                 uint32_t pkt_size = lace_size[n];
                 uint8_t *pkt_data = data;
 
-                if (encodings && !encodings->type && encodings->scope & 1) {
+                if (encodings && encodings->type == 0 && encodings->scope & 1) {
                     offset = matroska_decode_buffer(&pkt_data,&pkt_size, track);
                     if (offset < 0)
                         continue;
