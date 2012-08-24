@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAPn//9HY\u003d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2012-08-24T05:18:50Z",
+      "side": 1,
+      "message": "This shouldn\u0027t be in the commit message.",
+      "revId": "e403e1effbd3a3172f90038feb900af4d98b80cc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAPn//9Gg\u003d",
+        "filename": "libavformat/matroskadec.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 1538,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2012-08-24T05:18:50Z",
+      "side": 1,
+      "message": "indented one too far",
+      "revId": "e403e1effbd3a3172f90038feb900af4d98b80cc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAPn//9Gc\u003d",
+        "filename": "libavformat/matroskadec.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 1588,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2012-08-24T05:18:50Z",
+      "side": 1,
+      "message": "wrong indentation",
+      "revId": "e403e1effbd3a3172f90038feb900af4d98b80cc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
