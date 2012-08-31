@@ -845,8 +845,8 @@ check_sincos(){
 #include <math.h>
 void doit($vtype z, $vtype* s, $vtype* c)
 {
-  s = sin$ftype(z);
-  c = cos$ftype(z);
+  *s = sin$ftype(z);
+  *c = cos$ftype(z);
 }
 
 int main(void)
