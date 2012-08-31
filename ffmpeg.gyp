@@ -49,7 +49,7 @@
       }, {
         'ffmpeg_config%': '<(target_arch)',
       }],
-      ['OS == "mac" or OS == "win" or OS == "openbsd"', {
+      ['OS == "mac" or OS == "win" or OS == "openbsd" or OS == "android"', {
         'os_config%': '<(OS)',
       }, {  # all other Unix OS's use the linux config
         'os_config%': 'linux',
@@ -96,7 +96,7 @@
           ],
           'cflags': [
             '-fPIC',
-            '-fomit-frame-pointer',
+            #'-fomit-frame-pointer',
           ],
           'includes': [
             'ffmpeg_generated.gypi',
@@ -172,11 +172,14 @@
               # ffmpeg for thumb. Protect yourself from -marm.
               'cflags!': [
                 '-marm',
+                '-mthumb',
+                '-fomit-frame-pointer'
               ],
               'cflags': [
-                '-mthumb',
+                #'-mthumb',
                 '-march=armv7-a',
                 '-mtune=cortex-a8',
+                '-fno-omit-frame-pointer',
               ],
               'conditions': [
                 ['arm_neon == 0', {
@@ -185,7 +188,8 @@
                   ],
                 }, {
                   'cflags': [
-                    '-mfpu=neon',
+                    # Not right now.
+                    #'-mfpu=neon',
                   ],
                 }],
                 ['arm_float_abi == "hard"', {
@@ -217,7 +221,7 @@
                 '-fno-math-errno',
                 '-fno-signed-zeros',
                 '-fno-tree-vectorize',
-                '-fomit-frame-pointer',
+                #'-fomit-frame-pointer',
                 # Don't warn about libavformat using its own deprecated APIs.
                 '-Wno-deprecated-declarations',
               ],

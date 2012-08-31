@@ -88,6 +88,12 @@ GYP_CONDITIONAL_SOURCE_STANZA_END = """      ],
 # Controls GYP conditional stanza generation.
 SUPPORTED_ARCHITECTURES = ['ia32', 'x64', 'arm', 'arm-neon']
 SUPPORTED_TARGETS = ['Chromium', 'Chrome', 'ChromiumOS', 'ChromeOS']
+#SUPPORTED_ARCHITECTURES = ['arm', 'arm-neon']
+#SUPPORTED_TARGETS = ['Chromium', 'Chrome']
+
+# For our purposes, there's Android, and everything else, which we
+# pretend to be linux.
+SUPPORTED_OSES = ['android', 'linux']
 
 
 def NormalizeFilename(name):
@@ -409,22 +415,22 @@ def main():
 
   for arch in SUPPORTED_ARCHITECTURES:
     for target in SUPPORTED_TARGETS:
-      # Construct build directory in the form of build.$arch.linux/$target.
-      #
-      # NOTE: FFmpeg doesn't have any mac-specific files, so instead of
-      # complicating the entire process worrying about multiple OSes, we'll
-      # assume that linux is good enough for now.
-      name = ''.join(['build.', arch, '.linux'])
-      build_dir = os.path.join(options.build_dir, name, target)
-      if not os.path.exists(build_dir):
-        print "Build directory not found: %s" % build_dir
-        sys.exit(1)
+      for os_name in SUPPORTED_OSES:
+        # Construct build directory in the form of build.$arch.linux/$target.
+        #
+        # Some of the possible combinations of arch, targets, and OSes
+        # may not be valid.  Should we skip over the invalid ones?
+        name = ''.join(['build.', arch, '.', os_name])
+        build_dir = os.path.join(options.build_dir, name, target)
+        if not os.path.exists(build_dir):
+          print "Build directory not found: %s" % build_dir
+          sys.exit(1)
 
-      object_files = GetObjectFiles(build_dir)
+        object_files = GetObjectFiles(build_dir)
 
-      # Generate the set of source files to build said target.
-      s = GetSourceFileSet(object_to_sources, object_files)
-      sets.append(SourceSet(s, set([arch]), set([target])))
+        # Generate the set of source files to build said target.
+        s = GetSourceFileSet(object_to_sources, object_files)
+        sets.append(SourceSet(s, set([arch]), set([target])))
 
   # Generate conditional stanza for each disjoint source set.
   for s in CreatePairwiseDisjointSets(sets):

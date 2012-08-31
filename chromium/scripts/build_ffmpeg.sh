@@ -16,13 +16,17 @@ if [ "$3" = "" -o "$4" != "" ]; then
   echo "Usage:"
   echo "  $0 [TARGET_OS] [TARGET_ARCH] [path/to/third_party/ffmpeg]"
   echo
-  echo "Valid combinations are linux [ia32|x64|arm|arm-neon]"
-  echo "                       win   [ia32]"
-  echo "                       mac   [ia32]"
+  echo "Valid combinations are linux   [ia32|x64|arm|arm-neon]"
+  echo "                       win     [ia32]"
+  echo "                       mac     [ia32]"
+  echo "                       android [arm|arm-neon]"
   echo
   echo " linux ia32/x64 - script can be run on a normal Ubuntu box."
   echo " linux arm/arm-neon should be run inside of CrOS chroot."
   echo " mac and win have to be run on Mac and Windows 7 (under mingw)."
+  echo
+  echo " android arm|arm-neon - work in progress, currently running"
+  echo " on a normal Ubuntu x86 host, cross-compiling to arm/arm-neon"
   echo
   echo " mac - ensure the Chromium (not Apple) version of clang is in the path,"
   echo " usually found under src/third_party/llvm-build/Release+Asserts/bin"
@@ -46,8 +50,9 @@ FFMPEG_PATH=$3
 # Check TARGET_OS (TARGET_ARCH is checked during configuration).
 if [[ "$TARGET_OS" != "linux" &&
       "$TARGET_OS" != "mac" &&
-      "$TARGET_OS" != "win" ]]; then
-  echo "Valid target OSes are: linux, mac, win"
+      "$TARGET_OS" != "win" &&
+      "$TARGET_OS" != "android" ]]; then
+  echo "Valid target OSes are: linux, mac, win, android"
   exit 1
 fi
 
@@ -127,6 +132,7 @@ function dso_name { dso_name_${TARGET_OS} $1 $2; }
 function dso_name_win { echo "${1}-${2}.dll"; }
 function dso_name_linux { echo "lib${1}.so.${2}"; }
 function dso_name_mac { echo "lib${1}.${2}.dylib"; }
+function dso_name_android { echo "lib${1}.so.${2}"; }
 
 # Appends configure flags.
 FLAGS_COMMON=
@@ -212,6 +218,29 @@ function build {
 
           # Windows binaries need /NXCOMPAT and /DYNAMICBASE.
           editbin -nxcompat -dynamicbase $lib
+        else
+          strip -x $lib
+        fi
+
+        cp $lib out
+      else
+        echo "Build failed!"
+        exit 1
+      fi
+    done
+  elif [ "$TARGET_OS" = "android" -a "$HOST_OS" = "linux" ]; then
+    # Build!
+    LIBS="libavcodec/$(dso_name avcodec $LIBAVCODEC_VERSION_MAJOR)"
+    LIBS="libavformat/$(dso_name avformat $LIBAVFORMAT_VERSION_MAJOR) $LIBS"
+    LIBS="libavutil/$(dso_name avutil $LIBAVUTIL_VERSION_MAJOR) $LIBS"
+    for lib in $LIBS; do
+      echo "Building $lib for $CONFIG..."
+      echo "make -j$JOBS $lib"
+      make -j$JOBS V=1 $lib
+      if [ -f $lib ]; then
+        if [[ "$TARGET_ARCH" = "arm" ||
+              "$TARGET_ARCH" = "arm-neon" ]]; then
+          ${CROSS_PREFIX}strip $lib
         else
           strip -x $lib
         fi
@@ -381,6 +410,45 @@ if [ "$TARGET_OS" = "mac" ]; then
     echo "Script should be run on a Mac host. If this is not possible try a "
     echo "merge of config files with new linux ia32 config.h by hand."
     exit 1
+  fi
+fi
+
+# Android/arm
+if [ "$TARGET_OS" = "android" ]; then
+  if [ "$TARGET_ARCH" = "arm" -o "$TARGET_ARCH" = "arm-neon" ]; then
+    ANDROID_ROOT=$FFMPEG_PATH/../../../..
+    # What exactly is the best way to get SYSROOT set up correctly?
+    # This works on my (rtoy) system.
+    SYSROOT=${ANDROID_ROOT}/prebuilts/ndk/android-ndk-r7/platforms/android-9/arch-arm
+    CROSS_PREFIX=arm-linux-androideabi-
+
+    add_flag_common --enable-cross-compile
+    add_flag_common --cross-prefix=$CROSS_PREFIX
+    add_flag_common --target-os=linux
+    add_flag_common --arch=arm
+
+    add_flag_common --enable-armv6
+    add_flag_common --enable-armv6t2
+    add_flag_common --enable-armvfp
+    # Don't enable thumb.  ffmpeg fails to build.
+    #add_flag_common --enable-thumb
+
+    if [ "$TARGET_ARCH" = "arm-neon" ]; then
+	add_flag_common --enable-neon
+	add_flag_common --extra-cflags=-mfpu=neon
+    fi
+
+    add_flag_common --extra-cflags=-march=armv7-a
+    add_flag_common --extra-cflags=-mtune=cortex-a8
+
+    if [ -n "$SYSROOT" ]; then
+      add_flag_common --extra-cflags=--sysroot=$SYSROOT
+      add_flag_common --extra-cxxflags=--sysroot=$SYSROOT
+      add_flag_common --extra-ldflags=--sysroot=$SYSROOT
+    fi
+    # NOTE: softfp/hardfp selected at gyp time.
+    add_flag_common --extra-cflags=-mfloat-abi=softfp
+    add_flag_common --extra-libs=-lm
   fi
 fi
 

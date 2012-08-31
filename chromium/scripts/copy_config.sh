@@ -5,7 +5,7 @@
 # found in the LICENSE file.
 
 # Use this to copy all config files into the tree.
-for os in linux mac; do
+for os in linux mac android; do
   for target in Chromium ChromiumOS Chrome ChromeOS; do
     # Copy config files for various architectures:
     #   - ia32/x64 have config.asm, config.h, codec_names.h
@@ -17,6 +17,7 @@ for os in linux mac; do
       for f in config.h config.asm; do
         FROM="build.$arch.$os/$target/$f"
         TO="chromium/config/$target/$os/$arch/$f"
+	[ ! -e $TO ] && mkdir -p `dirname $TO`
         [ -e $FROM ] && cp -v $FROM $TO
       done
 

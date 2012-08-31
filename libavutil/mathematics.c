@@ -160,3 +160,57 @@ int64_t av_compare_mod(uint64_t a, uint64_t b, uint64_t mod){
         c-= mod;
     return c;
 }
+
+
+/*
+ * Hack.  Some versions of gcc compile consecutive calls to sin/cos to
+ * a single call to sincos.  Unfortunately on some of these same
+ * system, sincos does not exist anywhere.  So this hack implements
+ * our own version of sincos.  But we can't just do the obvious
+ * implementation of sincos because the calls to sin/cos will be
+ * converted to a single call to sincos.  Hence, sincos calls my_sin
+ * and my_cos functions.
+ */
+#if !HAVE_SINCOS
+void sincos(double x, double* s, double* c);
+double my_sin(double x);
+double my_cos(double x);
+
+void sincos(double x, double* s, double* c)
+{
+    *s = my_sin(x);
+    *c = my_cos(x);
+}
+
+double my_sin(double x)
+{
+    return sin(x);
+}
+
+double my_cos(double x)
+{
+    return cos(x);
+}
+#endif
+
+#if !HAVE_SINCOSF
+void sincosf(float x, float* s, float* c);
+double my_sinf(double x);
+double my_cosf(double x);
+
+void sincosf(float x, float* s, float* c)
+{
+    *s = my_sinf(x);
+    *c = my_cosf(x);
+}
+
+double my_sinf(double x)
+{
+    return sinf(x);
+}
+
+double my_cosf(double x)
+{
+    return cosf(x);
+}
+#endif
