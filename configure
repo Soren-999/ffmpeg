@@ -828,7 +828,19 @@ check_sincos(){
 	ftype=
     fi
     disable $func
-    # -O is important because that enables the sincos optimization, if available.
+
+    # -O is important because that enables the sincos optimization, if
+    # available.
+
+    # If this compiles and links, then one of two things are assumed
+    # to happen.  1. The compiler doesn't generate calls to sincos.
+    # 2. sincos was generated and the system includes an
+    # implementation of sincos. In either case, HAVE_SINCOS is defined
+    # so that we don't use our own version.
+
+    # If this fails, we assume sincos was generated but not
+    # implemented in any library so we use our own.
+
     check_ld "cc" "-O $@" <<EOF && enable $func
 #include <math.h>
 void doit($vtype z, $vtype* s, $vtype* c)
