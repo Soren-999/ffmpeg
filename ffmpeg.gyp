@@ -96,7 +96,7 @@
           ],
           'cflags': [
             '-fPIC',
-            #'-fomit-frame-pointer',
+            '-fomit-frame-pointer',
           ],
           'includes': [
             'ffmpeg_generated.gypi',
@@ -172,14 +172,11 @@
               # ffmpeg for thumb. Protect yourself from -marm.
               'cflags!': [
                 '-marm',
-                '-mthumb',
-                '-fomit-frame-pointer'
               ],
               'cflags': [
-                #'-mthumb',
+                '-mthumb',
                 '-march=armv7-a',
                 '-mtune=cortex-a8',
-                '-fno-omit-frame-pointer',
               ],
               'conditions': [
                 ['arm_neon == 0', {
@@ -188,8 +185,10 @@
                   ],
                 }, {
                   'cflags': [
-                    # Not right now.
-                    #'-mfpu=neon',
+                    '-mfpu=neon',
+                  ],
+                  'cflags!': [
+                    '-mthumb',
                   ],
                 }],
                 ['arm_float_abi == "hard"', {
@@ -221,7 +220,7 @@
                 '-fno-math-errno',
                 '-fno-signed-zeros',
                 '-fno-tree-vectorize',
-                #'-fomit-frame-pointer',
+                '-fomit-frame-pointer',
                 # Don't warn about libavformat using its own deprecated APIs.
                 '-Wno-deprecated-declarations',
               ],
