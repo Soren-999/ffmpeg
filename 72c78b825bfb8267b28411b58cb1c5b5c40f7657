@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAQH//6eU\u003d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2012-10-05T21:49:14Z",
+      "side": 1,
+      "message": "I expect Ronald will review the config.h/asm files and mark the gyp stuff. I\u0027ll add scherkus too.",
+      "parentUuid": "AAAAQH//6fo\u003d",
+      "revId": "72c78b825bfb8267b28411b58cb1c5b5c40f7657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAQH//6hI\u003d",
         "filename": "/COMMIT_MSG",
         "patchSetId": 2
@@ -30,6 +48,24 @@
       "writtenOn": "2012-10-05T21:06:35Z",
       "side": 1,
       "message": "I don\u0027t understand this sentence.",
+      "revId": "72c78b825bfb8267b28411b58cb1c5b5c40f7657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAQH//6eY\u003d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2012-10-05T21:49:14Z",
+      "side": 1,
+      "message": "I was trying to say: build_ffmpeg.sh is only used for generating config.h and config.asm for each platform now.\n\nIt is no longer used for generating binaries on any platform.",
+      "parentUuid": "AAAAQH//6hI\u003d",
       "revId": "72c78b825bfb8267b28411b58cb1c5b5c40f7657",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAQH//6ec\u003d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2012-10-05T21:49:14Z",
+      "side": 1,
+      "message": "Yup, I\u0027ll push it for review shortly.",
+      "parentUuid": "AAAAQH//6hE\u003d",
+      "revId": "72c78b825bfb8267b28411b58cb1c5b5c40f7657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAQH//6g8\u003d",
         "filename": "/COMMIT_MSG",
         "patchSetId": 2
@@ -64,6 +118,24 @@
       "writtenOn": "2012-10-05T21:06:35Z",
       "side": 1,
       "message": "These\u0027ll land in the same CL that rolls DEPS?",
+      "revId": "72c78b825bfb8267b28411b58cb1c5b5c40f7657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAQH//6eg\u003d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2012-10-05T21:49:14Z",
+      "side": 1,
+      "message": "Yes, all those changes have to happen at once.",
+      "parentUuid": "AAAAQH//6g8\u003d",
       "revId": "72c78b825bfb8267b28411b58cb1c5b5c40f7657",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -87,6 +159,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAQH//6d4\u003d",
+        "filename": "README.chromium",
+        "patchSetId": 2
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2012-10-05T21:49:14Z",
+      "side": 1,
+      "message": "If by next you mean some indeterminate time in the future, sure :) I don\u0027t think we can get rid of this on Linux/Mac and still support the distro use case of providing their own media library.\n\nI need to figure out what the historical reasons for using dlopen vs static linkage are before we can get rid of this unfortunately.",
+      "parentUuid": "AAAAQH//6hc\u003d",
+      "revId": "72c78b825bfb8267b28411b58cb1c5b5c40f7657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAQH//6hU\u003d",
         "filename": "README.chromium",
         "patchSetId": 2
@@ -98,6 +188,24 @@
       "writtenOn": "2012-10-05T21:06:35Z",
       "side": 1,
       "message": "Point to instructions for how to roll/rebuild c99conv.exe?",
+      "revId": "72c78b825bfb8267b28411b58cb1c5b5c40f7657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAQH//6do\u003d",
+        "filename": "README.chromium",
+        "patchSetId": 2
+      },
+      "lineNbr": 212,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2012-10-05T21:49:14Z",
+      "side": 1,
+      "message": "git clone $! \u0026\u0026 make c99conv ? :) I\u0027ll add some more information.",
+      "parentUuid": "AAAAQH//6hU\u003d",
       "revId": "72c78b825bfb8267b28411b58cb1c5b5c40f7657",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -138,6 +246,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAQH//6dM\u003d",
+        "filename": "chromium/scripts/build_ffmpeg.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 336,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2012-10-05T21:49:14Z",
+      "side": 1,
+      "message": "Ronald said they weren\u0027t necessary for generating config.asm and config.h. We\u0027re now compiling and linking through Chrome\u0027s environment instead of mingw so we\u0027ll automatically get the global cflags/ldflags for DLLs.",
+      "parentUuid": "AAAAQH//6gc\u003d",
+      "revId": "72c78b825bfb8267b28411b58cb1c5b5c40f7657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAQH//6fk\u003d",
         "filename": "chromium/scripts/c99conv.py",
         "patchSetId": 2
@@ -166,6 +292,24 @@
       "writtenOn": "2012-10-05T21:06:35Z",
       "side": 1,
       "message": "What ensures that an ffmpeg roll that causes new -D\u0027s or whatever to be emitted by configure will get reflected here?",
+      "revId": "72c78b825bfb8267b28411b58cb1c5b5c40f7657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAQH//6cU\u003d",
+        "filename": "chromium/scripts/c99conv.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2012-10-05T21:49:14Z",
+      "side": 1,
+      "message": "Compile will fail if any one of these options are missing, it\u0027s an all or nothing operation.",
+      "parentUuid": "AAAAQH//6fg\u003d",
       "revId": "72c78b825bfb8267b28411b58cb1c5b5c40f7657",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
