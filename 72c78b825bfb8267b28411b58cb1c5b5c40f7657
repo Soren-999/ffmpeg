@@ -1,0 +1,225 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAQH//6fo\u003d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000167
+      },
+      "writtenOn": "2012-10-05T21:06:35Z",
+      "side": 1,
+      "message": "I\u0027m not closely reviewing the config.{h,asm} files (Ronald\u0027s got this?), nor the gyp stuff (Mark/Andrew have this).",
+      "revId": "72c78b825bfb8267b28411b58cb1c5b5c40f7657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAQH//6hI\u003d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1000167
+      },
+      "writtenOn": "2012-10-05T21:06:35Z",
+      "side": 1,
+      "message": "I don\u0027t understand this sentence.",
+      "revId": "72c78b825bfb8267b28411b58cb1c5b5c40f7657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAQH//6hE\u003d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1000167
+      },
+      "writtenOn": "2012-10-05T21:06:35Z",
+      "side": 1,
+      "message": "That CL needs to land before this CL can roll into DEPS, right?",
+      "revId": "72c78b825bfb8267b28411b58cb1c5b5c40f7657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAQH//6g8\u003d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1000167
+      },
+      "writtenOn": "2012-10-05T21:06:35Z",
+      "side": 1,
+      "message": "These\u0027ll land in the same CL that rolls DEPS?",
+      "revId": "72c78b825bfb8267b28411b58cb1c5b5c40f7657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAQH//6hc\u003d",
+        "filename": "README.chromium",
+        "patchSetId": 2
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1000167
+      },
+      "writtenOn": "2012-10-05T21:06:35Z",
+      "side": 1,
+      "message": "Next CL deletes this? :)",
+      "revId": "72c78b825bfb8267b28411b58cb1c5b5c40f7657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAQH//6hU\u003d",
+        "filename": "README.chromium",
+        "patchSetId": 2
+      },
+      "lineNbr": 212,
+      "author": {
+        "id": 1000167
+      },
+      "writtenOn": "2012-10-05T21:06:35Z",
+      "side": 1,
+      "message": "Point to instructions for how to roll/rebuild c99conv.exe?",
+      "revId": "72c78b825bfb8267b28411b58cb1c5b5c40f7657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAQH//6gw\u003d",
+        "filename": "chromium/include/win/inttypes.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000167
+      },
+      "writtenOn": "2012-10-05T21:06:35Z",
+      "side": 1,
+      "message": "Does check_licenses.py recognize this as a BSD (or another ok) license?",
+      "revId": "72c78b825bfb8267b28411b58cb1c5b5c40f7657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAQH//6gc\u003d",
+        "filename": "chromium/scripts/build_ffmpeg.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 336,
+      "author": {
+        "id": 1000167
+      },
+      "writtenOn": "2012-10-05T21:06:35Z",
+      "side": 1,
+      "message": "What\u0027s up with dropping all of these flags?",
+      "revId": "72c78b825bfb8267b28411b58cb1c5b5c40f7657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAQH//6fk\u003d",
+        "filename": "chromium/scripts/c99conv.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1000167
+      },
+      "writtenOn": "2012-10-05T21:06:35Z",
+      "side": 1,
+      "message": "file upstream bug?",
+      "revId": "72c78b825bfb8267b28411b58cb1c5b5c40f7657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAQH//6fg\u003d",
+        "filename": "chromium/scripts/c99conv.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1000167
+      },
+      "writtenOn": "2012-10-05T21:06:35Z",
+      "side": 1,
+      "message": "What ensures that an ffmpeg roll that causes new -D\u0027s or whatever to be emitted by configure will get reflected here?",
+      "revId": "72c78b825bfb8267b28411b58cb1c5b5c40f7657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAQH//6gM\u003d",
+        "filename": "chromium/scripts/copy_config.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1000167
+      },
+      "writtenOn": "2012-10-05T21:06:35Z",
+      "side": 1,
+      "message": "y u no preserve mac/linux??",
+      "revId": "72c78b825bfb8267b28411b58cb1c5b5c40f7657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAQH//6gA\u003d",
+        "filename": "chromium/scripts/copy_config.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1000167
+      },
+      "writtenOn": "2012-10-05T21:06:35Z",
+      "side": 1,
+      "message": "you could avoid the copy/pasta and also make this more robust by replacing this line by a line between l.19 \u0026 l.20:\nif [ \"x$(dirname $f)\" !\u003d \"x\" ]; then mkdir -p $(dirname $TO); fi",
+      "revId": "72c78b825bfb8267b28411b58cb1c5b5c40f7657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAQH//6f0\u003d",
+        "filename": "ffmpeg.gyp",
+        "patchSetId": 2
+      },
+      "lineNbr": 350,
+      "author": {
+        "id": 1000167
+      },
+      "writtenOn": "2012-10-05T21:06:35Z",
+      "side": 1,
+      "message": "open crbug?",
+      "revId": "72c78b825bfb8267b28411b58cb1c5b5c40f7657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
