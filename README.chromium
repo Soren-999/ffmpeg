@@ -82,8 +82,7 @@ The steps for doing this are:
   cd <svn repo>
   svn commit -m "<Some happy message about updating FFmpeg SVN.>"
 
-You'll also need to update the internal ffmpeg SVN with the Chrome DLLs for
-Windows and roll the internal and external DEPS files.
+You'll need to roll DEPS once your SVN changes are committed.
 
 -- Performing an upstream merge.
 
@@ -148,10 +147,9 @@ Steps to reproduce:
        /path/to/install/include/libavformat
        /path/to/install/include/libavutil
 
-The project contains some hand-written DEF files used to generate import
-libraries to permit dynamically loading FFmpeg.  On Windows, the libraries are
-linked in using /DELAYLOAD to avoid having the DLLs present at run-time.  On
-POSIX systems, dlopen() is used to achieve a similar effect.
+On Windows, the libraries are linked in using /DELAYLOAD to avoid having the
+DLLs present at run-time.  On POSIX systems, dlopen() is used to achieve a
+similar effect.
 
 We don't use the import libraries generated from building FFmpeg because they
 export every method by ordinal, which makes binary compatibility with different
@@ -206,6 +204,12 @@ Here is a list of gotchas that have shown up.
      compilation errors similar to gotcha #1.  For more details, see the file
      comment in the munge_config_optimizations.sh. This script will fix up
      the generated config.h to be building without -fomit-frame-pointer.
+
+  7) On Windows, FFmpeg must first be run through a preprocessor to be compiled
+     via MSVC++ because it doesn't support the C99 syntax used by FFmpeg.  The
+     converter is open source and built on libclang.  The c99conv.exe in the
+     chromium/scripts directory is a statically linked version of the converter
+     from: https://github.com/rbultje/c99-to-c89
 
 Short Directions:
 =================
