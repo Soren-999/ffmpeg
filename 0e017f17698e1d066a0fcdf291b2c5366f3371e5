@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAQn//6JA\u003d",
+        "filename": "README.chromium",
+        "patchSetId": 3
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2012-10-18T23:04:11Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAQn//6PM\u003d",
+      "revId": "0e017f17698e1d066a0fcdf291b2c5366f3371e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAQn//6PI\u003d",
         "filename": "README.chromium",
         "patchSetId": 3
@@ -30,6 +48,24 @@
       "writtenOn": "2012-10-18T22:19:21Z",
       "side": 1,
       "message": "!!!",
+      "revId": "0e017f17698e1d066a0fcdf291b2c5366f3371e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAQn//6Io\u003d",
+        "filename": "README.chromium",
+        "patchSetId": 3
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2012-10-18T23:04:11Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAQn//6PI\u003d",
       "revId": "0e017f17698e1d066a0fcdf291b2c5366f3371e5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAQn//6LQ\u003d",
+        "filename": "chromium/config/Chrome/win/ia32/config.asm/config.asm",
+        "patchSetId": 3
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2012-10-18T23:04:11Z",
+      "side": 1,
+      "message": "Just enables runtime selection.",
+      "parentUuid": "AAAAQn//6PA\u003d",
+      "revId": "0e017f17698e1d066a0fcdf291b2c5366f3371e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAQn//6NQ\u003d",
         "filename": "chromium/scripts/c99conv.py",
         "patchSetId": 3
@@ -64,6 +118,24 @@
       "writtenOn": "2012-10-18T22:19:21Z",
       "side": 1,
       "message": "is this an actual file?\n\nI don\u0027t see this anywhere in my repo.",
+      "revId": "0e017f17698e1d066a0fcdf291b2c5366f3371e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAQn//6LI\u003d",
+        "filename": "chromium/scripts/c99conv.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2012-10-18T23:04:11Z",
+      "side": 1,
+      "message": "Yeah, it\u0027s the recommended default for setting up GOMA:\n\nhttps://sites.google.com/a/google.com/goma/how-to-use-goma/how-to-use-goma-for-chrome-team-win#TOC-Step-2a.-Use-ninja\n\nWhen I make the chromium-dev PSA we can see if anyone has ideas for better goma detection.",
+      "parentUuid": "AAAAQn//6NQ\u003d",
       "revId": "0e017f17698e1d066a0fcdf291b2c5366f3371e5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -87,6 +159,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAQn//6LA\u003d",
+        "filename": "chromium/scripts/c99conv.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2012-10-18T23:04:11Z",
+      "side": 1,
+      "message": "Overkill for two fixed position required parameters. It also will flake out on the \"-I\" option passthrough w/o the user always specifying --",
+      "parentUuid": "AAAAQn//6OA\u003d",
+      "revId": "0e017f17698e1d066a0fcdf291b2c5366f3371e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAQn//6OQ\u003d",
         "filename": "chromium/scripts/c99conv.py",
         "patchSetId": 3
@@ -98,6 +188,24 @@
       "writtenOn": "2012-10-18T22:19:21Z",
       "side": 1,
       "message": "does this have to stay in sync somehow?",
+      "revId": "0e017f17698e1d066a0fcdf291b2c5366f3371e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAQn//6K0\u003d",
+        "filename": "chromium/scripts/c99conv.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2012-10-18T23:04:11Z",
+      "side": 1,
+      "message": "Yes, we\u0027ll need to update this script if the flags change. I\u0027ll notice immediately when it comes time to roll since nothing will build.",
+      "parentUuid": "AAAAQn//6OQ\u003d",
       "revId": "0e017f17698e1d066a0fcdf291b2c5366f3371e5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -121,6 +229,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAQn//6Kw\u003d",
+        "filename": "chromium/scripts/c99conv.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2012-10-18T23:04:11Z",
+      "side": 1,
+      "message": "Nope, python will automatically return an empty slice.",
+      "parentUuid": "AAAAQn//6OM\u003d",
+      "revId": "0e017f17698e1d066a0fcdf291b2c5366f3371e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAQn//6NM\u003d",
         "filename": "chromium/scripts/copy_config.sh",
         "patchSetId": 3
@@ -132,6 +258,24 @@
       "writtenOn": "2012-10-18T22:19:21Z",
       "side": 1,
       "message": "I\u0027m not a bash pro, but would \"$(dirname $f)\" !\u003d \"\" work as well?",
+      "revId": "0e017f17698e1d066a0fcdf291b2c5366f3371e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAQn//6IU\u003d",
+        "filename": "chromium/scripts/copy_config.sh",
+        "patchSetId": 3
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2012-10-18T23:04:11Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAQn//6NM\u003d",
       "revId": "0e017f17698e1d066a0fcdf291b2c5366f3371e5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -155,6 +299,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAQn//6KU\u003d",
+        "filename": "ffmpeg.gyp",
+        "patchSetId": 3
+      },
+      "lineNbr": 401,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2012-10-18T23:04:11Z",
+      "side": 1,
+      "message": "This is some magic incantation used by the msvs generator. Not sure if it\u0027s still used or not.",
+      "parentUuid": "AAAAQn//6M8\u003d",
+      "revId": "0e017f17698e1d066a0fcdf291b2c5366f3371e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAQn//6M0\u003d",
         "filename": "ffmpeg.gyp",
         "patchSetId": 3
@@ -166,6 +328,24 @@
       "writtenOn": "2012-10-18T22:19:21Z",
       "side": 1,
       "message": "I don\u0027t think this is really a \"hack\" :)",
+      "revId": "0e017f17698e1d066a0fcdf291b2c5366f3371e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAQn//6KQ\u003d",
+        "filename": "ffmpeg.gyp",
+        "patchSetId": 3
+      },
+      "lineNbr": 409,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2012-10-18T23:04:11Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAQn//6M0\u003d",
       "revId": "0e017f17698e1d066a0fcdf291b2c5366f3371e5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
