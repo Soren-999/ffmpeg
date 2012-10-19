@@ -33,6 +33,23 @@
       "revId": "ffd433a495f5009c578ec2fb48c541e5906d17ff",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAQn//57A\u003d",
+        "filename": "chromium/config/ChromiumOS/linux/ia32/config.asm",
+        "patchSetId": 1
+      },
+      "lineNbr": 336,
+      "author": {
+        "id": 1121125
+      },
+      "writtenOn": "2012-10-19T02:17:46Z",
+      "side": 1,
+      "message": "what caused this to flip?",
+      "revId": "ffd433a495f5009c578ec2fb48c541e5906d17ff",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
