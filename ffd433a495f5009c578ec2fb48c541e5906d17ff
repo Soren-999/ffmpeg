@@ -104,6 +104,24 @@
       "revId": "ffd433a495f5009c578ec2fb48c541e5906d17ff",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAQn//5rQ\u003d",
+        "filename": "chromium/config/ChromiumOS/linux/ia32/config.asm",
+        "patchSetId": 1
+      },
+      "lineNbr": 336,
+      "author": {
+        "id": 1000885
+      },
+      "writtenOn": "2012-10-19T13:00:45Z",
+      "side": 1,
+      "message": "This has no effect on any of our code; it\u0027s a catchy name for a feature, but it\u0027s only used in libpostproc, which we don\u0027t use. It used to be in swscale but I removed it 1-2 years ago because, well, you\u0027d end up with a MMX-only binary by default, which might be awesome 20 years ago, but isn\u0027t so much now. Plus, we don\u0027t ship swscale either. Regardless of this setting and its catchy generic name, libavcodec has always used runtime CPU detection.",
+      "parentUuid": "AAAAQn//56c\u003d",
+      "revId": "ffd433a495f5009c578ec2fb48c541e5906d17ff",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
