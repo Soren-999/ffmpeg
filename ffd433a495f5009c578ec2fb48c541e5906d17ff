@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAQn//56o\u003d",
+        "filename": "chromium/config/Chrome/linux/ia32/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2012-10-19T02:20:57Z",
+      "side": 1,
+      "message": "gcc --version on gprecise :)",
+      "parentUuid": "AAAAQn//57k\u003d",
+      "revId": "ffd433a495f5009c578ec2fb48c541e5906d17ff",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAQn//57c\u003d",
         "filename": "chromium/config/Chrome/linux/x64/config.asm",
         "patchSetId": 1
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAQn//56k\u003d",
+        "filename": "chromium/config/Chrome/linux/x64/config.asm",
+        "patchSetId": 1
+      },
+      "lineNbr": 260,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2012-10-19T02:20:57Z",
+      "side": 1,
+      "message": "Looks like it :) Only affect the doxygen stuff though, nothing code related.",
+      "parentUuid": "AAAAQn//57c\u003d",
+      "revId": "ffd433a495f5009c578ec2fb48c541e5906d17ff",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAQn//57A\u003d",
         "filename": "chromium/config/ChromiumOS/linux/ia32/config.asm",
         "patchSetId": 1
@@ -47,6 +83,24 @@
       "writtenOn": "2012-10-19T02:17:46Z",
       "side": 1,
       "message": "what caused this to flip?",
+      "revId": "ffd433a495f5009c578ec2fb48c541e5906d17ff",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAQn//56c\u003d",
+        "filename": "chromium/config/ChromiumOS/linux/ia32/config.asm",
+        "patchSetId": 1
+      },
+      "lineNbr": 336,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2012-10-19T02:20:57Z",
+      "side": 1,
+      "message": "http://ffmpeg.org/pipermail/ffmpeg-devel/2012-September/131465.html",
+      "parentUuid": "AAAAQn//57A\u003d",
       "revId": "ffd433a495f5009c578ec2fb48c541e5906d17ff",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
