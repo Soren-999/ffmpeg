@@ -3,6 +3,16 @@ Code-Review+2: Dale Curtis <dalecurtis@chromium.org>
 Verified+1: Dale Curtis <dalecurtis@chromium.org>
 Code-Review+1: Ronald S. Bultje <rbultje@google.com>
 Submitted-by: Dale Curtis <dalecurtis@chromium.org>
+Submitted-at: Thu, 18 Oct 2012 16:45:06 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/36007
+Project: chromium/third_party/ffmpeg
+Branch: refs/heads/master
+
+Change-Id: Iffd433a495f5009c578ec2fb48c541e5906d17ff
+Code-Review+2: Dale Curtis <dalecurtis@chromium.org>
+Verified+1: Dale Curtis <dalecurtis@chromium.org>
+Code-Review+1: Ronald S. Bultje <rbultje@google.com>
+Submitted-by: Dale Curtis <dalecurtis@chromium.org>
 Submitted-at: Thu, 18 Oct 2012 17:45:06 -0700
 Reviewed-on: https://gerrit.chromium.org/gerrit/36007
 Project: chromium/third_party/ffmpeg
