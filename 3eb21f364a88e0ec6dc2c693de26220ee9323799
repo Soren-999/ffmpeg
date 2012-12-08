@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAARn//8J8\u003d",
+        "filename": "ffmpeg_generated.gypi",
+        "patchSetId": 1
+      },
+      "lineNbr": 428,
+      "author": {
+        "id": 1002147
+      },
+      "writtenOn": "2012-12-08T01:22:31Z",
+      "side": 1,
+      "message": "this (and a few more down, e.g. rmsipr.c and xga_...c) suggests some dependency issues - let\u0027s report these upstream.",
+      "revId": "3eb21f364a88e0ec6dc2c693de26220ee9323799",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
