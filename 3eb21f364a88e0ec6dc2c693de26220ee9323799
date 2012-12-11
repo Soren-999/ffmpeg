@@ -2,6 +2,57 @@
   "comments": [
     {
       "key": {
+        "uuid": "AAAARn//6lU\u003d",
+        "filename": "chromium/config/Chrome/win/ia32/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1121125
+      },
+      "writtenOn": "2012-12-11T23:56:04Z",
+      "side": 1,
+      "message": "FYI: path change",
+      "revId": "3eb21f364a88e0ec6dc2c693de26220ee9323799",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAARn//6lQ\u003d",
+        "filename": "chromium/config/Chrome/win/x64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1121125
+      },
+      "writtenOn": "2012-12-11T23:56:04Z",
+      "side": 1,
+      "message": "should submit a patch upstream to remove this trailing whitespace from the config generator ;)",
+      "revId": "3eb21f364a88e0ec6dc2c693de26220ee9323799",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAARn//6lA\u003d",
+        "filename": "chromium/config/ChromeOS/linux/x64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 295,
+      "author": {
+        "id": 1121125
+      },
+      "writtenOn": "2012-12-11T23:56:04Z",
+      "side": 1,
+      "message": "it\u0027s not a big deal but should we add a --disable-ffprobe?",
+      "revId": "3eb21f364a88e0ec6dc2c693de26220ee9323799",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAARn//8J8\u003d",
         "filename": "ffmpeg_generated.gypi",
         "patchSetId": 1
