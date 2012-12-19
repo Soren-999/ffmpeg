@@ -363,6 +363,7 @@
               ],
               'process_outputs_as_sources': 1,
               'message': 'Build ffmpeg yasm build <(RULE_INPUT_PATH).',
+              'msvs_cygwin_shell': 1,
             },
           ],
         },
