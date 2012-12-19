@@ -353,6 +353,7 @@
               ],
               'message': 'Converting <(RULE_INPUT_PATH) from C99 to C89.',
               'process_outputs_as_sources': 1,
+              'msvs_cygwin_shell': 1,
             },
           ],
         },
