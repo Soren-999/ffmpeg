@@ -1,0 +1,8 @@
+Change-Id: I2ad78df199dc4a42d66af42828b3a3eb994f934a
+Code-Review+2: Dale Curtis <dalecurtis@chromium.org>
+Verified+1: Dale Curtis <dalecurtis@chromium.org>
+Submitted-by: Dale Curtis <dalecurtis@chromium.org>
+Submitted-at: Wed, 23 Jan 2013 18:08:25 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/41898
+Project: chromium/third_party/ffmpeg
+Branch: refs/heads/master
