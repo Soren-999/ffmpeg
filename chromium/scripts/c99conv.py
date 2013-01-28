@@ -71,8 +71,7 @@ class PreprocessLock(object):
     # Only lock if we're using the default CC, not when using goma.
     if self.cc != DEFAULT_CC:
       return
-    base_dir = os.path.dirname(os.path.abspath(__file__))
-    name = 'Local\\%s' % base_dir.replace('\\', '_').replace(':', '_')
+    name = 'Local\\c99conv_cl_preprocess_mutex'
     self.mutex = windll.kernel32.CreateMutexW(
         wintypes.c_int(0),
         wintypes.c_int(0),
