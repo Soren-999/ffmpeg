@@ -251,19 +251,23 @@ Short Directions:
 =================
   1) Create config.h and config.asm as needed.
      On Linux run
-       ./chromium/scripts/build_ffmpeg.sh linux ia32 <absolute path to ..>
-       ./chromium/scripts/build_ffmpeg.sh linux x64 <absolute path to ..>
+       ./chromium/scripts/build_ffmpeg.sh linux ia32 <absolute path to .>
+       ./chromium/scripts/build_ffmpeg.sh linux x64 <absolute path to .>
+
+     On Linux with MIPS cross-toolchain in $PATH
+       ./chromium/scripts/build_ffmpeg.sh linux mipsel <absolute path to .>
 
      On Linux chroot run
-       ./chromium/scripts/build_ffmpeg.sh linux arm <absolute path to ..>
-       ./chromium/scripts/build_ffmpeg.sh linux arm-neon <absolute path to ..>
+       ./chromium/scripts/build_ffmpeg.sh linux arm <absolute path to .>
+       ./chromium/scripts/build_ffmpeg.sh linux arm-neon <absolute path to .>
 
      On Mac run
-       ./chromium/scripts/build_ffmpeg.sh mac ia32 <absolute path to ..>
-       ./chromium/scripts/build_ffmpeg.sh mac x64 <absolute path to ..>
+       ./chromium/scripts/build_ffmpeg.sh mac ia32 <absolute path to .>
+       ./chromium/scripts/build_ffmpeg.sh mac x64 <absolute path to .>
 
      On Windows run
-       ./chromium/scripts/build_ffmpeg.sh win ia32 <absolute path to ..>
+       ./chromium/scripts/build_ffmpeg.sh win ia32 <absolute path to .>
+       ./chromium/scripts/build_ffmpeg.sh win x64 <absolute path to .>
 
   2) Finally, collect all these directories and copy all config files
      into the source tree using

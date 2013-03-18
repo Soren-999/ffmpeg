@@ -47,3 +47,9 @@ ugly/
   moved inside the FFmpeg code base, they added a "symbolic link" version which
   our build chain doesn't like.  Remove it until the next major version bump.
   (If FF_SYMVER is no longer present, this ugly patch can be removed.)
+
+compile_with_no_iconv.patch
+  wolenetz: When CONFIG_ICONV is 0, the original code path did not return a
+  value, causing compile failure on Windows.  It also aborted via an assert.
+  This patch enables compiling by returning an appropriate error code and also
+  removes the assert and abort.

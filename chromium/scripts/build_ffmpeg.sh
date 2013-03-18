@@ -310,14 +310,14 @@ if [ "$TARGET_OS" = "linux" ]; then
     # CrOS settings.
     add_flag_common --enable-armv6
     add_flag_common --enable-armv6t2
-    add_flag_common --enable-armvfp
+    add_flag_common --enable-vfp
     add_flag_common --enable-thumb
     add_flag_common --disable-neon
     add_flag_common --extra-cflags=-march=armv7-a
     add_flag_common --extra-cflags=-mtune=cortex-a8
     add_flag_common --extra-cflags=-mfpu=vfpv3-d16
     # NOTE: softfp/hardfp selected at gyp time.
-    add_flag_common --extra-cflags=-mfloat-abi=softfp
+    add_flag_common --extra-cflags=-mfloat-abi=hard
   elif [ "$TARGET_ARCH" = "arm-neon" ]; then
     # This if-statement is for chroot arm-generic.
     add_flag_common --enable-cross-compile
@@ -326,14 +326,14 @@ if [ "$TARGET_OS" = "linux" ]; then
     add_flag_common --arch=arm
     add_flag_common --enable-armv6
     add_flag_common --enable-armv6t2
-    add_flag_common --enable-armvfp
+    add_flag_common --enable-vfp
     add_flag_common --enable-thumb
     add_flag_common --enable-neon
     add_flag_common --extra-cflags=-march=armv7-a
     add_flag_common --extra-cflags=-mtune=cortex-a8
     add_flag_common --extra-cflags=-mfpu=neon
     # NOTE: softfp/hardfp selected at gyp time.
-    add_flag_common --extra-cflags=-mfloat-abi=softfp
+    add_flag_common --extra-cflags=-mfloat-abi=hard
   elif [ "$TARGET_ARCH" = "mipsel" ]; then
     add_flag_common --enable-cross-compile
     add_flag_common --cross-prefix=mips-linux-gnu-
