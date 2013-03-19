@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAWX//5x4\u003d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2013-03-19T23:27:15Z",
+      "side": 1,
+      "message": "ihf@ : please review the configs and gypi for ARM/ARM-NEON and VFP changes.  For instance, it appears some ARM*EXTERNAL config values have changed to 1 from 0 in previous configs.\nrbultje@ and dalecurtis@: please review all\n\nIn parallel, I am building and running ffmpeg regression tests on a subset of all targets.",
+      "revId": "629a15d27f78a84a1aecaca82c77b82452a2cb6f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
