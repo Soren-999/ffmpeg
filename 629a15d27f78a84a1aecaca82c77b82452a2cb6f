@@ -53,6 +53,23 @@
     },
     {
       "key": {
+        "uuid": "AAAAWX//5wM\u003d",
+        "filename": "chromium/config/Chrome/linux/ia32/config.asm",
+        "patchSetId": 1
+      },
+      "lineNbr": 285,
+      "author": {
+        "id": 1000885
+      },
+      "writtenOn": "2013-03-19T23:45:02Z",
+      "side": 1,
+      "message": "this is an external library being pulled in, I know ffmpeg enables this by default because most linux distros have it included, but I\u0027m not sure we want to depend on a system library like this? I\u0027m not saying this is good or bad, just that we should be aware of this choice.",
+      "revId": "629a15d27f78a84a1aecaca82c77b82452a2cb6f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAWX//5xU\u003d",
         "filename": "chromium/config/Chrome/win/ia32/config.h",
         "patchSetId": 1
