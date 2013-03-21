@@ -36,6 +36,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAWX//3XQ\u003d",
+        "filename": "chromium/config/Chrome/linux/arm-neon/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2013-03-21T22:59:05Z",
+      "side": 1,
+      "message": "I do not. ihf@, please comment.",
+      "parentUuid": "AAAAWX//5yA\u003d",
+      "revId": "629a15d27f78a84a1aecaca82c77b82452a2cb6f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAWX//5x8\u003d",
         "filename": "chromium/config/Chrome/linux/arm-neon/config.h",
         "patchSetId": 1
@@ -47,6 +65,24 @@
       "writtenOn": "2013-03-19T23:42:31Z",
       "side": 1,
       "message": "Ditto?",
+      "revId": "629a15d27f78a84a1aecaca82c77b82452a2cb6f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAWX//3XE\u003d",
+        "filename": "chromium/config/Chrome/linux/arm-neon/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2013-03-21T22:59:05Z",
+      "side": 1,
+      "message": "I do not. Cursory inspection shows they appear to enable some possibly optimized asm inline in C code for the various architectures.  I do not know if these are correct for those platforms using these arm/arm-neon configs.  ihf@, please comment.",
+      "parentUuid": "AAAAWX//5x8\u003d",
       "revId": "629a15d27f78a84a1aecaca82c77b82452a2cb6f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -70,6 +106,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAWX//3X8\u003d",
+        "filename": "chromium/config/Chrome/linux/ia32/config.asm",
+        "patchSetId": 1
+      },
+      "lineNbr": 285,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2013-03-21T22:59:05Z",
+      "side": 1,
+      "message": "I changed this to 0 across all configs (see PS2).  I also needed to add an ugly patch to unblock compilation failure on windows in libavcodec/utils.c recode_subtitle, related to lack of CONFIG_ICONV",
+      "parentUuid": "AAAAWX//5wM\u003d",
+      "revId": "629a15d27f78a84a1aecaca82c77b82452a2cb6f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAWX//5xU\u003d",
         "filename": "chromium/config/Chrome/win/ia32/config.h",
         "patchSetId": 1
@@ -81,6 +135,24 @@
       "writtenOn": "2013-03-19T23:42:31Z",
       "side": 1,
       "message": "Know what this is?",
+      "revId": "629a15d27f78a84a1aecaca82c77b82452a2cb6f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAWX//3Xs\u003d",
+        "filename": "chromium/config/Chrome/win/ia32/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 298,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2013-03-21T22:59:05Z",
+      "side": 1,
+      "message": "See my reply to rbultje\u0027s similar comment.  It is new in this roll, and used for character encoding conversion when decoding subtitles, if enabled.",
+      "parentUuid": "AAAAWX//5xU\u003d",
       "revId": "629a15d27f78a84a1aecaca82c77b82452a2cb6f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
