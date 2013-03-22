@@ -89,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAWX//2Vo\u003d",
+        "filename": "chromium/config/Chrome/linux/arm-neon/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1000221
+      },
+      "writtenOn": "2013-03-22T18:55:02Z",
+      "side": 1,
+      "message": "I am fine with ARMV5* and ARMV6* enabled here. NEON is also good as we are in the neon config. I would be worried about the VFP switches on for ARM that is not ChromeOS. It might be that this should be remove like the HAVE_VFP_ARGS. Not sure how to test this as I don\u0027t know who consumes this config.",
+      "parentUuid": "AAAAWX//3XE\u003d",
+      "revId": "629a15d27f78a84a1aecaca82c77b82452a2cb6f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAWX//5wM\u003d",
         "filename": "chromium/config/Chrome/linux/ia32/config.asm",
         "patchSetId": 1
