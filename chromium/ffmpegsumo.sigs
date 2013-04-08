@@ -46,6 +46,8 @@ AVFormatContext *avformat_alloc_context(void);
 void avformat_free_context(AVFormatContext *s);
 AVIOContext *avio_alloc_context(unsigned char *buffer, int buffer_size, int write_flag, void *opaque, AVIOReadWriteOperation read_packet, AVIOReadWriteOperation write_packet, AVIOSeekOperation seek);
 int avio_close(AVIOContext *s);
+int av_packet_split_side_data(AVPacket *pkt);
+uint8_t *av_packet_get_side_data(AVPacket *pkt, enum AVPacketSideDataType type, int *size);
 
 
 #------------------------------------------------
