@@ -19,6 +19,23 @@
     },
     {
       "key": {
+        "uuid": "AAAAX3//8z4\u003d",
+        "filename": "chromium/config/Chrome/win/ia32/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 402,
+      "author": {
+        "id": 1000885
+      },
+      "writtenOn": "2013-05-11T16:41:39Z",
+      "side": 1,
+      "message": "why is dsputil and error_resilience enabled? That\u0027s not the intention, they should both be disabled for chrome/chromium - only enabled for chromeos.",
+      "revId": "5991fcadae5bad66111f2bd10646667256094bb9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAX3//85k\u003d",
         "filename": "chromium/scripts/build_ffmpeg.sh",
         "patchSetId": 1
