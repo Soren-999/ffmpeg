@@ -54,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAX3//8Bk\u003d",
+        "filename": "chromium/config/Chrome/win/ia32/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 402,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2013-05-13T18:01:28Z",
+      "side": 1,
+      "message": "Enabling these lead to crashes in the H264 decoder, see https://ffmpeg.org/trac/ffmpeg/ticket/2551",
+      "parentUuid": "AAAAX3//8zs\u003d",
+      "revId": "5991fcadae5bad66111f2bd10646667256094bb9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAX3//85k\u003d",
         "filename": "chromium/scripts/build_ffmpeg.sh",
         "patchSetId": 1
