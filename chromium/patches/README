@@ -2,6 +2,24 @@ Current Status as of May 23, 2013
 
 
 Upstream cherry-picks:
+818ebe930fa426ac73368f8aaccf4782fcbf3f92
+  avformat/matroskadec: add WebVTT support
+
+509642b4bd8411d3a6965e97cf7dacc3c45fe92a
+  WebM muxer writes WebVTT subtitle track
+
+1029822a91c2b04a863fe082951ac28f4c60f87c
+  lavf/webvttdec: use private option to specify WebVTT kind
+
+bc35df29c123f695abe60c13539dbf112b465d07
+  lavf: add AV_DISPOSITION flags for WebVTT text track kinds
+
+b24f15c45ed5328844367d88ebe71e0f142b7187
+  lavf: add WebVTT muxer.
+
+8f75ba9926c6b1377aa746ab4ee53831a395fe41
+  lavf/webvttdec: save cue id and settings as side data
+
 d18341fb1121332056aecc00096159df16d01107:
   aacdec: free frame buffer if no audio was decoded
   See https://ffmpeg.org/trac/ffmpeg/2095.
