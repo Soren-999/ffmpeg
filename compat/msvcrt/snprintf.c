@@ -31,18 +31,6 @@
 #define EOVERFLOW EFBIG
 #endif
 
-int avpriv_snprintf(char *s, size_t n, const char *fmt, ...)
-{
-    va_list ap;
-    int ret;
-
-    va_start(ap, fmt);
-    ret = avpriv_vsnprintf(s, n, fmt, ap);
-    va_end(ap);
-
-    return ret;
-}
-
 int avpriv_vsnprintf(char *s, size_t n, const char *fmt,
                      va_list ap)
 {
@@ -66,6 +54,18 @@ int avpriv_vsnprintf(char *s, size_t n, const char *fmt,
     va_end(ap_copy);
     if (ret == -1)
         ret = _vscprintf(fmt, ap);
+
+    return ret;
+}
+
+int avpriv_snprintf(char *s, size_t n, const char *fmt, ...)
+{
+    va_list ap;
+    int ret;
+
+    va_start(ap, fmt);
+    ret = avpriv_vsnprintf(s, n, fmt, ap);
+    va_end(ap);
 
     return ret;
 }

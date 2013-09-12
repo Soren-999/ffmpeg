@@ -131,8 +131,8 @@
 #define HAVE_EXP2 0
 #define HAVE_EXP2F 0
 #define HAVE_EXPF 1
-#define HAVE_ISINF 0
-#define HAVE_ISNAN 0
+#define HAVE_ISINF 1
+#define HAVE_ISNAN 1
 #define HAVE_LDEXPF 1
 #define HAVE_LLRINT 0
 #define HAVE_LLRINTF 0
