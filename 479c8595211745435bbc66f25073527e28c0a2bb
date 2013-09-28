@@ -1,0 +1,8 @@
+Code-Review+2: Dale Curtis <dalecurtis@chromium.org>
+Commit-Queue+1: Sam Clegg <sbc@chromium.org>
+Verified+1: Sam Clegg <sbc@chromium.org>
+Submitted-by: Sam Clegg <sbc@chromium.org>
+Submitted-at: Fri, 27 Sep 2013 18:04:19 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/45491
+Project: chromium/third_party/ffmpeg
+Branch: refs/heads/master
