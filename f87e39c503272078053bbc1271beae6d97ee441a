@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAdH//6wE\u003d",
+        "filename": "chromium/config/Chrome/linux/ia32/config.asm",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2013-10-22T19:29:31Z",
+      "side": 1,
+      "message": "This changed, but from looking through the x86inc.asm code, it should be fine.  The main concern is that we\u0027d use longnop codes when only basicnop is supported. The new header appears to choose basicnop or longnop depending on cpuflags, so we should be fine regardless of this setting.",
+      "revId": "f87e39c503272078053bbc1271beae6d97ee441a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdH//6wA\u003d",
+        "filename": "chromium/config/Chrome/linux/ia32/config.asm",
+        "patchSetId": 1
+      },
+      "lineNbr": 269,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2013-10-22T19:29:31Z",
+      "side": 1,
+      "message": "Looks like we need a new --disable flag for documentation, but this doesn\u0027t really matter.",
+      "revId": "f87e39c503272078053bbc1271beae6d97ee441a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdH//6v8\u003d",
+        "filename": "chromium/config/Chrome/linux/ia32/config.asm",
+        "patchSetId": 1
+      },
+      "lineNbr": 291,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2013-10-22T19:29:31Z",
+      "side": 1,
+      "message": "Ditto.",
+      "revId": "f87e39c503272078053bbc1271beae6d97ee441a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
