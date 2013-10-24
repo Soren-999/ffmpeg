@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAdH//6ac\u003d",
+        "filename": "chromium/config/Chrome/mac/ia32/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 190,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2013-10-24T20:40:09Z",
+      "side": 1,
+      "message": "This should be 1. Can you see if adding --cpu\u003di686 compiles and sets this correctly?",
+      "revId": "f8b7ef4f2c8765477d4356ae39eee850a53f7654",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
