@@ -16,6 +16,24 @@
       "revId": "f8b7ef4f2c8765477d4356ae39eee850a53f7654",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdH//6Zo\u003d",
+        "filename": "chromium/config/Chrome/mac/ia32/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 190,
+      "author": {
+        "id": 1002174
+      },
+      "writtenOn": "2013-10-24T20:55:09Z",
+      "side": 1,
+      "message": "i did that and it set this to 1.",
+      "parentUuid": "AAAAdH//6ac\u003d",
+      "revId": "f8b7ef4f2c8765477d4356ae39eee850a53f7654",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
