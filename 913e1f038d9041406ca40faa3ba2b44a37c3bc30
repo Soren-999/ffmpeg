@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAdX//+lk\u003d",
+        "filename": "chromium/scripts/c99conv.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1001245
+      },
+      "writtenOn": "2013-11-05T21:33:51Z",
+      "side": 1,
+      "message": "i wonder if we should add -WX here (or do we have it already in gyp?) otherwise warnings will get spit to the output file and end up being a more confusing error.",
+      "revId": "913e1f038d9041406ca40faa3ba2b44a37c3bc30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdX//+lo\u003d",
+        "filename": "chromium/scripts/c99conv.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1001245
+      },
+      "writtenOn": "2013-11-05T21:33:51Z",
+      "side": 1,
+      "message": "maybe print stderr here too?",
+      "revId": "913e1f038d9041406ca40faa3ba2b44a37c3bc30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
