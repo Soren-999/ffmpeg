@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAdn//2Gg\u003d",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2014-02-21T19:23:18Z",
+      "side": 1,
+      "message": "Hmm, there used to be a style guide entry about avoiding future imports, but I don\u0027t see it anymore so I guess it\u0027s fine.",
+      "parentUuid": "AAAAdn//3rc\u003d",
+      "revId": "63f4503a3979e4f0af908064b339ff0694093ce2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAdn//3to\u003d",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 2
@@ -159,6 +177,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAdn//2Gc\u003d",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2014-02-21T19:23:18Z",
+      "side": 1,
+      "message": "Hmm, could have sworn when I reviewed this the \u0027 was off by one character.",
+      "parentUuid": "AAAAdn//3rM\u003d",
+      "revId": "63f4503a3979e4f0af908064b339ff0694093ce2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAdn//3tQ\u003d",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 2
@@ -194,6 +230,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAdn//2GU\u003d",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 391,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2014-02-21T19:23:18Z",
+      "side": 1,
+      "message": "It\u0027s confusing to have different cases of the same word, by collecting them to a single case, you can use a set of variables which define these values at the top.",
+      "parentUuid": "AAAAdn//3rI\u003d",
+      "revId": "63f4503a3979e4f0af908064b339ff0694093ce2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAdn//3tM\u003d",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 2
@@ -223,6 +277,24 @@
       "side": 1,
       "message": "Please explain more how this should be aligned.",
       "parentUuid": "AAAAdn//3tM\u003d",
+      "revId": "63f4503a3979e4f0af908064b339ff0694093ce2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//2GQ\u003d",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 401,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2014-02-21T19:23:18Z",
+      "side": 1,
+      "message": "Ditto, weird. I\u0027d like to think I wouldn\u0027t make the same mistake twice, so I wonder if somehow the page came up in a non-fixed width font",
+      "parentUuid": "AAAAdn//3rE\u003d",
       "revId": "63f4503a3979e4f0af908064b339ff0694093ce2",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
