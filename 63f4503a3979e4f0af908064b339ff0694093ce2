@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAdn//3rc\u003d",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1002740
+      },
+      "writtenOn": "2014-02-21T19:11:33Z",
+      "side": 1,
+      "message": "IMHO the syntax for printing to stderr is more sane with this. I always forget the weird \u003e\u003e syntax, and sys.write seems non-optimal either.\n\nUnless you consider this actively harmful, I\u0027d prefer to keep it. We have python2.7 everywhere now.",
+      "parentUuid": "AAAAdn//3uU\u003d",
+      "revId": "63f4503a3979e4f0af908064b339ff0694093ce2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAdn//3to\u003d",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 2
@@ -30,6 +48,24 @@
       "writtenOn": "2014-02-13T01:11:29Z",
       "side": 1,
       "message": "avoid \"my_\" names :)",
+      "revId": "63f4503a3979e4f0af908064b339ff0694093ce2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//3rY\u003d",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1002740
+      },
+      "writtenOn": "2014-02-21T19:11:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAdn//3to\u003d",
       "revId": "63f4503a3979e4f0af908064b339ff0694093ce2",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -70,6 +106,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAdn//3rU\u003d",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1002740
+      },
+      "writtenOn": "2014-02-21T19:11:33Z",
+      "side": 1,
+      "message": "This depends on target_os though. Putting just the numbers (52/55) doesn\u0027t seem that useful to me...",
+      "parentUuid": "AAAAdn//3tg\u003d",
+      "revId": "63f4503a3979e4f0af908064b339ff0694093ce2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAdn//3tc\u003d",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 2
@@ -81,6 +135,24 @@
       "writtenOn": "2014-02-13T01:11:29Z",
       "side": 1,
       "message": "Fix alignment",
+      "revId": "63f4503a3979e4f0af908064b339ff0694093ce2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//3rM\u003d",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1002740
+      },
+      "writtenOn": "2014-02-21T19:11:33Z",
+      "side": 1,
+      "message": "Looks aligned to me. Could you explain more what should I align to?",
+      "parentUuid": "AAAAdn//3tc\u003d",
       "revId": "63f4503a3979e4f0af908064b339ff0694093ce2",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -104,6 +176,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAdn//3rI\u003d",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 391,
+      "author": {
+        "id": 1002740
+      },
+      "writtenOn": "2014-02-21T19:11:33Z",
+      "side": 1,
+      "message": "Could you explain more? target_os is different from config. ChromiumOS config includes common, chromium and chromiumos so there doesn\u0027t seem to be much benefit in making that say Common, Chromium and ChromiumOS.",
+      "parentUuid": "AAAAdn//3tQ\u003d",
+      "revId": "63f4503a3979e4f0af908064b339ff0694093ce2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAdn//3tM\u003d",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 2
@@ -115,6 +205,24 @@
       "writtenOn": "2014-02-13T01:11:29Z",
       "side": 1,
       "message": "Alignment.",
+      "revId": "63f4503a3979e4f0af908064b339ff0694093ce2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//3rE\u003d",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 401,
+      "author": {
+        "id": 1002740
+      },
+      "writtenOn": "2014-02-21T19:11:33Z",
+      "side": 1,
+      "message": "Please explain more how this should be aligned.",
+      "parentUuid": "AAAAdn//3tM\u003d",
       "revId": "63f4503a3979e4f0af908064b339ff0694093ce2",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
