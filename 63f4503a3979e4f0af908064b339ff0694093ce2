@@ -248,6 +248,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAdn//2Cg\u003d",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 391,
+      "author": {
+        "id": 1002740
+      },
+      "writtenOn": "2014-02-22T00:12:05Z",
+      "side": 1,
+      "message": "Sorry, I\u0027m still confused what it means to \"define these values\". Do you mean LINUX \u003d \u0027linux\u0027 and so on? That doesn\u0027t sound very useful to me, same for \u0027ChromeOS\u0027 or anything else related.\n\nI\u0027d like to learn what is the intended advantage of creating such constants, maybe that would help me better understand and possibly come up with some other solution.",
+      "parentUuid": "AAAAdn//2GU\u003d",
+      "revId": "63f4503a3979e4f0af908064b339ff0694093ce2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAdn//3tM\u003d",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 2
