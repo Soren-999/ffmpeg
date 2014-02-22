@@ -266,6 +266,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAdn//2CY\u003d",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 391,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2014-02-22T00:26:50Z",
+      "side": 1,
+      "message": "It\u0027s confusing to have both \"ChromiumOS\" and \"chromiumos\", it\u0027d be clearer to just have one, which could be a constant value.",
+      "parentUuid": "AAAAdn//2Cg\u003d",
+      "revId": "63f4503a3979e4f0af908064b339ff0694093ce2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAdn//3tM\u003d",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 2
