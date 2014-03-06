@@ -30,6 +30,14 @@
       'win_debug_Optimization': '2',
       # Run time checks are incompatible with any level of optimizations.
       'win_debug_RuntimeChecks': '0',
+      'conditions': [
+        ['OS == "win" and buildtype=="Official"', {
+          # Setting the optimizations to 'speed' or to 'max' result in a lot of
+          # unresolved symbols, the only supported mode is 'size' (see
+          # crbug.com/264459).
+          'optimize' :'size',
+        }],
+      ],
     },
   },
   'variables': {
