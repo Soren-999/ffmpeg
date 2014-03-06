@@ -32,8 +32,8 @@
       'win_debug_RuntimeChecks': '0',
       'conditions': [
         ['OS == "win"', {
-          # Setting the optimizations to 'speed' or to 'max' result in a lot of
-          # unresolved symbols, the only supported mode is 'size' (see
+          # Setting the optimizations to 'speed' or to 'max' results in a lot of
+          # unresolved symbols. The only supported mode is 'size' (see
           # crbug.com/264459).
           'optimize' :'size',
         }],
