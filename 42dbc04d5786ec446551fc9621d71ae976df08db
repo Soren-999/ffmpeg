@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAdn//rc0\u003d",
+        "filename": "BUILD.gn",
+        "patchSetId": 3
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1002691
+      },
+      "writtenOn": "2014-05-01T23:14:07Z",
+      "side": 1,
+      "message": "CAn this be \"//tools/generate_stubs/generate_stubs.py\" instead or are there cases where this dir is in some other place in the build?",
+      "revId": "42dbc04d5786ec446551fc9621d71ae976df08db",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//rcs\u003d",
+        "filename": "BUILD.gn",
+        "patchSetId": 3
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1002691
+      },
+      "writtenOn": "2014-05-01T23:14:07Z",
+      "side": 1,
+      "message": "Its weird this is different than the above calls. Maybe just do rebase_path one above the condition and save the var?",
+      "revId": "42dbc04d5786ec446551fc9621d71ae976df08db",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
