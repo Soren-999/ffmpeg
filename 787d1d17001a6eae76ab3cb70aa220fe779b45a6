@@ -50,6 +50,24 @@
       "revId": "787d1d17001a6eae76ab3cb70aa220fe779b45a6",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//rgk\u003d",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2014-05-01T16:40:54Z",
+      "side": 1,
+      "message": "We need to be able to set these without building for the target OS. ClusterFuzz and many devs / distros set ffmpeg_branding\u003dChromeOS on chromium linux x64.",
+      "parentUuid": "AAAAdn//rg0\u003d",
+      "revId": "787d1d17001a6eae76ab3cb70aa220fe779b45a6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
