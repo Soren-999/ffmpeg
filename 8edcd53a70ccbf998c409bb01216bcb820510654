@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAdn//rcY\u003d",
+        "filename": "BUILD.gn",
+        "patchSetId": 4
+      },
+      "lineNbr": 350,
+      "author": {
+        "id": 1002691
+      },
+      "writtenOn": "2014-05-01T23:17:23Z",
+      "side": 1,
+      "message": "Remove quotes and $ sign",
+      "revId": "8edcd53a70ccbf998c409bb01216bcb820510654",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//rck\u003d",
+        "filename": "BUILD.gn",
+        "patchSetId": 4
+      },
+      "lineNbr": 381,
+      "author": {
+        "id": 1002691
+      },
+      "writtenOn": "2014-05-01T23:17:23Z",
+      "side": 1,
+      "message": "Remove quotes and $ sign",
+      "revId": "8edcd53a70ccbf998c409bb01216bcb820510654",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//rcg\u003d",
+        "filename": "BUILD.gn",
+        "patchSetId": 4
+      },
+      "lineNbr": 397,
+      "author": {
+        "id": 1002691
+      },
+      "writtenOn": "2014-05-01T23:17:23Z",
+      "side": 1,
+      "message": "You can delete this since you reference the config with these include dirs (dependent configs also apply to you).",
+      "revId": "8edcd53a70ccbf998c409bb01216bcb820510654",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//rcc\u003d",
+        "filename": "BUILD.gn",
+        "patchSetId": 4
+      },
+      "lineNbr": 403,
+      "author": {
+        "id": 1002691
+      },
+      "writtenOn": "2014-05-01T23:17:23Z",
+      "side": 1,
+      "message": "Can you put these on separate lines?",
+      "revId": "8edcd53a70ccbf998c409bb01216bcb820510654",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
