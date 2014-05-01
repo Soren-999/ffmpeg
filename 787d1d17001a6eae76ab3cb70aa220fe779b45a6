@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAdn//rgw\u003d",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 391,
+      "author": {
+        "id": 1002691
+      },
+      "writtenOn": "2014-05-01T16:21:01Z",
+      "side": 1,
+      "message": "You shouldn\u0027t need to add this, it should be implicit",
+      "revId": "787d1d17001a6eae76ab3cb70aa220fe779b45a6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//rgs\u003d",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 397,
+      "author": {
+        "id": 1002691
+      },
+      "writtenOn": "2014-05-01T16:21:01Z",
+      "side": 1,
+      "message": "This is also added in the default config (I think even in GYP it is) so you can delete it.",
+      "revId": "787d1d17001a6eae76ab3cb70aa220fe779b45a6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//rg0\u003d",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1002691
+      },
+      "writtenOn": "2014-05-01T16:21:01Z",
+      "side": 1,
+      "message": "I\u0027m a bit confused what this is for. Can you do is_chromeos instead to determine we\u0027re on chromeos and delete all of these string compares? If you need the ffmpeg one to be different than the target OS, can this be a boolean instead?",
+      "revId": "787d1d17001a6eae76ab3cb70aa220fe779b45a6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
