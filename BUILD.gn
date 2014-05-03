@@ -2,17 +2,10 @@
 # Use of this source code is governed by a BSD-style license that can be
 # found in the LICENSE file.
 
-# TODO(ajwong): These vars need to be configured somehow.
-ffmpeg_branding = "Chrome"
-build_ffmpegsumo = true
-
-# TODO(ajwong): These vars should be determined by conditional logic and
-# pulled out into a .gni which can be shared by ffmpeg_generated.gni.
-os_config = "linux"
-ffmpeg_config = cpu_arch
+import("ffmpeg_options.gni")
 
 # Path to platform configuration files.
-platform_config_root = "chromium/config/$ffmpeg_branding/$os_config/$ffmpeg_config"
+platform_config_root = "chromium/config/$ffmpeg_branding/$os_config/$ffmpeg_arch"
 
 # Stub generator script and signatures of all functions used by Chrome.
 generate_stubs_script = "../../tools/generate_stubs/generate_stubs.py"
@@ -118,7 +111,7 @@ action("ffmpeg_generate_stubs") {
 
 if (build_ffmpegsumo) {
   shared_library("ffmpegsumo") {
-    sources = ffmpeg_c_sources + ffmpeg_asm_sources + [
+    sources = ffmpeg_c_sources + ffmpeg_gas_sources + [
       "$platform_config_root/config.h",
       "$platform_config_root/libavutil/avconfig.h",
     ]
