@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAdn//q64\u003d",
+        "filename": "ffmpeg_options.gni",
+        "patchSetId": 4
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1002691
+      },
+      "writtenOn": "2014-05-05T05:22:43Z",
+      "side": 1,
+      "message": "Can you test whether this shows up properly in \"gn args\"? The algorithm is pretty stupid and only takes the comment directly above the declaration counts. You may have to either duplicate the comment or put the value in a temporary and use that as the source of the default value to make it work properly.\n\nIf you need a temporary, preceed it with a _. This doesn\u0027t do anything magical, but I\u0027m hoping one time to use this to indicate local vars that shouldn\u0027t be exported from the import files.",
+      "revId": "deb4949d53346470e543c1f31f6f2db5bac30090",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//q60\u003d",
+        "filename": "ffmpeg_options.gni",
+        "patchSetId": 4
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1002691
+      },
+      "writtenOn": "2014-05-05T05:22:43Z",
+      "side": 1,
+      "message": "zero -\u003e false",
+      "revId": "deb4949d53346470e543c1f31f6f2db5bac30090",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//q6w\u003d",
+        "filename": "ffmpeg_options.gni",
+        "patchSetId": 4
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1002691
+      },
+      "writtenOn": "2014-05-05T05:22:43Z",
+      "side": 1,
+      "message": "You can remove the default value comment.",
+      "revId": "deb4949d53346470e543c1f31f6f2db5bac30090",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//q6s\u003d",
+        "filename": "ffmpeg_options.gni",
+        "patchSetId": 4
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1002691
+      },
+      "writtenOn": "2014-05-05T05:22:43Z",
+      "side": 1,
+      "message": "Check indenting",
+      "revId": "deb4949d53346470e543c1f31f6f2db5bac30090",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
