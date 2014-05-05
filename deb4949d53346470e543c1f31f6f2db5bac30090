@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAdn//q2E\u003d",
+        "filename": "BUILD.gn",
+        "patchSetId": 4
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1000046
+      },
+      "writtenOn": "2014-05-05T20:35:15Z",
+      "side": 1,
+      "message": "I think it is. Fixed.",
+      "parentUuid": "AAAAdn//q4g\u003d",
+      "revId": "deb4949d53346470e543c1f31f6f2db5bac30090",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAdn//q4c\u003d",
         "filename": "BUILD.gn",
         "patchSetId": 4
@@ -30,6 +48,24 @@
       "writtenOn": "2014-05-05T17:27:20Z",
       "side": 1,
       "message": "Trailing space.",
+      "revId": "deb4949d53346470e543c1f31f6f2db5bac30090",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//q2A\u003d",
+        "filename": "BUILD.gn",
+        "patchSetId": 4
+      },
+      "lineNbr": 262,
+      "author": {
+        "id": 1000046
+      },
+      "writtenOn": "2014-05-05T20:35:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAdn//q4c\u003d",
       "revId": "deb4949d53346470e543c1f31f6f2db5bac30090",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAdn//q18\u003d",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1000046
+      },
+      "writtenOn": "2014-05-05T20:35:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAdn//q4Y\u003d",
+      "revId": "deb4949d53346470e543c1f31f6f2db5bac30090",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAdn//q64\u003d",
         "filename": "ffmpeg_options.gni",
         "patchSetId": 4
@@ -64,6 +118,24 @@
       "writtenOn": "2014-05-05T05:22:43Z",
       "side": 1,
       "message": "Can you test whether this shows up properly in \"gn args\"? The algorithm is pretty stupid and only takes the comment directly above the declaration counts. You may have to either duplicate the comment or put the value in a temporary and use that as the source of the default value to make it work properly.\n\nIf you need a temporary, preceed it with a _. This doesn\u0027t do anything magical, but I\u0027m hoping one time to use this to indicate local vars that shouldn\u0027t be exported from the import files.",
+      "revId": "deb4949d53346470e543c1f31f6f2db5bac30090",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//q14\u003d",
+        "filename": "ffmpeg_options.gni",
+        "patchSetId": 4
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1000046
+      },
+      "writtenOn": "2014-05-05T20:35:15Z",
+      "side": 1,
+      "message": "You\u0027re right...didn\u0027t quite work. Pulled the calculation out of the scope as per IM discussion.",
+      "parentUuid": "AAAAdn//q64\u003d",
       "revId": "deb4949d53346470e543c1f31f6f2db5bac30090",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -87,6 +159,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAdn//q1E\u003d",
+        "filename": "ffmpeg_options.gni",
+        "patchSetId": 4
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1000046
+      },
+      "writtenOn": "2014-05-05T20:35:15Z",
+      "side": 1,
+      "message": "Fixing that is actually the point of this .gni. :)\n\nAll variables in declare_args() {} are magically settable via \"gn args.\"  They even get documented by the comment above them.",
+      "parentUuid": "AAAAdn//q4U\u003d",
+      "revId": "deb4949d53346470e543c1f31f6f2db5bac30090",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAdn//q60\u003d",
         "filename": "ffmpeg_options.gni",
         "patchSetId": 4
@@ -98,6 +188,24 @@
       "writtenOn": "2014-05-05T05:22:43Z",
       "side": 1,
       "message": "zero -\u003e false",
+      "revId": "deb4949d53346470e543c1f31f6f2db5bac30090",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//q1A\u003d",
+        "filename": "ffmpeg_options.gni",
+        "patchSetId": 4
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1000046
+      },
+      "writtenOn": "2014-05-05T20:35:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAdn//q60\u003d",
       "revId": "deb4949d53346470e543c1f31f6f2db5bac30090",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -121,6 +229,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAdn//q08\u003d",
+        "filename": "ffmpeg_options.gni",
+        "patchSetId": 4
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1000046
+      },
+      "writtenOn": "2014-05-05T20:35:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAdn//q6w\u003d",
+      "revId": "deb4949d53346470e543c1f31f6f2db5bac30090",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAdn//q6s\u003d",
         "filename": "ffmpeg_options.gni",
         "patchSetId": 4
@@ -132,6 +258,24 @@
       "writtenOn": "2014-05-05T05:22:43Z",
       "side": 1,
       "message": "Check indenting",
+      "revId": "deb4949d53346470e543c1f31f6f2db5bac30090",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//q04\u003d",
+        "filename": "ffmpeg_options.gni",
+        "patchSetId": 4
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1000046
+      },
+      "writtenOn": "2014-05-05T20:35:15Z",
+      "side": 1,
+      "message": "Unsure what\u0027s wrong...",
+      "parentUuid": "AAAAdn//q6s\u003d",
       "revId": "deb4949d53346470e543c1f31f6f2db5bac30090",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
