@@ -2,6 +2,57 @@
   "comments": [
     {
       "key": {
+        "uuid": "AAAAdn//q4g\u003d",
+        "filename": "BUILD.gn",
+        "patchSetId": 4
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2014-05-05T17:27:20Z",
+      "side": 1,
+      "message": "I think I asked this elsewhere, but is 80 chars a GN thing?",
+      "revId": "deb4949d53346470e543c1f31f6f2db5bac30090",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//q4c\u003d",
+        "filename": "BUILD.gn",
+        "patchSetId": 4
+      },
+      "lineNbr": 262,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2014-05-05T17:27:20Z",
+      "side": 1,
+      "message": "Trailing space.",
+      "revId": "deb4949d53346470e543c1f31f6f2db5bac30090",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//q4Y\u003d",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2014-05-05T17:27:20Z",
+      "side": 1,
+      "message": "No (c) in 2014+",
+      "revId": "deb4949d53346470e543c1f31f6f2db5bac30090",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAdn//q64\u003d",
         "filename": "ffmpeg_options.gni",
         "patchSetId": 4
@@ -13,6 +64,23 @@
       "writtenOn": "2014-05-05T05:22:43Z",
       "side": 1,
       "message": "Can you test whether this shows up properly in \"gn args\"? The algorithm is pretty stupid and only takes the comment directly above the declaration counts. You may have to either duplicate the comment or put the value in a temporary and use that as the source of the default value to make it work properly.\n\nIf you need a temporary, preceed it with a _. This doesn\u0027t do anything magical, but I\u0027m hoping one time to use this to indicate local vars that shouldn\u0027t be exported from the import files.",
+      "revId": "deb4949d53346470e543c1f31f6f2db5bac30090",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//q4U\u003d",
+        "filename": "ffmpeg_options.gni",
+        "patchSetId": 4
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2014-05-05T17:27:20Z",
+      "side": 1,
+      "message": "Will ffmpeg_branding still be settable via an export or something similar? Is this just a stop gap to get things working for now?",
       "revId": "deb4949d53346470e543c1f31f6f2db5bac30090",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
