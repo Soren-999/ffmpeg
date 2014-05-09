@@ -144,6 +144,7 @@ if (build_ffmpegsumo) {
         "-Wno-parentheses",
         "-Wno-pointer-sign",
         "-Wno-switch",
+        "-Wno-absolute-value",
         # Don't emit warnings for gcc -f flags clang doesn't implement.
         "-Qunused-arguments",
       ]
@@ -220,14 +221,6 @@ if (build_ffmpegsumo) {
         # Don't warn about libavformat using its own deprecated APIs.
         "-Wno-deprecated-declarations",
       ]
-      cflags -= [
-        # Ensure the symbols are exported.
-        #
-        # TODO(ajwong): Manually tag the API that we use to be
-        # exported.
-# TODO(ajwong): I can't remove it if it wasn't already there...how ot always remove?
-#        "-fvisibility=hidden"
-      ]
       ldflags = [
         "-Wl,-Bsymbolic",
         "-L$target_gen_dir",
@@ -275,6 +268,9 @@ if (build_ffmpegsumo) {
 #                'libraries': [
 #                  '$(SDKROOT)/usr/lib/libz.dylib',
 #                ],
+      # Ensure the symbols are exported.
+      #
+      # TODO(ajwong): Manually tag the API that we use to be exported.
       cflags -= [ "-fvisibilty=hidden" ]
 # TODO(ajwong): How to handle @loader_path?
 #              'xcode_settings': {
@@ -393,9 +389,6 @@ if (is_win) {
     defines = [
       "__STDC_CONSTANT_MACROS",  # FFmpeg uses INT64_C.
     ]
-
-  # TODO(ajwong): Is this required?
-  #      'hard_dependency': 1,
 
     include_dirs = [
       platform_config_root,
