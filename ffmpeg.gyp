@@ -191,6 +191,7 @@
                   '-Wno-pointer-sign',
                   # ffmpeg doesn't believe in exhaustive switch statements.
                   '-Wno-switch',
+                  '-Wno-absolute-value',
                 ],
               },
               'cflags': [
@@ -200,6 +201,7 @@
                 '-Wno-parentheses',
                 '-Wno-pointer-sign',
                 '-Wno-switch',
+                '-Wno-absolute-value',
                 # Don't emit warnings for gcc -f flags clang doesn't implement.
                 '-Qunused-arguments',
               ],
