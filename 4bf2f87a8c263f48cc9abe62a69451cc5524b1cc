@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAdn//pFY\u003d",
+        "filename": "README.chromium",
+        "patchSetId": 4
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2014-05-17T02:23:27Z",
+      "side": 1,
+      "message": "Oops. One further nit (I\u0027m fine if you leave this hash as-is for now but fix it in the next roll): This hash looks really out of date; is it still correct? It\u0027s referred to, below, so we should probably keep this more regularly updated during upstream rolls.",
+      "revId": "4bf2f87a8c263f48cc9abe62a69451cc5524b1cc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
