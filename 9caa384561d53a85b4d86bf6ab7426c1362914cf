@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAdn//l7k\u003d",
+        "filename": "PRESUBMIT.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2014-06-13T17:20:54Z",
+      "side": 0,
+      "message": "Please leave this, it\u0027s intentional since you should never see this when uploading via Gerrit.",
+      "revId": "9caa384561d53a85b4d86bf6ab7426c1362914cf",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
