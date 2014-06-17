@@ -16,6 +16,24 @@
       "revId": "5c3de8094903dd2162232b8f1be916c46acdd8f5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//lZ0\u003d",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 179,
+      "author": {
+        "id": 1002740
+      },
+      "writtenOn": "2014-06-17T21:37:28Z",
+      "side": 1,
+      "message": "This should be handled by optparse.",
+      "parentUuid": "AAAAdn//lag\u003d",
+      "revId": "5c3de8094903dd2162232b8f1be916c46acdd8f5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
