@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAdn//kUU\u003d",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2014-06-20T17:12:14Z",
+      "side": 1,
+      "message": "Hmm, I suppose it doesn\u0027t matter for now, but this will be necessary for Valgrind builds. Does GN have a mechanism for unconditionally removing a flag? Otherwise can we check flags and conditionally remove?",
+      "revId": "857a681dd8aef3627c709ccdb1cebaf88eea8a71",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//kUQ\u003d",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 2
+      },
+      "lineNbr": 234,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2014-06-20T17:12:14Z",
+      "side": 1,
+      "message": "This is a generated file. Can you fix the script/generate_gyp.py file too?",
+      "revId": "857a681dd8aef3627c709ccdb1cebaf88eea8a71",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
