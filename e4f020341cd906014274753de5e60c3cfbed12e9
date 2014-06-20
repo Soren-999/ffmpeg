@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAdn//kPk\u003d",
+        "filename": "BUILD.gn",
+        "patchSetId": 3
+      },
+      "lineNbr": 254,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2014-06-20T19:21:31Z",
+      "side": 1,
+      "message": "Are ldflags scoped to a given gn? Seems this would overwrite common flags.",
+      "revId": "e4f020341cd906014274753de5e60c3cfbed12e9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//kPg\u003d",
+        "filename": "BUILD.gn",
+        "patchSetId": 3
+      },
+      "lineNbr": 272,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2014-06-20T19:21:31Z",
+      "side": 1,
+      "message": "Ditto.",
+      "revId": "e4f020341cd906014274753de5e60c3cfbed12e9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
