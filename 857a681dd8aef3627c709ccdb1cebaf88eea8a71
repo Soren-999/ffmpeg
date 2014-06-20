@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAdn//kR8\u003d",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2014-06-20T17:53:49Z",
+      "side": 1,
+      "message": "This was added because the Valgrind build specifies (or used to) -fno-omit-frame-pointer for all targets which doesn\u0027t leave enough registers for some of FFmpeg\u0027s inline assembly.\n\n-fomit-frame-pointer is specified above, so you can try just removing this section and we can wait until Valgrind is part of the GN build.",
+      "parentUuid": "AAAAdn//kUI\u003d",
+      "revId": "857a681dd8aef3627c709ccdb1cebaf88eea8a71",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAdn//kUQ\u003d",
         "filename": "ffmpeg_generated.gni",
         "patchSetId": 2
