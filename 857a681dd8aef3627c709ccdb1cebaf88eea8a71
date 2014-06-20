@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAdn//kUI\u003d",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1001445
+      },
+      "writtenOn": "2014-06-20T17:43:40Z",
+      "side": 1,
+      "message": "Do you know what you expect to add the flag?  If we really want frame pointers out, maybe we should just add -fomit-frame-pointer?\n\nI think the best solution would be to find the place that is adding the flag and remove it, not try to remove it later.  I don\u0027t see anything that adds that flag in the GN build yet (although there is in common.gypi).  I\u0027ll check with Brett.",
+      "parentUuid": "AAAAdn//kUU\u003d",
+      "revId": "857a681dd8aef3627c709ccdb1cebaf88eea8a71",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAdn//kUQ\u003d",
         "filename": "ffmpeg_generated.gni",
         "patchSetId": 2
@@ -30,6 +48,24 @@
       "writtenOn": "2014-06-20T17:12:14Z",
       "side": 1,
       "message": "This is a generated file. Can you fix the script/generate_gyp.py file too?",
+      "revId": "857a681dd8aef3627c709ccdb1cebaf88eea8a71",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//kS0\u003d",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 2
+      },
+      "lineNbr": 234,
+      "author": {
+        "id": 1001445
+      },
+      "writtenOn": "2014-06-20T17:43:40Z",
+      "side": 1,
+      "message": "Ah, sure. looks like it needs some tests for the GN case as well...",
+      "parentUuid": "AAAAdn//kUQ\u003d",
       "revId": "857a681dd8aef3627c709ccdb1cebaf88eea8a71",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
