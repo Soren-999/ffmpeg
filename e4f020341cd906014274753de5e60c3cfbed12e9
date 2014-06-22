@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAdn//kCo\u003d",
+        "filename": "BUILD.gn",
+        "patchSetId": 3
+      },
+      "lineNbr": 254,
+      "author": {
+        "id": 1001445
+      },
+      "writtenOn": "2014-06-22T18:51:20Z",
+      "side": 1,
+      "message": "in GN a target is a program that runs independently of others. the results of the program and that from configs, etc, are combined. this helps GN run fast\n\nin GN, it\u0027s an error to assign a non-empty list to a non-empty list, so you can\u0027t accidentally overwrite things in a list.  The error message looks like this:\n\nERROR at //third_party/ffmpeg/BUILD.gn:257:9: Replacing nonempty list.\n        ldflags \u003d [ \"nonempty\" ]\n        ^------\nThis overwrites a previously-defined nonempty list (length 1).\nSee //third_party/ffmpeg/BUILD.gn:255:11: for previous definition\n          \"-Wl,-read_only_relocs,suppress\",\n          ^--------------------------------\nwith another one (length 1). Did you mean \"+\u003d\" to append instead? If you\nreally want to do this, do\n  ldflags \u003d []\nbefore reassigning.",
+      "parentUuid": "AAAAdn//kPk\u003d",
+      "revId": "e4f020341cd906014274753de5e60c3cfbed12e9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAdn//kPg\u003d",
         "filename": "BUILD.gn",
         "patchSetId": 3
