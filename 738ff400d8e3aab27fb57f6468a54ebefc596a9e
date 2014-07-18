@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAdn//fEA\u003d",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 375,
+      "author": {
+        "id": 1002691
+      },
+      "writtenOn": "2014-07-18T19:46:58Z",
+      "side": 1,
+      "message": "I think this will fail for non-Linux since the copy step expects sources. CAn you put the if around the copy step, and maybe do an else with group(\"ffmpegsumo_copy\") {} to make a dummy rule so you don\u0027t also have to conditionally depend on the copy rule below.",
+      "revId": "738ff400d8e3aab27fb57f6468a54ebefc596a9e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
