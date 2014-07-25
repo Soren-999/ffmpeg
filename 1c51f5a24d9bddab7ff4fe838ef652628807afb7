@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAdn//ePo\u003d",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2014-07-25T17:47:46Z",
+      "side": 1,
+      "message": "Seems unnecessary to overwrite this if you\u0027re simply going to use all brandings and skip non-matching ones.\n\nJust use an \"if options.branding and not branding in options.branding:\" in do_build_ffmpeg() below.",
+      "revId": "1c51f5a24d9bddab7ff4fe838ef652628807afb7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
