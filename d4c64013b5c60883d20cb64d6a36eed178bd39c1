@@ -1,0 +1,7 @@
+Code-Review+2: Dale Curtis <dalecurtis@chromium.org>
+Verified+1: Matthew Wolenetz <wolenetz@chromium.org>
+Submitted-by: Matthew Wolenetz <wolenetz@chromium.org>
+Submitted-at: Mon, 11 Aug 2014 15:56:12 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/71167
+Project: chromium/third_party/ffmpeg
+Branch: refs/heads/master
