@@ -41,10 +41,10 @@ if (cpu_arch != "arm" && os_config != "linux-noasm") {
       ".",
     ]
 
-    # Disable warnings, prevents log spam for things we won't fix.
     yasm_flags += [
+      # Disable warnings, prevents log spam for things we won't fix.
       "-w",
-      "-P", rebase_path("$platform_config_root/config.asm", root_build_dir),
+      "-P", "$platform_config_root/config.asm",
     ]
 
     if (is_mac) {
@@ -81,8 +81,6 @@ action("ffmpeg_generate_stubs") {
     ]
 
     args = [
-      # TODO(ajwong): In gyp, this uses different directories for the
-      # windows build. We should think this through.
       "-i", rebase_path(target_gen_dir, root_build_dir),
       "-o", rebase_path(target_gen_dir, root_build_dir),
       "-t", outfile_type,
