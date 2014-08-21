@@ -34,6 +34,24 @@
       "revId": "cfbeb9e0828e7702af6c2ae0bfcaf51d9104ce30",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//aoo\u003d",
+        "filename": "libavcodec/aac_parser.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2014-08-21T18:08:07Z",
+      "side": 1,
+      "message": "Should be fine here since I don\u0027t see any sizeof usage, but adding the padding to the u8 element changes the size of the u8 element, versus a new padding field which is obviously just padding.\n\nSize changes to u8 would impact sizeof() and other macros.",
+      "parentUuid": "AAAAdn//auw\u003d",
+      "revId": "cfbeb9e0828e7702af6c2ae0bfcaf51d9104ce30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
