@@ -16,6 +16,24 @@
       "revId": "cfbeb9e0828e7702af6c2ae0bfcaf51d9104ce30",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//auw\u003d",
+        "filename": "libavcodec/aac_parser.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2014-08-21T00:54:49Z",
+      "side": 1,
+      "message": "0-init: I don\u0027t think this is needed. The parser only uses the first X bits, regardless of whatever bits beyond X is read by the bit reader (which depends on the architecture and optimization in the reader). Note the |bit_size| parameter to init_get_bits(), if implemented and used properly by the reader, should ensure that the caller is unsuccessful if it attempts to read beyond X(\u003d\u003dbit_size), regardless of padding.\n\nAdding another element to the union: I\u0027m not sure what that would gain for us. We need that amount of bytes of padding beyond the 8 here. IMO, including the padding in the definition of u8 makes it clearer what the purpose of including the padding is. Do I misunderstand your question?",
+      "parentUuid": "AAAAdn//au4\u003d",
+      "revId": "cfbeb9e0828e7702af6c2ae0bfcaf51d9104ce30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
