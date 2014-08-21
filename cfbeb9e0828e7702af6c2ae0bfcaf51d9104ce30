@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAdn//au4\u003d",
+        "filename": "libavcodec/aac_parser.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2014-08-21T00:28:52Z",
+      "side": 1,
+      "message": "Generally the padding is zero-initialized. Do you need to do so in this case? Instead of adding the FF_INPUT_BUFFER_PADDING_SIZE to u8 should a new uint8_t padding element be created?",
+      "revId": "cfbeb9e0828e7702af6c2ae0bfcaf51d9104ce30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
