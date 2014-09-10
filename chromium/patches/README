@@ -5,6 +5,12 @@ Upstream cherry-picks:
 Current patches:
 
 to_upstream/
+GN: Fix is_chromeos clauses in ffmpeg_options.gni, BUILD.gn
+  cmasone: There was a typo in the line that set _default_ffmpeg_branding
+  for CrOS. It referred to an as-yet-nonexistent variable.
+  There was also an arm-and-is_chromeos-only error in BUILD.gn where
+  cflags was being set instead of appended to.
+  See also http://crbug.com/414453
 
 ugly/
 01_enable_checked_bitstream.patch
