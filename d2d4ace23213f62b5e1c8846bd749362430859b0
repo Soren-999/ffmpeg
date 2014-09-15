@@ -16,6 +16,24 @@
       "revId": "d2d4ace23213f62b5e1c8846bd749362430859b0",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//XIk\u003d",
+        "filename": "chromium/patches/README",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2014-09-15T21:47:58Z",
+      "side": 1,
+      "message": "Not necessary for your change since it\u0027s Chromium specific and not part of the FFmpeg upstream.",
+      "parentUuid": "AAAAdn//XIw\u003d",
+      "revId": "d2d4ace23213f62b5e1c8846bd749362430859b0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
