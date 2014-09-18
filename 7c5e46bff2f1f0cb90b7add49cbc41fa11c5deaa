@@ -1,0 +1,140 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAdn//WrY\u003d",
+        "filename": "chromium/config/Chrome/linux-noasm/x64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 357,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2014-09-18T00:21:38Z",
+      "side": 1,
+      "message": "My best guess is that we don\u0027t need this example (nor others) in our build. These are probably no-ops, in terms of actual result in the .gypi/.gni, but ideally we should only enable precisely the pieces needed. This is likely common across all these configs.",
+      "revId": "7c5e46bff2f1f0cb90b7add49cbc41fa11c5deaa",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//WrU\u003d",
+        "filename": "chromium/config/Chrome/linux/ia32/config.asm",
+        "patchSetId": 1
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2014-09-18T00:21:38Z",
+      "side": 1,
+      "message": "Does this incorrectly exclude AVX2 optimizations on ia32 machines that have avx2-enabled processors?",
+      "revId": "7c5e46bff2f1f0cb90b7add49cbc41fa11c5deaa",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//WrQ\u003d",
+        "filename": "chromium/config/Chrome/linux/ia32/config.asm",
+        "patchSetId": 1
+      },
+      "lineNbr": 274,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2014-09-18T00:21:38Z",
+      "side": 1,
+      "message": "Not sure here, but did something in the toolchain change since M38 roll?",
+      "revId": "7c5e46bff2f1f0cb90b7add49cbc41fa11c5deaa",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//WrM\u003d",
+        "filename": "chromium/config/Chrome/linux/ia32/config.asm",
+        "patchSetId": 1
+      },
+      "lineNbr": 280,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2014-09-18T00:21:38Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "7c5e46bff2f1f0cb90b7add49cbc41fa11c5deaa",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//WrI\u003d",
+        "filename": "chromium/config/Chrome/linux/ia32/config.asm",
+        "patchSetId": 1
+      },
+      "lineNbr": 313,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2014-09-18T00:21:38Z",
+      "side": 1,
+      "message": "This change is probably a no-op for us. Please confirm.",
+      "revId": "7c5e46bff2f1f0cb90b7add49cbc41fa11c5deaa",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//WrE\u003d",
+        "filename": "chromium/config/Chrome/linux/ia32/config.asm",
+        "patchSetId": 1
+      },
+      "lineNbr": 337,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2014-09-18T00:21:38Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "7c5e46bff2f1f0cb90b7add49cbc41fa11c5deaa",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//Wq8\u003d",
+        "filename": "chromium/config/Chrome/mac/ia32/config.asm",
+        "patchSetId": 1
+      },
+      "lineNbr": 287,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2014-09-18T00:21:38Z",
+      "side": 1,
+      "message": "This should be a no-op for us (impacts running the fate suite only, IIRC). Please confirm.",
+      "revId": "7c5e46bff2f1f0cb90b7add49cbc41fa11c5deaa",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//Wqc\u003d",
+        "filename": "chromium/config/Chromium/linux/x64/config.asm",
+        "patchSetId": 1
+      },
+      "lineNbr": 482,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2014-09-18T00:21:38Z",
+      "side": 1,
+      "message": "I\u0027m uncertain about these new FAAN configs. What do they control? Are we losing some optimization (like my avx2 config comment earlier) in some cases if these are 0? Alternatively, which platforms do we not expect to support or need FAAN?",
+      "revId": "7c5e46bff2f1f0cb90b7add49cbc41fa11c5deaa",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
