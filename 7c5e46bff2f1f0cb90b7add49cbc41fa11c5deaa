@@ -36,6 +36,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAdn//WSE\u003d",
+        "filename": "chromium/config/Chrome/linux/ia32/config.asm",
+        "patchSetId": 1
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1003189
+      },
+      "writtenOn": "2014-09-19T23:43:36Z",
+      "side": 1,
+      "message": "Yes. I rebuilt the configs, and this is now 1.",
+      "parentUuid": "AAAAdn//WrU\u003d",
+      "revId": "7c5e46bff2f1f0cb90b7add49cbc41fa11c5deaa",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAdn//WrQ\u003d",
         "filename": "chromium/config/Chrome/linux/ia32/config.asm",
         "patchSetId": 1
@@ -222,6 +240,24 @@
       "writtenOn": "2014-09-18T00:21:38Z",
       "side": 1,
       "message": "I\u0027m uncertain about these new FAAN configs. What do they control? Are we losing some optimization (like my avx2 config comment earlier) in some cases if these are 0? Alternatively, which platforms do we not expect to support or need FAAN?",
+      "revId": "7c5e46bff2f1f0cb90b7add49cbc41fa11c5deaa",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//WSA\u003d",
+        "filename": "chromium/config/Chromium/linux/x64/config.asm",
+        "patchSetId": 1
+      },
+      "lineNbr": 482,
+      "author": {
+        "id": 1003189
+      },
+      "writtenOn": "2014-09-19T23:43:36Z",
+      "side": 1,
+      "message": "We looked at these, and look like experimental features.",
+      "parentUuid": "AAAAdn//Wqc\u003d",
       "revId": "7c5e46bff2f1f0cb90b7add49cbc41fa11c5deaa",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
