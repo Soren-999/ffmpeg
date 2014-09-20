@@ -1,0 +1,8 @@
+Change-Id: Ic0f2a3c2de1b1ec765b348bb79f8aaa94bb5a7ec
+Code-Review+2: Dale Curtis <dalecurtis@chromium.org>
+Verified+1: Dale Curtis <dalecurtis@chromium.org>
+Submitted-by: John Rummell <jrummell@chromium.org>
+Submitted-at: Fri, 19 Sep 2014 17:48:22 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/71622
+Project: chromium/third_party/ffmpeg
+Branch: refs/heads/merge-m39
