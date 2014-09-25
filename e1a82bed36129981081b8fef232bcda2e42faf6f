@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAdn//Vjo\u003d",
+        "filename": "README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 285,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2014-09-25T22:58:47Z",
+      "side": 1,
+      "message": "Move finally to next bullet.",
+      "revId": "e1a82bed36129981081b8fef232bcda2e42faf6f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//Vjk\u003d",
+        "filename": "README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 295,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2014-09-25T22:58:47Z",
+      "side": 1,
+      "message": "I wonder if we should just go ahead and delete all this now. We only use build_ffmpeg, there\u0027s no reason to keeps this around.\n\nwdyt wolenetz?",
+      "revId": "e1a82bed36129981081b8fef232bcda2e42faf6f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
