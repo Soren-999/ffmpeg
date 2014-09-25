@@ -54,7 +54,7 @@ for review:
   git push ssh://gerrit.chromium.org:29418/chromium/third_party/ffmpeg \
   HEAD:refs/for/master
 
-This will create a gerrit chanage. Make sure to "git commit --amend" and
+This will create a gerrit change. Make sure to "git commit --amend" and
 add "Change-Id: XXX" as the last line so that future pushes do not create new
 changes. You can get the "XXX" from the gerrit web interface.
 
@@ -255,24 +255,30 @@ Here is a list of gotchas that have shown up.
 
 Short Directions:
 =================
-  1) Create config.h and config.asm as needed.
-     On Linux (with Chromium's yasm build output in $PATH) run
+  1) Create config.h and config.asm as needed. For each different environment
+     you need to have a copy of the merge-mxx branch available.
+
+     On Linux, Chromium enlistment (with Chromium's yasm build output in $PATH)
+     run:
        ./chromium/scripts/build_ffmpeg.py linux ia32
        ./chromium/scripts/build_ffmpeg.py linux x64
        ./chromium/scripts/build_ffmpeg.py linux-noasm x64
+     To build yasm, run:
+       ninja -C out/Release yasm
+       export PATH=./out/Release;$PATH
 
-     On Linux with MIPS cross-toolchain in $PATH
+     On Linux with MIPS cross-toolchain in $PATH (optional)
        ./chromium/scripts/build_ffmpeg.py linux mipsel
 
-     On Linux chroot run
+     On Linux, ChromeOS enlistment (inside chroot) run
        ./chromium/scripts/build_ffmpeg.py linux arm
        ./chromium/scripts/build_ffmpeg.py linux arm-neon
 
-     On Mac run
+     On Mac, Chromium enlistment, run
        ./chromium/scripts/build_ffmpeg.py mac ia32
        ./chromium/scripts/build_ffmpeg.py mac x64
 
-     On Windows run
+     On Windows, Chromium enlistment, run
        ./chromium/scripts/build_ffmpeg.py win ia32
        ./chromium/scripts/build_ffmpeg.py win x64
 
@@ -280,6 +286,11 @@ Short Directions:
      into the source tree using
 
        ./chromium/scripts/copy_config.sh
+
+  3) Rebuild the .gyp and .gn build files.
+
+       ./chromium/scripts/generate_gyp.py
+       ./chromium/scripts/generate_gyp.py --output_gn
 
 Detailed Directions:
 ====================
@@ -290,7 +301,7 @@ Detailed Directions:
        src/third_party/ffmpeg/source/config/[branding]/[platform]/[variant]
 
      The value of the FFMPEG_CONFIGURATION macro should have the configure
-     commandline that generated the file.
+     command line that generated the file.
 
      Note that if you are trying to build a 32-bit FFmpeg for linux on a
      64-bit box, the extra flags you want to pass to ./configure are
@@ -312,7 +323,7 @@ Detailed Directions:
 
      TODO(ajwong): Check if we can modify version.h to tag our builds.
 
-  3) If on ia32, handle gotcha #6 by munging the geneated config.h file to
+  3) If on ia32, handle gotcha #6 by munging the generated config.h file to
      disable use of EBP.  Call the munge_config_optimizations.sh script on
      the config.h for each ia32 variant. (This has been implemented in
      build_ffmpeg.sh.)
@@ -321,7 +332,7 @@ Detailed Directions:
 
      Remember, this is only necessary for ia32 config.h files.  Running this
      on config.h files for other platforms (in particular, for x64) will
-     likely result in unecessarily slow code, or compile failures.
+     likely result in unnecessarily slow code, or compile failures.
 
   4) Handle gotcha #8 by using --disable-iconv configure option.
      This is implemented in build_ffmpeg.sh.
