@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAdn//Ve8\u003d",
+        "filename": "README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 260,
+      "author": {
+        "id": 1003189
+      },
+      "writtenOn": "2014-09-26T22:36:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAdn//VjM\u003d",
+      "revId": "e1a82bed36129981081b8fef232bcda2e42faf6f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAdn//VjQ\u003d",
         "filename": "README.chromium",
         "patchSetId": 1
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAdn//VfI\u003d",
+        "filename": "README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 266,
+      "author": {
+        "id": 1003189
+      },
+      "writtenOn": "2014-09-26T22:36:46Z",
+      "side": 1,
+      "message": "On the Mac I used the built-in yasm. Not sure about Windows since Dale built it for me. The original instructions only have it for this section.",
+      "parentUuid": "AAAAdn//VjQ\u003d",
+      "revId": "e1a82bed36129981081b8fef232bcda2e42faf6f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAdn//Vjo\u003d",
         "filename": "README.chromium",
         "patchSetId": 1
@@ -47,6 +83,24 @@
       "writtenOn": "2014-09-25T22:58:47Z",
       "side": 1,
       "message": "Move finally to next bullet.",
+      "revId": "e1a82bed36129981081b8fef232bcda2e42faf6f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//VfA\u003d",
+        "filename": "README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 285,
+      "author": {
+        "id": 1003189
+      },
+      "writtenOn": "2014-09-26T22:36:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAdn//Vjo\u003d",
       "revId": "e1a82bed36129981081b8fef232bcda2e42faf6f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -82,6 +136,24 @@
       "side": 1,
       "message": "sgtm, please remove this \"Detailed Directions:\" section. These detailed directions are likely outdated vs build_ffmpeg, which is the real mechanism. Where possible, let\u0027s keep the documentation as the actual code, otherwise this redundancy leads to waste and confusion :)",
       "parentUuid": "AAAAdn//Vjk\u003d",
+      "revId": "e1a82bed36129981081b8fef232bcda2e42faf6f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//VfE\u003d",
+        "filename": "README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 295,
+      "author": {
+        "id": 1003189
+      },
+      "writtenOn": "2014-09-26T22:36:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAdn//VjY\u003d",
       "revId": "e1a82bed36129981081b8fef232bcda2e42faf6f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
