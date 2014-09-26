@@ -2,6 +2,40 @@
   "comments": [
     {
       "key": {
+        "uuid": "AAAAdn//VjM\u003d",
+        "filename": "README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 260,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2014-09-26T00:37:40Z",
+      "side": 1,
+      "message": "Please include a note here for the reader to go through the comments at the top of generate_gyp.py, and possibly deduplicate the comments there vs the short directions here. Note also that there are even more platform-specific details at the top of build_ffmpeg.py that could use some deduplication (or at least a note for the reader to go see.) All of this redundancy leads to zombie docs and potential confusion or gaps in a roll.",
+      "revId": "e1a82bed36129981081b8fef232bcda2e42faf6f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//VjQ\u003d",
+        "filename": "README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 266,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2014-09-26T00:37:40Z",
+      "side": 1,
+      "message": "This isn\u0027t specific to Linux, right? (yasm is needed on Windows and Mac, too...)",
+      "revId": "e1a82bed36129981081b8fef232bcda2e42faf6f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAdn//Vjo\u003d",
         "filename": "README.chromium",
         "patchSetId": 1
@@ -30,6 +64,24 @@
       "writtenOn": "2014-09-25T22:58:47Z",
       "side": 1,
       "message": "I wonder if we should just go ahead and delete all this now. We only use build_ffmpeg, there\u0027s no reason to keeps this around.\n\nwdyt wolenetz?",
+      "revId": "e1a82bed36129981081b8fef232bcda2e42faf6f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//VjY\u003d",
+        "filename": "README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 295,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2014-09-26T00:37:40Z",
+      "side": 1,
+      "message": "sgtm, please remove this \"Detailed Directions:\" section. These detailed directions are likely outdated vs build_ffmpeg, which is the real mechanism. Where possible, let\u0027s keep the documentation as the actual code, otherwise this redundancy leads to waste and confusion :)",
+      "parentUuid": "AAAAdn//Vjk\u003d",
       "revId": "e1a82bed36129981081b8fef232bcda2e42faf6f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
