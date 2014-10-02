@@ -1,0 +1,10 @@
+Change-Id: Ia6b106cb586f6996add9af6eb15dfb01488f587f
+Code-Review+2: Chris Masone <cmasone@chromium.org>
+Code-Review+2: Dale Curtis <dalecurtis@chromium.org>
+Commit-Queue+1: Jun Mukai <mukai@chromium.org>
+Verified+1: Jun Mukai <mukai@chromium.org>
+Submitted-by: Jun Mukai <mukai@chromium.org>
+Submitted-at: Thu, 02 Oct 2014 14:57:16 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/71704
+Project: chromium/third_party/ffmpeg
+Branch: refs/heads/master
