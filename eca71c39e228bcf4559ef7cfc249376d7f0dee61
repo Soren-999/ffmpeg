@@ -1,0 +1,8 @@
+Change-Id: Ieca71c39e228bcf4559ef7cfc249376d7f0dee61
+Code-Review+2: Matt Wolenetz <wolenetz@chromium.org>
+Verified+1: Matt Wolenetz <wolenetz@chromium.org>
+Submitted-by: Matt Wolenetz <wolenetz@chromium.org>
+Submitted-at: Fri, 10 Oct 2014 15:22:03 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/71795
+Project: chromium/third_party/ffmpeg
+Branch: refs/heads/master
