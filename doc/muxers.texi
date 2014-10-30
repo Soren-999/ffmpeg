@@ -578,8 +578,15 @@ Add RTP hinting tracks to the output file.
 Disable Nero chapter markers (chpl atom).  Normally, both Nero chapters
 and a QuickTime chapter track are written to the file. With this option
 set, only the QuickTime chapter track will be written. Nero chapters can
+<<<<<<< HEAD   (ad600e Merge commit '1e0b81abe86dc09dd34d60d57f92de5f12d65818')
 cause failures when the file is reprocessed with certain tagging programs, like
 mp3Tag 2.61a and iTunes 11.3, most likely other versions are affected as well.
+=======
+cause failures when the file is reprocessed with certain tagging programs.
+@item -movflags omit_tfhd_offset
+Do not write any absolute base_data_offset in tfhd atoms. This avoids
+tying fragments to absolute byte positions in the file/streams.
+>>>>>>> BRANCH (a9911a doc: Document the omit_tfhd_offset flag to the mp4 muxer)
 @end table
 
 @subsection Example
