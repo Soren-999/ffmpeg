@@ -413,7 +413,11 @@ static inline int init_get_bits(GetBitContext *s, const uint8_t *buffer,
     int buffer_size;
     int ret = 0;
 
+<<<<<<< HEAD   (66b9e6 ffmpeg_opt: store canvas size in decoder context)
     if (bit_size >= INT_MAX - 7 || bit_size < 0 || !buffer) {
+=======
+    if (bit_size > INT_MAX - 7 || bit_size < 0 || !buffer) {
+>>>>>>> BRANCH (351d0f get_bits: remove unused assignment)
         bit_size    = 0;
         buffer      = NULL;
         ret         = AVERROR_INVALIDDATA;
