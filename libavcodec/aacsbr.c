@@ -556,7 +556,12 @@ static int sbr_hf_calc_npatches(AACContext *ac, SpectralBandReplication *sbr)
             k = sbr->n_master;
     } while (sb != sbr->kx[1] + sbr->m[1]);
 
+<<<<<<< HEAD   (ce63cb Merge commit '9f6f407463ff8b7681befd04b6655bb7c6d9b3e1')
     if (sbr->num_patches > 1 && sbr->patch_num_subbands[sbr->num_patches-1] < 3)
+=======
+    if (sbr->num_patches > 1 &&
+        sbr->patch_num_subbands[sbr->num_patches - 1] < 3)
+>>>>>>> BRANCH (930ffd aacsbr: change order of operation to prevent out of array re)
         sbr->num_patches--;
 
     return 0;
