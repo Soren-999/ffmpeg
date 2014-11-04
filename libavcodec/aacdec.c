@@ -703,7 +703,12 @@ static void decode_channel_map(uint8_t layout_map[][3],
             syn_ele = TYPE_LFE;
             break;
         default:
+<<<<<<< HEAD   (df8212 Merge commit '930ffd46e1e742674aa7cc1c2450020c63b5015b')
             av_assert0(0);
+=======
+            // AAC_CHANNEL_OFF has no channel map
+            return;
+>>>>>>> BRANCH (77ab34 aacdec: add default case in channel layout)
         }
         layout_map[0][0] = syn_ele;
         layout_map[0][1] = get_bits(gb, 4);
