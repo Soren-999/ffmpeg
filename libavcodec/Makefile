@@ -678,9 +678,13 @@ OBJS-$(CONFIG_VC1_VDPAU_HWACCEL)          += vdpau_vc1.o
 OBJS-$(CONFIG_ADTS_MUXER)              += mpeg4audio.o
 OBJS-$(CONFIG_CAF_DEMUXER)             += mpeg4audio.o mpegaudiodata.o  \
                                           ac3tab.o
+<<<<<<< HEAD   (a51eb6 Merge commit '56dc46a1893251e74be1ad63e54fb38d754bb1fe')
 OBJS-$(CONFIG_FLAC_DEMUXER)            += flac.o flacdata.o vorbis_data.o \
                                           xiph.o
 OBJS-$(CONFIG_FLAC_MUXER)              += flac.o flacdata.o vorbis_data.o
+=======
+OBJS-$(CONFIG_FLAC_MUXER)              += flac.o flacdata.o
+>>>>>>> BRANCH (7784f4 lavf: stop using avpriv_flac_parse_streaminfo())
 OBJS-$(CONFIG_FLV_DEMUXER)             += mpeg4audio.o
 OBJS-$(CONFIG_GXF_DEMUXER)             += mpeg12data.o
 OBJS-$(CONFIG_IFF_DEMUXER)             += iff.o
@@ -700,8 +704,12 @@ OBJS-$(CONFIG_MPEGTS_MUXER)            += mpeg4audio.o
 OBJS-$(CONFIG_MPEGTS_DEMUXER)          += mpeg4audio.o mpegaudiodata.o
 OBJS-$(CONFIG_MXF_MUXER)               += dnxhddata.o
 OBJS-$(CONFIG_NUT_MUXER)               += mpegaudiodata.o
+<<<<<<< HEAD   (a51eb6 Merge commit '56dc46a1893251e74be1ad63e54fb38d754bb1fe')
 OBJS-$(CONFIG_OGA_MUXER)               += xiph.o flac.o flacdata.o
 OBJS-$(CONFIG_OGG_DEMUXER)             += xiph.o flac.o flacdata.o     \
+=======
+OBJS-$(CONFIG_OGG_DEMUXER)             += xiph.o       \
+>>>>>>> BRANCH (7784f4 lavf: stop using avpriv_flac_parse_streaminfo())
                                           mpeg12data.o \
                                           dirac.o vorbis_data.o
 OBJS-$(CONFIG_OGG_MUXER)               += xiph.o flac.o flacdata.o \
