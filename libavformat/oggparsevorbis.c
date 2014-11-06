@@ -30,7 +30,7 @@
 #include "libavutil/dict.h"
 #include "libavcodec/bytestream.h"
 #include "libavcodec/get_bits.h"
-#include "libavcodec/vorbis_parser_internal.h"
+#include "libavcodec/vorbis_parser.h"
 #include "avformat.h"
 #include "flac_picture.h"
 #include "internal.h"
@@ -213,7 +213,7 @@ int ff_vorbis_comment(AVFormatContext *as, AVDictionary **m,
 struct oggvorbis_private {
     unsigned int len[3];
     unsigned char *packet[3];
-    AVVorbisParseContext vp;
+    AVVorbisParseContext *vp;
     int64_t final_pts;
     int final_duration;
 };
@@ -253,9 +253,11 @@ static void vorbis_cleanup(AVFormatContext *s, int idx)
     struct ogg_stream *os = ogg->streams + idx;
     struct oggvorbis_private *priv = os->private;
     int i;
-    if (os->private)
+    if (os->private) {
+        av_vorbis_parse_free(&priv->vp);
         for (i = 0; i < 3; i++)
             av_freep(&priv->packet[i]);
+<<<<<<< HEAD   (7ffdc7 avcodec/export av_vorbis_parse_frame_flags())
 }
 
 static int vorbis_update_metadata(AVFormatContext *s, int idx)
@@ -286,6 +288,9 @@ static int vorbis_update_metadata(AVFormatContext *s, int idx)
     }
 
     return ret;
+=======
+    }
+>>>>>>> BRANCH (2f3fad lavc,lavf: switch to the new vorbis parse API)
 }
 
 static int vorbis_header(AVFormatContext *s, int idx)
@@ -385,7 +390,9 @@ static int vorbis_header(AVFormatContext *s, int idx)
             return ret;
         }
         st->codec->extradata_size = ret;
-        if ((ret = avpriv_vorbis_parse_extradata(st->codec, &priv->vp))) {
+
+        priv->vp = av_vorbis_parse_init(st->codec->extradata, st->codec->extradata_size);
+        if (!priv->vp) {
             av_freep(&st->codec->extradata);
             st->codec->extradata_size = 0;
             return ret;
@@ -411,7 +418,7 @@ static int vorbis_packet(AVFormatContext *s, int idx)
         uint8_t *last_pkt  = os->buf + os->pstart;
         uint8_t *next_pkt  = last_pkt;
 
-        avpriv_vorbis_parse_reset(&priv->vp);
+        av_vorbis_parse_reset(priv->vp);
         duration = 0;
         seg = os->segp;
         d = avpriv_vorbis_parse_frame_flags(&priv->vp, last_pkt, 1, &flags);
@@ -426,7 +433,11 @@ static int vorbis_packet(AVFormatContext *s, int idx)
         last_pkt = next_pkt =  next_pkt + os->psize;
         for (; seg < os->nsegs; seg++) {
             if (os->segments[seg] < 255) {
+<<<<<<< HEAD   (7ffdc7 avcodec/export av_vorbis_parse_frame_flags())
                 int d = avpriv_vorbis_parse_frame_flags(&priv->vp, last_pkt, 1, &flags);
+=======
+                int d = av_vorbis_parse_frame(priv->vp, last_pkt, 1);
+>>>>>>> BRANCH (2f3fad lavc,lavf: switch to the new vorbis parse API)
                 if (d < 0) {
                     duration = os->granule;
                     break;
@@ -451,13 +462,18 @@ static int vorbis_packet(AVFormatContext *s, int idx)
                 s->streams[idx]->duration -= s->streams[idx]->start_time;
         }
         priv->final_pts          = AV_NOPTS_VALUE;
-        avpriv_vorbis_parse_reset(&priv->vp);
+        av_vorbis_parse_reset(priv->vp);
     }
 
     /* parse packet duration */
     if (os->psize > 0) {
+<<<<<<< HEAD   (7ffdc7 avcodec/export av_vorbis_parse_frame_flags())
         duration = avpriv_vorbis_parse_frame_flags(&priv->vp, os->buf + os->pstart, 1, &flags);
         if (duration < 0) {
+=======
+        duration = av_vorbis_parse_frame(priv->vp, os->buf + os->pstart, 1);
+        if (duration <= 0) {
+>>>>>>> BRANCH (2f3fad lavc,lavf: switch to the new vorbis parse API)
             os->pflags |= AV_PKT_FLAG_CORRUPT;
             return 0;
         } else if (flags & VORBIS_FLAG_COMMENT) {
