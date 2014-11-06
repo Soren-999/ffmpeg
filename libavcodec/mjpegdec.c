@@ -1295,7 +1295,13 @@ static int mjpeg_decode_scan_progressive_ac(MJpegDecodeContext *s, int ss,
     }
 
     if (!Al) {
+<<<<<<< HEAD   (ad0cf8 Merge commit 'ac4a5e3abd8a022ab32245ad527ffc37eabab8b1')
         s->coefs_finished[c] |= (2ULL << se) - (1ULL << ss);
+=======
+        // s->coefs_finished is a bitmask for coefficients coded
+        // ss and se are parameters telling start and end coefficients
+        s->coefs_finished[c] |= (~0ULL >> (63 - (se - ss))) << ss;
+>>>>>>> BRANCH (199d9f mjpegdec: fix undefined shift)
         last_scan = !~s->coefs_finished[c];
     }
 
