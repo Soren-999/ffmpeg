@@ -199,7 +199,11 @@ static int validate_codec_tag(AVFormatContext *s, AVStream *st)
     }
     if (id != AV_CODEC_ID_NONE)
         return 0;
+<<<<<<< HEAD   (c04c43 avformat/oggparsevorbis: Check that initialization succeeded)
     if (tag >= 0 && (st->codec->strict_std_compliance >= FF_COMPLIANCE_NORMAL))
+=======
+    if (tag && (s->strict_std_compliance >= FF_COMPLIANCE_NORMAL))
+>>>>>>> BRANCH (91e8d2 lavf: use the format context strict_std_compliance instead o)
         return 0;
     return 1;
 }
