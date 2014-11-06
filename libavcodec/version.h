@@ -29,8 +29,13 @@
 #include "libavutil/version.h"
 
 #define LIBAVCODEC_VERSION_MAJOR 56
+<<<<<<< HEAD   (5f7887 Merge commit '6896f95b2483e52e717e2c75a4fd24fcb0e14b67')
 #define LIBAVCODEC_VERSION_MINOR  10
 #define LIBAVCODEC_VERSION_MICRO 102
+=======
+#define LIBAVCODEC_VERSION_MINOR  6
+#define LIBAVCODEC_VERSION_MICRO  0
+>>>>>>> BRANCH (5e80fb lavc: add a public API for parsing vorbis packets.)
 
 #define LIBAVCODEC_VERSION_INT  AV_VERSION_INT(LIBAVCODEC_VERSION_MAJOR, \
                                                LIBAVCODEC_VERSION_MINOR, \
