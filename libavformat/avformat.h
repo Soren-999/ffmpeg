@@ -1475,6 +1475,7 @@ typedef struct AVFormatContext {
      */
     int max_ts_probe;
 
+<<<<<<< HEAD   (ed7368 Merge commit '4981baf9b803f3c4866b2e97fdadb008c62dc7ad')
 
     /**
      * Transport stream id.
@@ -1599,6 +1600,19 @@ typedef struct AVFormatContext {
      * - decoding: set by user through AVOptions (NO direct access)
      */
     char *format_whitelist;
+=======
+    /**
+     * Avoid negative timestamps during muxing.
+     * Any value of the AVFMT_AVOID_NEG_TS_* constants.
+     * Note, this only works when using av_interleaved_write_frame.
+     * - muxing: Set by user
+     * - demuxing: unused
+     */
+    int avoid_negative_ts;
+#define AVFMT_AVOID_NEG_TS_AUTO             -1 ///< Enabled when required by target format
+#define AVFMT_AVOID_NEG_TS_MAKE_NON_NEGATIVE 1 ///< Shift timestamps so they are non negative
+#define AVFMT_AVOID_NEG_TS_MAKE_ZERO         2 ///< Shift timestamps so that they start at 0
+>>>>>>> BRANCH (1384df lavf: Add an option for avoiding negative timestamps)
 
     /*****************************************************************
      * All fields below this line are not part of the public API. They

@@ -30,8 +30,13 @@
 #include "libavutil/version.h"
 
 #define LIBAVFORMAT_VERSION_MAJOR 56
+<<<<<<< HEAD   (ed7368 Merge commit '4981baf9b803f3c4866b2e97fdadb008c62dc7ad')
 #define LIBAVFORMAT_VERSION_MINOR  12
 #define LIBAVFORMAT_VERSION_MICRO 101
+=======
+#define LIBAVFORMAT_VERSION_MINOR  6
+#define LIBAVFORMAT_VERSION_MICRO  3
+>>>>>>> BRANCH (1384df lavf: Add an option for avoiding negative timestamps)
 
 #define LIBAVFORMAT_VERSION_INT AV_VERSION_INT(LIBAVFORMAT_VERSION_MAJOR, \
                                                LIBAVFORMAT_VERSION_MINOR, \
