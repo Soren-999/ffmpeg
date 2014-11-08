@@ -30,8 +30,13 @@
 #include "libavutil/version.h"
 
 #define LIBAVFORMAT_VERSION_MAJOR 56
+<<<<<<< HEAD   (e2e36a Fix make checkheaders for libavcodec/vorbis_parser.h.)
 #define LIBAVFORMAT_VERSION_MINOR  12
 #define LIBAVFORMAT_VERSION_MICRO 102
+=======
+#define LIBAVFORMAT_VERSION_MINOR  6
+#define LIBAVFORMAT_VERSION_MICRO  4
+>>>>>>> BRANCH (9cbf70 movenc: Write correct presentation timestamps in tfra)
 
 #define LIBAVFORMAT_VERSION_INT AV_VERSION_INT(LIBAVFORMAT_VERSION_MAJOR, \
                                                LIBAVFORMAT_VERSION_MINOR, \
