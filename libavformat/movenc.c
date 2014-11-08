@@ -2386,6 +2386,7 @@ static int mov_write_trak_tag(AVIOContext *pb, MOVMuxContext *mov,
     avio_wb32(pb, 0); /* size */
     ffio_wfourcc(pb, "trak");
     mov_write_tkhd_tag(pb, mov, track, st);
+<<<<<<< HEAD   (4342b3 Merge commit '8cb7b7b461b52898765b38e3eff68c0ce88347f3')
 
     av_assert2(mov->use_editlist >= 0);
 
@@ -2395,6 +2396,17 @@ static int mov_write_trak_tag(AVIOContext *pb, MOVMuxContext *mov,
         av_log(mov->fc, AV_LOG_WARNING,
                "Not writing any edit list even though one would have been required\n");
 
+=======
+    if (track->entry &&
+        (track->mode == MODE_PSP || track->flags & MOV_TRACK_CTTS ||
+        track->cluster[0].dts || is_clcp_track(track))) {
+        if (mov->use_editlist)
+            mov_write_edts_tag(pb, mov, track);  // PSP Movies require edts box
+        else if ((track->entry && track->cluster[0].dts) || track->mode == MODE_PSP || is_clcp_track(track))
+            av_log(mov->fc, AV_LOG_WARNING,
+                   "Not writing any edit list even though one would have been required\n");
+    }
+>>>>>>> BRANCH (9a5ac3 movenc: Require samples before trying to write edts)
     if (track->tref_tag)
         mov_write_tref_tag(pb, track);
     mov_write_mdia_tag(pb, mov, track);
