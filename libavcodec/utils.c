@@ -735,6 +735,18 @@ FF_ENABLE_DEPRECATION_WARNINGS
 int ff_init_buffer_info(AVCodecContext *avctx, AVFrame *frame)
 {
     AVPacket *pkt = avctx->internal->pkt;
+<<<<<<< HEAD   (b54602 swscale: fix yuv2yuvX_8 assembly on x86)
+=======
+    int i;
+    struct {
+        enum AVPacketSideDataType packet;
+        enum AVFrameSideDataType frame;
+    } sd[] = {
+        { AV_PKT_DATA_REPLAYGAIN ,   AV_FRAME_DATA_REPLAYGAIN },
+        { AV_PKT_DATA_DISPLAYMATRIX, AV_FRAME_DATA_DISPLAYMATRIX },
+        { AV_PKT_DATA_STEREO3D,      AV_FRAME_DATA_STEREO3D },
+    };
+>>>>>>> BRANCH (e3e317 lavc: Compact the side-data passthrough)
 
     if (pkt) {
         uint8_t *packet_sd;
@@ -752,7 +764,41 @@ int ff_init_buffer_info(AVCodecContext *avctx, AVFrame *frame)
             if (!frame_sd)
                 return AVERROR(ENOMEM);
 
+<<<<<<< HEAD   (b54602 swscale: fix yuv2yuvX_8 assembly on x86)
             memcpy(frame_sd->data, packet_sd, size);
+=======
+    frame->pkt_pts = pkt->pts;
+
+    for (i = 0; i < FF_ARRAY_ELEMS(sd); i++) {
+        int size;
+        uint8_t *packet_sd = av_packet_get_side_data(pkt, sd[i].packet, &size);
+        if (packet_sd) {
+            AVFrameSideData *frame_sd = av_frame_new_side_data(frame,
+                                                               sd[i].frame,
+                                                               size);
+            if (!frame_sd)
+                return AVERROR(ENOMEM);
+
+            memcpy(frame_sd->data, packet_sd, size);
+        }
+    }
+
+    return 0;
+}
+
+int ff_get_buffer(AVCodecContext *avctx, AVFrame *frame, int flags)
+{
+    const AVHWAccel *hwaccel = avctx->hwaccel;
+    int override_dimensions = 1;
+    int ret;
+
+    switch (avctx->codec_type) {
+    case AVMEDIA_TYPE_VIDEO:
+        if (frame->width <= 0 || frame->height <= 0) {
+            frame->width  = FFMAX(avctx->width, avctx->coded_width);
+            frame->height = FFMAX(avctx->height, avctx->coded_height);
+            override_dimensions = 0;
+>>>>>>> BRANCH (e3e317 lavc: Compact the side-data passthrough)
         }
 
         /* copy the displaymatrix to the output frame */
