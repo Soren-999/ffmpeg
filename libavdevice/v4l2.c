@@ -110,6 +110,7 @@ static int device_open(AVFormatContext *ctx)
     int fd;
     int ret;
     int flags = O_RDWR;
+<<<<<<< HEAD   (0960cc Merge commit 'e3e317e0c015b164b6c2eb8913e393216d78de23')
 
 #define SET_WRAPPERS(prefix) do {       \
     s->open_f   = prefix ## open;       \
@@ -139,6 +140,9 @@ static int device_open(AVFormatContext *ctx)
 #define v4l2_read   s->read_f
 #define v4l2_mmap   s->mmap_f
 #define v4l2_munmap s->munmap_f
+=======
+    char errbuf[128];
+>>>>>>> BRANCH (a1a259 v4l2: Use av_strerror)
 
     if (ctx->flags & AVFMT_FLAG_NONBLOCK) {
         flags |= O_NONBLOCK;
@@ -146,16 +150,38 @@ static int device_open(AVFormatContext *ctx)
 
     fd = v4l2_open(ctx->filename, flags, 0);
     if (fd < 0) {
+<<<<<<< HEAD   (0960cc Merge commit 'e3e317e0c015b164b6c2eb8913e393216d78de23')
         ret = AVERROR(errno);
         av_log(ctx, AV_LOG_ERROR, "Cannot open video device %s: %s\n",
                ctx->filename, av_err2str(ret));
         return ret;
+=======
+        err = AVERROR(errno);
+        av_strerror(err, errbuf, sizeof(errbuf));
+
+        av_log(ctx, AV_LOG_ERROR, "Cannot open video device %s : %s\n",
+               ctx->filename, errbuf);
+
+        return err;
+>>>>>>> BRANCH (a1a259 v4l2: Use av_strerror)
     }
 
+<<<<<<< HEAD   (0960cc Merge commit 'e3e317e0c015b164b6c2eb8913e393216d78de23')
     if (v4l2_ioctl(fd, VIDIOC_QUERYCAP, &cap) < 0) {
         ret = AVERROR(errno);
+=======
+    res = ioctl(fd, VIDIOC_QUERYCAP, &cap);
+    if (res < 0) {
+        err = errno;
+        av_strerror(AVERROR(err), errbuf, sizeof(errbuf));
+>>>>>>> BRANCH (a1a259 v4l2: Use av_strerror)
         av_log(ctx, AV_LOG_ERROR, "ioctl(VIDIOC_QUERYCAP): %s\n",
+<<<<<<< HEAD   (0960cc Merge commit 'e3e317e0c015b164b6c2eb8913e393216d78de23')
                av_err2str(ret));
+=======
+               errbuf);
+
+>>>>>>> BRANCH (a1a259 v4l2: Use av_strerror)
         goto fail;
     }
 
@@ -384,9 +410,17 @@ static int mmap_init(AVFormatContext *ctx)
                                s->fd, buf.m.offset);
 
         if (s->buf_start[i] == MAP_FAILED) {
+<<<<<<< HEAD   (0960cc Merge commit 'e3e317e0c015b164b6c2eb8913e393216d78de23')
             res = AVERROR(errno);
             av_log(ctx, AV_LOG_ERROR, "mmap: %s\n", av_err2str(res));
             return res;
+=======
+            char errbuf[128];
+            av_strerror(AVERROR(errno), errbuf, sizeof(errbuf));
+            av_log(ctx, AV_LOG_ERROR, "mmap: %s\n", errbuf);
+
+            return AVERROR(errno);
+>>>>>>> BRANCH (a1a259 v4l2: Use av_strerror)
         }
     }
 
@@ -419,12 +453,14 @@ static void mmap_release_buffer(void *opaque, uint8_t *data)
     struct v4l2_buffer buf = { 0 };
     struct buff_data *buf_descriptor = opaque;
     struct video_data *s = buf_descriptor->s;
+    char errbuf[128];
 
     buf.type = V4L2_BUF_TYPE_VIDEO_CAPTURE;
     buf.memory = V4L2_MEMORY_MMAP;
     buf.index = buf_descriptor->index;
     av_free(buf_descriptor);
 
+<<<<<<< HEAD   (0960cc Merge commit 'e3e317e0c015b164b6c2eb8913e393216d78de23')
     enqueue_buffer(s, &buf);
 }
 
@@ -487,6 +523,15 @@ static int convert_timestamp(AVFormatContext *ctx, int64_t *ts)
     }
 #endif
     return 0;
+=======
+    res = ioctl(fd, VIDIOC_QBUF, &buf);
+    if (res < 0) {
+        av_strerror(AVERROR(errno), errbuf, sizeof(errbuf));
+        av_log(NULL, AV_LOG_ERROR, "ioctl(VIDIOC_QBUF): %s\n",
+               errbuf);
+    }
+    avpriv_atomic_int_add_and_fetch(&s->buffers_queued, 1);
+>>>>>>> BRANCH (a1a259 v4l2: Use av_strerror)
 }
 
 static int mmap_read_frame(AVFormatContext *ctx, AVPacket *pkt)
@@ -501,13 +546,22 @@ static int mmap_read_frame(AVFormatContext *ctx, AVPacket *pkt)
     /* FIXME: Some special treatment might be needed in case of loss of signal... */
     while ((res = v4l2_ioctl(s->fd, VIDIOC_DQBUF, &buf)) < 0 && (errno == EINTR));
     if (res < 0) {
+        char errbuf[128];
         if (errno == EAGAIN) {
             pkt->size = 0;
             return AVERROR(EAGAIN);
         }
+<<<<<<< HEAD   (0960cc Merge commit 'e3e317e0c015b164b6c2eb8913e393216d78de23')
         res = AVERROR(errno);
         av_log(ctx, AV_LOG_ERROR, "ioctl(VIDIOC_DQBUF): %s\n", av_err2str(res));
         return res;
+=======
+        av_strerror(AVERROR(errno), errbuf, sizeof(errbuf));
+        av_log(ctx, AV_LOG_ERROR, "ioctl(VIDIOC_DQBUF): %s\n",
+               errbuf);
+
+        return AVERROR(errno);
+>>>>>>> BRANCH (a1a259 v4l2: Use av_strerror)
     }
 
     if (buf.index >= s->buffers) {
@@ -591,7 +645,8 @@ static int mmap_start(AVFormatContext *ctx)
 {
     struct video_data *s = ctx->priv_data;
     enum v4l2_buf_type type;
-    int i, res;
+    int i, res, err;
+    char errbuf[128];
 
     for (i = 0; i < s->buffers; i++) {
         struct v4l2_buffer buf = {
@@ -600,19 +655,41 @@ static int mmap_start(AVFormatContext *ctx)
             .memory = V4L2_MEMORY_MMAP
         };
 
+<<<<<<< HEAD   (0960cc Merge commit 'e3e317e0c015b164b6c2eb8913e393216d78de23')
         if (v4l2_ioctl(s->fd, VIDIOC_QBUF, &buf) < 0) {
             res = AVERROR(errno);
             av_log(ctx, AV_LOG_ERROR, "ioctl(VIDIOC_QBUF): %s\n", av_err2str(res));
             return res;
+=======
+        res = ioctl(s->fd, VIDIOC_QBUF, &buf);
+        if (res < 0) {
+            err = AVERROR(errno);
+            av_strerror(err, errbuf, sizeof(errbuf));
+            av_log(ctx, AV_LOG_ERROR, "ioctl(VIDIOC_QBUF): %s\n",
+                   errbuf);
+
+            return err;
+>>>>>>> BRANCH (a1a259 v4l2: Use av_strerror)
         }
     }
     s->buffers_queued = s->buffers;
 
     type = V4L2_BUF_TYPE_VIDEO_CAPTURE;
+<<<<<<< HEAD   (0960cc Merge commit 'e3e317e0c015b164b6c2eb8913e393216d78de23')
     if (v4l2_ioctl(s->fd, VIDIOC_STREAMON, &type) < 0) {
         res = AVERROR(errno);
         av_log(ctx, AV_LOG_ERROR, "ioctl(VIDIOC_STREAMON): %s\n", av_err2str(res));
         return res;
+=======
+    res = ioctl(s->fd, VIDIOC_STREAMON, &type);
+    if (res < 0) {
+        err = AVERROR(errno);
+        av_strerror(err, errbuf, sizeof(errbuf));
+        av_log(ctx, AV_LOG_ERROR, "ioctl(VIDIOC_STREAMON): %s\n",
+               errbuf);
+
+        return err;
+>>>>>>> BRANCH (a1a259 v4l2: Use av_strerror)
     }
 
     return 0;
@@ -726,6 +803,7 @@ static int v4l2_set_parameters(AVFormatContext *ctx)
             tpf->numerator   = framerate_q.den;
             tpf->denominator = framerate_q.num;
 
+<<<<<<< HEAD   (0960cc Merge commit 'e3e317e0c015b164b6c2eb8913e393216d78de23')
             if (v4l2_ioctl(s->fd, VIDIOC_S_PARM, &streamparm) < 0) {
                 ret = AVERROR(errno);
                 av_log(ctx, AV_LOG_ERROR, "ioctl(VIDIOC_S_PARM): %s\n", av_err2str(ret));
@@ -743,6 +821,23 @@ static int v4l2_set_parameters(AVFormatContext *ctx)
         } else {
             av_log(ctx, AV_LOG_WARNING,
                    "The driver does not allow to change time per frame\n");
+=======
+        if (framerate_q.num != tpf->denominator ||
+            framerate_q.den != tpf->numerator) {
+            av_log(s1, AV_LOG_INFO,
+                   "The driver changed the time per frame from "
+                   "%d/%d to %d/%d\n",
+                   framerate_q.den, framerate_q.num,
+                   tpf->numerator, tpf->denominator);
+        }
+    } else {
+        if (ioctl(s->fd, VIDIOC_G_PARM, &streamparm) != 0) {
+            char errbuf[128];
+            av_strerror(AVERROR(errno), errbuf, sizeof(errbuf));
+            av_log(s1, AV_LOG_ERROR, "ioctl(VIDIOC_G_PARM): %s\n",
+                   errbuf);
+            return AVERROR(errno);
+>>>>>>> BRANCH (a1a259 v4l2: Use av_strerror)
         }
     }
     if (tpf->denominator > 0 && tpf->numerator > 0) {
@@ -903,10 +998,20 @@ static int v4l2_read_header(AVFormatContext *ctx)
 
         av_log(ctx, AV_LOG_VERBOSE,
                "Querying the device for the current frame size\n");
+<<<<<<< HEAD   (0960cc Merge commit 'e3e317e0c015b164b6c2eb8913e393216d78de23')
         if (v4l2_ioctl(s->fd, VIDIOC_G_FMT, &fmt) < 0) {
             res = AVERROR(errno);
             av_log(ctx, AV_LOG_ERROR, "ioctl(VIDIOC_G_FMT): %s\n", av_err2str(res));
             goto fail;
+=======
+        fmt.type = V4L2_BUF_TYPE_VIDEO_CAPTURE;
+        if (ioctl(s->fd, VIDIOC_G_FMT, &fmt) < 0) {
+            char errbuf[128];
+            av_strerror(AVERROR(errno), errbuf, sizeof(errbuf));
+            av_log(s1, AV_LOG_ERROR, "ioctl(VIDIOC_G_FMT): %s\n",
+                   errbuf);
+            return AVERROR(errno);
+>>>>>>> BRANCH (a1a259 v4l2: Use av_strerror)
         }
 
         s->width  = fmt.fmt.pix.width;
