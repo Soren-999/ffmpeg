@@ -152,8 +152,15 @@ static int device_open(AVFormatContext *ctx)
         return ret;
     }
 
+<<<<<<< HEAD   (d99653 Merge commit 'a1a259881fa7b23e2ffc0c2a43d4923fe42d0478')
     if (v4l2_ioctl(fd, VIDIOC_QUERYCAP, &cap) < 0) {
         ret = AVERROR(errno);
+=======
+    res = ioctl(fd, VIDIOC_QUERYCAP, &cap);
+    if (res < 0) {
+        err = AVERROR(errno);
+        av_strerror(err, errbuf, sizeof(errbuf));
+>>>>>>> BRANCH (09f255 v4l2: Preserve errno values)
         av_log(ctx, AV_LOG_ERROR, "ioctl(VIDIOC_QUERYCAP): %s\n",
                av_err2str(ret));
         goto fail;
@@ -164,22 +171,37 @@ static int device_open(AVFormatContext *ctx)
 
     if (!(cap.capabilities & V4L2_CAP_VIDEO_CAPTURE)) {
         av_log(ctx, AV_LOG_ERROR, "Not a video capture device.\n");
+<<<<<<< HEAD   (d99653 Merge commit 'a1a259881fa7b23e2ffc0c2a43d4923fe42d0478')
         ret = AVERROR(ENODEV);
+=======
+        err = AVERROR(ENODEV);
+
+>>>>>>> BRANCH (09f255 v4l2: Preserve errno values)
         goto fail;
     }
 
     if (!(cap.capabilities & V4L2_CAP_STREAMING)) {
         av_log(ctx, AV_LOG_ERROR,
                "The device does not support the streaming I/O method.\n");
+<<<<<<< HEAD   (d99653 Merge commit 'a1a259881fa7b23e2ffc0c2a43d4923fe42d0478')
         ret = AVERROR(ENOSYS);
+=======
+        err = AVERROR(ENOSYS);
+
+>>>>>>> BRANCH (09f255 v4l2: Preserve errno values)
         goto fail;
     }
 
     return fd;
 
 fail:
+<<<<<<< HEAD   (d99653 Merge commit 'a1a259881fa7b23e2ffc0c2a43d4923fe42d0478')
     v4l2_close(fd);
     return ret;
+=======
+    close(fd);
+    return err;
+>>>>>>> BRANCH (09f255 v4l2: Preserve errno values)
 }
 
 static int device_init(AVFormatContext *ctx, int *width, int *height,
@@ -337,10 +359,23 @@ static int mmap_init(AVFormatContext *ctx)
         .memory = V4L2_MEMORY_MMAP
     };
 
+<<<<<<< HEAD   (d99653 Merge commit 'a1a259881fa7b23e2ffc0c2a43d4923fe42d0478')
     if (v4l2_ioctl(s->fd, VIDIOC_REQBUFS, &req) < 0) {
         res = AVERROR(errno);
         av_log(ctx, AV_LOG_ERROR, "ioctl(VIDIOC_REQBUFS): %s\n", av_err2str(res));
         return res;
+=======
+    res = ioctl(s->fd, VIDIOC_REQBUFS, &req);
+    if (res < 0) {
+        res = errno;
+        if (errno == EINVAL) {
+            av_log(ctx, AV_LOG_ERROR, "Device does not support mmap\n");
+        } else {
+            av_log(ctx, AV_LOG_ERROR, "ioctl(VIDIOC_REQBUFS)\n");
+        }
+
+        return AVERROR(res);
+>>>>>>> BRANCH (09f255 v4l2: Preserve errno values)
     }
 
     if (req.count < 2) {
@@ -366,9 +401,18 @@ static int mmap_init(AVFormatContext *ctx)
             .index  = i,
             .memory = V4L2_MEMORY_MMAP
         };
+<<<<<<< HEAD   (d99653 Merge commit 'a1a259881fa7b23e2ffc0c2a43d4923fe42d0478')
         if (v4l2_ioctl(s->fd, VIDIOC_QUERYBUF, &buf) < 0) {
             res = AVERROR(errno);
             av_log(ctx, AV_LOG_ERROR, "ioctl(VIDIOC_QUERYBUF): %s\n", av_err2str(res));
+=======
+
+        res = ioctl(s->fd, VIDIOC_QUERYBUF, &buf);
+        if (res < 0) {
+            res = AVERROR(errno);
+            av_log(ctx, AV_LOG_ERROR, "ioctl(VIDIOC_QUERYBUF)\n");
+
+>>>>>>> BRANCH (09f255 v4l2: Preserve errno values)
             return res;
         }
 
@@ -384,8 +428,16 @@ static int mmap_init(AVFormatContext *ctx)
                                s->fd, buf.m.offset);
 
         if (s->buf_start[i] == MAP_FAILED) {
+<<<<<<< HEAD   (d99653 Merge commit 'a1a259881fa7b23e2ffc0c2a43d4923fe42d0478')
             res = AVERROR(errno);
             av_log(ctx, AV_LOG_ERROR, "mmap: %s\n", av_err2str(res));
+=======
+            char errbuf[128];
+            res = AVERROR(errno);
+            av_strerror(res, errbuf, sizeof(errbuf));
+            av_log(ctx, AV_LOG_ERROR, "mmap: %s\n", errbuf);
+
+>>>>>>> BRANCH (09f255 v4l2: Preserve errno values)
             return res;
         }
     }
@@ -506,8 +558,17 @@ static int mmap_read_frame(AVFormatContext *ctx, AVPacket *pkt)
             return AVERROR(EAGAIN);
         }
         res = AVERROR(errno);
+<<<<<<< HEAD   (d99653 Merge commit 'a1a259881fa7b23e2ffc0c2a43d4923fe42d0478')
+=======
+        av_strerror(res, errbuf, sizeof(errbuf));
+>>>>>>> BRANCH (09f255 v4l2: Preserve errno values)
         av_log(ctx, AV_LOG_ERROR, "ioctl(VIDIOC_DQBUF): %s\n",
+<<<<<<< HEAD   (d99653 Merge commit 'a1a259881fa7b23e2ffc0c2a43d4923fe42d0478')
                av_err2str(res));
+=======
+               errbuf);
+
+>>>>>>> BRANCH (09f255 v4l2: Preserve errno values)
         return res;
     }
 
@@ -544,8 +605,15 @@ static int mmap_read_frame(AVFormatContext *ctx, AVPacket *pkt)
         }
         memcpy(pkt->data, s->buf_start[buf.index], buf.bytesused);
 
+<<<<<<< HEAD   (d99653 Merge commit 'a1a259881fa7b23e2ffc0c2a43d4923fe42d0478')
         res = enqueue_buffer(s, &buf);
         if (res) {
+=======
+        res = ioctl(s->fd, VIDIOC_QBUF, &buf);
+        if (res < 0) {
+            res = AVERROR(errno);
+            av_log(ctx, AV_LOG_ERROR, "ioctl(VIDIOC_QBUF)\n");
+>>>>>>> BRANCH (09f255 v4l2: Preserve errno values)
             av_free_packet(pkt);
             return res;
         }
@@ -729,6 +797,7 @@ static int v4l2_set_parameters(AVFormatContext *ctx)
             tpf->numerator   = framerate_q.den;
             tpf->denominator = framerate_q.num;
 
+<<<<<<< HEAD   (d99653 Merge commit 'a1a259881fa7b23e2ffc0c2a43d4923fe42d0478')
             if (v4l2_ioctl(s->fd, VIDIOC_S_PARM, &streamparm) < 0) {
                 ret = AVERROR(errno);
                 av_log(ctx, AV_LOG_ERROR, "ioctl(VIDIOC_S_PARM): %s\n",
@@ -747,6 +816,24 @@ static int v4l2_set_parameters(AVFormatContext *ctx)
         } else {
             av_log(ctx, AV_LOG_WARNING,
                    "The driver does not allow to change time per frame\n");
+=======
+        if (framerate_q.num != tpf->denominator ||
+            framerate_q.den != tpf->numerator) {
+            av_log(s1, AV_LOG_INFO,
+                   "The driver changed the time per frame from "
+                   "%d/%d to %d/%d\n",
+                   framerate_q.den, framerate_q.num,
+                   tpf->numerator, tpf->denominator);
+        }
+    } else {
+        if (ioctl(s->fd, VIDIOC_G_PARM, &streamparm) != 0) {
+            char errbuf[128];
+            ret = AVERROR(errno);
+            av_strerror(ret, errbuf, sizeof(errbuf));
+            av_log(s1, AV_LOG_ERROR, "ioctl(VIDIOC_G_PARM): %s\n",
+                   errbuf);
+            return ret;
+>>>>>>> BRANCH (09f255 v4l2: Preserve errno values)
         }
     }
     if (tpf->denominator > 0 && tpf->numerator > 0) {
@@ -907,10 +994,21 @@ static int v4l2_read_header(AVFormatContext *ctx)
 
         av_log(ctx, AV_LOG_VERBOSE,
                "Querying the device for the current frame size\n");
+<<<<<<< HEAD   (d99653 Merge commit 'a1a259881fa7b23e2ffc0c2a43d4923fe42d0478')
         if (v4l2_ioctl(s->fd, VIDIOC_G_FMT, &fmt) < 0) {
             res = AVERROR(errno);
             av_log(ctx, AV_LOG_ERROR, "ioctl(VIDIOC_G_FMT): %s\n", av_err2str(res));
             goto fail;
+=======
+        fmt.type = V4L2_BUF_TYPE_VIDEO_CAPTURE;
+        if (ioctl(s->fd, VIDIOC_G_FMT, &fmt) < 0) {
+            char errbuf[128];
+            res = AVERROR(errno);
+            av_strerror(res, errbuf, sizeof(errbuf));
+            av_log(s1, AV_LOG_ERROR, "ioctl(VIDIOC_G_FMT): %s\n",
+                   errbuf);
+            return res;
+>>>>>>> BRANCH (09f255 v4l2: Preserve errno values)
         }
 
         s->width  = fmt.fmt.pix.width;
