@@ -848,11 +848,14 @@ static int decode_frame(AVCodecContext *avctx, void *data,
         const int data_size  = buf_size - 20;
         CFrameBuffer *cfrm;
 
+<<<<<<< HEAD   (76bd8e Merge commit '7c61e4b1a0f9e9f5b7bc08879e9e101eb90b19ea')
         if (f->version <= 1) {
             av_log(f->avctx, AV_LOG_ERROR, "cfrm in version %d\n", f->version);
             return AVERROR_INVALIDDATA;
         }
 
+=======
+>>>>>>> BRANCH (0e1ebf 4xm: drop unnecessary check)
         id         = AV_RL32(buf + 12);
         whole_size = AV_RL32(buf + 16);
 
