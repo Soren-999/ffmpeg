@@ -956,12 +956,14 @@ int ff_mpeg_update_thread_context(AVCodecContext *dst,
     // FIXME can parameters change on I-frames?
     // in that case dst may need a reinit
     if (!s->context_initialized) {
+        int err;
         memcpy(s, s1, sizeof(MpegEncContext));
 
         s->avctx                 = dst;
         s->bitstream_buffer      = NULL;
         s->bitstream_buffer_size = s->allocated_bitstream_buffer_size = 0;
 
+<<<<<<< HEAD   (aeb162 Merge commit 'fe27aeaeab07142b1acd2690c64ee6973bdd7eba')
         if (s1->context_initialized){
 //             s->picture_range_start  += MAX_PICTURE_COUNT;
 //             s->picture_range_end    += MAX_PICTURE_COUNT;
@@ -972,6 +974,11 @@ int ff_mpeg_update_thread_context(AVCodecContext *dst,
                 return ret;
             }
         }
+=======
+        ff_mpv_idct_init(s);
+        if ((err = ff_mpv_common_init(s)) < 0)
+            return err;
+>>>>>>> BRANCH (898e9a mpegvideo: check mpv return value)
     }
 
     if (s->height != s1->height || s->width != s1->width || s->context_reinit) {
