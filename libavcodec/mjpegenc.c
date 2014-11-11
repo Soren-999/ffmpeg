@@ -139,7 +139,11 @@ static void encode_block(MpegEncContext *s, int16_t *block, int n)
         put_bits(&s->pb, huff_size_ac[0], huff_code_ac[0]);
 }
 
+<<<<<<< HEAD   (d31276 Merge commit 'f349f4b5502c94943c30001b8a4d75daded3281c')
 void ff_mjpeg_encode_mb(MpegEncContext *s, int16_t block[12][64])
+=======
+void ff_mjpeg_encode_mb(MpegEncContext *s, int16_t block[8][64])
+>>>>>>> BRANCH (db71c4 mjpegenc: fix argument size in encode_mb)
 {
     int i;
     if (s->chroma_format == CHROMA_444) {

@@ -51,6 +51,10 @@ typedef struct MJpegContext {
 
 int  ff_mjpeg_encode_init(MpegEncContext *s);
 void ff_mjpeg_encode_close(MpegEncContext *s);
+<<<<<<< HEAD   (d31276 Merge commit 'f349f4b5502c94943c30001b8a4d75daded3281c')
 void ff_mjpeg_encode_mb(MpegEncContext *s, int16_t block[12][64]);
+=======
+void ff_mjpeg_encode_mb(MpegEncContext *s, int16_t block[8][64]);
+>>>>>>> BRANCH (db71c4 mjpegenc: fix argument size in encode_mb)
 
 #endif /* AVCODEC_MJPEGENC_H */
