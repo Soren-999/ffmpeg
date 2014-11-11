@@ -327,10 +327,16 @@ static int encode_frame(AVCodecContext *avctx, AVPacket *pkt,
     offset = ptr;
     bytestream_put_le32(&ptr, 0);
 
+<<<<<<< HEAD   (1e1649 Merge commit 'c6074a30ba3b5fb4319ee6ee599656d58548cdc8')
     av_fast_padded_mallocz(&s->strip_sizes  , &s->strip_sizes_size  , sizeof(s->strip_sizes  [0]) * strips);
     av_fast_padded_mallocz(&s->strip_offsets, &s->strip_offsets_size, sizeof(s->strip_offsets[0]) * strips);
 
     if (!s->strip_sizes || !s->strip_offsets) {
+=======
+    strip_sizes   = av_mallocz_array(strips, sizeof(*strip_sizes));
+    strip_offsets = av_mallocz_array(strips, sizeof(*strip_offsets));
+    if (!strip_sizes || !strip_offsets) {
+>>>>>>> BRANCH (c9c7d5 tiff: Use av_mallocz_array)
         ret = AVERROR(ENOMEM);
         goto fail;
     }
