@@ -727,20 +727,12 @@ static int dvbsub_read_8bit_string(uint8_t *destbuf, int dbuf_len,
                 if (run_length == 0) {
                     return pixels_read;
                 }
-
-                if (map_table)
-                    bits = map_table[0];
-                else
-                    bits = 0;
-                while (run_length-- > 0 && pixels_read < dbuf_len) {
-                    *destbuf++ = bits;
-                    pixels_read++;
-                }
             } else {
                 bits = *(*srcbuf)++;
 
                 if (non_mod == 1 && bits == 1)
                     pixels_read += run_length;
+<<<<<<< HEAD   (e0c36f avcodec/dvbsubdec: Fix 8bit non_mod case)
                 else {
                     if (map_table)
                         bits = map_table[bits];
@@ -749,6 +741,16 @@ static int dvbsub_read_8bit_string(uint8_t *destbuf, int dbuf_len,
                         pixels_read++;
                     }
                 }
+=======
+            }
+            if (map_table)
+                bits = map_table[0];
+            else
+                bits = 0;
+            while (run_length-- > 0 && pixels_read < dbuf_len) {
+                *destbuf++ = bits;
+                pixels_read++;
+>>>>>>> BRANCH (443502 dvbsubdec: move shared codepath)
             }
         }
     }
