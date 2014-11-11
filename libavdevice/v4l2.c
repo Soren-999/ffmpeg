@@ -337,9 +337,21 @@ static int mmap_init(AVFormatContext *ctx)
         .memory = V4L2_MEMORY_MMAP
     };
 
+<<<<<<< HEAD   (48efe9 avcodec/utvideodec: Fix undefined behavior in shift)
     if (v4l2_ioctl(s->fd, VIDIOC_REQBUFS, &req) < 0) {
         res = AVERROR(errno);
         av_log(ctx, AV_LOG_ERROR, "ioctl(VIDIOC_REQBUFS): %s\n", av_err2str(res));
+=======
+    res = ioctl(s->fd, VIDIOC_REQBUFS, &req);
+    if (res < 0) {
+        res = AVERROR(errno);
+        if (res == AVERROR(EINVAL)) {
+            av_log(ctx, AV_LOG_ERROR, "Device does not support mmap\n");
+        } else {
+            av_log(ctx, AV_LOG_ERROR, "ioctl(VIDIOC_REQBUFS)\n");
+        }
+
+>>>>>>> BRANCH (b77611 v4l2: Unify one instance of reading/storing errno)
         return res;
     }
 
