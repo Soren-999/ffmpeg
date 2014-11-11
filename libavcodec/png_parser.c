@@ -29,9 +29,16 @@
 
 typedef struct PNGParseContext {
     ParseContext pc;
+<<<<<<< HEAD   (287eb6 Merge commit '443502aed8b814d883825e52e91e4f018955aa66')
     uint32_t chunk_pos;           ///< position inside current chunk
     uint32_t chunk_length;        ///< length of the current chunk
     uint32_t remaining_size;      ///< remaining size of the current chunk
+=======
+
+    int chunk_pos;          ///< position inside current chunk
+    uint32_t chunk_length;  ///< length of the current chunk
+    int remaining_size;     ///< remaining size of the current chunk
+>>>>>>> BRANCH (60b055 png_parser: fix size of chunk_lenght)
 } PNGParseContext;
 
 static int png_parse(AVCodecParserContext *s, AVCodecContext *avctx,
