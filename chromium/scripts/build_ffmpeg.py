@@ -83,7 +83,7 @@ def DetermineHostOsAndArch():
     host_os = 'linux'
   elif platform.system() == 'Darwin':
     host_os = 'mac'
-  elif platform.system() == 'Windows' or platform.system() == 'CYGWIN_NT-6.1':
+  elif platform.system() == 'Windows' or 'CYGWIN_NT' in platform.system():
     host_os = 'win'
   else:
     return None
