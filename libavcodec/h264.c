@@ -874,11 +874,20 @@ static void decode_postinit(H264Context *h, int setup_finished)
         AVFrameSideData *rotation = av_frame_new_side_data(&cur->f,
                                                            AV_FRAME_DATA_DISPLAYMATRIX,
                                                            sizeof(int32_t) * 9);
+<<<<<<< HEAD   (946a5c Merge commit 'bdcb5794f0c2d74371152303bffe4172671af264')
         if (rotation) {
             av_display_rotation_set((int32_t *)rotation->data, angle);
             av_display_matrix_flip((int32_t *)rotation->data,
                                    h->sei_vflip, h->sei_hflip);
         }
+=======
+        if (!rotation)
+            return;
+
+        av_display_rotation_set((int32_t *)rotation->data, angle);
+        av_display_matrix_flip((int32_t *)rotation->data,
+                               h->sei_hflip, h->sei_vflip);
+>>>>>>> BRANCH (b1b1a7 display: fix order of operands)
     }
 
     cur->mmco_reset = h->mmco_reset;
