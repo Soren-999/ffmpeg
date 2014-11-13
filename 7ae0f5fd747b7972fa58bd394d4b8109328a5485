@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAdn//QN0\u003d",
+        "filename": "chromium/config/Chrome/linux-noasm/x64/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 429,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2014-11-13T18:08:55Z",
+      "side": 1,
+      "message": "What are these? Do they enable something new that we might not want in chrom*?",
+      "revId": "7ae0f5fd747b7972fa58bd394d4b8109328a5485",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//QNo\u003d",
+        "filename": "chromium/config/Chrome/linux/x64/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2014-11-13T18:08:55Z",
+      "side": 1,
+      "message": "Where `configure` has detected this capability on local toolchain, does this mean this particular feature is also available on all possible environments for this branding and architecture ( or is there at least a runtime check compiled in to prevent attempting to use this feature on some platform that doesn\u0027t actually have it)? In general, this is a good thing to check (and comment on ideally in the commit msg).\n\n(and ditto for all configs where this is \"1\")",
+      "revId": "7ae0f5fd747b7972fa58bd394d4b8109328a5485",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//QNg\u003d",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 172,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2014-11-13T18:08:55Z",
+      "side": 1,
+      "message": "What is this .o: is it truly unnecessary?\nIdeally, commit msg would explain this piece of the change, too.",
+      "revId": "7ae0f5fd747b7972fa58bd394d4b8109328a5485",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

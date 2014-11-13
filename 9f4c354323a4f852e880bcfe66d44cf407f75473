@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAdn//QNc\u003d",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 2
+      },
+      "lineNbr": 465,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2014-11-13T18:08:55Z",
+      "side": 0,
+      "message": "Interesting - is there no C support for x86/x64 mmx? (Has this stuff been relocated since the last roll?)",
+      "revId": "9f4c354323a4f852e880bcfe66d44cf407f75473",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//QNY\u003d",
+        "filename": "ffmpeg_generated.gypi",
+        "patchSetId": 2
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2014-11-13T18:08:55Z",
+      "side": 0,
+      "message": "ditto - interesting",
+      "revId": "9f4c354323a4f852e880bcfe66d44cf407f75473",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
