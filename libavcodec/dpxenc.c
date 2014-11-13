@@ -63,6 +63,11 @@ static av_cold int encode_init(AVCodecContext *avctx)
     case AV_PIX_FMT_RGBA:
         break;
     case AV_PIX_FMT_RGB48LE:
+<<<<<<< HEAD   (ccfae0 Merge commit '4dda5e9b0829b119c17d950906c61d3ebffc494f')
+=======
+        s->big_endian = 0;
+        /* fall-through */
+>>>>>>> BRANCH (e9a6ae dpxenc: mention missing break)
     case AV_PIX_FMT_RGB48BE:
         if (avctx->bits_per_raw_sample)
             s->bits_per_component = avctx->bits_per_raw_sample;
