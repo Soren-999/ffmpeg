@@ -313,7 +313,12 @@ static av_cold int dnxhd_encode_init(AVCodecContext *avctx)
     av_log(avctx, AV_LOG_DEBUG, "cid %d\n", ctx->cid);
 
     index = ff_dnxhd_get_cid_table(ctx->cid);
+<<<<<<< HEAD   (76fa78 Merge commit 'b1b1a7370e141c912e3d0bbaa668dcee05c3ad67')
     av_assert0(index >= 0);
+=======
+    if (index < 0)
+        return index;
+>>>>>>> BRANCH (e3f50f dnxhdenc: check negative index)
     ctx->cid_table = &ff_dnxhd_cid_table[index];
 
     ctx->m.avctx    = avctx;
