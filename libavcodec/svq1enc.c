@@ -582,11 +582,21 @@ static int svq1_encode_frame(AVCodecContext *avctx, AVPacket *pkt,
     }
 
     if (!s->current_picture->data[0]) {
+<<<<<<< HEAD   (057b74 Merge commit '994ab1804b8bf532f44876927b07b51f1f63247f')
         if ((ret = ff_get_buffer(avctx, s->current_picture, 0))< 0 ||
             (ret = ff_get_buffer(avctx, s->last_picture, 0))   < 0) {
             return ret;
         }
         s->scratchbuf = av_malloc(s->current_picture->linesize[0] * 16 * 3);
+=======
+        ret = ff_get_buffer(avctx, s->current_picture, 0);
+        if (ret < 0)
+            return ret;
+        ret = ff_get_buffer(avctx, s->last_picture, 0);
+        if (ret < 0)
+            return ret;
+        s->scratchbuf = av_malloc(s->current_picture->linesize[0] * 16 * 2);
+>>>>>>> BRANCH (598464 svq1enc: check ff_get_buffer return value)
     }
 
     FFSWAP(AVFrame*, s->current_picture, s->last_picture);
