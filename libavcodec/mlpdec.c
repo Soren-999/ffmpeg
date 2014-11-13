@@ -583,7 +583,11 @@ FF_ENABLE_DEPRECATION_WARNINGS
             ch_assign = av_get_channel_layout_channel_index(s->ch_layout,
                                                             channel);
         }
+<<<<<<< HEAD   (e266e1 Merge commit '6abe7edabb7d57e82d7ea6312d30cf05d2192c5b')
         if ((unsigned)ch_assign > s->max_matrix_channel) {
+=======
+        if (ch_assign < 0 || ch_assign > s->max_matrix_channel) {
+>>>>>>> BRANCH (2ffb05 mlpdec: check for negative index)
             avpriv_request_sample(m->avctx,
                                   "Assignment of matrix channel %d to invalid output channel %d",
                                   ch, ch_assign);
