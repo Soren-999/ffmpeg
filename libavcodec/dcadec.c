@@ -1637,7 +1637,11 @@ static int dca_exss_parse_asset_header(DCAContext *s)
     int embedded_stereo = 0;
     int embedded_6ch    = 0;
     int drc_code_present;
+<<<<<<< HEAD   (2c4d5d Merge commit '1a9c1333b5d70b427c82cb98f383aa2fa9b2b319')
     int av_uninit(extensions_mask);
+=======
+    int extensions_mask = 0;
+>>>>>>> BRANCH (d5d2d6 dcadec: initialize variables before use)
     int i, j;
 
     if (get_bits_left(&s->gb) < 16)
