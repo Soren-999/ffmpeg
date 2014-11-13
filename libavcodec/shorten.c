@@ -505,6 +505,7 @@ static int shorten_decode_frame(AVCodecContext *avctx, void *data,
                 while (len--)
                     get_ur_golomb_shorten(&s->gb, VERBATIM_BYTE_SIZE);
                 break;
+<<<<<<< HEAD   (785f71 Merge commit 'd5d2d6c3b8cff61eb26c18bbd977881cf6d5524a')
             case FN_BITSHIFT: {
                 unsigned bitshift = get_ur_golomb_shorten(&s->gb, BITSHIFTSIZE);
                 if (bitshift > 31) {
@@ -513,6 +514,12 @@ static int shorten_decode_frame(AVCodecContext *avctx, void *data,
                     return AVERROR_PATCHWELCOME;
                 }
                 s->bitshift = bitshift;
+=======
+            case FN_BITSHIFT:
+                s->bitshift = get_ur_golomb_shorten(&s->gb, BITSHIFTSIZE);
+                if (s->bitshift < 0)
+                    return AVERROR_INVALIDDATA;
+>>>>>>> BRANCH (8e1046 shorten: check for return value)
                 break;
             }
             case FN_BLOCKSIZE: {
