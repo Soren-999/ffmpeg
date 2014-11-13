@@ -1,0 +1,8 @@
+Code-Review+2: Dale Curtis <dalecurtis@chromium.org>
+Commit-Queue+1: Xiaohan Wang <xhwang@chromium.org>
+Verified+1: Xiaohan Wang <xhwang@chromium.org>
+Submitted-by: Xiaohan Wang <xhwang@chromium.org>
+Submitted-at: Wed, 12 Nov 2014 16:16:33 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/72142
+Project: chromium/third_party/ffmpeg
+Branch: refs/heads/master
