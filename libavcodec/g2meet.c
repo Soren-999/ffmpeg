@@ -724,7 +724,11 @@ static int g2m_decode_frame(AVCodecContext *avctx, void *data,
             if (c->width != avctx->width || c->height != avctx->height) {
                 ret = ff_set_dimensions(avctx, c->width, c->height);
                 if (ret < 0)
+<<<<<<< HEAD   (dfa080 Merge commit 'c6d7c201dfa80502cb6cefbee7dc9160cedb5187')
                     goto header_fail;
+=======
+                    return ret;
+>>>>>>> BRANCH (2b5c1e g2meet: check ff_set_dimensions return value)
             }
             c->compression = bytestream2_get_be32(&bc);
             if (c->compression != 2 && c->compression != 3) {
