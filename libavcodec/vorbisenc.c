@@ -1094,8 +1094,13 @@ static int vorbis_encode_frame(AVCodecContext *avctx, AVPacket *avpkt,
     if (frame) {
         if (frame->pts != AV_NOPTS_VALUE)
             avpkt->pts = ff_samples_to_time_base(avctx, frame->pts);
+<<<<<<< HEAD   (b88207 Merge commit 'e9a6ae775dabef3942632e8d4ef95fff94a1b310')
     } else
+=======
+    } else {
+>>>>>>> BRANCH (5aa710 vorbisenc: add missing parenthesis)
         avpkt->pts = venc->next_pts;
+    }
     if (avpkt->pts != AV_NOPTS_VALUE)
         venc->next_pts = avpkt->pts + avpkt->duration;
 
