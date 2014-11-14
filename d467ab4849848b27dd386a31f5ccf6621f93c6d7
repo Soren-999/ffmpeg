@@ -1,0 +1,8 @@
+Commit-Queue+1: Xiaohan Wang <xhwang@chromium.org>
+Verified+1: Xiaohan Wang <xhwang@chromium.org>
+Code-Review+2: Matt Wolenetz <wolenetz@chromium.org>
+Submitted-by: Xiaohan Wang <xhwang@chromium.org>
+Submitted-at: Fri, 14 Nov 2014 15:43:53 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/72146
+Project: chromium/third_party/ffmpeg
+Branch: refs/heads/merge-m40
