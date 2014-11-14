@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAdn//P+w\u003d",
+        "filename": "chromium/config/Chrome/linux-noasm/x64/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 429,
+      "author": {
+        "id": 1002182
+      },
+      "writtenOn": "2014-11-14T23:24:29Z",
+      "side": 1,
+      "message": "it\u0027s used by ./libavdevice/xcbgrab.c, which is then used by x11grab_xcb. This is turned on at:\n\nhttps://github.com/FFmpeg/FFmpeg/commit/23ec8db8a07467a1fbef0c79f16b33040ca63c24\n\nDouble checked that xcbgrab isn\u0027t built in chromium. So this should have no impact on us.",
+      "parentUuid": "AAAAdn//QN0\u003d",
+      "revId": "7ae0f5fd747b7972fa58bd394d4b8109328a5485",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAdn//QNo\u003d",
         "filename": "chromium/config/Chrome/linux/x64/config.h",
         "patchSetId": 2
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAdn//P/I\u003d",
+        "filename": "chromium/config/Chrome/linux/x64/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 1002182
+      },
+      "writtenOn": "2014-11-14T23:24:29Z",
+      "side": 1,
+      "message": "Summary of offline discussion on this:\n\nHAVE_ATOMIC_COMPARE_EXCHANGE is checked at compile time and when it\u0027s 1, we\u0027ll end up building those atomic_ function. But if the actual target doesn\u0027t support it, it\u0027ll spit out some warnings and end up generating some external functions:\n\nhttp://stackoverflow.com/questions/2945091/gccs-atomic-builtins-which-processors-are-supported?rq\u003d1\n\nI am inclined to keep these as is and watch whether there are any bots failing on this.",
+      "parentUuid": "AAAAdn//QNo\u003d",
+      "revId": "7ae0f5fd747b7972fa58bd394d4b8109328a5485",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAdn//QNg\u003d",
         "filename": "chromium/scripts/generate_gyp.py",
         "patchSetId": 2
@@ -47,6 +83,24 @@
       "writtenOn": "2014-11-13T18:08:55Z",
       "side": 1,
       "message": "What is this .o: is it truly unnecessary?\nIdeally, commit msg would explain this piece of the change, too.",
+      "revId": "7ae0f5fd747b7972fa58bd394d4b8109328a5485",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//QKc\u003d",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 172,
+      "author": {
+        "id": 1002182
+      },
+      "writtenOn": "2014-11-14T23:24:29Z",
+      "side": 1,
+      "message": "This is only used by tools/crypto_bench.c",
+      "parentUuid": "AAAAdn//QNg\u003d",
       "revId": "7ae0f5fd747b7972fa58bd394d4b8109328a5485",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

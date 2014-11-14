@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAdn//P/E\u003d",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 2
+      },
+      "lineNbr": 465,
+      "author": {
+        "id": 1002182
+      },
+      "writtenOn": "2014-11-14T23:24:29Z",
+      "side": 0,
+      "message": "This is replaced by libavcodec/x86/idctdsp.asm, which also added SSE2 support. See:\nhttps://github.com/FFmpeg/FFmpeg/commit/4f4f08e6f00f9949c27e2f76bb7f732e6d16871e",
+      "parentUuid": "AAAAdn//QNc\u003d",
+      "revId": "9f4c354323a4f852e880bcfe66d44cf407f75473",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAdn//QNY\u003d",
         "filename": "ffmpeg_generated.gypi",
         "patchSetId": 2
@@ -30,6 +48,24 @@
       "writtenOn": "2014-11-13T18:08:55Z",
       "side": 0,
       "message": "ditto - interesting",
+      "revId": "9f4c354323a4f852e880bcfe66d44cf407f75473",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//P/A\u003d",
+        "filename": "ffmpeg_generated.gypi",
+        "patchSetId": 2
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1002182
+      },
+      "writtenOn": "2014-11-14T23:24:29Z",
+      "side": 0,
+      "message": "ditto",
+      "parentUuid": "AAAAdn//QNY\u003d",
       "revId": "9f4c354323a4f852e880bcfe66d44cf407f75473",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
