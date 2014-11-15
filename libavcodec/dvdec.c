@@ -505,7 +505,11 @@ static int dvvideo_decode_frame(AVCodecContext *avctx, void *data,
     if (*vsc_pack == dv_video_control) {
         apt    = buf[4] & 0x07;
         is16_9 = (vsc_pack[2] & 0x07) == 0x02 ||
+<<<<<<< HEAD   (a2f05d lavfi : change xBR filter to LGPL)
                                (!apt && (vsc_pack[2] & 0x07) == 0x07);
+=======
+                 (!apt && (vsc_pack[2] & 0x07) == 0x07);
+>>>>>>> BRANCH (74d7db dv: Drop a spurious check)
         ff_set_sar(avctx, s->sys->sar[is16_9]);
     }
 
