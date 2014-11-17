@@ -534,4 +534,8 @@ TOOLS     = aviocat                                                     \
             ismindex                                                    \
             pktdumper                                                   \
             probetest                                                   \
+<<<<<<< HEAD   (4dc305 Merge commit '40ed1cbf147d09fc0894bee160f0b6b6d9159fc5')
             seek_print                                                  \
+=======
+            sidxindex                                                   \
+>>>>>>> BRANCH (c302d0 tools: Add a sidxindex tool)
