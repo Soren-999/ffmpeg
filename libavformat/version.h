@@ -30,8 +30,13 @@
 #include "libavutil/version.h"
 
 #define LIBAVFORMAT_VERSION_MAJOR 56
+<<<<<<< HEAD   (1fddfa Merge commit '2d9d6afb8d2f284f5e620ecc19f643d5cd3facb8')
 #define LIBAVFORMAT_VERSION_MINOR  13
 #define LIBAVFORMAT_VERSION_MICRO 100
+=======
+#define LIBAVFORMAT_VERSION_MINOR  6
+#define LIBAVFORMAT_VERSION_MICRO  5
+>>>>>>> BRANCH (2ded57 movenc: Add support for writing sidx atoms for DASH segments)
 
 #define LIBAVFORMAT_VERSION_INT AV_VERSION_INT(LIBAVFORMAT_VERSION_MAJOR, \
                                                LIBAVFORMAT_VERSION_MINOR, \
