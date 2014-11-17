@@ -9,11 +9,15 @@ version <next>:
 - STL subtitle demuxer and decoder
 - libutvideo YUV 4:2:2 10bit support
 - XCB-based screen-grabber
+<<<<<<< HEAD   (9e0b0c Merge commit '2ded57371abead879bcee56da5131e5fac0d17ef')
 - UDP-Lite support (RFC 3828)
 - xBR scaling filter
 - AVFoundation screen capturing support
 - ffserver supports codec private options
 - creating DASH compatible fragmented MP4
+=======
+- creating DASH compatible fragmented MP4, MPEG-DASH segmenting muxer
+>>>>>>> BRANCH (fe5e6e lavf: Add an MPEG-DASH ISOFF segmenting muxer)
 
 version 2.4:
 - Icecast protocol

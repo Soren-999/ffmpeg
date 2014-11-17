@@ -112,8 +112,12 @@ OBJS-$(CONFIG_CDXL_DEMUXER)              += cdxl.o
 OBJS-$(CONFIG_CINE_DEMUXER)              += cinedec.o
 OBJS-$(CONFIG_CONCAT_DEMUXER)            += concatdec.o
 OBJS-$(CONFIG_CRC_MUXER)                 += crcenc.o
+<<<<<<< HEAD   (9e0b0c Merge commit '2ded57371abead879bcee56da5131e5fac0d17ef')
 OBJS-$(CONFIG_DATA_DEMUXER)              += rawdec.o
 OBJS-$(CONFIG_DATA_MUXER)                += rawdec.o
+=======
+OBJS-$(CONFIG_DASH_MUXER)                += dashenc.o isom.o
+>>>>>>> BRANCH (fe5e6e lavf: Add an MPEG-DASH ISOFF segmenting muxer)
 OBJS-$(CONFIG_DAUD_DEMUXER)              += dauddec.o
 OBJS-$(CONFIG_DAUD_MUXER)                += daudenc.o
 OBJS-$(CONFIG_DFA_DEMUXER)               += dfa.o

@@ -101,7 +101,11 @@ void av_register_all(void)
     REGISTER_DEMUXER (CINE,             cine);
     REGISTER_DEMUXER (CONCAT,           concat);
     REGISTER_MUXER   (CRC,              crc);
+<<<<<<< HEAD   (9e0b0c Merge commit '2ded57371abead879bcee56da5131e5fac0d17ef')
     REGISTER_MUXDEMUX(DATA,             data);
+=======
+    REGISTER_MUXER   (DASH,             dash);
+>>>>>>> BRANCH (fe5e6e lavf: Add an MPEG-DASH ISOFF segmenting muxer)
     REGISTER_MUXDEMUX(DAUD,             daud);
     REGISTER_DEMUXER (DFA,              dfa);
     REGISTER_MUXDEMUX(DIRAC,            dirac);

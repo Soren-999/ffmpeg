@@ -30,8 +30,13 @@
 #include "libavutil/version.h"
 
 #define LIBAVFORMAT_VERSION_MAJOR 56
+<<<<<<< HEAD   (9e0b0c Merge commit '2ded57371abead879bcee56da5131e5fac0d17ef')
 #define LIBAVFORMAT_VERSION_MINOR  13
 #define LIBAVFORMAT_VERSION_MICRO 101
+=======
+#define LIBAVFORMAT_VERSION_MINOR  7
+#define LIBAVFORMAT_VERSION_MICRO  0
+>>>>>>> BRANCH (fe5e6e lavf: Add an MPEG-DASH ISOFF segmenting muxer)
 
 #define LIBAVFORMAT_VERSION_INT AV_VERSION_INT(LIBAVFORMAT_VERSION_MAJOR, \
                                                LIBAVFORMAT_VERSION_MINOR, \
