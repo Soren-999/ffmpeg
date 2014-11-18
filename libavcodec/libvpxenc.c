@@ -644,7 +644,11 @@ static int queue_frames(AVCodecContext *avctx, AVPacket *pkt_out,
                     av_log(avctx, AV_LOG_ERROR,
                            "Data buffer alloc (%"SIZE_SPECIFIER" bytes) failed\n",
                            cx_frame->sz);
+<<<<<<< HEAD   (7384ec Merge commit 'a28468d0daf4be14761c16a3ddd33266b2380123')
                     av_free(cx_frame);
+=======
+                    av_freep(&cx_frame);
+>>>>>>> BRANCH (771656 libvpxenc: clean memory on error)
                     return AVERROR(ENOMEM);
                 }
                 memcpy(cx_frame->buf, pkt->data.frame.buf, pkt->data.frame.sz);
