@@ -5324,6 +5324,7 @@ enabled_all dxva2 dxva2api_cobj CoTaskMemFree &&
 
 ! enabled_any memalign posix_memalign aligned_malloc &&
     enabled simd_align_16 && enable memalign_hack
+<<<<<<< HEAD   (ea79df avcodec/libvorbisenc: Give CODEC_CAP_SMALL_LAST_FRAME to lib)
 
 # add_dep lib dep
 # -> enable ${lib}_deps_${dep}
@@ -5351,6 +5352,8 @@ merge_deps() {
 }
 
 merge_deps libavfilter $FILTER_LIST
+=======
+>>>>>>> BRANCH (7813e6 configure: Fix enabling memalign_hack automatically)
 
 map 'enabled $v && intrinsics=${v#intrinsics_}' $INTRINSICS_LIST
 
