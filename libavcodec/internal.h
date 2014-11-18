@@ -43,6 +43,8 @@
 #   define STRIDE_ALIGN 8
 #endif
 
+#define FF_SIGNBIT(x) (x >> CHAR_BIT * sizeof(x) - 1)
+
 typedef struct FramePool {
     /**
      * Pools for each data plane. For audio all the planes have the same size,
