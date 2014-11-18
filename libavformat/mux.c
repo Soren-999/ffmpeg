@@ -557,11 +557,12 @@ static int write_packet(AVFormatContext *s, AVPacket *pkt)
         AVStream *st = s->streams[pkt->stream_index];
         int64_t offset = st->mux_ts_offset;
 
-        if (!s->offset && pkt->dts != AV_NOPTS_VALUE &&
+        if (s->offset == AV_NOPTS_VALUE && pkt->dts != AV_NOPTS_VALUE &&
             (pkt->dts < 0 || s->avoid_negative_ts == AVFMT_AVOID_NEG_TS_MAKE_ZERO)) {
             s->offset = -pkt->dts;
             s->offset_timebase = st->time_base;
         }
+<<<<<<< HEAD   (afbaa9 avdevice/oss_audio: avoid strerror() and errbuf)
 
         if (s->offset && !offset) {
             offset = st->mux_ts_offset =
@@ -570,6 +571,10 @@ static int write_packet(AVFormatContext *s, AVPacket *pkt)
                                  st->time_base,
                                  AV_ROUND_UP);
         }
+=======
+        if (s->offset != AV_NOPTS_VALUE)
+            offset = av_rescale_q(s->offset, s->offset_timebase, time_base);
+>>>>>>> BRANCH (925769 lavf: Only initialize s->offset once when using avoid_negati)
 
         if (pkt->dts != AV_NOPTS_VALUE)
             pkt->dts += offset;
