@@ -696,11 +696,15 @@ static int mov_read_wfex(MOVContext *c, AVIOContext *pb, MOVAtom atom)
         return 0;
     st = c->fc->streams[c->fc->nb_streams-1];
 
+<<<<<<< HEAD   (cdbeba Merge commit '85dc006b1a829726dd5e3a9b0fcc6a1dbfe6dffa')
     if (ff_get_wav_header(pb, st->codec, atom.size) < 0) {
         av_log(c->fc, AV_LOG_WARNING, "get_wav_header failed\n");
     }
 
     return 0;
+=======
+    return ff_get_wav_header(pb, st->codec, atom.size);
+>>>>>>> BRANCH (200708 mov: check ff_get_wav_header() return value)
 }
 
 static int mov_read_pasp(MOVContext *c, AVIOContext *pb, MOVAtom atom)
