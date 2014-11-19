@@ -1,0 +1,8 @@
+Commit-Queue+1: Nico Weber <thakis@chromium.org>
+Code-Review+2: Nico Weber <thakis@chromium.org>
+Verified+1: Nico Weber <thakis@chromium.org>
+Submitted-by: Nico Weber <thakis@chromium.org>
+Submitted-at: Wed, 19 Nov 2014 14:48:03 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/72202
+Project: chromium/third_party/ffmpeg
+Branch: refs/heads/master
