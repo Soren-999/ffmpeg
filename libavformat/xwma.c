@@ -44,7 +44,7 @@ static int xwma_probe(AVProbeData *p)
 static int xwma_read_header(AVFormatContext *s)
 {
     int64_t size;
-    int ret;
+    int ret = 0;
     uint32_t dpds_table_size = 0;
     uint32_t *dpds_table = NULL;
     unsigned int tag;
@@ -131,8 +131,13 @@ static int xwma_read_header(AVFormatContext *s)
     /* parse the remaining RIFF chunks */
     for (;;) {
         if (pb->eof_reached) {
+<<<<<<< HEAD   (5af0a7 Merge commit 'aa8b39d999589154f79300de9038994d0093cd34')
             ret = AVERROR_EOF;
             goto end;
+=======
+            ret = AVERROR_INVALIDDATA;
+            goto fail;
+>>>>>>> BRANCH (fd9bad xwma: Do not leak on failure path)
         }
         /* read next chunk tag */
         tag = avio_rl32(pb);
@@ -155,7 +160,11 @@ static int xwma_read_header(AVFormatContext *s)
             if (dpds_table) {
                 av_log(s, AV_LOG_ERROR, "two dpds chunks present\n");
                 ret = AVERROR_INVALIDDATA;
+<<<<<<< HEAD   (5af0a7 Merge commit 'aa8b39d999589154f79300de9038994d0093cd34')
                 goto end;
+=======
+                goto fail;
+>>>>>>> BRANCH (fd9bad xwma: Do not leak on failure path)
             }
 
             /* Compute the number of entries in the dpds chunk. */
@@ -189,7 +198,11 @@ static int xwma_read_header(AVFormatContext *s)
     /* Determine overall data length */
     if (size < 0) {
         ret = AVERROR_INVALIDDATA;
+<<<<<<< HEAD   (5af0a7 Merge commit 'aa8b39d999589154f79300de9038994d0093cd34')
         goto end;
+=======
+        goto fail;
+>>>>>>> BRANCH (fd9bad xwma: Do not leak on failure path)
     }
     if (!size) {
         xwma->data_end = INT64_MAX;
@@ -210,7 +223,11 @@ static int xwma_read_header(AVFormatContext *s)
                    "Invalid bits_per_coded_sample %d for %d channels\n",
                    st->codec->bits_per_coded_sample, st->codec->channels);
             ret = AVERROR_INVALIDDATA;
+<<<<<<< HEAD   (5af0a7 Merge commit 'aa8b39d999589154f79300de9038994d0093cd34')
             goto end;
+=======
+            goto fail;
+>>>>>>> BRANCH (fd9bad xwma: Do not leak on failure path)
         }
 
         st->duration = total_decoded_bytes / bytes_per_sample;
@@ -245,7 +262,11 @@ static int xwma_read_header(AVFormatContext *s)
         st->duration = (size<<3) * st->codec->sample_rate / st->codec->bit_rate;
     }
 
+<<<<<<< HEAD   (5af0a7 Merge commit 'aa8b39d999589154f79300de9038994d0093cd34')
 end:
+=======
+fail:
+>>>>>>> BRANCH (fd9bad xwma: Do not leak on failure path)
     av_free(dpds_table);
 
     return ret;
