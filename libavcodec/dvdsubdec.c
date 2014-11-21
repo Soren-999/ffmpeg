@@ -688,11 +688,17 @@ static int dvdsub_parse_extradata(AVCodecContext *avctx)
 static av_cold int dvdsub_init(AVCodecContext *avctx)
 {
     DVDSubContext *ctx = avctx->priv_data;
+<<<<<<< HEAD   (ad2424 Merge commit 'a42d5c861fea8d18d997c6ba3f4a1d8aa95a288b')
     int ret;
+=======
+    char *data, *cur;
+    int ret = 0;
+>>>>>>> BRANCH (d466d8 dvdsubdec: Do not leak on failure path)
 
     if ((ret = dvdsub_parse_extradata(avctx)) < 0)
         return ret;
 
+<<<<<<< HEAD   (ad2424 Merge commit 'a42d5c861fea8d18d997c6ba3f4a1d8aa95a288b')
     if (ctx->ifo_str)
         parse_ifo_palette(ctx, ctx->ifo_str);
     if (ctx->palette_str)
@@ -703,8 +709,38 @@ static av_cold int dvdsub_init(AVCodecContext *avctx)
         for(i=0;i<16;i++)
             av_log(avctx, AV_LOG_DEBUG, " 0x%06x", ctx->palette[i]);
         av_log(avctx, AV_LOG_DEBUG, "\n");
+=======
+    data = av_malloc(avctx->extradata_size + 1);
+    if (!data)
+        return AVERROR(ENOMEM);
+    memcpy(data, avctx->extradata, avctx->extradata_size);
+    data[avctx->extradata_size] = '\0';
+    cur = data;
+
+    while (*cur) {
+        if (strncmp("palette:", cur, 8) == 0) {
+            int i;
+            char *p = cur + 8;
+            ctx->has_palette = 1;
+            for (i = 0; i < 16; i++) {
+                ctx->palette[i] = strtoul(p, &p, 16);
+                while (*p == ',' || av_isspace(*p))
+                    p++;
+            }
+        } else if (!strncmp("size:", cur, 5)) {
+            int w, h;
+            if (sscanf(cur + 5, "%dx%d", &w, &h) == 2) {
+               ret = ff_set_dimensions(avctx, w, h);
+               if (ret < 0)
+                   goto fail;
+            }
+        }
+        cur += strcspn(cur, "\n\r");
+        cur += strspn(cur, "\n\r");
+>>>>>>> BRANCH (d466d8 dvdsubdec: Do not leak on failure path)
     }
 
+<<<<<<< HEAD   (ad2424 Merge commit 'a42d5c861fea8d18d997c6ba3f4a1d8aa95a288b')
     return 1;
 }
 
@@ -714,6 +750,11 @@ static av_cold int dvdsub_close(AVCodecContext *avctx)
     av_freep(&ctx->buf);
     ctx->buf_size = 0;
     return 0;
+=======
+fail:
+    av_free(data);
+    return ret;
+>>>>>>> BRANCH (d466d8 dvdsubdec: Do not leak on failure path)
 }
 
 #define OFFSET(field) offsetof(DVDSubContext, field)
