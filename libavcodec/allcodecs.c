@@ -518,7 +518,10 @@ void avcodec_register_all(void)
     REGISTER_DECODER(LIBSTAGEFRIGHT_H264, libstagefright_h264);
     REGISTER_ENCODER(LIBTHEORA,         libtheora);
     REGISTER_ENCODER(LIBTWOLAME,        libtwolame);
+<<<<<<< HEAD   (0c3ebb Changelog: add zygoaudio)
     REGISTER_ENCDEC (LIBUTVIDEO,        libutvideo);
+=======
+>>>>>>> BRANCH (aa8b39 lavc: Move the libtwolame encoder registration to the list f)
     REGISTER_ENCODER(LIBVO_AACENC,      libvo_aacenc);
     REGISTER_ENCODER(LIBVO_AMRWBENC,    libvo_amrwbenc);
     REGISTER_ENCDEC (LIBVORBIS,         libvorbis);
