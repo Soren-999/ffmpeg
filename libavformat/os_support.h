@@ -54,6 +54,7 @@
 #include <io.h>
 #endif
 #define mkdir(a, b) _mkdir(a)
+<<<<<<< HEAD   (d899ea Merge commit '4b68edd08ac352e314ae3fc701f90b081e549324')
 #endif
 
 #ifdef __ANDROID__
@@ -64,6 +65,8 @@
 #   undef lseek
 #  endif
 #  define lseek(f,p,w) lseek64((f), (p), (w))
+=======
+>>>>>>> BRANCH (eec7f0 lavf: Remove a redundant include of sys/stat.h)
 #endif
 
 static inline int is_dos_path(const char *path)
