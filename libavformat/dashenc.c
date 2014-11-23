@@ -440,6 +440,7 @@ static int dash_write_header(AVFormatContext *s)
         AVDictionary *opts = NULL;
         char filename[1024];
 
+<<<<<<< HEAD   (6d8dda Merge commit 'eec7f032a903e06d249d1e8aa6630b65292bf40f')
         int bit_rate = s->streams[i]->codec->bit_rate ?
                        s->streams[i]->codec->bit_rate :
                        s->streams[i]->codec->rc_max_rate;
@@ -449,6 +450,19 @@ static int dash_write_header(AVFormatContext *s)
         } else {
             av_log(s, AV_LOG_WARNING, "No bit rate set for stream %d\n", i);
             os->bandwidth_str[0] = 0;
+=======
+        if (s->streams[i]->codec->bit_rate) {
+            snprintf(os->bandwidth_str, sizeof(os->bandwidth_str),
+                     " bandwidth=\"%d\"", s->streams[i]->codec->bit_rate);
+        } else {
+            int level = s->strict_std_compliance >= FF_COMPLIANCE_STRICT ?
+                        AV_LOG_ERROR : AV_LOG_WARNING;
+            av_log(s, level, "No bit rate set for stream %d\n", i);
+            if (s->strict_std_compliance >= FF_COMPLIANCE_STRICT) {
+                ret = AVERROR(EINVAL);
+                goto fail;
+            }
+>>>>>>> BRANCH (f856d9 dashenc: Don't require the stream bitrate to be known)
         }
 
         ctx = avformat_alloc_context();
