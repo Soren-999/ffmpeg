@@ -233,10 +233,18 @@ static int encode_frame(AVCodecContext *avctx, AVPacket *pkt,
     uint8_t *offset;
     uint32_t strips;
     int bytes_per_row;
+<<<<<<< HEAD   (1db2d3 Merge commit '299d8ab104fb350254eb2e6d9ecdce892a2a55b1')
     uint32_t res[2] = { s->dpi, 1 };    // image resolution (72/1)
     uint16_t bpp_tab[4];
     int ret = -1;
     int is_yuv = 0, alpha = 0;
+=======
+    uint32_t res[2]    = { 72, 1 };     // image resolution (72/1)
+    uint16_t bpp_tab[] = { 8, 8, 8, 8 };
+    int ret = 0;
+    int is_yuv = 0;
+    uint8_t *yuv_line = NULL;
+>>>>>>> BRANCH (056288 tiffenc: initialize return value)
     int shift_h, shift_v;
     int packet_size;
 
