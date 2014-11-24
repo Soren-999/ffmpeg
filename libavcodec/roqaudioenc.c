@@ -147,10 +147,15 @@ static int roq_dpcm_encode_frame(AVCodecContext *avctx, AVPacket *avpkt,
             context->input_frames++;
             return 0;
         }
+<<<<<<< HEAD   (d2e054 Merge commit '0562887a984388fdc7a9b71c9374ff9c756fb4f1')
     }
     if (context->input_frames < 8) {
         in = context->frame_buffer;
+=======
+>>>>>>> BRANCH (55b59f roqaudio: Always use the frame buffer on flush)
     }
+    if (context->input_frames < 8)
+        in = context->frame_buffer;
 
     if (stereo) {
         context->lastSample[0] &= 0xFF00;
