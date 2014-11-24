@@ -26,7 +26,11 @@
  */
 
 #define CABAC(h) 1
+<<<<<<< HEAD   (010ada Merge commit '065923b0781b06a2604f69f4e2c2407b7750a854')
 #define UNCHECKED_BITSTREAM_READER 1
+=======
+#define INT_BIT (CHAR_BIT * sizeof(int))
+>>>>>>> BRANCH (277ff7 lavu: move internal define to the only places where it is us)
 
 #include "libavutil/attributes.h"
 #include "libavutil/avassert.h"

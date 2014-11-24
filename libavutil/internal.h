@@ -80,6 +80,7 @@
 #    define FF_ENABLE_DEPRECATION_WARNINGS
 #endif
 
+<<<<<<< HEAD   (010ada Merge commit '065923b0781b06a2604f69f4e2c2407b7750a854')
 #ifndef INT_BIT
 #    define INT_BIT (CHAR_BIT * sizeof(int))
 #endif
@@ -90,6 +91,8 @@
     type av_##name##_get_##field(const str *s) { return s->field; } \
     void av_##name##_set_##field(str *s, type v) { s->field = v; }
 
+=======
+>>>>>>> BRANCH (277ff7 lavu: move internal define to the only places where it is us)
 // Some broken preprocessors need a second expansion
 // to be forced to tokenize __VA_ARGS__
 #define E1(x) x
