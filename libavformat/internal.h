@@ -389,6 +389,7 @@ static inline int ff_rename(const char *oldpath, const char *newpath, void *logc
     return ret;
 }
 
+<<<<<<< HEAD   (b83beb Merge commit '40665d27e38e6a2f65037878202bd1a398c7683e')
 /**
  * Allocate extradata with additional FF_INPUT_BUFFER_PADDING_SIZE at end
  * which is always set to 0.
@@ -434,5 +435,12 @@ enum AVWriteUncodedFrameFlags {
  * Copies the whilelists from one context to the other
  */
 int ff_copy_whitelists(AVFormatContext *dst, AVFormatContext *src);
+=======
+#ifndef _WIN32
+#define USE_RENAME_REPLACE 1
+#else
+#define USE_RENAME_REPLACE 0
+#endif
+>>>>>>> BRANCH (b9d08c lavf: Don't try to update files atomically with renames on w)
 
 #endif /* AVFORMAT_INTERNAL_H */
