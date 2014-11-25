@@ -29,6 +29,8 @@
 
 #include <stdint.h>
 
+#include <stdint.h>
+
 typedef struct AVVorbisParseContext AVVorbisParseContext;
 
 /**
