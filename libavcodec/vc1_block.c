@@ -1635,9 +1635,15 @@ static int vc1_decode_p_mb_intfr(VC1Context *v)
                 s->current_picture.motion_val[1][s->block_index[i]][0] = 0;
                 s->current_picture.motion_val[1][s->block_index[i]][1] = 0;
             }
+<<<<<<< HEAD   (ed25ca Merge commit 'b67138598ce158e3083f6295a27b63e2065d5ecb')
             s->current_picture.mb_type[mb_pos]                     = MB_TYPE_INTRA;
             s->mb_intra = 1;
             v->is_intra[s->mb_x] = 0x3F;
+=======
+            v->is_intra[s->mb_x] = 0x3f; // Set the bitfield to all 1.
+            s->mb_intra          = 1;
+            s->current_picture.mb_type[mb_pos] = MB_TYPE_INTRA;
+>>>>>>> BRANCH (d25afb vc1: Set the is_intra bitfield to all 1 when needed)
             fieldtx = v->fieldtx_plane[mb_pos] = get_bits1(gb);
             mb_has_coeffs = get_bits1(gb);
             if (mb_has_coeffs)
@@ -1804,8 +1810,13 @@ static int vc1_decode_p_mb_intfi(VC1Context *v)
 
     idx_mbmode = get_vlc2(gb, v->mbmode_vlc->table, VC1_IF_MBMODE_VLC_BITS, 2);
     if (idx_mbmode <= 1) { // intra MB
+<<<<<<< HEAD   (ed25ca Merge commit 'b67138598ce158e3083f6295a27b63e2065d5ecb')
         s->mb_intra = 1;
         v->is_intra[s->mb_x] = 0x3F;
+=======
+        v->is_intra[s->mb_x] = 0x3f; // Set the bitfield to all 1.
+        s->mb_intra          = 1;
+>>>>>>> BRANCH (d25afb vc1: Set the is_intra bitfield to all 1 when needed)
         s->current_picture.motion_val[1][s->block_index[0] + v->blocks_off][0] = 0;
         s->current_picture.motion_val[1][s->block_index[0] + v->blocks_off][1] = 0;
         s->current_picture.mb_type[mb_pos + v->mb_off] = MB_TYPE_INTRA;
@@ -2082,8 +2093,13 @@ static void vc1_decode_b_mb_intfi(VC1Context *v)
 
     idx_mbmode = get_vlc2(gb, v->mbmode_vlc->table, VC1_IF_MBMODE_VLC_BITS, 2);
     if (idx_mbmode <= 1) { // intra MB
+<<<<<<< HEAD   (ed25ca Merge commit 'b67138598ce158e3083f6295a27b63e2065d5ecb')
         s->mb_intra = 1;
         v->is_intra[s->mb_x] = 0x3F;
+=======
+        v->is_intra[s->mb_x] = 0x3f; // Set the bitfield to all 1.
+        s->mb_intra          = 1;
+>>>>>>> BRANCH (d25afb vc1: Set the is_intra bitfield to all 1 when needed)
         s->current_picture.motion_val[1][s->block_index[0]][0] = 0;
         s->current_picture.motion_val[1][s->block_index[0]][1] = 0;
         s->current_picture.mb_type[mb_pos + v->mb_off]         = MB_TYPE_INTRA;
@@ -2308,9 +2324,14 @@ static int vc1_decode_b_mb_intfr(VC1Context *v)
             s->mv[1][i][0] = s->current_picture.motion_val[1][s->block_index[i]][0] = 0;
             s->mv[1][i][1] = s->current_picture.motion_val[1][s->block_index[i]][1] = 0;
         }
+        v->is_intra[s->mb_x] = 0x3f; // Set the bitfield to all 1.
+        s->mb_intra          = 1;
         s->current_picture.mb_type[mb_pos] = MB_TYPE_INTRA;
+<<<<<<< HEAD   (ed25ca Merge commit 'b67138598ce158e3083f6295a27b63e2065d5ecb')
         s->mb_intra = 1;
         v->is_intra[s->mb_x] = 0x3F;
+=======
+>>>>>>> BRANCH (d25afb vc1: Set the is_intra bitfield to all 1 when needed)
         fieldtx = v->fieldtx_plane[mb_pos] = get_bits1(gb);
         mb_has_coeffs = get_bits1(gb);
         if (mb_has_coeffs)
