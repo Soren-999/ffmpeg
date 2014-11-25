@@ -648,7 +648,11 @@ void ff_vc1_pred_mv_intfr(VC1Context *v, int n, int dmv_x, int dmv_y,
                     av_assert1(c_valid);
                     px = C[0];
                     py = C[1];
+<<<<<<< HEAD   (1f3d47 avdevice/decklink_common: Fix "Cross-compiling FFmpeg on Deb)
                 } /*else px = py = 0;*/
+=======
+                }
+>>>>>>> BRANCH (bc75b6 vc1pred: remove logically dead code)
             } else {
                 if (field_a && a_valid) {
                     px = A[0];
@@ -657,10 +661,14 @@ void ff_vc1_pred_mv_intfr(VC1Context *v, int n, int dmv_x, int dmv_y,
                     av_assert1(field_b && b_valid);
                     px = B[0];
                     py = B[1];
+<<<<<<< HEAD   (1f3d47 avdevice/decklink_common: Fix "Cross-compiling FFmpeg on Deb)
                 } /*else if (c_valid) {
                     px = C[0];
                     py = C[1];
                 }*/
+=======
+                }
+>>>>>>> BRANCH (bc75b6 vc1pred: remove logically dead code)
             }
         } else if (total_valid == 1) {
             px = (a_valid) ? A[0] : ((b_valid) ? B[0] : C[0]);
