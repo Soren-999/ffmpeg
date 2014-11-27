@@ -1732,6 +1732,7 @@ SYSTEM_FUNCS="
     lzo1x_999_compress
     mach_absolute_time
     MapViewOfFile
+    MoveFileExA
     memalign
     mkstemp
     mmap
@@ -4736,7 +4737,11 @@ check_func_headers windows.h GetProcessAffinityMask
 check_func_headers windows.h GetProcessTimes
 check_func_headers windows.h GetSystemTimeAsFileTime
 check_func_headers windows.h MapViewOfFile
+<<<<<<< HEAD   (097de4 Merge commit '9326d64ed1baadd7af60df6bbcc59cf1fefede48')
 check_func_headers windows.h PeekNamedPipe
+=======
+check_func_headers windows.h MoveFileExA
+>>>>>>> BRANCH (79fd18 lavf: Use MoveFileEx instead of rename/_wrename on windows)
 check_func_headers windows.h SetConsoleTextAttribute
 check_func_headers windows.h Sleep
 check_func_headers windows.h VirtualAlloc
