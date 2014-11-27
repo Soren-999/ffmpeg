@@ -390,6 +390,7 @@ static inline int ff_rename(const char *oldpath, const char *newpath, void *logc
     return ret;
 }
 
+<<<<<<< HEAD   (cc663b Merge commit '79fd186a5035cf16fc0ab288d8f59da8b1ba2c0e')
 /**
  * Allocate extradata with additional FF_INPUT_BUFFER_PADDING_SIZE at end
  * which is always set to 0.
@@ -442,4 +443,6 @@ int ff_copy_whitelists(AVFormatContext *dst, AVFormatContext *src);
 #define USE_RENAME_REPLACE 0
 #endif
 
+=======
+>>>>>>> BRANCH (675ac5 Revert "lavf: Don't try to update files atomically with rena)
 #endif /* AVFORMAT_INTERNAL_H */
