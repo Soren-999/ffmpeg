@@ -144,6 +144,7 @@ int ff_poll(struct pollfd *fds, nfds_t numfds, int timeout);
 #elif defined(_WIN32)
 #include <stdio.h>
 #include <windows.h>
+<<<<<<< HEAD   (9f9440 avcodec/hevc_ps: Check return code from pps_range_extensions)
 #include "libavutil/mem.h"
 
 static inline int utf8towchar(const char *filename_utf8, wchar_t **filename_w)
@@ -162,6 +163,9 @@ static inline int utf8towchar(const char *filename_utf8, wchar_t **filename_w)
     MultiByteToWideChar(CP_UTF8, 0, filename_utf8, -1, *filename_w, num_chars);
     return 0;
 }
+=======
+#include "libavutil/wchar_filename.h"
+>>>>>>> BRANCH (9326d6 Share the utf8 to wchar conversion routine between lavf and )
 
 #define DEF_FS_FUNCTION(name, wfunc, afunc)               \
 static inline int win32_##name(const char *filename_utf8) \
