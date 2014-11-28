@@ -2991,6 +2991,7 @@ static int rtmp_write(URLContext *s, const uint8_t *buf, int size)
             if (pkttype == RTMP_PT_VIDEO)
                 channel = RTMP_VIDEO_CHANNEL;
 
+<<<<<<< HEAD   (ea38e5 avcodec/hevc_ps: Check num_long_term_ref_pics_sps)
             if (pkttype == RTMP_PT_NOTIFY) {
                 // For onMetaData and |RtmpSampleAccess packets, we want
                 // @setDataFrame prepended to the packet before it gets sent.
@@ -3012,6 +3013,8 @@ static int rtmp_write(URLContext *s, const uint8_t *buf, int size)
                 }
             }
 
+=======
+>>>>>>> BRANCH (857e66 rtmpproto: Clarify a comment)
             if (((pkttype == RTMP_PT_VIDEO || pkttype == RTMP_PT_AUDIO) && ts == 0) ||
                 pkttype == RTMP_PT_NOTIFY) {
                 // add 12 bytes header if passing @setDataFrame
@@ -3021,6 +3024,9 @@ static int rtmp_write(URLContext *s, const uint8_t *buf, int size)
                                                      &rt->nb_prev_pkt[1],
                                                      channel)) < 0)
                     return ret;
+                // Force sending a full 12 bytes header by cleaing the
+                // channel id, to make it not match a potential earlier
+                // packet in the same channel.
                 rt->prev_pkt[1][channel].channel_id = 0;
             }
 
