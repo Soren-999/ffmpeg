@@ -31,7 +31,11 @@ tests/data/vsynth1.yuv: tests/videogen$(HOSTEXESUF) | tests/data
 	$(M)$< $@
 
 tests/data/vsynth2.yuv: tests/rotozoom$(HOSTEXESUF) | tests/data
+<<<<<<< HEAD   (794406 Merge commit '0f257e29c5520b215e573e7e3abde8e5a4743309')
 	$(M)$< $(SAMPLES)/lena.pnm $@
+=======
+	$(M)$< $(SRC_PATH)/tests/reference.pnm $@
+>>>>>>> BRANCH (8895bf Replace lena.pnm)
 
 tests/data/vsynth3.yuv: tests/videogen$(HOSTEXESUF) | tests/data
 	$(M)$< $@ $(FATEW) $(FATEH)

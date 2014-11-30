@@ -1,4 +1,8 @@
+<<<<<<< HEAD   (794406 Merge commit '0f257e29c5520b215e573e7e3abde8e5a4743309')
 ret: 0         st: 0 flags:0 dts: 0.000000 pts: 0.000000 pos:     24 size: 26814
+=======
+ret: 0         st: 0 flags:0 dts: 0.000000 pts: 0.000000 pos:     24 size: 25810
+>>>>>>> BRANCH (8895bf Replace lena.pnm)
 ret:-1         st:-1 flags:0  ts:-1.000000
 ret:-1         st:-1 flags:1  ts: 1.894167
 ret:-1         st: 0 flags:0  ts: 0.800000
