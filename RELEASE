@@ -1,1 +1,5 @@
+<<<<<<< HEAD   (51f242 avcodec/vorbisdec: Use avpriv_float_dsp_alloc())
 2.4.git
+=======
+12_dev0
+>>>>>>> BRANCH (e4a77d Make the RELEASE file match with the most recent tag)
