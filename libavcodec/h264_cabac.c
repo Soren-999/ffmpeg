@@ -26,6 +26,11 @@
  */
 
 #define CABAC(h) 1
+<<<<<<< HEAD   (fed7b0 Update clang warning flags.)
+=======
+#define UNCHECKED_BITSTREAM_READER 1
+#define INT_BIT (CHAR_BIT * sizeof(int))
+>>>>>>> BRANCH (55a06b doc: mention the noise_bsf parameter in the docs)
 
 #include "libavutil/attributes.h"
 #include "libavutil/avassert.h"
