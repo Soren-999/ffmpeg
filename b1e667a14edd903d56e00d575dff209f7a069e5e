@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAdn//NV4\u003d",
+        "filename": "chromium/config/Chrome/mac/ia32/config.asm",
+        "patchSetId": 1
+      },
+      "lineNbr": 338,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2014-12-04T18:45:56Z",
+      "side": 1,
+      "message": "Hopefully the config_doc right above gates all this in reality.",
+      "revId": "b1e667a14edd903d56e00d575dff209f7a069e5e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
