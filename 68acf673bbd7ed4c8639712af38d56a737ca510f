@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAdn//NWI\u003d",
+        "filename": "chromium/scripts/win_env.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2014-12-04T18:26:54Z",
+      "side": 1,
+      "message": "No (c) anymore.",
+      "revId": "68acf673bbd7ed4c8639712af38d56a737ca510f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//NWM\u003d",
+        "filename": "chromium/scripts/win_env.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2014-12-04T18:26:54Z",
+      "side": 1,
+      "message": "Hopefully when we update to VS2015 depot tools will delete this folder so this won\u0027t just silently work (fail?) with the wrong toolchain.",
+      "revId": "68acf673bbd7ed4c8639712af38d56a737ca510f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//NWE\u003d",
+        "filename": "chromium/scripts/win_env.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2014-12-04T18:26:54Z",
+      "side": 1,
+      "message": "Not really necessary if $path is empty, extra :: are ignored, but up to you. Probably the same is true with the rest below, but I\u0027m not as sure.",
+      "revId": "68acf673bbd7ed4c8639712af38d56a737ca510f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
