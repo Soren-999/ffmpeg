@@ -1,0 +1,8 @@
+Change-Id: Ib1e667a14edd903d56e00d575dff209f7a069e5e
+Verified+1: Andrew Scherkus <scherkus@chromium.org>
+Code-Review+2: Dale Curtis <dalecurtis@chromium.org>
+Submitted-by: Andrew Scherkus <scherkus@chromium.org>
+Submitted-at: Thu, 04 Dec 2014 10:54:38 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/73155
+Project: chromium/third_party/ffmpeg
+Branch: refs/heads/merge-m41
