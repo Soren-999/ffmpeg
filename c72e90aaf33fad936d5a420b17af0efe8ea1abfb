@@ -1,0 +1,11 @@
+Change-Id: Ic72e90aaf33fad936d5a420b17af0efe8ea1abfb
+Code-Review+2: Dale Curtis <dalecurtis@chromium.org>
+Verified+1: Dale Curtis <dalecurtis@chromium.org>
+Commit-Queue+1: Petar Jovanovic <petar.jovanovic@imgtec.com>
+Code-Review+1: Petar Jovanovic <petar.jovanovic@imgtec.com>
+Verified+1: Petar Jovanovic <petar.jovanovic@imgtec.com>
+Submitted-by: Dale Curtis <dalecurtis@chromium.org>
+Submitted-at: Mon, 08 Dec 2014 13:00:37 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/73173
+Project: chromium/third_party/ffmpeg
+Branch: refs/heads/master
