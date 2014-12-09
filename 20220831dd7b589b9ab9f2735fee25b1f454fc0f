@@ -1,0 +1,8 @@
+Commit-Queue+1: Hans Wennborg <hans@chromium.org>
+Code-Review+2: Hans Wennborg <hans@chromium.org>
+Verified+1: Hans Wennborg <hans@chromium.org>
+Submitted-by: Hans Wennborg <hans@chromium.org>
+Submitted-at: Mon, 08 Dec 2014 18:39:09 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/73198
+Project: chromium/third_party/ffmpeg
+Branch: refs/heads/master
