@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAdn//M1M\u003d",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 208,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2014-12-09T02:11:35Z",
+      "side": 1,
+      "message": "this can be done unconditionally since the config has an if, right?",
+      "revId": "0e60526630f2fe934d14ad4112c9ca7dbbeb4133",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
