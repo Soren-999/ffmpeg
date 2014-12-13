@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAdn//MAI\u003d",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1005517
+      },
+      "writtenOn": "2014-12-13T17:51:41Z",
+      "side": 1,
+      "message": "Without specifying .def file generated ffmpegsumo.dll did not export a lot of required symbols.",
+      "revId": "e02ab08fd3fa1feb8e86f6f33d57460166773800",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
