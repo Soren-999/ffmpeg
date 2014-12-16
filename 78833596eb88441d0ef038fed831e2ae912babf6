@@ -1,0 +1,8 @@
+Code-Review+2: Dale Curtis <dalecurtis@chromium.org>
+Commit-Queue+1: Chanho Park <parkch98@gmail.com>
+Verified+1: Chanho Park <parkch98@gmail.com>
+Submitted-by: Dale Curtis <dalecurtis@chromium.org>
+Submitted-at: Tue, 16 Dec 2014 10:34:13 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/73211
+Project: chromium/third_party/ffmpeg
+Branch: refs/heads/master
