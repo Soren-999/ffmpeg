@@ -1,0 +1,9 @@
+Code-Review+2: James Robinson <jamesr@chromium.org>
+Code-Review+1: Brett Wilson <brettw@google.com>
+Commit-Queue+1: Vyacheslav Chigrin <vchigrin@yandex-team.ru>
+Verified+1: Vyacheslav Chigrin <vchigrin@yandex-team.ru>
+Submitted-by: Dale Curtis <dalecurtis@chromium.org>
+Submitted-at: Wed, 17 Dec 2014 10:54:47 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/73255
+Project: chromium/third_party/ffmpeg
+Branch: refs/heads/master
