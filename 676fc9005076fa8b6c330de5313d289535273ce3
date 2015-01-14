@@ -1,0 +1,9 @@
+Change-Id: I676fc9005076fa8b6c330de5313d289535273ce3
+Code-Review+2: Dale Curtis <dalecurtis@chromium.org>
+Commit-Queue+1: Nico Weber <thakis@chromium.org>
+Verified+1: Nico Weber <thakis@chromium.org>
+Submitted-by: Nico Weber <thakis@chromium.org>
+Submitted-at: Wed, 14 Jan 2015 15:46:45 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/73495
+Project: chromium/third_party/ffmpeg
+Branch: refs/heads/master
