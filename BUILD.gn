@@ -446,6 +446,10 @@ if (is_win) {
     ]
 
     public_configs = [ ":ffmpeg_posix_dependent_config" ]
-    deps = [ ":ffmpeg_generate_stubs", ":ffmpegsumo" ]
+    deps = [
+      ":ffmpeg_generate_stubs",
+      ":ffmpegsumo",
+      "//base",  # ffmpeg_stubs use base's logging functionality
+    ]
   }
 }
