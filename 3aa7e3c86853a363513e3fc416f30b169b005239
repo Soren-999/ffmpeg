@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAdn//JFw\u003d",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1001562
+      },
+      "writtenOn": "2015-01-22T20:11:12Z",
+      "side": 1,
+      "message": "build_ffmpeg.sh \u003d\u003e build_ffmpeg.py\n\nThere are other occurrences of build_ffmpeg.sh that also need to be updated.",
+      "revId": "3aa7e3c86853a363513e3fc416f30b169b005239",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//JFs\u003d",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 310,
+      "author": {
+        "id": 1001562
+      },
+      "writtenOn": "2015-01-22T20:11:12Z",
+      "side": 1,
+      "message": "Nit: it\u0027s not necessary to add \"mipsel\" here because this is just a list of examples.",
+      "revId": "3aa7e3c86853a363513e3fc416f30b169b005239",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//JFk\u003d",
+        "filename": "ffmpeg_generated.gypi",
+        "patchSetId": 1
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1001562
+      },
+      "writtenOn": "2015-01-22T20:11:12Z",
+      "side": 1,
+      "message": "Nit: I would avoid adding MIPS code in the middle of a block of ARM code. (I know you added it here because the code immediately below is also related to aac and sbr.)",
+      "revId": "3aa7e3c86853a363513e3fc416f30b169b005239",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//JFo\u003d",
+        "filename": "ffmpeg_generated.gypi",
+        "patchSetId": 1
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1001562
+      },
+      "writtenOn": "2015-01-22T20:11:12Z",
+      "side": 1,
+      "message": "Nit: I would avoid adding MIPS code in the middle of a block of ARM code. (I know you added it here because the code immediately below is also related to float_dsp.)",
+      "revId": "3aa7e3c86853a363513e3fc416f30b169b005239",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
