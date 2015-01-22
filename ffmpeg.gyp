@@ -385,6 +385,14 @@
                 ],
               },
             }],  # OS == "mac"
+            ['OS=="win" and win_use_allocator_shim==1', {
+              'dependencies': [
+                '../../base/allocator/allocator.gyp:allocator',
+              ],
+              'sources': [
+                'chromium/dllmain.cc',
+              ],
+            }],
             ['OS == "win"', {
               'sources': [
                 '<(shared_generated_dir)/ffmpegsumo.def',
