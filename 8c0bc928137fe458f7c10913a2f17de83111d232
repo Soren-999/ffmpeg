@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAdn//JFE\u003d",
+        "filename": "chromium/dllmain.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1001245
+      },
+      "writtenOn": "2015-01-22T21:49:48Z",
+      "side": 1,
+      "message": "SIZE_MAX looks like it might be 4G, do we want 2G here?",
+      "revId": "8c0bc928137fe458f7c10913a2f17de83111d232",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//JFA\u003d",
+        "filename": "ffmpeg.gyp",
+        "patchSetId": 2
+      },
+      "lineNbr": 388,
+      "author": {
+        "id": 1001245
+      },
+      "writtenOn": "2015-01-22T21:49:48Z",
+      "side": 1,
+      "message": "I think moving this inside of the conditions inside OS\u003d\u003dwin below would be slightly less unclear (and wtf gerrit can\u0027t expand to see the whole file?)",
+      "revId": "8c0bc928137fe458f7c10913a2f17de83111d232",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
