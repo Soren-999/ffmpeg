@@ -1,0 +1,8 @@
+Code-Review+2: Dale Curtis <dalecurtis@chromium.org>
+Commit-Queue+1: Sergey Volk <servolk@chromium.org>
+Verified+1: Sergey Volk <servolk@chromium.org>
+Submitted-by: Sergey Volk <servolk@chromium.org>
+Submitted-at: Mon, 26 Jan 2015 15:55:29 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/73562
+Project: chromium/third_party/ffmpeg
+Branch: refs/heads/master
