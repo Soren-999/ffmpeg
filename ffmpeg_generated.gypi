@@ -1,4 +1,4 @@
-# Copyright 2014 The Chromium Authors. All rights reserved.
+# Copyright 2015 The Chromium Authors. All rights reserved.
 # Use of this source code is governed by a BSD-style license that can be
 # found in the LICENSE file.
 
@@ -8,101 +8,7 @@
 {
   'variables': {
     'conditions': [
-      ['((target_arch == "arm" and arm_neon == 1)) and (ffmpeg_branding == "ChromeOS") and (1)', {
-        'c_sources': [
-          'libavcodec/arm/blockdsp_init_neon.c',
-          'libavcodec/arm/idctdsp_init_neon.c',
-          'libavcodec/neon/mpegvideo.c',
-        ],
-        'asm_sources': [
-          'libavcodec/arm/blockdsp_neon.S',
-          'libavcodec/arm/idctdsp_neon.S',
-          'libavcodec/arm/mpegvideo_neon.S',
-          'libavcodec/arm/simple_idct_neon.S',
-        ],
-      }],  # ((target_arch == "arm" and arm_neon == 1)) and (ffmpeg_branding == "ChromeOS") and (1)
-      ['(target_arch == "ia32" or target_arch == "x64") and (ffmpeg_branding == "ChromeOS") and (1)', {
-        'c_sources': [
-          'libavcodec/x86/blockdsp_init.c',
-          'libavcodec/x86/fdct.c',
-          'libavcodec/x86/fdctdsp_init.c',
-          'libavcodec/x86/h263dsp_init.c',
-          'libavcodec/x86/idctdsp_init.c',
-          'libavcodec/x86/me_cmp_init.c',
-          'libavcodec/x86/mpegvideo.c',
-          'libavcodec/x86/mpegvideodsp.c',
-          'libavcodec/x86/pixblockdsp_init.c',
-          'libavcodec/x86/qpeldsp_init.c',
-          'libavcodec/x86/simple_idct.c',
-          'libavcodec/x86/xvididct_init.c',
-          'libavcodec/x86/xvididct_mmx.c',
-          'libavcodec/x86/xvididct_sse2.c',
-        ],
-        'asm_sources': [
-          'libavcodec/x86/blockdsp.asm',
-          'libavcodec/x86/h263_loopfilter.asm',
-          'libavcodec/x86/idctdsp.asm',
-          'libavcodec/x86/me_cmp.asm',
-          'libavcodec/x86/pixblockdsp.asm',
-          'libavcodec/x86/qpeldsp.asm',
-        ],
-      }],  # (target_arch == "ia32" or target_arch == "x64") and (ffmpeg_branding == "ChromeOS") and (1)
-      ['(target_arch == "arm" or (target_arch == "arm" and arm_neon == 1)) and (ffmpeg_branding == "ChromeOS") and (1)', {
-        'c_sources': [
-          'libavcodec/arm/blockdsp_init_arm.c',
-          'libavcodec/arm/idctdsp_init_arm.c',
-          'libavcodec/arm/idctdsp_init_armv5te.c',
-          'libavcodec/arm/idctdsp_init_armv6.c',
-          'libavcodec/arm/me_cmp_init_arm.c',
-          'libavcodec/arm/mpegvideo_arm.c',
-          'libavcodec/arm/mpegvideo_armv5te.c',
-          'libavcodec/arm/pixblockdsp_init_arm.c',
-        ],
-        'asm_sources': [
-          'libavcodec/arm/idctdsp_arm.S',
-          'libavcodec/arm/idctdsp_armv6.S',
-          'libavcodec/arm/jrevdct_arm.S',
-          'libavcodec/arm/me_cmp_armv6.S',
-          'libavcodec/arm/mpegvideo_armv5te_s.S',
-          'libavcodec/arm/pixblockdsp_armv6.S',
-          'libavcodec/arm/simple_idct_arm.S',
-          'libavcodec/arm/simple_idct_armv5te.S',
-          'libavcodec/arm/simple_idct_armv6.S',
-        ],
-      }],  # (target_arch == "arm" or (target_arch == "arm" and arm_neon == 1)) and (ffmpeg_branding == "ChromeOS") and (1)
-      ['(target_arch == "mipsel") and (ffmpeg_branding == "Chrome" or ffmpeg_branding == "ChromeOS") and (1)', {
-        'c_sources': [
-          'libavcodec/mips/aacdec_mips.c',
-          'libavcodec/mips/aacpsdsp_mips.c',
-          'libavcodec/mips/aacsbr_mips.c',
-          'libavcodec/mips/sbrdsp_mips.c',
-        ],
-      }],  # (target_arch == "mipsel") and (ffmpeg_branding == "Chrome" or ffmpeg_branding == "ChromeOS") and (1)
-      ['((target_arch == "arm" and arm_neon == 1)) and (ffmpeg_branding == "Chrome" or ffmpeg_branding == "ChromeOS") and (1)', {
-        'asm_sources': [
-          'libavcodec/arm/aacpsdsp_neon.S',
-          'libavcodec/arm/h264cmc_neon.S',
-          'libavcodec/arm/h264dsp_neon.S',
-          'libavcodec/arm/h264idct_neon.S',
-          'libavcodec/arm/h264qpel_neon.S',
-          'libavcodec/arm/sbrdsp_neon.S',
-        ],
-      }],  # ((target_arch == "arm" and arm_neon == 1)) and (ffmpeg_branding == "Chrome" or ffmpeg_branding == "ChromeOS") and (1)
-      ['(target_arch == "ia32" or target_arch == "x64") and (ffmpeg_branding == "Chrome" or ffmpeg_branding == "Chromium") and (OS == "win")', {
-        'c_sources': [
-          'compat/msvcrt/snprintf.c',
-          'compat/strtod.c',
-        ],
-      }],  # (target_arch == "ia32" or target_arch == "x64") and (ffmpeg_branding == "Chrome" or ffmpeg_branding == "Chromium") and (OS == "win")
-      ['(target_arch == "ia32" or target_arch == "x64") and (ffmpeg_branding == "ChromiumOS" or ffmpeg_branding == "ChromeOS") and (1)', {
-        'c_sources': [
-          'libavcodec/x86/flacdsp_init.c',
-        ],
-        'asm_sources': [
-          'libavcodec/x86/flacdsp.asm',
-        ],
-      }],  # (target_arch == "ia32" or target_arch == "x64") and (ffmpeg_branding == "ChromiumOS" or ffmpeg_branding == "ChromeOS") and (1)
-      ['(1) and (ffmpeg_branding == "ChromeOS") and (1)', {
+      ['(target_arch == "x64") and (ffmpeg_branding == "ChromeOS") and (1)', {
         'c_sources': [
           'libavcodec/acelp_filters.c',
           'libavcodec/acelp_pitch_delay.c',
@@ -146,128 +52,41 @@
           'libavcodec/qpeldsp.c',
           'libavcodec/simple_idct.c',
           'libavcodec/tiff_common.c',
+          'libavcodec/x86/blockdsp_init.c',
+          'libavcodec/x86/fdct.c',
+          'libavcodec/x86/fdctdsp_init.c',
+          'libavcodec/x86/h263dsp_init.c',
+          'libavcodec/x86/idctdsp_init.c',
+          'libavcodec/x86/me_cmp_init.c',
+          'libavcodec/x86/mpegvideo.c',
+          'libavcodec/x86/mpegvideodsp.c',
+          'libavcodec/x86/pixblockdsp_init.c',
+          'libavcodec/x86/qpeldsp_init.c',
+          'libavcodec/x86/simple_idct.c',
+          'libavcodec/x86/xvididct_init.c',
+          'libavcodec/x86/xvididct_mmx.c',
+          'libavcodec/x86/xvididct_sse2.c',
           'libavcodec/xvididct.c',
           'libavformat/amr.c',
           'libavformat/avidec.c',
           'libavformat/gsmdec.c',
         ],
-      }],  # (1) and (ffmpeg_branding == "ChromeOS") and (1)
-      ['(target_arch == "arm" or (target_arch == "arm" and arm_neon == 1)) and (ffmpeg_branding == "Chrome" or ffmpeg_branding == "ChromeOS") and (1)', {
-        'c_sources': [
-          'libavcodec/arm/aacpsdsp_init_arm.c',
-          'libavcodec/arm/h264chroma_init_arm.c',
-          'libavcodec/arm/h264dsp_init_arm.c',
-          'libavcodec/arm/h264qpel_init_arm.c',
-          'libavcodec/arm/mpegaudiodsp_init_arm.c',
-          'libavcodec/arm/sbrdsp_init_arm.c',
-        ],
         'asm_sources': [
-          'libavcodec/arm/mpegaudiodsp_fixed_armv6.S',
-          'libavcodec/arm/startcode_armv6.S',
+          'libavcodec/x86/blockdsp.asm',
+          'libavcodec/x86/h263_loopfilter.asm',
+          'libavcodec/x86/idctdsp.asm',
+          'libavcodec/x86/me_cmp.asm',
+          'libavcodec/x86/pixblockdsp.asm',
+          'libavcodec/x86/qpeldsp.asm',
         ],
-      }],  # (target_arch == "arm" or (target_arch == "arm" and arm_neon == 1)) and (ffmpeg_branding == "Chrome" or ffmpeg_branding == "ChromeOS") and (1)
-      ['(target_arch == "arm" or (target_arch == "arm" and arm_neon == 1)) and (ffmpeg_branding == "ChromiumOS" or ffmpeg_branding == "ChromeOS") and (1)', {
+      }],  # (target_arch == "x64") and (ffmpeg_branding == "ChromeOS") and (1)
+      ['(target_arch == "x64") and (ffmpeg_branding == "Ensemble") and (1)', {
         'c_sources': [
-          'libavcodec/arm/flacdsp_init_arm.c',
+          'libavcodec/alac.c',
+          'libavcodec/alac_data.c',
         ],
-        'asm_sources': [
-          'libavcodec/arm/flacdsp_arm.S',
-        ],
-      }],  # (target_arch == "arm" or (target_arch == "arm" and arm_neon == 1)) and (ffmpeg_branding == "ChromiumOS" or ffmpeg_branding == "ChromeOS") and (1)
-      ['(target_arch == "mipsel") and (1) and (1)', {
-        'c_sources': [
-          'libavutil/mips/float_dsp_mips.c',
-        ],
-      }],  # (target_arch == "mipsel") and (1) and (1)
-      ['((target_arch == "arm" and arm_neon == 1)) and (1) and (1)', {
-        'c_sources': [
-          'libavcodec/arm/hpeldsp_init_neon.c',
-          'libavcodec/arm/vp8dsp_init_neon.c',
-          'libavutil/arm/float_dsp_init_neon.c',
-        ],
-        'asm_sources': [
-          'libavcodec/arm/fft_fixed_neon.S',
-          'libavcodec/arm/fft_neon.S',
-          'libavcodec/arm/fmtconvert_neon.S',
-          'libavcodec/arm/h264pred_neon.S',
-          'libavcodec/arm/hpeldsp_neon.S',
-          'libavcodec/arm/mdct_fixed_neon.S',
-          'libavcodec/arm/mdct_neon.S',
-          'libavcodec/arm/rdft_neon.S',
-          'libavcodec/arm/vorbisdsp_neon.S',
-          'libavcodec/arm/vp3dsp_neon.S',
-          'libavcodec/arm/vp8dsp_neon.S',
-          'libavutil/arm/float_dsp_neon.S',
-        ],
-      }],  # ((target_arch == "arm" and arm_neon == 1)) and (1) and (1)
-      ['(target_arch == "ia32" or target_arch == "x64") and (ffmpeg_branding == "Chrome" or ffmpeg_branding == "ChromeOS") and (1)', {
-        'c_sources': [
-          'libavcodec/x86/dct_init.c',
-          'libavcodec/x86/h264_qpel.c',
-          'libavcodec/x86/h264chroma_init.c',
-          'libavcodec/x86/h264dsp_init.c',
-          'libavcodec/x86/mpegaudiodsp.c',
-          'libavcodec/x86/sbrdsp_init.c',
-        ],
-        'asm_sources': [
-          'libavcodec/x86/dct32.asm',
-          'libavcodec/x86/h264_chromamc.asm',
-          'libavcodec/x86/h264_chromamc_10bit.asm',
-          'libavcodec/x86/h264_deblock.asm',
-          'libavcodec/x86/h264_deblock_10bit.asm',
-          'libavcodec/x86/h264_idct.asm',
-          'libavcodec/x86/h264_idct_10bit.asm',
-          'libavcodec/x86/h264_qpel_10bit.asm',
-          'libavcodec/x86/h264_qpel_8bit.asm',
-          'libavcodec/x86/h264_weight.asm',
-          'libavcodec/x86/h264_weight_10bit.asm',
-          'libavcodec/x86/imdct36.asm',
-          'libavcodec/x86/qpel.asm',
-          'libavcodec/x86/sbrdsp.asm',
-        ],
-      }],  # (target_arch == "ia32" or target_arch == "x64") and (ffmpeg_branding == "Chrome" or ffmpeg_branding == "ChromeOS") and (1)
-      ['(1) and (ffmpeg_branding == "ChromiumOS" or ffmpeg_branding == "ChromeOS") and (1)', {
-        'c_sources': [
-          'libavcodec/flac.c',
-          'libavcodec/flac_parser.c',
-          'libavcodec/flacdata.c',
-          'libavcodec/flacdec.c',
-          'libavcodec/flacdsp.c',
-          'libavformat/flacdec.c',
-        ],
-      }],  # (1) and (ffmpeg_branding == "ChromiumOS" or ffmpeg_branding == "ChromeOS") and (1)
-      ['(target_arch == "arm" or (target_arch == "arm" and arm_neon == 1)) and (1) and (1)', {
-        'c_sources': [
-          'libavcodec/arm/fft_fixed_init_arm.c',
-          'libavcodec/arm/fft_init_arm.c',
-          'libavcodec/arm/fmtconvert_init_arm.c',
-          'libavcodec/arm/h264pred_init_arm.c',
-          'libavcodec/arm/hpeldsp_init_arm.c',
-          'libavcodec/arm/hpeldsp_init_armv6.c',
-          'libavcodec/arm/videodsp_init_arm.c',
-          'libavcodec/arm/videodsp_init_armv5te.c',
-          'libavcodec/arm/vorbisdsp_init_arm.c',
-          'libavcodec/arm/vp3dsp_init_arm.c',
-          'libavcodec/arm/vp8dsp_init_arm.c',
-          'libavcodec/arm/vp8dsp_init_armv6.c',
-          'libavutil/arm/cpu.c',
-          'libavutil/arm/float_dsp_init_arm.c',
-          'libavutil/arm/float_dsp_init_vfp.c',
-        ],
-        'asm_sources': [
-          'libavcodec/arm/fft_vfp.S',
-          'libavcodec/arm/fmtconvert_vfp.S',
-          'libavcodec/arm/fmtconvert_vfp_armv6.S',
-          'libavcodec/arm/hpeldsp_arm.S',
-          'libavcodec/arm/hpeldsp_armv6.S',
-          'libavcodec/arm/mdct_vfp.S',
-          'libavcodec/arm/videodsp_armv5te.S',
-          'libavcodec/arm/vp8_armv6.S',
-          'libavcodec/arm/vp8dsp_armv6.S',
-          'libavutil/arm/float_dsp_vfp.S',
-        ],
-      }],  # (target_arch == "arm" or (target_arch == "arm" and arm_neon == 1)) and (1) and (1)
-      ['(1) and (ffmpeg_branding == "Chrome" or ffmpeg_branding == "ChromeOS") and (1)', {
+      }],  # (target_arch == "x64") and (ffmpeg_branding == "Ensemble") and (1)
+      ['(target_arch == "x64") and (ffmpeg_branding == "Chrome" or ffmpeg_branding == "ChromeOS" or ffmpeg_branding == "Ensemble") and (1)', {
         'c_sources': [
           'libavcodec/aac_ac3_parser.c',
           'libavcodec/aac_parser.c',
@@ -310,6 +129,12 @@
           'libavcodec/sbrdsp.c',
           'libavcodec/sinewin.c',
           'libavcodec/startcode.c',
+          'libavcodec/x86/dct_init.c',
+          'libavcodec/x86/h264_qpel.c',
+          'libavcodec/x86/h264chroma_init.c',
+          'libavcodec/x86/h264dsp_init.c',
+          'libavcodec/x86/mpegaudiodsp.c',
+          'libavcodec/x86/sbrdsp_init.c',
           'libavformat/aacdec.c',
           'libavformat/apetag.c',
           'libavformat/img2.c',
@@ -317,47 +142,43 @@
           'libavformat/mov_chan.c',
           'libavformat/mp3dec.c',
         ],
-      }],  # (1) and (ffmpeg_branding == "Chrome" or ffmpeg_branding == "ChromeOS") and (1)
-      ['(target_arch == "ia32" or target_arch == "x64") and (1) and (1)', {
+        'asm_sources': [
+          'libavcodec/x86/dct32.asm',
+          'libavcodec/x86/h264_chromamc.asm',
+          'libavcodec/x86/h264_chromamc_10bit.asm',
+          'libavcodec/x86/h264_deblock.asm',
+          'libavcodec/x86/h264_deblock_10bit.asm',
+          'libavcodec/x86/h264_idct.asm',
+          'libavcodec/x86/h264_idct_10bit.asm',
+          'libavcodec/x86/h264_qpel_10bit.asm',
+          'libavcodec/x86/h264_qpel_8bit.asm',
+          'libavcodec/x86/h264_weight.asm',
+          'libavcodec/x86/h264_weight_10bit.asm',
+          'libavcodec/x86/imdct36.asm',
+          'libavcodec/x86/qpel.asm',
+          'libavcodec/x86/sbrdsp.asm',
+        ],
+      }],  # (target_arch == "x64") and (ffmpeg_branding == "Chrome" or ffmpeg_branding == "ChromeOS" or ffmpeg_branding == "Ensemble") and (1)
+      ['(target_arch == "x64") and (ffmpeg_branding == "ChromiumOS" or ffmpeg_branding == "ChromeOS" or ffmpeg_branding == "Ensemble") and (1)', {
         'c_sources': [
-          'libavcodec/x86/constants.c',
-          'libavcodec/x86/fft_init.c',
-          'libavcodec/x86/fmtconvert_init.c',
-          'libavcodec/x86/h264_intrapred_init.c',
-          'libavcodec/x86/hpeldsp_init.c',
-          'libavcodec/x86/videodsp_init.c',
-          'libavcodec/x86/vorbisdsp_init.c',
-          'libavcodec/x86/vp3dsp_init.c',
-          'libavcodec/x86/vp8dsp_init.c',
-          'libavutil/x86/cpu.c',
-          'libavutil/x86/float_dsp_init.c',
-          'libavutil/x86/lls_init.c',
+          'libavcodec/flac.c',
+          'libavcodec/flac_parser.c',
+          'libavcodec/flacdata.c',
+          'libavcodec/flacdec.c',
+          'libavcodec/flacdsp.c',
+          'libavcodec/x86/flacdsp_init.c',
+          'libavformat/flacdec.c',
         ],
         'asm_sources': [
-          'libavcodec/x86/deinterlace.asm',
-          'libavcodec/x86/fft.asm',
-          'libavcodec/x86/fmtconvert.asm',
-          'libavcodec/x86/fpel.asm',
-          'libavcodec/x86/h264_intrapred.asm',
-          'libavcodec/x86/h264_intrapred_10bit.asm',
-          'libavcodec/x86/hpeldsp.asm',
-          'libavcodec/x86/videodsp.asm',
-          'libavcodec/x86/vorbisdsp.asm',
-          'libavcodec/x86/vp3dsp.asm',
-          'libavcodec/x86/vp8dsp.asm',
-          'libavcodec/x86/vp8dsp_loopfilter.asm',
-          'libavutil/x86/cpuid.asm',
-          'libavutil/x86/emms.asm',
-          'libavutil/x86/float_dsp.asm',
-          'libavutil/x86/lls.asm',
+          'libavcodec/x86/flacdsp.asm',
         ],
-      }],  # (target_arch == "ia32" or target_arch == "x64") and (1) and (1)
-      ['(1) and (ffmpeg_branding == "ChromiumOS" or ffmpeg_branding == "ChromeOS" or ffmpeg_branding == "Chrome") and (1)', {
+      }],  # (target_arch == "x64") and (ffmpeg_branding == "ChromiumOS" or ffmpeg_branding == "ChromeOS" or ffmpeg_branding == "Ensemble") and (1)
+      ['(target_arch == "x64") and (ffmpeg_branding == "Chrome" or ffmpeg_branding == "ChromiumOS" or ffmpeg_branding == "ChromeOS" or ffmpeg_branding == "Ensemble") and (1)', {
         'c_sources': [
           'libavformat/rawdec.c',
         ],
-      }],  # (1) and (ffmpeg_branding == "ChromiumOS" or ffmpeg_branding == "ChromeOS" or ffmpeg_branding == "Chrome") and (1)
-      ['(1) and (1) and (1)', {
+      }],  # (target_arch == "x64") and (ffmpeg_branding == "Chrome" or ffmpeg_branding == "ChromiumOS" or ffmpeg_branding == "ChromeOS" or ffmpeg_branding == "Ensemble") and (1)
+      ['(target_arch == "x64") and (1) and (1)', {
         'c_sources': [
           'libavcodec/allcodecs.c',
           'libavcodec/avdct.c',
@@ -409,6 +230,15 @@
           'libavcodec/vp8.c',
           'libavcodec/vp8_parser.c',
           'libavcodec/vp8dsp.c',
+          'libavcodec/x86/constants.c',
+          'libavcodec/x86/fft_init.c',
+          'libavcodec/x86/fmtconvert_init.c',
+          'libavcodec/x86/h264_intrapred_init.c',
+          'libavcodec/x86/hpeldsp_init.c',
+          'libavcodec/x86/videodsp_init.c',
+          'libavcodec/x86/vorbisdsp_init.c',
+          'libavcodec/x86/vp3dsp_init.c',
+          'libavcodec/x86/vp8dsp_init.c',
           'libavcodec/xiph.c',
           'libavformat/allformats.c',
           'libavformat/avio.c',
@@ -486,8 +316,29 @@
           'libavutil/time.c',
           'libavutil/timecode.c',
           'libavutil/utils.c',
+          'libavutil/x86/cpu.c',
+          'libavutil/x86/float_dsp_init.c',
+          'libavutil/x86/lls_init.c',
         ],
-      }],  # (1) and (1) and (1)
+        'asm_sources': [
+          'libavcodec/x86/deinterlace.asm',
+          'libavcodec/x86/fft.asm',
+          'libavcodec/x86/fmtconvert.asm',
+          'libavcodec/x86/fpel.asm',
+          'libavcodec/x86/h264_intrapred.asm',
+          'libavcodec/x86/h264_intrapred_10bit.asm',
+          'libavcodec/x86/hpeldsp.asm',
+          'libavcodec/x86/videodsp.asm',
+          'libavcodec/x86/vorbisdsp.asm',
+          'libavcodec/x86/vp3dsp.asm',
+          'libavcodec/x86/vp8dsp.asm',
+          'libavcodec/x86/vp8dsp_loopfilter.asm',
+          'libavutil/x86/cpuid.asm',
+          'libavutil/x86/emms.asm',
+          'libavutil/x86/float_dsp.asm',
+          'libavutil/x86/lls.asm',
+        ],
+      }],  # (target_arch == "x64") and (1) and (1)
     ],  # conditions
   },
 }
