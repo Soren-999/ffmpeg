@@ -32,3 +32,7 @@ w32pthreads_xp_fixes_and_vp8_workaround.patch
   dalecurtis: pthreads emulation incorrectly assumed Vista+.  Additionally due
   to use of static variables in header file, duplicate initialization is needed.
   reported upstream which is working on a proper fix.
+
+03_add_ensemble_build_target_to_build_script
+  mikhal: Adds a build target to ffmpeg_build to include alac and flac audio
+  decoders.
