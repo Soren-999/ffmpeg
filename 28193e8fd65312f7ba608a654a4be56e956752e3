@@ -104,6 +104,24 @@
       "revId": "28193e8fd65312f7ba608a654a4be56e956752e3",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//IUI\u003d",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 488,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-01-31T01:42:48Z",
+      "side": 1,
+      "message": "Can you protect this build with platform checks for those then? That avoids us creating it on other instances. You should also document this inside the generate_gyp.py code.",
+      "parentUuid": "AAAAdn//IWI\u003d",
+      "revId": "28193e8fd65312f7ba608a654a4be56e956752e3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
