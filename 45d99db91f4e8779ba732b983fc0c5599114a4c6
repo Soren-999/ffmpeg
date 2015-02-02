@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAdn//IOw\u003d",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-02-02T22:28:18Z",
+      "side": 1,
+      "message": "Branding isn\u0027t set in this script. The note should just say Ensemble will only be built for x64, ARM, and mipsel.",
+      "revId": "45d99db91f4e8779ba732b983fc0c5599114a4c6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//IOs\u003d",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-02-02T22:28:18Z",
+      "side": 1,
+      "message": "Fix \" \u0026\" to be \", and \"",
+      "revId": "45d99db91f4e8779ba732b983fc0c5599114a4c6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
