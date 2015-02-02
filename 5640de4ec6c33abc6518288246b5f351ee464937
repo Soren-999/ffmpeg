@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAdn//IPc\u003d",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-02-02T21:49:07Z",
+      "side": 1,
+      "message": "You should add a new step below.",
+      "revId": "5640de4ec6c33abc6518288246b5f351ee464937",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//IPg\u003d",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 458,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-02-02T21:49:07Z",
+      "side": 1,
+      "message": "I don\u0027t think this is right. There are different files that will be compiled for each of these architectures. I was suggesting you add these checks only in build_ffmpeg.",
+      "revId": "5640de4ec6c33abc6518288246b5f351ee464937",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
