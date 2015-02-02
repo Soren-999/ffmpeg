@@ -1,0 +1,8 @@
+Change-Id: I1394fc9b85fa978e923f025a56ad4dbae1a66e26
+Code-Review+2: Dale Curtis <dalecurtis@chromium.org>
+Verified+1: Wan-Teh Chang <wtc@chromium.org>
+Submitted-by: Wan-Teh Chang <wtc@chromium.org>
+Submitted-at: Mon, 02 Feb 2015 13:06:32 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/73637
+Project: chromium/third_party/ffmpeg
+Branch: refs/heads/fix-mipsel-gn-build
