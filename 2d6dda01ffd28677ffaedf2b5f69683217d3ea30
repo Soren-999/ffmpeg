@@ -1,0 +1,412 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAdn//H+4\u003d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-02-04T20:10:28Z",
+      "side": 1,
+      "message": "(May duplicate comment elsewhere): HAVE_SECTION_DATA_REL_RO: This new config param varies across platforms/compilers. Will the actual chromium builders\u0027 compilers work in all cases?",
+      "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//IAw\u003d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-02-04T20:10:28Z",
+      "side": 1,
+      "message": "ffversion.h: is there really none for Chrom{e,eOS,ium,iumOS}/linux-noasm/x64/libavutil/?",
+      "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//IA0\u003d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-02-04T20:10:28Z",
+      "side": 1,
+      "message": "As of Dec 6 2014, 78833596eb88441d0ef038fed831e2ae912babf6,\nlinux arm64 is now a build_ffmpeg.py (and result is included in copy_config.sh).\nDale: linux arm64 isn\u0027t part of this patch set: do we need to maintain the linux arm64 configs (across Chrom{e,eOS,ium,iumOS} during ffmpeg rolls?",
+      "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//IAY\u003d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-02-04T20:10:28Z",
+      "side": 1,
+      "message": "Dale: openbsd isn\u0027t part of this patch set: do we need to maintain the openbsd Chromium configs (and gypi/gni) during ffmpeg rolls?",
+      "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//H+8\u003d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-02-04T20:10:28Z",
+      "side": 1,
+      "message": "(May duplicate comment elsewhere): Windows: HAVE_DXVA_PICPARAMS_HEVC: should it be 1 now?",
+      "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//H/Y\u003d",
+        "filename": "chromium/config/Chrome/mac/ia32/libavutil/ffversion.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-02-04T20:10:28Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//H/M\u003d",
+        "filename": "chromium/config/Chrome/mac/x64/config.asm",
+        "patchSetId": 1
+      },
+      "lineNbr": 415,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-02-04T20:10:28Z",
+      "side": 1,
+      "message": "Interesting. What is libxcb, and is it correct to change from 1 to 0 in this roll?",
+      "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//H/I\u003d",
+        "filename": "chromium/config/Chrome/mac/x64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 431,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-02-04T20:10:28Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//H/U\u003d",
+        "filename": "chromium/config/Chrome/mac/x64/libavutil/ffversion.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-02-04T20:10:28Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//IAM\u003d",
+        "filename": "chromium/config/Chrome/win/ia32/config.asm",
+        "patchSetId": 1
+      },
+      "lineNbr": 295,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-02-04T20:10:28Z",
+      "side": 1,
+      "message": "HEVC on win ia32? Do we really mean to include this?",
+      "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//IAI\u003d",
+        "filename": "chromium/config/Chrome/win/ia32/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 311,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-02-04T20:10:28Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//H/4\u003d",
+        "filename": "chromium/config/Chrome/win/ia32/libavutil/ffversion.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-02-04T20:10:28Z",
+      "side": 1,
+      "message": "Interesting that this is different vs non-win platforms. Is this correct?",
+      "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//H/0\u003d",
+        "filename": "chromium/config/Chrome/win/x64/config.asm",
+        "patchSetId": 1
+      },
+      "lineNbr": 295,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-02-04T20:10:28Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//H/w\u003d",
+        "filename": "chromium/config/Chrome/win/x64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 311,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-02-04T20:10:28Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//H/s\u003d",
+        "filename": "chromium/config/Chrome/win/x64/libavutil/ffversion.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-02-04T20:10:28Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//H/c\u003d",
+        "filename": "chromium/config/Chromium/mac/ia32/libavutil/ffversion.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-02-04T20:10:28Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//H/Q\u003d",
+        "filename": "chromium/config/Chromium/mac/x64/config.asm",
+        "patchSetId": 1
+      },
+      "lineNbr": 415,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-02-04T20:10:28Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//H/E\u003d",
+        "filename": "chromium/config/Chromium/mac/x64/libavutil/ffversion.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-02-04T20:10:28Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//H/A\u003d",
+        "filename": "chromium/config/Chromium/win/ia32/libavutil/ffversion.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-02-04T20:10:28Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//H+M\u003d",
+        "filename": "chromium/config/Chromium/win/x64/libavutil/ffversion.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-02-04T20:10:28Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//H98\u003d",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-02-04T20:10:28Z",
+      "side": 1,
+      "message": "block cypher code? is something from ffmpeg that Chrom* needs for realz?",
+      "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//H94\u003d",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-02-04T20:10:28Z",
+      "side": 1,
+      "message": "ditto (block cypher code....?)",
+      "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//H9o\u003d",
+        "filename": "ffmpeg_generated.gypi",
+        "patchSetId": 1
+      },
+      "lineNbr": 455,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-02-04T20:10:28Z",
+      "side": 1,
+      "message": "ditto: block cypher ??",
+      "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//H9g\u003d",
+        "filename": "ffmpeg_generated.gypi",
+        "patchSetId": 1
+      },
+      "lineNbr": 489,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-02-04T20:10:28Z",
+      "side": 1,
+      "message": "ditto: block cypher??",
+      "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
