@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAdn//Hp8\u003d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2015-02-06T22:40:01Z",
+      "side": 1,
+      "message": "This only affects arm and arm64, it seems to be enabled for both arm targets.",
+      "parentUuid": "AAAAdn//H+4\u003d",
+      "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAdn//IAw\u003d",
         "filename": "/COMMIT_MSG",
         "patchSetId": 1
@@ -30,6 +48,24 @@
       "writtenOn": "2015-02-04T20:10:28Z",
       "side": 1,
       "message": "ffversion.h: is there really none for Chrom{e,eOS,ium,iumOS}/linux-noasm/x64/libavutil/?",
+      "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//HzE\u003d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2015-02-06T22:40:01Z",
+      "side": 1,
+      "message": "Turns out that our dependency on ffversion.h is the first time we actually needed a build output, and linux-noasm was not being built by build_ffmpeg.py. I have updated build_ffmpeg.py.",
+      "parentUuid": "AAAAdn//IAw\u003d",
       "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -106,6 +142,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAdn//HqA\u003d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2015-02-06T22:40:01Z",
+      "side": 1,
+      "message": "Is that something I need to do in this roll?",
+      "parentUuid": "AAAAdn//H5I\u003d",
+      "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAdn//H+8\u003d",
         "filename": "/COMMIT_MSG",
         "patchSetId": 1
@@ -151,6 +205,24 @@
       "writtenOn": "2015-02-04T20:10:28Z",
       "side": 1,
       "message": "Interesting. What is libxcb, and is it correct to change from 1 to 0 in this roll?",
+      "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//HqU\u003d",
+        "filename": "chromium/config/Chrome/mac/x64/config.asm",
+        "patchSetId": 1
+      },
+      "lineNbr": 415,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2015-02-06T22:40:01Z",
+      "side": 1,
+      "message": "libXcb is a binding library for X11 (replaces Xlib). Looks like this was enabled in xhwang@\u0027s roll due to a build dependency that is no longer necessary.",
+      "parentUuid": "AAAAdn//H/M\u003d",
       "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -208,6 +280,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAdn//Hp4\u003d",
+        "filename": "chromium/config/Chrome/win/ia32/config.asm",
+        "patchSetId": 1
+      },
+      "lineNbr": 295,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2015-02-06T22:40:01Z",
+      "side": 1,
+      "message": "This seems to be detected by the configure step, but isn\u0027t used to toggle any ffmpeg features (at least currently).",
+      "parentUuid": "AAAAdn//IAM\u003d",
+      "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAdn//IAI\u003d",
         "filename": "chromium/config/Chrome/win/ia32/config.h",
         "patchSetId": 1
@@ -236,6 +326,24 @@
       "writtenOn": "2015-02-04T20:10:28Z",
       "side": 1,
       "message": "Interesting that this is different vs non-win platforms. Is this correct?",
+      "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//HqI\u003d",
+        "filename": "chromium/config/Chrome/win/ia32/libavutil/ffversion.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2015-02-06T22:40:01Z",
+      "side": 1,
+      "message": "Looks like version.sh failed on my Windows box because it couldn\u0027t find my git binary, so it just used the contents of the VERSION file.\n\nI don\u0027t think the value matters anyway, it\u0027s just used as part of version strings.",
+      "parentUuid": "AAAAdn//H/4\u003d",
       "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -389,6 +497,24 @@
       "writtenOn": "2015-02-04T20:10:28Z",
       "side": 1,
       "message": "block cypher code? is something from ffmpeg that Chrom* needs for realz?",
+      "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//HqE\u003d",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2015-02-06T22:40:01Z",
+      "side": 1,
+      "message": "These were both added to libavutil, but don\u0027t seem to be directly used otherwise. There is no build flag for them.",
+      "parentUuid": "AAAAdn//H98\u003d",
       "revId": "2d6dda01ffd28677ffaedf2b5f69683217d3ea30",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
