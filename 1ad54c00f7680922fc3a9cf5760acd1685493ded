@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAdn//GdE\u003d",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2015-02-21T01:10:38Z",
+      "side": 1,
+      "message": "It seems weird that we are using the host CPU. +dalecurtis to confirm.",
+      "revId": "1ad54c00f7680922fc3a9cf5760acd1685493ded",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
