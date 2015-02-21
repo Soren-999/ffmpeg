@@ -34,6 +34,24 @@
       "revId": "1ad54c00f7680922fc3a9cf5760acd1685493ded",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//Gc0\u003d",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1003232
+      },
+      "writtenOn": "2015-02-21T01:29:28Z",
+      "side": 1,
+      "message": "host_cpu is the new name for what was build_cpu_arch.\n\nAre you saying that this should\u0027ve been cpu_arch and not build_cpu_arch (and hence should now be current_cpu)?",
+      "parentUuid": "AAAAdn//Gc8\u003d",
+      "revId": "1ad54c00f7680922fc3a9cf5760acd1685493ded",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
