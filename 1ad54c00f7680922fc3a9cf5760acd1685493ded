@@ -16,6 +16,24 @@
       "revId": "1ad54c00f7680922fc3a9cf5760acd1685493ded",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//Gc8\u003d",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-02-21T01:16:29Z",
+      "side": 1,
+      "message": "Yeah, seems like a typo.",
+      "parentUuid": "AAAAdn//GdE\u003d",
+      "revId": "1ad54c00f7680922fc3a9cf5760acd1685493ded",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
