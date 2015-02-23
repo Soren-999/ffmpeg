@@ -69,7 +69,7 @@ action("ffmpeg_generate_stubs") {
   inputs = [ extra_header ]
 
   if (is_win) {
-    if (host_cpu == "x64") {
+    if (current_cpu == "x64") {
       outfile_type = "windows_lib_x64"
     } else {
       outfile_type = "windows_lib"
