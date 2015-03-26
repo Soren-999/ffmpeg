@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAdn//CUk\u003d",
+        "filename": "chromium/config/Chrome/linux-noasm/x64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 333,
+      "author": {
+        "id": 1119171
+      },
+      "writtenOn": "2015-03-26T21:41:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAdn//CVY\u003d",
+      "revId": "3c0078e475bb7a6c78edefdbacbc53c4d399ac6b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAdn//CVU\u003d",
         "filename": "chromium/config/Chrome/linux-noasm/x64/config.h",
         "patchSetId": 1
@@ -30,6 +48,24 @@
       "writtenOn": "2015-03-26T20:44:58Z",
       "side": 1,
       "message": "Does this influence anything important?",
+      "revId": "3c0078e475bb7a6c78edefdbacbc53c4d399ac6b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//CU4\u003d",
+        "filename": "chromium/config/Chrome/linux-noasm/x64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 449,
+      "author": {
+        "id": 1119171
+      },
+      "writtenOn": "2015-03-26T21:41:06Z",
+      "side": 1,
+      "message": "Good question. There\u0027s no reference to SDL_CONFIG in any of the ffmpeg code; just the configs. Looks like only ffplay and an sdl outdev depend on sdl. The outdev is disabled by disable-everything and we don\u0027t build ffplay.\n\n--disable-sdl is [autodetect] so that explains why it was turned on.\n\nI\u0027ll add --disable-sdl to the configure flags to reduce future confusion!",
+      "parentUuid": "AAAAdn//CVU\u003d",
       "revId": "3c0078e475bb7a6c78edefdbacbc53c4d399ac6b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
