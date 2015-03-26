@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAdn//CVY\u003d",
+        "filename": "chromium/config/Chrome/linux-noasm/x64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 333,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-03-26T20:44:58Z",
+      "side": 1,
+      "message": "Not important enough to regenerate these files, but if there\u0027s a command line flag to disable the MAKEINFO, HTMLPAGES etc, please add it to build_ffmpeg.py",
+      "revId": "3c0078e475bb7a6c78edefdbacbc53c4d399ac6b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//CVU\u003d",
+        "filename": "chromium/config/Chrome/linux-noasm/x64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 449,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-03-26T20:44:58Z",
+      "side": 1,
+      "message": "Does this influence anything important?",
+      "revId": "3c0078e475bb7a6c78edefdbacbc53c4d399ac6b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
