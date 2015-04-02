@@ -16,6 +16,24 @@
       "revId": "fb0adcca38c095bbb66f10034791ce94902952aa",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAdn//BjE\u003d",
+        "filename": "libavcodec/h264_picture.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1119171
+      },
+      "writtenOn": "2015-04-02T18:11:27Z",
+      "side": 1,
+      "message": "Oh yeah.. Hmm. Clusterfuzz must be using ChromeOS branding? I only tried ChromeOS branding locally.",
+      "parentUuid": "AAAAdn//BkE\u003d",
+      "revId": "fb0adcca38c095bbb66f10034791ce94902952aa",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
