@@ -1,0 +1,8 @@
+Change-Id: I8f50b3c9fc98afe966ea63c984cc34ac07ddb550
+Code-Review+2: Dale Curtis <dalecurtis@chromium.org>
+Verified+1: Chris Watkins <watk@chromium.org>
+Submitted-by: Chris Watkins <watk@chromium.org>
+Submitted-at: Thu, 02 Apr 2015 11:11:10 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/74255
+Project: chromium/third_party/ffmpeg
+Branch: refs/heads/branch-m42
