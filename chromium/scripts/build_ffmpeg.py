@@ -19,14 +19,18 @@ import sys
 
 SCRIPTS_DIR = os.path.abspath(os.path.dirname(__file__))
 FFMPEG_DIR = os.path.abspath(os.path.join(SCRIPTS_DIR, '..', '..'))
+CHROMIUM_ROOT_DIR = os.path.abspath(os.path.join(FFMPEG_DIR, '..' , '..'))
+NDK_ROOT_DIR = os.path.abspath(os.path.join(CHROMIUM_ROOT_DIR, 'third_party',
+                                            'android_tools', 'ndk'))
 
 
 BRANDINGS = [
+  'Android',
   'Chrome',
   'ChromeOS',
   'Chromium',
   'ChromiumOS',
-  'Ensemble',
+  'Ensemble'
 ]
 
 
@@ -45,7 +49,8 @@ Platform specific build notes:
     Script must be run inside of ChromeOS chroot with BOARD=mipsel-o32-generic.
 
   linux arm/arm-neon:
-    Script must be run inside of ChromeOS chroot with BOARD=arm-generic.
+    Script must be run inside of ChromeOS chroot with BOARD=arm-generic, on an
+    x64 host.
 
   linux arm64:
     Script can run on a normal Ubuntu with AArch64 cross-toolchain in $PATH.
@@ -73,11 +78,13 @@ Platform specific build notes:
     Ensemble will only be built for ia32, x64, ARM & mipsel.
 
 Resulting binaries will be placed in:
-  build.TARGET_ARCH.TARGET_OS/Chromium/out/
+  build.TARGET_ARCH.TARGET_OS/Android/out/
   build.TARGET_ARCH.TARGET_OS/Chrome/out/
-  build.TARGET_ARCH.TARGET_OS/ChromiumOS/out/
   build.TARGET_ARCH.TARGET_OS/ChromeOS/out/
-  build.TARGET_ARCH.TARGET_OS/Ensemble/out/"""
+  build.TARGET_ARCH.TARGET_OS/Chromium/out/
+  build.TARGET_ARCH.TARGET_OS/ChromiumOS/out/
+  build.TARGET_ARCH.TARGET_OS/Ensemble/out/
+  """
 
 
 def PrintAndCheckCall(argv, *args, **kwargs):
@@ -125,6 +132,23 @@ def RewriteFile(path, search, replace):
     contents = f.read()
   with open(path, 'w') as f:
     f.write(re.sub(search, replace, contents))
+
+
+# Extracts the Android toolchain version and api level from the Android
+# config.gni. Returns (api level, toolchain version).
+def GetAndroidApiLevelAndToolchainVersion():
+  android_config_gni = os.path.join(CHROMIUM_ROOT_DIR, 'build', 'config',
+                                    'android', 'config.gni')
+  with open(android_config_gni, 'r') as f:
+    gni_contents = f.read()
+    api_match = re.search('_android_api_level\s*=\s*(\d{2})', gni_contents)
+    toolchain_match = re.search('_android_toolchain_version\s*=\s*"([.\d]+)"',
+                                gni_contents)
+    if not api_match or not toolchain_match:
+      raise Exception('Failed to find the android api level or toolchain '
+                      'version in ' + android_config_gni)
+
+    return (api_match.group(1), toolchain_match.group(1))
 
 
 def BuildFFmpeg(target_os, target_arch, host_os, host_arch, parallel_jobs,
@@ -254,7 +278,7 @@ def main(argv):
       '--disable-vdpau',
 
       # Common codecs.
-      '--enable-decoder=theora,vorbis,vp8',
+      '--enable-decoder=vorbis',
       '--enable-decoder=pcm_u8,pcm_s16le,pcm_s24le,pcm_f32le',
       '--enable-decoder=pcm_s16be,pcm_s24be,pcm_mulaw,pcm_alaw',
       '--enable-demuxer=ogg,matroska,wav',
@@ -280,8 +304,8 @@ def main(argv):
       ])
     elif target_arch == 'arm':
       if host_arch != 'arm':
-        configure_flags['Common'].extend([
-            # This if-statement essentially is for chroot tegra2.
+        # For chroot tegra2.
+        configure_flags['ChromeOS'].extend([
             '--enable-cross-compile',
 
             # Location is for CrOS chroot. If you want to use this, enter chroot
@@ -289,6 +313,31 @@ def main(argv):
             '--cross-prefix=/usr/bin/armv7a-cros-linux-gnueabi-',
             '--target-os=linux',
             '--arch=arm',
+        ])
+
+        # For cross compiling for Android.
+        api_level, toolchain_version = GetAndroidApiLevelAndToolchainVersion()
+        sysroot = (NDK_ROOT_DIR + '/platforms/android-' + api_level +
+                   '/arch-arm')
+        cross_prefix = (NDK_ROOT_DIR + '/toolchains/arm-linux-androideabi-' +
+                        toolchain_version + '/prebuilt/linux-x86_64/bin/'
+                        'arm-linux-androideabi-')
+        configure_flags['Android'].extend([
+            '--enable-cross-compile',
+            '--sysroot=' + sysroot,
+            '--cross-prefix=' + cross_prefix,
+            '--target-os=linux',
+            '--arch=arm',
+            '--enable-armv6',
+            '--enable-armv6t2',
+            '--enable-vfp',
+            '--enable-thumb',
+            '--disable-neon',
+            '--extra-cflags=-march=armv7-a',
+            '--extra-cflags=-mfpu=vfpv3-d16',
+            # NOTE: softfp/hardfp selected at gyp time.
+            # XXX(watk): I changed this from hard because it didn't link. Fix it.
+            '--extra-cflags=-mfloat-abi=soft',
         ])
 
       # TODO(ihf): ARM compile flags are tricky. The final options
@@ -301,7 +350,7 @@ def main(argv):
       # to be close and compiler version dependent. In practice thumb builds are
       # much smaller than optimized arm builds, hence we go with the global
       # CrOS settings.
-      configure_flags['Common'].extend([
+      configure_flags['ChromeOS'].extend([
           '--enable-armv6',
           '--enable-armv6t2',
           '--enable-vfp',
@@ -316,7 +365,7 @@ def main(argv):
     elif target_arch == 'arm-neon':
       if host_arch != 'arm':
         # This if-statement is for chroot arm-generic.
-        configure_flags['Common'].extend([
+        configure_flags['ChromeOS'].extend([
             '--enable-cross-compile',
             '--cross-prefix=/usr/bin/armv7a-cros-linux-gnueabi-',
             '--target-os=linux',
@@ -337,7 +386,7 @@ def main(argv):
     elif target_arch == 'arm64':
       if host_arch != 'arm64':
         # This if-statement is for chroot arm64-generic.
-        configure_flags['Common'].extend([
+        configure_flags['ChromeOS'].extend([
             '--enable-cross-compile',
             '--cross-prefix=/usr/bin/aarch64-linux-gnu-',
             '--target-os=linux',
@@ -348,7 +397,7 @@ def main(argv):
           '--extra-cflags=-march=armv8-a',
       ])
     elif target_arch == 'mipsel':
-      configure_flags['Common'].extend([
+      configure_flags['ChromeOS'].extend([
           '--enable-cross-compile',
           '--cross-prefix=/usr/bin/mipsel-cros-linux-gnu-',
           '--target-os=linux',
@@ -468,6 +517,12 @@ def main(argv):
       '--enable-parser=gsm',
   ])
 
+  configure_flags['Android'].extend([
+      '--enable-demuxer=aac,mp3,mov',
+      '--enable-parser=aac,mpegaudio',
+      '--enable-decoder=aac,mp3',
+  ])
+
   def do_build_ffmpeg(branding, configure_flags):
     if options.brandings and branding not in options.brandings:
       print('%s skipped' % branding)
@@ -507,6 +562,13 @@ def main(argv):
                        configure_args)
     chrome_os_flags.remove('--disable-error-resilience')
     do_build_ffmpeg('ChromeOS', chrome_os_flags)
+
+    # Only build Android branding for arm for now.
+    if target_arch == 'arm':
+      do_build_ffmpeg('Android',
+                      configure_flags['Common'] +
+                      configure_flags['Android'] +
+                      configure_args)
 
   print('Done. If desired you may copy config.h/config.asm into the '
         'source/config tree using copy_config.sh.')
