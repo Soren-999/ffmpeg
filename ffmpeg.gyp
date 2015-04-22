@@ -219,7 +219,7 @@
                 '-fno-omit-frame-pointer',
               ],
             }],  # target_arch == "ia32"
-            ['target_arch == "arm"', {
+            ['target_arch == "arm" and ffmpeg_branding == "ChromeOS"', {
               # TODO(ihf): See the long comment in build_ffmpeg.sh
               # We want to be consistent with CrOS and have configured
               # ffmpeg for thumb. Protect yourself from -marm.
@@ -255,7 +255,41 @@
                   ],
                 }],
               ],
-            }],
+            }],  # target_arch == "arm" and ffmpeg_branding == "ChromeOS"
+            # XXX(watk): Mostly a copy of ChromeOS.
+            ['target_arch == "arm" and ffmpeg_branding == "Android"', {
+              'cflags!': [
+                '-marm',
+              ],
+              'cflags': [
+                '-mthumb',
+                '-march=armv7-a',
+              ],
+              # On arm we use gcc to compile the assembly.
+              'sources': [
+                '<@(asm_sources)',
+              ],
+              'conditions': [
+                ['arm_neon == 0', {
+                  'cflags': [
+                    '-mfpu=vfpv3-d16',
+                  ],
+                }, {
+                  'cflags': [
+                    '-mfpu=neon',
+                  ],
+                }],
+                ['arm_float_abi == "hard"', {
+                  'cflags': [
+                    '-DHAVE_VFP_ARGS=1'
+                  ],
+                }, {
+                  'cflags': [
+                    '-DHAVE_VFP_ARGS=0'
+                  ],
+                }],
+              ],
+            }],  # target_arch == "arm" and ffmpeg_branding == "Android"
             ['target_arch == "mipsel"', {
               'cflags': [
                 '-mips32',
@@ -287,11 +321,17 @@
                 ],
                 'libraries': [
                   '-lm',
-                  '-lrt',
                   '-lz',
                 ],
               },
             }],  # os_posix == 1 and OS != "mac"
+            ['os_posix == 1 and OS != "mac" and OS != "android"', {
+              'link_settings': {
+                'libraries': [
+                  '-lrt',
+                ],
+              },
+            }],
             ['OS == "openbsd"', {
               # OpenBSD's gcc (4.2.1) does not support this flag
               'cflags!': [

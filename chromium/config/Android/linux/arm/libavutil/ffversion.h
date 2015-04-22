@@ -1,0 +1,4 @@
+#ifndef AVUTIL_FFVERSION_H
+#define AVUTIL_FFVERSION_H
+#define FFMPEG_VERSION "N-71503-ga319abf"
+#endif /* AVUTIL_FFVERSION_H */
