@@ -1,4 +1,4 @@
-# Copyright 2014 The Chromium Authors. All rights reserved.
+#tCopyright 2014 The Chromium Authors. All rights reserved.
 # Use of this source code is governed by a BSD-style license that can be
 # found in the LICENSE file.
 
@@ -228,9 +228,12 @@ component("ffmpeg") {
       ]
       libs = [
         "m",
-        "rt",  # for clock_gettime on precise
         "z",
       ]
+      if (!is_android) {
+        # for clock_gettime on precise
+        libs += [ "rt" ]
+      }
       if (is_component_build) {
         # Export all symbols when building as component.
         configs -= [ "//build/config/gcc:symbol_visibility_hidden" ]
