@@ -1276,7 +1276,12 @@ static int revert_channel_correlation(ALSDecContext *ctx, ALSBlockData *bd,
     bd->quant_cof   = ctx->quant_cof[c];
     bd->raw_samples = ctx->raw_samples[c] + offset;
 
+<<<<<<< HEAD   (9810aa Merge commit '110f7f35fb615b97d983b1c6c6a714fddd28bcbe')
     for (dep = 0; !ch[dep].stop_flag; dep++) {
+=======
+    dep = 0;
+    while (!ch[dep].stop_flag) {
+>>>>>>> BRANCH (94bb1c alsdec: check sample pointer range in revert_channel_correla)
         ptrdiff_t smp;
         ptrdiff_t begin = 1;
         ptrdiff_t end   = bd->block_length - 1;
