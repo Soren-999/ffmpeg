@@ -695,6 +695,7 @@ FF_ENABLE_DEPRECATION_WARNINGS
     pkt->buf       = NULL;
     pkt->side_data = NULL;
     pkt->side_data_elems = 0;
+<<<<<<< HEAD   (031801 Merge commit '6c8c7c246280cdcd23e4d99006b95245ae837278')
     if ((pkt->flags & AV_PKT_FLAG_UNCODED_FRAME)) {
         av_assert0(pkt->size == UNCODED_FRAME_PACKET_SIZE);
         av_assert0(((AVFrame *)pkt->data)->buf);
@@ -704,6 +705,12 @@ FF_ENABLE_DEPRECATION_WARNINGS
             av_free(this_pktl);
             return ret;
         }
+=======
+    // Duplicate the packet if it uses non-allocated memory
+    if ((ret = av_dup_packet(&this_pktl->pkt)) < 0) {
+        av_free(this_pktl);
+        return ret;
+>>>>>>> BRANCH (e0010b mux: Do not leave stale side data pointers in ff_interleave_)
     }
 
     if (s->streams[pkt->stream_index]->last_in_packet_buffer) {
