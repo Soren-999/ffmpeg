@@ -55,7 +55,19 @@ version 2.6:
 - Fix stsd atom corruption in DNxHD QuickTimes
 - Canopus HQX decoder
 - RTP depacketization of T.140 text (RFC 4103)
+<<<<<<< HEAD   (251f9d Merge commit 'bb2cb0a66d86ec4ad9f43a488e8b6ab894c22d2f')
 - Port MIPS optimizations to 64-bit
+=======
+- VP9 RTP payload format (draft 0) experimental depacketizer
+- TDSC decoder
+- DTS lossless extension (XLL) decoding (not lossless, disabled by default)
+- Intel QSV-accelerated H.264 encoding
+- MMAL-accelerated H.264 decoding
+- DTS decoding through libdcadec
+- Canopus HQ/HQA decoder
+- Automatically rotate videos based on metadata in avconv
+- improved Quickdraw compatibility
+>>>>>>> BRANCH (34efb8 quickdraw: Support direct pixel blocks)
 
 
 version 2.5:

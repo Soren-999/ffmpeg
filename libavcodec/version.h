@@ -29,8 +29,13 @@
 #include "libavutil/version.h"
 
 #define LIBAVCODEC_VERSION_MAJOR 56
+<<<<<<< HEAD   (251f9d Merge commit 'bb2cb0a66d86ec4ad9f43a488e8b6ab894c22d2f')
 #define LIBAVCODEC_VERSION_MINOR  37
 #define LIBAVCODEC_VERSION_MICRO 100
+=======
+#define LIBAVCODEC_VERSION_MINOR 23
+#define LIBAVCODEC_VERSION_MICRO  2
+>>>>>>> BRANCH (34efb8 quickdraw: Support direct pixel blocks)
 
 #define LIBAVCODEC_VERSION_INT  AV_VERSION_INT(LIBAVCODEC_VERSION_MAJOR, \
                                                LIBAVCODEC_VERSION_MINOR, \
