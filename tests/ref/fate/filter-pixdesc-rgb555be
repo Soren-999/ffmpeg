@@ -1,1 +1,5 @@
+<<<<<<< HEAD   (1cf81a Merge commit '379e5603f4131e677ecf5ba79973dcd5603f28ea')
 pixdesc-rgb555be    cb820a51149ba9944480bad7e1260abc
+=======
+pixdesc-rgb555be    0684e7db3ed49f0fc8bb2787b44bbdf6
+>>>>>>> BRANCH (2fb02e fate: Reduce the number of frames used to test video filters)

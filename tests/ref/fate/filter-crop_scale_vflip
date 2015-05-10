@@ -1,1 +1,5 @@
+<<<<<<< HEAD   (1cf81a Merge commit '379e5603f4131e677ecf5ba79973dcd5603f28ea')
 crop_scale_vflip    368e9ce823b95ab344bd90fc4d0288b8
+=======
+crop_scale_vflip    1e456de396706899f3dca38ef2b43777
+>>>>>>> BRANCH (2fb02e fate: Reduce the number of frames used to test video filters)

@@ -1,1 +1,5 @@
+<<<<<<< HEAD   (1cf81a Merge commit '379e5603f4131e677ecf5ba79973dcd5603f28ea')
 crop                75217686e926f7541a200ecf88aa2c12
+=======
+crop                f3a9421392a9aa71a974c1b933c8d6ee
+>>>>>>> BRANCH (2fb02e fate: Reduce the number of frames used to test video filters)
