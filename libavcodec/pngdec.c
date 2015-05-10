@@ -1245,6 +1245,7 @@ static av_cold int png_dec_init(AVCodecContext *avctx)
 {
     PNGDecContext *s = avctx->priv_data;
 
+<<<<<<< HEAD   (552313 Merge commit '254f3daba4271c1918d9a7ad155b1442ef93ed29')
     s->avctx = avctx;
     s->previous_picture.f = av_frame_alloc();
     s->last_picture.f = av_frame_alloc();
@@ -1253,6 +1254,12 @@ static av_cold int png_dec_init(AVCodecContext *avctx)
         av_frame_free(&s->previous_picture.f);
         av_frame_free(&s->last_picture.f);
         av_frame_free(&s->picture.f);
+=======
+    avctx->color_range = AVCOL_RANGE_JPEG;
+
+    s->prev = av_frame_alloc();
+    if (!s->prev)
+>>>>>>> BRANCH (b9f7a6 png: Set the color range as full range)
         return AVERROR(ENOMEM);
     }
 
