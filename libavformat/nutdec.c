@@ -506,7 +506,11 @@ static int decode_info_header(NUTContext *nut)
                                                     nut->time_base_count],
                                      start, start + chapter_len, NULL);
         if (!chapter) {
+<<<<<<< HEAD   (ce1c0e Merge commit '243e8443cd9e83c887e3f5edf09a169e7783d14e')
             av_log(s, AV_LOG_ERROR, "could not create chapter\n");
+=======
+            av_log(s, AV_LOG_ERROR, "Could not create chapter.\n");
+>>>>>>> BRANCH (b34257 nut: Check chapter creation in decode_info_header)
             return AVERROR(ENOMEM);
         }
         metadata = &chapter->metadata;
