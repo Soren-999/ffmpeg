@@ -693,10 +693,31 @@ static int avi_read_header(AVFormatContext *s)
             default:
                 av_log(s, AV_LOG_INFO, "unknown stream type %X\n", tag1);
             }
+<<<<<<< HEAD   (8b0ceb Merge commit 'b34257eefd98cb768ea2f53a390b8684d51e689a')
             if (ast->sample_size < 0)
                 av_log(s, AV_LOG_WARNING, "sample size %d is invalid\n", ast->sample_size);
             ast->sample_size = FFMAX(ast->sample_size, 0);
             if (ast->sample_size == 0) {
+=======
+
+            if (ast->sample_size < 0) {
+                if (s->error_recognition & AV_EF_EXPLODE) {
+                    av_log(s, AV_LOG_ERROR,
+                           "Invalid sample_size %d at stream %d\n",
+                           ast->sample_size,
+                           stream_index);
+                    goto fail;
+                }
+                av_log(s, AV_LOG_WARNING,
+                       "Invalid sample_size %d at stream %d "
+                       "setting it to 0\n",
+                       ast->sample_size,
+                       stream_index);
+                ast->sample_size = 0;
+            }
+
+            if (ast->sample_size == 0)
+>>>>>>> BRANCH (4d0ee4 avi: Validate sample_size)
                 st->duration = st->nb_frames;
                 if (st->duration > 0 && avi->io_fsize > 0 && avi->riff_end > avi->io_fsize) {
                     av_log(s, AV_LOG_DEBUG, "File is truncated adjusting duration\n");
