@@ -597,8 +597,11 @@ static void decode_array_0000(APEContext *ctx, GetBitContext *gb,
         rice->ksum += out[i];
     }
     rice->k = av_log2(rice->ksum / 10) + 1;
+<<<<<<< HEAD   (004564 avformat/wavenc: Check umid length)
     if (rice->k >= 24)
         return;
+=======
+>>>>>>> BRANCH (295e05 ape: Support _0000 files with nblock smaller than 64)
     for (; i < FFMIN(blockstodecode, 64); i++) {
         out[i] = get_rice_ook(&ctx->gb, rice->k);
         rice->ksum += out[i];
