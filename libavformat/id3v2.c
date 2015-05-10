@@ -1082,8 +1082,15 @@ int ff_id3v2_parse_apic(AVFormatContext *s, ID3v2ExtraMeta **extra_meta)
         st->disposition      |= AV_DISPOSITION_ATTACHED_PIC;
         st->codec->codec_type = AVMEDIA_TYPE_VIDEO;
         st->codec->codec_id   = apic->id;
+<<<<<<< HEAD   (f23045 Merge commit 'b9f7a677083647d85e583d6d7384938766a293d7')
         if (apic->description[0])
             av_dict_set(&st->metadata, "title", apic->description, 0);
+=======
+
+        if (apic->description[0])
+            av_dict_set(&st->metadata, "title", apic->description, 0);
+
+>>>>>>> BRANCH (379e56 id3v2: Do not export empty APIC description)
         av_dict_set(&st->metadata, "comment", apic->type, 0);
 
         av_init_packet(&st->attached_pic);
