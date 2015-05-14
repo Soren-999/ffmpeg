@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "4d9a7579_215c9859",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 778,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-05-14T20:09:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0da4fdb8_ffe5cb4e",
+      "revId": "73e49c6a85327fed9cac038ea10aa18b23e6f6c7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0da4fdb8_3fa913df",
         "filename": "chromium/scripts/generate_gyp.py",
         "patchSetId": 2
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "0da4fdb8_ca5687e6",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 785,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-05-14T20:09:14Z",
+      "side": 1,
+      "message": "I think its less readable in this case, but oookay. Done.",
+      "parentUuid": "0da4fdb8_3fa913df",
+      "revId": "73e49c6a85327fed9cac038ea10aa18b23e6f6c7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "eda6c9c2_e4bf009b",
         "filename": "chromium/scripts/generate_gyp.py",
         "patchSetId": 2
@@ -47,6 +83,24 @@
       "writtenOn": "2015-05-14T19:13:41Z",
       "side": 1,
       "message": "All comments should be complete sentences, end in period :)",
+      "revId": "73e49c6a85327fed9cac038ea10aa18b23e6f6c7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cd8d8546_8beac29f",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 797,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-05-14T20:09:14Z",
+      "side": 1,
+      "message": "Done. When I start a colony on some distant planet, you are hereby not invited.",
+      "parentUuid": "eda6c9c2_e4bf009b",
       "revId": "73e49c6a85327fed9cac038ea10aa18b23e6f6c7",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
