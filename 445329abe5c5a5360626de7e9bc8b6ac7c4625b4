@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "0da4fdb8_df364761",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 647,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-05-14T20:09:14Z",
+      "side": 1,
+      "message": "Added more to this comment.\n\nCurrent configure values are set such that we don\u0027t include these (because of various defines) and we also don\u0027t generate them at all, so they don\u0027t exist in our repository.\n\nYou can view them in ffmpeg\u0027s source tree. The are LGPL.\nhttps://www.ffmpeg.org/doxygen/2.6/sinewin__tablegen_8h_source.html\n\nThe function that looks for files will first try to find any file and only falls back on this list as a last resort. In this way, if the file is ever included and surprises us with a bad license, we will catch it in spite of this list.\n\nOne thing I was missing though: If we start adding these files, it would be nice to have an alert from the recursive function that it has found a file that is in the IGNORE list. This way we can get a notice to update the list by removing that file. I\u0027ve added this logic now.",
+      "parentUuid": "4d9a7579_d5362e61",
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4d9a7579_35d77a78",
         "filename": "chromium/scripts/generate_gyp.py",
         "patchSetId": 1
@@ -30,6 +48,24 @@
       "writtenOn": "2015-05-14T04:44:34Z",
       "side": 1,
       "message": "Add a \"DO NOT ADD FILES..\" without talking to lawyers type clause. DItto for the WHITELIST entry above.",
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cd8d8546_586b529f",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 670,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-05-14T20:09:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4d9a7579_35d77a78",
       "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "eda6c9c2_e4846011",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 681,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-05-14T20:09:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0da4fdb8_24c82a27",
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6dbd79c9_160a7a58",
         "filename": "chromium/scripts/generate_gyp.py",
         "patchSetId": 1
@@ -64,6 +118,24 @@
       "writtenOn": "2015-05-14T04:44:34Z",
       "side": 1,
       "message": "Google style is to avoid () where possible, so remove parens from conditions, etc where they are unnecessary.",
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "eda6c9c2_24f028aa",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 699,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-05-14T20:09:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6dbd79c9_160a7a58",
       "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -87,6 +159,24 @@
     },
     {
       "key": {
+        "uuid": "eda6c9c2_44f52c99",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 711,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-05-14T20:09:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8dc2ad55_57ccee69",
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6dbd79c9_360f7669",
         "filename": "chromium/scripts/generate_gyp.py",
         "patchSetId": 1
@@ -98,6 +188,24 @@
       "writtenOn": "2015-05-14T04:44:34Z",
       "side": 1,
       "message": "Isn\u0027t this just \"if include_match:\", better would be to just if not include_match: continue so you can deindent the section below.",
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cd8d8546_f8631ec1",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 712,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-05-14T20:09:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6dbd79c9_360f7669",
       "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -121,6 +229,24 @@
     },
     {
       "key": {
+        "uuid": "0da4fdb8_dfcf27d9",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 716,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-05-14T20:09:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8dc2ad55_d7bf1e9b",
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6dbd79c9_5614f278",
         "filename": "chromium/scripts/generate_gyp.py",
         "patchSetId": 1
@@ -132,6 +258,24 @@
       "writtenOn": "2015-05-14T04:44:34Z",
       "side": 1,
       "message": "How deep does this recursion get on average? Any chance of stack overflow? :)",
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cd8d8546_1861cab9",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 727,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-05-14T20:09:14Z",
+      "side": 1,
+      "message": "max depth: 8\navg depth: 1.25472747497\nI think we\u0027re fine. The part of the design that avoids re-exploring known branches is saving us tons, but also ffmpeg just isn\u0027t all that deep.",
+      "parentUuid": "6dbd79c9_5614f278",
       "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -155,6 +299,24 @@
     },
     {
       "key": {
+        "uuid": "eda6c9c2_e40d403b",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 733,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-05-14T20:09:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6dbd79c9_b6faa6b3",
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6dbd79c9_d607224a",
         "filename": "chromium/scripts/generate_gyp.py",
         "patchSetId": 1
@@ -166,6 +328,24 @@
       "writtenOn": "2015-05-14T04:44:34Z",
       "side": 1,
       "message": "No need for wait when using communicate?",
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0da4fdb8_1ffb6ff7",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 745,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-05-14T20:09:14Z",
+      "side": 1,
+      "message": "Woops, that wait() is actually cruft. I used to be waiting so that I could check the retval. But then I stopped using checklicenses and started using the perl script directly, so the retval isn\u0027t needed and neither is the wait. Communicate does the waiting implicitly. Line removed.",
+      "parentUuid": "6dbd79c9_d607224a",
       "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -189,6 +369,24 @@
     },
     {
       "key": {
+        "uuid": "0da4fdb8_5ff5f7ff",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 750,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-05-14T20:09:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6dbd79c9_36385600",
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "eda6c9c2_1e7d316a",
         "filename": "chromium/scripts/generate_gyp.py",
         "patchSetId": 1
@@ -200,6 +398,24 @@
       "writtenOn": "2015-05-14T17:59:47Z",
       "side": 1,
       "message": "In general I don\u0027t think it\u0027s enough to compare the basename only because it won\u0027t work for files with the same name in different subdirectories? (Of which there are quite a few in ffmpeg, but the three in UNKNOWN_WHITELIST are ok.)",
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "eda6c9c2_8418f473",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 753,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-05-14T20:09:14Z",
+      "side": 1,
+      "message": "Great catch. Fixed.",
+      "parentUuid": "eda6c9c2_1e7d316a",
       "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -229,6 +445,30 @@
     },
     {
       "key": {
+        "uuid": "eda6c9c2_042404a9",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 758,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-05-14T20:09:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6dbd79c9_562dd2c0",
+      "range": {
+        "startLine": 758,
+        "startChar": 44,
+        "endLine": 758,
+        "endChar": 50
+      },
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8dc2ad55_1794361a",
         "filename": "chromium/scripts/generate_gyp.py",
         "patchSetId": 1
@@ -246,6 +486,24 @@
     },
     {
       "key": {
+        "uuid": "0da4fdb8_bfeb4322",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 804,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-05-14T20:09:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8dc2ad55_1794361a",
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8dc2ad55_579eae39",
         "filename": "chromium/scripts/generate_gyp.py",
         "patchSetId": 1
@@ -257,6 +515,30 @@
       "writtenOn": "2015-05-14T04:44:34Z",
       "side": 1,
       "message": "Ditto for % again. I don\u0027t think we typically use .format in google style.",
+      "range": {
+        "startLine": 806,
+        "startChar": 72,
+        "endLine": 806,
+        "endChar": 78
+      },
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cd8d8546_984e9a48",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 806,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-05-14T20:09:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8dc2ad55_579eae39",
       "range": {
         "startLine": 806,
         "startChar": 72,
@@ -292,6 +574,30 @@
     },
     {
       "key": {
+        "uuid": "eda6c9c2_44c7ec48",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 819,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-05-14T20:09:14Z",
+      "side": 1,
+      "message": "comes for free with this style of print arg1, arg2",
+      "parentUuid": "8dc2ad55_d7b1dec1",
+      "range": {
+        "startLine": 819,
+        "startChar": 17,
+        "endLine": 819,
+        "endChar": 20
+      },
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4d9a7579_75fae2f0",
         "filename": "chromium/scripts/generate_gyp.py",
         "patchSetId": 1
@@ -303,6 +609,24 @@
       "writtenOn": "2015-05-14T04:44:34Z",
       "side": 1,
       "message": "Instead early exit above?",
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cd8d8546_b842761b",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 826,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-05-14T20:09:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4d9a7579_75fae2f0",
       "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
