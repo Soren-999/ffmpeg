@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0da4fdb8_ffe5cb4e",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 778,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-05-14T19:13:41Z",
+      "side": 1,
+      "message": "Extra line",
+      "revId": "73e49c6a85327fed9cac038ea10aa18b23e6f6c7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0da4fdb8_3fa913df",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 785,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-05-14T19:13:41Z",
+      "side": 1,
+      "message": "Don\u0027t use else with a return in the previous conditional.",
+      "revId": "73e49c6a85327fed9cac038ea10aa18b23e6f6c7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "eda6c9c2_e4bf009b",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 797,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-05-14T19:13:41Z",
+      "side": 1,
+      "message": "All comments should be complete sentences, end in period :)",
+      "revId": "73e49c6a85327fed9cac038ea10aa18b23e6f6c7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
