@@ -1,0 +1,277 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4d9a7579_d5362e61",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 647,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-05-14T04:44:34Z",
+      "side": 1,
+      "message": "I don\u0027t understand this sentence :) Can you elaborate on this comment?\n\nIf this is a list of files which are ifdef\u0027d out, how do we know it doesn\u0027t change? Do these files have unacceptable licenses?",
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4d9a7579_35d77a78",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 670,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-05-14T04:44:34Z",
+      "side": 1,
+      "message": "Add a \"DO NOT ADD FILES..\" without talking to lawyers type clause. DItto for the WHITELIST entry above.",
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6dbd79c9_160a7a58",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 699,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-05-14T04:44:34Z",
+      "side": 1,
+      "message": "Google style is to avoid () where possible, so remove parens from conditions, etc where they are unnecessary.",
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8dc2ad55_57ccee69",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 711,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-05-14T04:44:34Z",
+      "side": 1,
+      "message": "Use re.compile() in a global to avoid recompiling this regex every pass.",
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6dbd79c9_360f7669",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 712,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-05-14T04:44:34Z",
+      "side": 1,
+      "message": "Isn\u0027t this just \"if include_match:\", better would be to just if not include_match: continue so you can deindent the section below.",
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8dc2ad55_d7bf1e9b",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 716,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-05-14T04:44:34Z",
+      "side": 1,
+      "message": "Use a temporary for this os.path.join so you don\u0027t have to do it twice, ditto for the one below.",
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6dbd79c9_5614f278",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 727,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-05-14T04:44:34Z",
+      "side": 1,
+      "message": "How deep does this recursion get on average? Any chance of stack overflow? :)",
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6dbd79c9_b6faa6b3",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 733,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-05-14T04:44:34Z",
+      "side": 1,
+      "message": "4 space indent here.",
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6dbd79c9_d607224a",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 745,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-05-14T04:44:34Z",
+      "side": 1,
+      "message": "No need for wait when using communicate?",
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6dbd79c9_36385600",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 750,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-05-14T04:44:34Z",
+      "side": 1,
+      "message": "Comment on what you\u0027re doing here.",
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6dbd79c9_562dd2c0",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 758,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-05-14T04:44:34Z",
+      "side": 1,
+      "message": "Just use % ?",
+      "range": {
+        "startLine": 758,
+        "startChar": 44,
+        "endLine": 758,
+        "endChar": 50
+      },
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8dc2ad55_1794361a",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 804,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-05-14T04:44:34Z",
+      "side": 1,
+      "message": "if not sets?",
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8dc2ad55_579eae39",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 806,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-05-14T04:44:34Z",
+      "side": 1,
+      "message": "Ditto for % again. I don\u0027t think we typically use .format in google style.",
+      "range": {
+        "startLine": 806,
+        "startChar": 72,
+        "endLine": 806,
+        "endChar": 78
+      },
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8dc2ad55_d7b1dec1",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 819,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-05-14T04:44:34Z",
+      "side": 1,
+      "message": "Space after colon?",
+      "range": {
+        "startLine": 819,
+        "startChar": 17,
+        "endLine": 819,
+        "endChar": 20
+      },
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4d9a7579_75fae2f0",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 826,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-05-14T04:44:34Z",
+      "side": 1,
+      "message": "Instead early exit above?",
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
