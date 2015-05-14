@@ -36,6 +36,23 @@
     },
     {
       "key": {
+        "uuid": "0da4fdb8_24c82a27",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 681,
+      "author": {
+        "id": 1119171
+      },
+      "writtenOn": "2015-05-14T17:59:47Z",
+      "side": 1,
+      "message": "included_set here but include_set two lines above",
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6dbd79c9_160a7a58",
         "filename": "chromium/scripts/generate_gyp.py",
         "patchSetId": 1
@@ -166,6 +183,23 @@
       "writtenOn": "2015-05-14T04:44:34Z",
       "side": 1,
       "message": "Comment on what you\u0027re doing here.",
+      "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "eda6c9c2_1e7d316a",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 753,
+      "author": {
+        "id": 1119171
+      },
+      "writtenOn": "2015-05-14T17:59:47Z",
+      "side": 1,
+      "message": "In general I don\u0027t think it\u0027s enough to compare the basename only because it won\u0027t work for files with the same name in different subdirectories? (Of which there are quite a few in ffmpeg, but the three in UNKNOWN_WHITELIST are ok.)",
       "revId": "445329abe5c5a5360626de7e9bc8b6ac7c4625b4",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
