@@ -644,6 +644,175 @@ IGNORED_INCLUDE_FILES = [
   os.path.join('libavutil', 'avconfig.h'),
   os.path.join('libavutil', 'ffversion.h'),
 
+  # Current configure values are set such that we don't include these (because
+  # of various defines) and we also don't generate them at all, so we will fail
+  # to find these because they don't exist in our repository.
+  os.path.join('libavcodec', 'aacps_tables.h'),
+  os.path.join('libavcodec', 'aacsbr_tables.h'),
+  os.path.join('libavcodec', 'aac_tables.h'),
+  os.path.join('libavcodec', 'cabac_tables.h'),
+  os.path.join('libavcodec', 'cbrt_tables.h'),
+  os.path.join('libavcodec', 'mpegaudio_tables.h'),
+  os.path.join('libavcodec', 'pcm_tables.h'),
+  os.path.join('libavcodec', 'sinewin_tables.h'),
+]
+
+
+# Known licenses that are acceptable for static linking
+# DO NOT ADD TO THIS LIST without first confirming with lawyers that the
+# licenses are okay to add.
+LICENSE_WHITELIST = [
+  'BSD (3 clause) LGPL (v2.1 or later)',
+  'ISC GENERATED FILE',
+  'LGPL (v2.1 or later)',
+  'LGPL (v2.1 or later) GENERATED FILE',
+  'MIT/X11 (BSD like)',
+  'Public domain LGPL (v2.1 or later)',
+]
+
+
+# Files permitted to report an UNKNOWN license. All files mentioned here should
+# give the full path from the source_dir to avoid ambiguity.
+# DO NOT ADD TO THIS LIST without first confirming with lawyers that the files
+# you're adding have acceptable licenses.
+UNKNOWN_WHITELIST = [
+  # From of Independent JPEG group. No named license, but usage is allowed.
+  os.path.join('libavcodec', 'jrevdct.c'),
+  os.path.join('libavcodec', 'jfdctfst.c'),
+  os.path.join('libavcodec', 'jfdctint_template.c'),
+]
+
+
+# Regex to find lines matching #include "some_dir\some_file.h".
+INCLUDE_REGEX = re.compile('#\s*include\s+"([^"]+)"')
+
+# Regex to find whacky includes that we might be overlooking (e.g. using macros
+# or defines).
+EXOTIC_INCLUDE_REGEX = re.compile('#\s*include\s+[^"<\s].+')
+
+
+def GetIncludedSources(file_path, source_dir, include_set, depth = 0):
+  """ Recurse over include tree, accumulating absolute paths to all included
+  files (including the seed file) in include_set.
+
+  Pass in the set returned from previous calls to avoid re-walking parts of the
+  tree. Given file_path may be relative (to options.src_dir) or absolute.
+
+  NOTE: This algorithm is greedy. It does not know which includes may be
+  excluded due to compile-time defines, so it considers any mentioned include.
+
+  NOTE: This algorithm makes hard assumptions about the include search paths.
+  Paths are checked in the order:
+  1. Directory of the file containing the #include directive
+  2. Directory specified by source_dir
+
+  NOTE: Files listed in IGNORED_INCLUDE_FILES will be ignored if not found. See
+  reasons at definition for IGNORED_INCLUDE_FILES.
+  """
+  # Use options.source_dir to correctly resolve relative file path. Use only
+  # absolute paths in the set to avoid same-name-errors.
+  if not os.path.isabs(file_path):
+    file_path = os.path.abspath(os.path.join(source_dir, file_path))
+
+  current_dir = os.path.dirname(file_path)
+
+  # Already processed this file, bail out.
+  if file_path in include_set:
+    return include_set
+
+  include_set.add(file_path)
+
+  for line in open(file_path):
+    include_match = INCLUDE_REGEX.search(line)
+
+    if not include_match:
+      if EXOTIC_INCLUDE_REGEX.search(line):
+        print 'WARNING: Investigate whacky include line:', line
+      continue;
+
+    include_file_path = include_match.group(1)
+
+    # These may or may not be where the file lives. Just storing temps here
+    # and we'll checking their validity below.
+    include_path_in_current_dir = os.path.join(current_dir, include_file_path)
+    include_path_in_source_dir = os.path.join(source_dir, include_file_path)
+    resolved_include_path = '';
+
+    # Check if file is in current directory.
+    if os.path.isfile(include_path_in_current_dir):
+      resolved_include_path = include_path_in_current_dir;
+    # Else, check source_dir (should be FFmpeg root).
+    elif os.path.isfile(include_path_in_source_dir):
+      resolved_include_path = include_path_in_source_dir
+    # Else, we couldn't find it :(.
+    elif include_file_path in IGNORED_INCLUDE_FILES:
+      continue
+    else:
+      exit('Failed to find file', include_file_path)
+
+    # At this point we've found the file. Check if its in our ignore list which
+    # means that the list should be updated to no longer mention this file.
+    if include_file_path in IGNORED_INCLUDE_FILES:
+      print('Found %s in IGNORED_INCLUDE_FILES. Consider updating the list '
+            'to remove this file.' % str(include_file_path))
+
+    GetIncludedSources(resolved_include_path, source_dir, include_set, depth + 1)
+
+
+def CheckLicenseForSource(source, source_dir, print_licenses):
+  # Assumed to be two back from source_dir (e.g. third_party/ffmpeg/../..).
+  source_root = os.path.abspath(
+      os.path.join(source_dir, os.path.pardir, os.path.pardir))
+
+  licensecheck_path = os.path.abspath(os.path.join(
+      source_root, 'third_party', 'devscripts', 'licensecheck.pl'));
+  if not os.path.exists(licensecheck_path):
+    exit('Could not find licensecheck.pl: ' + str(licensecheck_path))
+
+  check_process = subprocess.Popen([licensecheck_path,
+                                    '-l', '100',
+                                    os.path.abspath(source)],
+                                    stdout=subprocess.PIPE,
+                                    stderr=subprocess.PIPE)
+  stdout, stderr = check_process.communicate()
+
+  # Get the filename and license out of the stdout. stdout is expected to be
+  # "/abspath/to/file: *No copyright* SOME LICENSE".
+  filename, license = stdout.split(':', 1)
+  license = license.replace('*No copyright*', '').strip()
+  rel_file_path = os.path.relpath(filename, os.path.abspath(source_dir))
+
+  if (license in LICENSE_WHITELIST or
+     (license == 'UNKNOWN' and rel_file_path in UNKNOWN_WHITELIST)):
+    if print_licenses:
+      print filename, ':', license
+    return True
+
+  print 'UNEXPECTED LICENSE: %s: %s' % (filename, license)
+  return False
+
+
+def CheckLicensesForStaticLinking(disjoint_sets, source_dir, print_licenses):
+  # Build up set of all sources and includes.
+  sources_to_check = set()
+  for source_set in disjoint_sets:
+    for source in source_set.sources:
+      GetIncludedSources(source, source_dir, sources_to_check)
+
+  # Check licenses for all included sources.
+  all_checks_passed = True
+  for source in sources_to_check:
+    if not CheckLicenseForSource(source, source_dir, print_licenses):
+      all_checks_passed = False
+  return all_checks_passed
+
+# Lists of files that are exempt from searching in GetIncludeSources.
+IGNORED_INCLUDE_FILES = [
+  # Chromium generated files
+  'config.h',
+  os.path.join('libavutil', 'avconfig.h'),
+  os.path.join('libavutil', 'ffversion.h'),
+
   # Unused un-generated files (includes that get ifdef'ed out)
   os.path.join('libavcodec', 'aacps_tables.h'),
   os.path.join('libavcodec', 'aacsbr_tables.h'),
@@ -809,6 +978,7 @@ def main():
 
   sets = CreatePairwiseDisjointSets(sets)
 
+<<<<<<< HEAD   (8b5211 First try at static linking for GN)
   if len(sets) is 0:
     exit('ERROR: failed to find any source sets. ' +
          'Are build_dir ({0}) and/or source_dir ({1}) options correct?'.format(
@@ -819,6 +989,28 @@ def main():
     print 'License checks passed.'
 
     # Open for writing.
+=======
+  if not sets:
+    exit('ERROR: failed to find any source sets. ' +
+         'Are build_dir (%s) and/or source_dir (%s) options correct?' %
+              (options.build_dir, options.source_dir))
+
+  if not CheckLicensesForStaticLinking(sets, source_dir,
+                                       options.print_licenses):
+    exit ('GENERATE FAILED: invalid licenses detected.')
+
+  print 'License checks passed.'
+
+  # Open for writing.
+  if options.output_gn:
+    outfile = 'ffmpeg_generated.gni'
+  else:
+    outfile = 'ffmpeg_generated.gypi'
+  output_name = os.path.join(options.source_dir, outfile)
+  print 'Output:', output_name
+
+  with open(output_name, 'w') as fd:
+>>>>>>> BRANCH (1e153e Add license checks for static linking to generate_gyp.py)
     if options.output_gn:
       outfile = 'ffmpeg_generated.gni'
     else:
