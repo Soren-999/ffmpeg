@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "cd8d8546_9aff6a77",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 341,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-05-16T03:04:41Z",
+      "side": 1,
+      "message": "Removed.",
+      "parentUuid": "0da4fdb8_779e5f3a",
+      "revId": "2e84fbbfc6ff27aea57ba92f4ba9d899ac701a34",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "eda6c9c2_ae595217",
         "filename": "BUILD.gn",
         "patchSetId": 1
@@ -30,6 +48,24 @@
       "writtenOn": "2015-05-14T21:51:30Z",
       "side": 1,
       "message": "Ditto?",
+      "revId": "2e84fbbfc6ff27aea57ba92f4ba9d899ac701a34",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cdabc59c_7e1491c6",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 346,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-05-16T03:04:41Z",
+      "side": 1,
+      "message": "Removed as part of your change to fix MSVC",
+      "parentUuid": "eda6c9c2_ae595217",
       "revId": "2e84fbbfc6ff27aea57ba92f4ba9d899ac701a34",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "eda6c9c2_511fa715",
+        "filename": "chromium/scripts/generate_gyp_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 178,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-05-16T03:04:41Z",
+      "side": 1,
+      "message": "sgtm, will come back to this.",
+      "parentUuid": "0da4fdb8_b790c71b",
+      "revId": "2e84fbbfc6ff27aea57ba92f4ba9d899ac701a34",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0da4fdb8_376697da",
         "filename": "ffmpeg.gyp",
         "patchSetId": 1
@@ -64,6 +118,24 @@
       "writtenOn": "2015-05-14T21:51:30Z",
       "side": 1,
       "message": "If it passes then yes. Okay to do in later patch though.",
+      "revId": "2e84fbbfc6ff27aea57ba92f4ba9d899ac701a34",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "eda6c9c2_f13c1b92",
+        "filename": "ffmpeg.gyp",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-05-16T03:04:41Z",
+      "side": 1,
+      "message": "Will do it later. Made a note to myself.",
+      "parentUuid": "0da4fdb8_376697da",
       "revId": "2e84fbbfc6ff27aea57ba92f4ba9d899ac701a34",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -87,6 +159,24 @@
     },
     {
       "key": {
+        "uuid": "0da4fdb8_b7528769",
+        "filename": "ffmpeg.gyp",
+        "patchSetId": 1
+      },
+      "lineNbr": 272,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-05-16T03:04:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "eda6c9c2_4ef62660",
+      "revId": "2e84fbbfc6ff27aea57ba92f4ba9d899ac701a34",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cd8d8546_44be0748",
         "filename": "ffmpeg.gyp",
         "patchSetId": 1
@@ -98,6 +188,24 @@
       "writtenOn": "2015-05-14T21:51:30Z",
       "side": 1,
       "message": "Fix this and the comment below?",
+      "revId": "2e84fbbfc6ff27aea57ba92f4ba9d899ac701a34",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "eda6c9c2_d19e3765",
+        "filename": "ffmpeg.gyp",
+        "patchSetId": 1
+      },
+      "lineNbr": 290,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-05-16T03:04:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cd8d8546_44be0748",
       "revId": "2e84fbbfc6ff27aea57ba92f4ba9d899ac701a34",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -121,6 +229,24 @@
     },
     {
       "key": {
+        "uuid": "cd8d8546_3f6ca887",
+        "filename": "ffmpeg.gyp",
+        "patchSetId": 1
+      },
+      "lineNbr": 409,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-05-16T03:04:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0da4fdb8_d73f0b84",
+      "revId": "2e84fbbfc6ff27aea57ba92f4ba9d899ac701a34",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cd8d8546_a4cdeb06",
         "filename": "ffmpeg.gyp",
         "patchSetId": 1
@@ -132,6 +258,24 @@
       "writtenOn": "2015-05-14T21:51:30Z",
       "side": 1,
       "message": "Probably not now that we\u0027re a static library.",
+      "revId": "2e84fbbfc6ff27aea57ba92f4ba9d899ac701a34",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0da4fdb8_9a6beaec",
+        "filename": "ffmpeg.gyp",
+        "patchSetId": 1
+      },
+      "lineNbr": 412,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-05-16T03:04:41Z",
+      "side": 1,
+      "message": "Done. Agree. I re-read the help on this and I think it was because we needed these actions to generate the stubs files for the dependent media target.",
+      "parentUuid": "cd8d8546_a4cdeb06",
       "revId": "2e84fbbfc6ff27aea57ba92f4ba9d899ac701a34",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
