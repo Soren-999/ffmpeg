@@ -281,6 +281,7 @@
                 '-fno-math-errno',
                 '-fno-signed-zeros',
                 '-fno-tree-vectorize',
+                '-fvisibility=hidden',
               ],
               'cflags!': [
                 # Ensure the symbols are exported.
@@ -346,7 +347,7 @@
                 ],
               },
               'xcode_settings': {
-                'GCC_SYMBOLS_PRIVATE_EXTERN': 'NO',  # No -fvisibility=hidden
+                'GCC_SYMBOLS_PRIVATE_EXTERN': 'YES',  # No -fvisibility=hidden
                 'DYLIB_INSTALL_NAME_BASE': '@loader_path',
                 'LIBRARY_SEARCH_PATHS': [
                   '<(shared_generated_dir)'
