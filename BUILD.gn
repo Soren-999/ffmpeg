@@ -270,13 +270,7 @@ if (build_ffmpegsumo) {
         "-fno-tree-vectorize",
         "-fomit-frame-pointer",
       ]
-      # Ensure the symbols are exported.
-      #
-      # TODO(ajwong): Manually tag the API that we use to be
-      # exported.
-      configs -= [ "//build/config/gcc:symbol_visibility_hidden" ]
       ldflags = [
-        "-Wl,-Bsymbolic",
         "-L", rebase_path(target_gen_dir, root_build_dir),
       ]
       libs = [
@@ -326,12 +320,6 @@ if (build_ffmpegsumo) {
 #                'libraries': [
 #                  '$(SDKROOT)/usr/lib/libz.dylib',
 #                ],
-      # Ensure the symbols are exported.
-      #
-      # TODO(ajwong): Manually tag the API that we use to be exported.
-      if (!is_win) {
-        configs -= [ "//build/config/gcc:symbol_visibility_hidden" ]
-      }
 # TODO(ajwong): How to handle @loader_path?
 #              'xcode_settings': {
 #                'DYLIB_INSTALL_NAME_BASE': '@loader_path',
@@ -439,7 +427,6 @@ if (is_win) {
       "$target_gen_dir/$stubs_filename_root.cc",
       "$target_gen_dir/$stubs_filename_root.h",
     ]
-    configs -= [ "//build/config/gcc:symbol_visibility_hidden" ]
     defines = [
       "__STDC_CONSTANT_MACROS",  # FFmpeg uses INT64_C.
     ]
