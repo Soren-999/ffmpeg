@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8d162dff_48a14fec",
+        "filename": "README.chromium",
+        "patchSetId": 2
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-05-26T16:40:51Z",
+      "side": 1,
+      "message": "Point to chromium-review?",
+      "revId": "f446fa12097b5eff4fce08fe83aba24f56dac99a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4daef5fa_47dcace5",
+        "filename": "README.chromium",
+        "patchSetId": 2
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-05-26T16:40:51Z",
+      "side": 1,
+      "message": "Maybe just add a new chromium/scripts/install-commit-hook.sh ?",
+      "revId": "f446fa12097b5eff4fce08fe83aba24f56dac99a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
