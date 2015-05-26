@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4d0995dc_cf1b8cf2",
+        "filename": "chromium/scripts/install_commit_msg_hook.sh",
+        "patchSetId": 3
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-05-26T21:47:08Z",
+      "side": 1,
+      "message": "Needs copyright title and bash script designator.",
+      "revId": "98749739bdc4c11a55669d9d7d1ee171e9f6513b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
