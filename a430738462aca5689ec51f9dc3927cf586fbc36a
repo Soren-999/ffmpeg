@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "39d588cf_a4a04f7d",
+        "filename": "compat/strtod.c",
+        "patchSetId": 5
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1119171
+      },
+      "writtenOn": "2015-06-02T20:59:12Z",
+      "side": 1,
+      "message": "Should we add a comment about why we have to do this and update chromium/patches/README?",
+      "revId": "a430738462aca5689ec51f9dc3927cf586fbc36a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
