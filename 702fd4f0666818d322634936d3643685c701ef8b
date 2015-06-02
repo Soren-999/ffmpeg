@@ -59,6 +59,23 @@
     },
     {
       "key": {
+        "uuid": "39d588cf_5fd12dc4",
+        "filename": "chromium/scripts/install_commit_msg_hook.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1119171
+      },
+      "writtenOn": "2015-06-02T21:52:49Z",
+      "side": 1,
+      "message": "Usually you should prefer $() for command substitution over backticks (it nests and is more readable). It\u0027s mentioned in this style guide: http://google.github.io/styleguide/shell.xml?showone\u003dCommand_Substitution#Command_Substitution",
+      "revId": "702fd4f0666818d322634936d3643685c701ef8b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "39d588cf_9fb79528",
         "filename": "chromium/scripts/win_env.sh",
         "patchSetId": 2
