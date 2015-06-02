@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b97b38ac_61880170",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-02T21:39:56Z",
+      "side": 1,
+      "message": "Add x86inc.asm to yasm_includes for this setup as well?",
+      "revId": "702fd4f0666818d322634936d3643685c701ef8b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "59d23ce8_0854d04a",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 744,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-02T21:39:56Z",
+      "side": 1,
+      "message": "Remove semicolon?",
+      "range": {
+        "startLine": 744,
+        "startChar": 28,
+        "endLine": 744,
+        "endChar": 31
+      },
+      "revId": "702fd4f0666818d322634936d3643685c701ef8b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b97b38ac_418ce58c",
+        "filename": "chromium/scripts/generate_gyp_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-02T21:39:56Z",
+      "side": 1,
+      "message": "Does this pass now?",
+      "revId": "702fd4f0666818d322634936d3643685c701ef8b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
