@@ -16,6 +16,24 @@
       "revId": "1778c54fe0bac092cc44826c6dd8b8640c6ccf71",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d96c6c17_619f6f68",
+        "filename": "README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2015-06-04T23:49:30Z",
+      "side": 1,
+      "message": "Seems to work without that hook too. I deleted this paragraph.",
+      "parentUuid": "d96c6c17_d3bbc02e",
+      "revId": "1778c54fe0bac092cc44826c6dd8b8640c6ccf71",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
