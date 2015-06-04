@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d96c6c17_d3bbc02e",
+        "filename": "README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-04T21:24:17Z",
+      "side": 1,
+      "message": "Is this step still necessary? Or does git cl upload now attach the right Change-Id too?",
+      "revId": "1778c54fe0bac092cc44826c6dd8b8640c6ccf71",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

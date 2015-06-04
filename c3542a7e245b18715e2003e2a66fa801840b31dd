@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f955b039_a93b3f89",
+        "filename": "codereview.settings",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-04T21:24:17Z",
+      "side": 0,
+      "message": "Can we keep the feature-media-reviews@chromium.org?",
+      "revId": "c3542a7e245b18715e2003e2a66fa801840b31dd",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
