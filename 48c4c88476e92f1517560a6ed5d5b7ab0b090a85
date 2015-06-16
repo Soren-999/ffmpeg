@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "594a3c43_21f258e5",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 281,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-16T00:57:32Z",
+      "side": 1,
+      "message": "Need to add theora,vp8 back somewhere so other builds work.",
+      "revId": "48c4c88476e92f1517560a6ed5d5b7ab0b090a85",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b98a589d_fcd72030",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 308,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-16T00:57:32Z",
+      "side": 1,
+      "message": "This breaks ChromiumOS arm, I think instead we want to pull out all the flags that are the same between CrOS and Android into the common section, then have Clank and Clankium for when proprietary codecs is set and not set respectively.",
+      "revId": "48c4c88476e92f1517560a6ed5d5b7ab0b090a85",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "796d40b3_02871418",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 340,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-16T00:57:32Z",
+      "side": 1,
+      "message": "This is the same setting used by Android for compiling elsewhere, so I think it\u0027s correct.",
+      "revId": "48c4c88476e92f1517560a6ed5d5b7ab0b090a85",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "796d40b3_020e343c",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 341,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-16T00:57:32Z",
+      "side": 1,
+      "message": "Seems we want to add \"-mtune\u003dgeneric-armv7-a\" here as well (from looking at what ninja spits out for a .cc file using the -v command).",
+      "revId": "48c4c88476e92f1517560a6ed5d5b7ab0b090a85",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "594a3c43_41ef5cfa",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 522,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-16T00:57:32Z",
+      "side": 1,
+      "message": "Do things work without the h264 parser right now?",
+      "revId": "48c4c88476e92f1517560a6ed5d5b7ab0b090a85",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
