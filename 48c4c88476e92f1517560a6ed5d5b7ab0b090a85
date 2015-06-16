@@ -36,6 +36,29 @@
     },
     {
       "key": {
+        "uuid": "597cfc56_d38de804",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 335,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2015-06-16T15:33:03Z",
+      "side": 1,
+      "message": "not sure that we want to turn off ffmpeg\u0027s neon support.  not all v7a support neon, but ffmpeg is supposed to be able to figure it out at runtime.\n\nnote that this doesn\u0027t apply to -mfpu.  that probably is set properly as vfp*.",
+      "range": {
+        "startLine": 335,
+        "startChar": 13,
+        "endLine": 335,
+        "endChar": 27
+      },
+      "revId": "48c4c88476e92f1517560a6ed5d5b7ab0b090a85",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "796d40b3_02871418",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 2
@@ -47,6 +70,24 @@
       "writtenOn": "2015-06-16T00:57:32Z",
       "side": 1,
       "message": "This is the same setting used by Android for compiling elsewhere, so I think it\u0027s correct.",
+      "revId": "48c4c88476e92f1517560a6ed5d5b7ab0b090a85",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "597cfc56_73c17c21",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 340,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2015-06-16T15:33:03Z",
+      "side": 1,
+      "message": "it also means \"entirely software floating point\", which is unfortunate.  if we\u0027re targeting v7a (-march, above), then i\u0027m not sure why this isn\u0027t \u0027softfp\u0027.  that uses the same calling conventions as soft, but use the fpu to do the work.\n\ni think that v7a implies fpu.\n\nwe don\u0027t want hardfp.",
+      "parentUuid": "796d40b3_02871418",
       "revId": "48c4c88476e92f1517560a6ed5d5b7ab0b090a85",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -81,6 +122,29 @@
       "writtenOn": "2015-06-16T00:57:32Z",
       "side": 1,
       "message": "Do things work without the h264 parser right now?",
+      "revId": "48c4c88476e92f1517560a6ed5d5b7ab0b090a85",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "796d40b3_cd8c6d40",
+        "filename": "ffmpeg_generated.gypi",
+        "patchSetId": 2
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2015-06-16T15:33:03Z",
+      "side": 1,
+      "message": "not sure if this should be included in the cl.",
+      "range": {
+        "startLine": 5,
+        "startChar": 21,
+        "endLine": 5,
+        "endChar": 34
+      },
       "revId": "48c4c88476e92f1517560a6ed5d5b7ab0b090a85",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
