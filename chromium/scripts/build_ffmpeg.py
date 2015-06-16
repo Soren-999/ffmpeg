@@ -254,11 +254,11 @@ def main(argv):
       '--disable-vdpau',
 
       # Common codecs.
-      '--enable-decoder=theora,vorbis,vp8',
+      '--enable-decoder=theora,vorbis,vp8,vp9',
       '--enable-decoder=pcm_u8,pcm_s16le,pcm_s24le,pcm_f32le',
       '--enable-decoder=pcm_s16be,pcm_s24be,pcm_mulaw,pcm_alaw',
       '--enable-demuxer=ogg,matroska,wav',
-      '--enable-parser=opus,vp3,vorbis,vp8',
+      '--enable-parser=opus,vp3,vorbis,vp8,vp9',
   ])
 
   # --optflags doesn't append multiple entries, so set all at once.
