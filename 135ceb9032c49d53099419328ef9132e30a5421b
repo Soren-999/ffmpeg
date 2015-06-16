@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "796d40b3_f2810105",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 372,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-16T23:48:21Z",
+      "side": 1,
+      "message": "If I drop it, we won\u0027t get an error for non-x64 arch.",
+      "parentUuid": "796d40b3_3267f91b",
+      "range": {
+        "startLine": 372,
+        "startChar": 7,
+        "endLine": 372,
+        "endChar": 18
+      },
+      "revId": "135ceb9032c49d53099419328ef9132e30a5421b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f95690ec_4374c646",
         "filename": "chromium/scripts/generate_gyp.py",
         "patchSetId": 2
@@ -36,6 +60,30 @@
       "writtenOn": "2015-06-16T23:42:51Z",
       "side": 1,
       "message": "nit: You could drop \u0027edit\u0027 -\u003e and then its 80 chars :D",
+      "range": {
+        "startLine": 18,
+        "startChar": 80,
+        "endLine": 18,
+        "endChar": 113
+      },
+      "revId": "135ceb9032c49d53099419328ef9132e30a5421b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "597cfc56_c5efd626",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-16T23:48:21Z",
+      "side": 1,
+      "message": "I\u0027d need to drop more than edit to get it to 80 chars, I\u0027ve linked specifically to the heading on building ffmpeg for all platforms.",
+      "parentUuid": "f95690ec_4374c646",
       "range": {
         "startLine": 18,
         "startChar": 80,
