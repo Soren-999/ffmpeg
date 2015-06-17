@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "99abd4ef_4667961a",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-17T20:58:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b99c18d9_f987425d",
+      "revId": "17d7bded281b8c712451d82c34f93969bc80d892",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "99abd4ef_fbd61bed",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 2
@@ -30,6 +48,24 @@
       "writtenOn": "2015-06-17T04:04:00Z",
       "side": 1,
       "message": "Extract l.291 - l.324 as a SetupAndroidToolchain() method.",
+      "revId": "17d7bded281b8c712451d82c34f93969bc80d892",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "19b8c43c_05b5803d",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 291,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-17T20:58:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "99abd4ef_fbd61bed",
       "revId": "17d7bded281b8c712451d82c34f93969bc80d892",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -70,6 +106,24 @@
     },
     {
       "key": {
+        "uuid": "39b10858_807160d8",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 370,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-17T20:58:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f9ba1036_be3be58c",
+      "revId": "17d7bded281b8c712451d82c34f93969bc80d892",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "19b8c43c_ca4f073a",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 2
@@ -81,6 +135,24 @@
       "writtenOn": "2015-06-17T04:04:00Z",
       "side": 1,
       "message": "Move into l.395",
+      "revId": "17d7bded281b8c712451d82c34f93969bc80d892",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "39b10858_606efcf5",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 384,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-17T20:58:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "19b8c43c_ca4f073a",
       "revId": "17d7bded281b8c712451d82c34f93969bc80d892",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -122,6 +194,30 @@
       "side": 1,
       "message": "Yes, it\u0027s a bug, noted by my opaque comment above, though it seems to work.",
       "parentUuid": "597cfc56_3a1420ce",
+      "range": {
+        "startLine": 392,
+        "startChar": 13,
+        "endLine": 392,
+        "endChar": 42
+      },
+      "revId": "17d7bded281b8c712451d82c34f93969bc80d892",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "19b8c43c_e5b95c3b",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 392,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-17T20:58:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b99c18d9_2a4a062a",
       "range": {
         "startLine": 392,
         "startChar": 13,
@@ -181,6 +277,30 @@
     },
     {
       "key": {
+        "uuid": "39b10858_e0382c00",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 397,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-17T20:58:59Z",
+      "side": 1,
+      "message": "It defaults to on, lets leave it for now. Sent an email to chromium-dev about it.",
+      "parentUuid": "99abd4ef_261d2a98",
+      "range": {
+        "startLine": 397,
+        "startChar": 25,
+        "endLine": 397,
+        "endChar": 30
+      },
+      "revId": "17d7bded281b8c712451d82c34f93969bc80d892",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b99c18d9_b9649a41",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 2
@@ -192,6 +312,24 @@
       "writtenOn": "2015-06-17T04:04:00Z",
       "side": 1,
       "message": "Add NOTREACHED() for target_os \u003d\u003d android.",
+      "revId": "17d7bded281b8c712451d82c34f93969bc80d892",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "39b10858_404e588c",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 410,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-17T20:58:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b99c18d9_b9649a41",
       "revId": "17d7bded281b8c712451d82c34f93969bc80d892",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
