@@ -1,0 +1,106 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b99c18d9_f987425d",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-17T04:04:00Z",
+      "side": 1,
+      "message": "Actually, we don\u0027t need this, since android is an \u0027os\u0027 target, we can just reuse Chromium and Chrome!",
+      "revId": "17d7bded281b8c712451d82c34f93969bc80d892",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "99abd4ef_fbd61bed",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 291,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-17T04:04:00Z",
+      "side": 1,
+      "message": "Extract l.291 - l.324 as a SetupAndroidToolchain() method.",
+      "revId": "17d7bded281b8c712451d82c34f93969bc80d892",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f9ba1036_de3a2986",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 323,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-17T04:04:00Z",
+      "side": 1,
+      "message": "There\u0027s a --target-os\u003dandroid, should we use it?",
+      "revId": "17d7bded281b8c712451d82c34f93969bc80d892",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f9ba1036_be3be58c",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 370,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-17T04:04:00Z",
+      "side": 1,
+      "message": "Add note about neon-support needing access to /proc/cpuinfo to work at runtime.  Patch out for that here:\n\nhttps://codereview.chromium.org/1183733005/",
+      "revId": "17d7bded281b8c712451d82c34f93969bc80d892",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "19b8c43c_ca4f073a",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 384,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-17T04:04:00Z",
+      "side": 1,
+      "message": "Move into l.395",
+      "revId": "17d7bded281b8c712451d82c34f93969bc80d892",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b99c18d9_b9649a41",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 410,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-17T04:04:00Z",
+      "side": 1,
+      "message": "Add NOTREACHED() for target_os \u003d\u003d android.",
+      "revId": "17d7bded281b8c712451d82c34f93969bc80d892",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
