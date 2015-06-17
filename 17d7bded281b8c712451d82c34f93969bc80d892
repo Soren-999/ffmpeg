@@ -110,6 +110,30 @@
     },
     {
       "key": {
+        "uuid": "b99c18d9_2a4a062a",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 392,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-17T16:13:29Z",
+      "side": 1,
+      "message": "Yes, it\u0027s a bug, noted by my opaque comment above, though it seems to work.",
+      "parentUuid": "597cfc56_3a1420ce",
+      "range": {
+        "startLine": 392,
+        "startChar": 13,
+        "endLine": 392,
+        "endChar": 42
+      },
+      "revId": "17d7bded281b8c712451d82c34f93969bc80d892",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "597cfc56_9ad1ac76",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 2
@@ -121,6 +145,30 @@
       "writtenOn": "2015-06-17T14:56:48Z",
       "side": 1,
       "message": "do we need --enable-neon for arm64?  i have no idea if aarch64 turns it on or not.",
+      "range": {
+        "startLine": 397,
+        "startChar": 25,
+        "endLine": 397,
+        "endChar": 30
+      },
+      "revId": "17d7bded281b8c712451d82c34f93969bc80d892",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "99abd4ef_261d2a98",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 397,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-17T16:13:29Z",
+      "side": 1,
+      "message": "I think it defaulted on, which may or may not be what we want, I\u0027ll have some checking to do.",
+      "parentUuid": "597cfc56_9ad1ac76",
       "range": {
         "startLine": 397,
         "startChar": 25,
