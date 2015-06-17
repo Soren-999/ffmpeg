@@ -59,6 +59,30 @@
     },
     {
       "key": {
+        "uuid": "b98a589d_11974e9c",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 335,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-17T01:51:05Z",
+      "side": 1,
+      "message": "Fixed in my takeover CL.",
+      "parentUuid": "597cfc56_d38de804",
+      "range": {
+        "startLine": 335,
+        "startChar": 13,
+        "endLine": 335,
+        "endChar": 27
+      },
+      "revId": "48c4c88476e92f1517560a6ed5d5b7ab0b090a85",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "796d40b3_02871418",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 2
@@ -88,6 +112,24 @@
       "side": 1,
       "message": "it also means \"entirely software floating point\", which is unfortunate.  if we\u0027re targeting v7a (-march, above), then i\u0027m not sure why this isn\u0027t \u0027softfp\u0027.  that uses the same calling conventions as soft, but use the fpu to do the work.\n\ni think that v7a implies fpu.\n\nwe don\u0027t want hardfp.",
       "parentUuid": "796d40b3_02871418",
+      "revId": "48c4c88476e92f1517560a6ed5d5b7ab0b090a85",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b98a589d_5191d6a3",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 340,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-17T01:51:05Z",
+      "side": 1,
+      "message": "Yeah, looks like there\u0027s an internal bug about this: https://b.corp.google.com/u/0/issues/17561821",
+      "parentUuid": "597cfc56_73c17c21",
       "revId": "48c4c88476e92f1517560a6ed5d5b7ab0b090a85",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
