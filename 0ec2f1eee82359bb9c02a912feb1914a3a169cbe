@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f95690ec_c3e1964a",
+        "filename": "ffmpeg.gyp",
+        "patchSetId": 3
+      },
+      "lineNbr": 275,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-17T00:04:42Z",
+      "side": 0,
+      "message": "It looks like common.gypi specifies -mfpu\u003dvfp for arm_version\u003d\u003d6.  ihf@ are we still building any v6 boards?",
+      "revId": "0ec2f1eee82359bb9c02a912feb1914a3a169cbe",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
