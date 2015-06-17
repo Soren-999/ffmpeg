@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5e36a2df_52bb9413",
+        "filename": "chromium/config/Chrome/android/arm/config.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-17T21:06:38Z",
+      "side": 1,
+      "message": "Seems like this may still be wrong... Not sure why it didn\u0027t pick up the --enable-neon with the vfp fpu option.  Possibly since we compile .S sources with gcc setting the fpu like we did prevents those from being correctly assembled.\n\nIf we want this we may need to split out the .S files and ensure they get compiled with -mfpu\u003dneon and then munge this value such that HAVE_NEON_EXTERNAL is 1, while HAVE_NEON_INLINE remains 0.",
+      "revId": "798c52e0049ee7b4e3d6befe5fdacb7da62ccae8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
