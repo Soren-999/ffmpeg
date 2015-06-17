@@ -16,6 +16,24 @@
       "revId": "0ec2f1eee82359bb9c02a912feb1914a3a169cbe",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "597cfc56_57a53d8a",
+        "filename": "ffmpeg.gyp",
+        "patchSetId": 3
+      },
+      "lineNbr": 275,
+      "author": {
+        "id": 1000221
+      },
+      "writtenOn": "2015-06-17T00:26:17Z",
+      "side": 0,
+      "message": "There is no shipping Chromebook that needs it. But there might be embedded devices that rely on it, so changing this in common.gypi may not be good. In particular in the chroot ./overlay-raspberrypi/toolchain.conf it is used. Maybe Gaurav knows more if there is anything that needs v6 Chromium/content shell builds?\n\nI think ChromeOS doesn\u0027t need the flags defined here. It has its own way of setting compile flags, like release_extra_cflags or directly. So on that side it should be good.",
+      "parentUuid": "f95690ec_c3e1964a",
+      "revId": "0ec2f1eee82359bb9c02a912feb1914a3a169cbe",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
