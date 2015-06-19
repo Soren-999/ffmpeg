@@ -74,6 +74,7 @@
     ],
 
     'build_ffmpegsumo%': 1,
+    'ffmpeg_component%': '<(component)',
 
     # Locations for generated artifacts.
     'shared_generated_dir': '<(SHARED_INTERMEDIATE_DIR)/third_party/ffmpeg',
@@ -161,7 +162,7 @@
 
   'targets': [{
     'target_name': 'ffmpeg',
-    'type': '<(component)',
+    'type': '<(ffmpeg_component)',
     'variables': {
       # Path to platform configuration files.
       'platform_config_root': 'chromium/config/<(ffmpeg_branding)/<(os_config)/<(ffmpeg_config)',
@@ -323,7 +324,7 @@
                 ],
               },
               'conditions': [
-                ['component == "shared_library"', {
+                ['ffmpeg_component == "shared_library"', {
                   # Export all symbols when building as component.
                   'cflags!': [
                     '-fvisibility=hidden',
@@ -377,7 +378,7 @@
                     ],
                   },
                 }],
-                ['component == "shared_library"', {
+                ['ffmpeg_component == "shared_library"', {
                   'xcode_settings': {
                     # GCC version of no -fvisiliity=hidden. Ensures that all
                     # symbols are exported for component builds.
@@ -431,7 +432,7 @@
                     4267
                   ],
                 }],
-                ['component == "shared_library"', {
+                ['ffmpeg_component == "shared_library"', {
                   # Fix warnings about a local symbol being inefficiently imported.
                   'msvs_settings': {
                     'VCCLCompilerTool': {
