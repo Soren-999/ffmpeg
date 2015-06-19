@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9e7adaa8_94e1d94b",
+        "filename": "ffmpeg.gyp",
+        "patchSetId": 4
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-06-19T20:27:31Z",
+      "side": 0,
+      "message": "With this block removed, our hard coding of thumb configure flags in build_ffmpeg.py is no longer mentioned in any gyp/gn files. Just curious, what would happen if CrOs switched to marm? Would everything still work? Should we document the ffmpeg config flag decision elsewhere now?",
+      "range": {
+        "startLine": 261,
+        "startChar": 18,
+        "endLine": 261,
+        "endChar": 22
+      },
+      "revId": "135ceb9032c49d53099419328ef9132e30a5421b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
