@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "1e67ca0f_d057522b",
+        "filename": "BUILD.gn",
+        "patchSetId": 4
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-06-19T21:37:52Z",
+      "side": 1,
+      "message": "stray \u0027t\u0027",
+      "range": {
+        "startLine": 1,
+        "startChar": 1,
+        "endLine": 1,
+        "endChar": 11
+      },
+      "revId": "798c52e0049ee7b4e3d6befe5fdacb7da62ccae8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5e36a2df_52bb9413",
         "filename": "chromium/config/Chrome/android/arm/config.h",
         "patchSetId": 4
@@ -13,6 +36,92 @@
       "writtenOn": "2015-06-17T21:06:38Z",
       "side": 1,
       "message": "Seems like this may still be wrong... Not sure why it didn\u0027t pick up the --enable-neon with the vfp fpu option.  Possibly since we compile .S sources with gcc setting the fpu like we did prevents those from being correctly assembled.\n\nIf we want this we may need to split out the .S files and ensure they get compiled with -mfpu\u003dneon and then munge this value such that HAVE_NEON_EXTERNAL is 1, while HAVE_NEON_INLINE remains 0.",
+      "revId": "798c52e0049ee7b4e3d6befe5fdacb7da62ccae8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1e67ca0f_b0a09eaf",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-06-19T21:37:52Z",
+      "side": 1,
+      "message": "nit: these could be os.pardir",
+      "range": {
+        "startLine": 22,
+        "startChar": 61,
+        "endLine": 22,
+        "endChar": 66
+      },
+      "revId": "798c52e0049ee7b4e3d6befe5fdacb7da62ccae8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3e700ec3_31633b10",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 401,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-06-19T21:37:52Z",
+      "side": 1,
+      "message": "My first time seeing a lot of the arm gcc stuff... I follow that if its not neon, we shouldn\u0027t set neon... but how do we know to set vfpv3-d16 in absense of neon? I\u0027m finding there are a ton of options for mfpu... why is vfpv3-d16 so common?",
+      "range": {
+        "startLine": 401,
+        "startChar": 36,
+        "endLine": 401,
+        "endChar": 45
+      },
+      "revId": "798c52e0049ee7b4e3d6befe5fdacb7da62ccae8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7e9c462a_61ffa0df",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 555,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-06-19T21:37:52Z",
+      "side": 1,
+      "message": "why do we exclude arm-neon? where do we build vfpv3-d16? Can you document?",
+      "range": {
+        "startLine": 555,
+        "startChar": 50,
+        "endLine": 555,
+        "endChar": 58
+      },
+      "revId": "798c52e0049ee7b4e3d6befe5fdacb7da62ccae8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5efea270_7245b8e8",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 578,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-06-19T21:37:52Z",
+      "side": 1,
+      "message": "ws",
       "revId": "798c52e0049ee7b4e3d6befe5fdacb7da62ccae8",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
