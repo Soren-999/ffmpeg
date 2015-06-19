@@ -88,6 +88,30 @@
     },
     {
       "key": {
+        "uuid": "feb756b3_30826ed9",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 401,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-19T21:50:37Z",
+      "side": 1,
+      "message": "This is just copied from what is specified when building an android arm build. You can find these flags in common.gypi.",
+      "parentUuid": "3e700ec3_31633b10",
+      "range": {
+        "startLine": 401,
+        "startChar": 36,
+        "endLine": 401,
+        "endChar": 45
+      },
+      "revId": "798c52e0049ee7b4e3d6befe5fdacb7da62ccae8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7e9c462a_61ffa0df",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 4
@@ -99,6 +123,30 @@
       "writtenOn": "2015-06-19T21:37:52Z",
       "side": 1,
       "message": "why do we exclude arm-neon? where do we build vfpv3-d16? Can you document?",
+      "range": {
+        "startLine": 555,
+        "startChar": 50,
+        "endLine": 555,
+        "endChar": 58
+      },
+      "revId": "798c52e0049ee7b4e3d6befe5fdacb7da62ccae8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "deae1265_ac45a765",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 555,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-19T21:50:37Z",
+      "side": 1,
+      "message": "Android should always be vfpv3-d16 w/ optional neon support; again this comes from common.gypi. Only CrOS specifies arm-neon.",
+      "parentUuid": "7e9c462a_61ffa0df",
       "range": {
         "startLine": 555,
         "startChar": 50,
