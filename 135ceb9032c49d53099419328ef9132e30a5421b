@@ -46,6 +46,30 @@
       "revId": "135ceb9032c49d53099419328ef9132e30a5421b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3e700ec3_07127561",
+        "filename": "ffmpeg.gyp",
+        "patchSetId": 4
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 1000221
+      },
+      "writtenOn": "2015-06-20T00:00:03Z",
+      "side": 0,
+      "message": "This is not needed for the build in the chroot. It may still be needed for the build in one of the waterfalls, but I doubt it. In any case we will see failure quickly.",
+      "parentUuid": "9e7adaa8_94e1d94b",
+      "range": {
+        "startLine": 261,
+        "startChar": 18,
+        "endLine": 261,
+        "endChar": 22
+      },
+      "revId": "135ceb9032c49d53099419328ef9132e30a5421b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
