@@ -1,0 +1,9 @@
+Code-Review+2: Chrome Cunningham <chcunningham@chromium.org>
+Commit-Queue+1: Chrome Cunningham <chcunningham@chromium.org>
+Verified+1: Dale Curtis <dalecurtis@chromium.org>
+Code-Review+2: Ilja Friedel <ihf@chromium.org>
+Submitted-by: Dale Curtis <dalecurtis@chromium.org>
+Submitted-at: Mon, 22 Jun 2015 20:33:44 +0000
+Reviewed-on: https://chromium-review.googlesource.com/278066
+Project: chromium/third_party/ffmpeg
+Branch: refs/heads/master
