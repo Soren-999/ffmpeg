@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "fe23d6e9_aabfafab",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-06-23T18:16:11Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fe23d6e9_4760ae2b",
+      "revId": "bfaaed997b508e0778cfbb55cc95891510b6b986",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5ecce27c_a2217e30",
         "filename": "BUILD.gn",
         "patchSetId": 1
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "5ecce27c_45327c31",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 371,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-06-23T18:16:11Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5ecce27c_a2217e30",
+      "revId": "bfaaed997b508e0778cfbb55cc95891510b6b986",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9e149a89_049eb6e7",
         "filename": "BUILD.gn",
         "patchSetId": 1
@@ -47,6 +83,24 @@
       "writtenOn": "2015-06-23T17:44:12Z",
       "side": 1,
       "message": "I guess this is what component becomes on a non-component build?",
+      "revId": "bfaaed997b508e0778cfbb55cc95891510b6b986",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fe23d6e9_4aeef380",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 379,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-06-23T18:16:11Z",
+      "side": 1,
+      "message": "My code search foo fails me in finding the actual behavior of component(...), but source_set (over static lib) is definitely the advise of the gyp language ref https://chromium.googlesource.com/chromium/src/tools/gn/+/HEAD/docs/language.md",
+      "parentUuid": "9e149a89_049eb6e7",
       "revId": "bfaaed997b508e0778cfbb55cc95891510b6b986",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
