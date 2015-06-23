@@ -54,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "de1a92b3_ad685e19",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 361,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-06-23T22:27:00Z",
+      "side": 1,
+      "message": "Changed to append in both places. Feels less fragile to me if its always append.",
+      "parentUuid": "7e0fe678_ccc4c3a2",
+      "revId": "bfaaed997b508e0778cfbb55cc95891510b6b986",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5ecce27c_a2217e30",
         "filename": "BUILD.gn",
         "patchSetId": 1
