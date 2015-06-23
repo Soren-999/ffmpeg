@@ -37,6 +37,23 @@
     },
     {
       "key": {
+        "uuid": "7e0fe678_ccc4c3a2",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 361,
+      "author": {
+        "id": 1119171
+      },
+      "writtenOn": "2015-06-23T19:37:44Z",
+      "side": 1,
+      "message": "You append in one branch and assign in the other branch below? Maybe you can just assign in both branches and remove this?",
+      "revId": "bfaaed997b508e0778cfbb55cc95891510b6b986",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5ecce27c_a2217e30",
         "filename": "BUILD.gn",
         "patchSetId": 1
