@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9e149a89_0a9fdf3c",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 350,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-23T19:51:27Z",
+      "side": 1,
+      "message": "Mixed style, use one space after [ for consistency, ditto for l.371.",
+      "revId": "1e8d300787a8d506e9d9c5964a4fe6ce4759e127",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "de1a92b3_c093e263",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 364,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-23T19:51:27Z",
+      "side": 1,
+      "message": "+\u003d ?",
+      "revId": "1e8d300787a8d506e9d9c5964a4fe6ce4759e127",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
