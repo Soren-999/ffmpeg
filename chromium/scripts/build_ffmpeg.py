@@ -232,6 +232,7 @@ def main(argv):
 
       # Disable hardware decoding options which will sometimes turn on
       # via autodetect.
+      '--disable-d3d11va',
       '--disable-dxva2',
       '--disable-vaapi',
       '--disable-vda',
