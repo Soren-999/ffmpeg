@@ -1,0 +1,113 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9e99fafb_024aaef7",
+        "filename": "chromium/config/Chrome/win/ia32/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 196,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-06-26T00:39:19Z",
+      "side": 1,
+      "message": "Here and elsewhere, does this now require d3d11 support for all users of chrom{e,ium} on windows?",
+      "range": {
+        "startLine": 196,
+        "startChar": 8,
+        "endLine": 196,
+        "endChar": 20
+      },
+      "revId": "0c8a3302801dcfc15763189004c67e7e91005bc3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9e99fafb_6259b2d1",
+        "filename": "chromium/config/Chrome/win/ia32/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 478,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-06-26T00:39:19Z",
+      "side": 1,
+      "message": "ditto",
+      "range": {
+        "startLine": 478,
+        "startChar": 8,
+        "endLine": 478,
+        "endChar": 22
+      },
+      "revId": "0c8a3302801dcfc15763189004c67e7e91005bc3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fe6116bc_bdae87ef",
+        "filename": "chromium/config/Chromium/mac/x64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 465,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-06-26T00:39:19Z",
+      "side": 1,
+      "message": "what does this cause? seems benign to me",
+      "range": {
+        "startLine": 465,
+        "startChar": 8,
+        "endLine": 465,
+        "endChar": 30
+      },
+      "revId": "0c8a3302801dcfc15763189004c67e7e91005bc3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "de8ff2ab_d2a414c4",
+        "filename": "libavcodec/autorename_libavcodec_aacdec.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 306,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-06-26T00:39:19Z",
+      "side": 1,
+      "message": "Please explain the context for this autorename portion of this patch. Is this maybe a cherry-pick of something upstream?",
+      "revId": "0c8a3302801dcfc15763189004c67e7e91005bc3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9e99fafb_422e7646",
+        "filename": "libavcodec/internal.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-06-26T00:39:19Z",
+      "side": 1,
+      "message": "Please add this to patches (or ideally, upstream it! :) )",
+      "range": {
+        "startLine": 60,
+        "startChar": 18,
+        "endLine": 60,
+        "endChar": 19
+      },
+      "revId": "0c8a3302801dcfc15763189004c67e7e91005bc3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
