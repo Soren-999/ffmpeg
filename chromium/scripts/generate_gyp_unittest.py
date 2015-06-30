@@ -215,6 +215,29 @@ class SourceSetUnittest(unittest.TestCase):
     string.index(a, 'current_cpu == "arm"')
     string.index(a, 'is_win')
 
+  def testComplexSourceListConditions(self):
+    # Create 2 sets with intersecting source 'a', but setup such that 'a'
+    # is only valid for combinations (x86 && windows) || (x64 && linux). The
+    # generated gyp stanza should then not allow for inclusion of the 'a' file
+    # for combinations like x86 && linux.
+    a = gg.SourceSet(set(['a']), set(['x86']), set(['chrome']), set(['win']))
+    b = gg.SourceSet(set(['a']), set(['x64']), set(['chrome']), set(['linux']))
+    disjoint_sets = gg.CreatePairwiseDisjointSets([a, b])
+
+    # This condition is bad because x86 && linux would pass. Admittedly a very
+    # fragile way to test this, but evaulating gn stanzas is hard, and it at
+    # least serves to document the motivation for the associated changes to
+    # our generate_gyp.py
+    bad_condition = ('(current_cpu == "x86" || current_cpu == "x64")'
+                     ' && (ffmpeg_branding == "Chromium")'
+                     ' && (is_win || is_linux)')
+
+    # Expect only a single set since the two original sets have the same source
+    # list.
+    self.assertEqual(1, len(disjoint_sets))
+
+    stanza = disjoint_sets[0].GenerateGnStanza()
+    self.assertEqual(string.find(stanza, bad_condition), -1)
 
   def assertEqualSets(self, actual, expected):
     # Do pairwise checks for easier debugging.
