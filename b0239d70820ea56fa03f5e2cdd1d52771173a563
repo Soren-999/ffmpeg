@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5383fd1c_fef06908",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 330,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-30T22:32:02Z",
+      "side": 1,
+      "message": "Surprised to see this included on Android? I guess maybe bionic doesn\u0027t have a correct stdtod impl?",
+      "revId": "b0239d70820ea56fa03f5e2cdd1d52771173a563",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b3a6f9d3_c3162ad4",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 391,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-06-30T22:32:02Z",
+      "side": 1,
+      "message": "This conditional has changed slightly, now all arm targets will include the neon code, which might fail compile...\n\nI think actually this should be \"(current_cpu \u003d\u003d \"arm\" \u0026\u0026 arm_use_neon) || is_android)\" but maybe it doesn\u0027t matter. Did you try to build the ffmpeg target within simplechrome for arm-generic?",
+      "revId": "b0239d70820ea56fa03f5e2cdd1d52771173a563",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
