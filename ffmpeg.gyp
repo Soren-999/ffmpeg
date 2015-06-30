@@ -225,6 +225,9 @@
               '-Wno-unused-label',
               # This fires on `av_assert0(!"valid element size")` in utils.c
               '-Wno-string-conversion',
+              # This fires on `pos_min` and `pos_max` in
+              # autorename_libavformat_utils.c
+              '-Wno-sometimes-uninitialized',
             ],
           },
           'cflags': [
