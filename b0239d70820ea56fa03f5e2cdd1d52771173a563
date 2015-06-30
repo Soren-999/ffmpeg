@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "33c4c97c_622f4c45",
+        "filename": "chromium/config/Chrome/win/ia32/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 196,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-06-30T22:36:50Z",
+      "side": 1,
+      "message": "This define is benign. It just means the system I built on \"has\" d3d. The other flag (config_d3d11va) is the important one (actually used in various h/c files) and you\u0027ll notice its now set to 0 because we now configure with \"--disable-d3d11va\"",
+      "range": {
+        "startLine": 196,
+        "startChar": 8,
+        "endLine": 196,
+        "endChar": 20
+      },
+      "revId": "b0239d70820ea56fa03f5e2cdd1d52771173a563",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5383fd1c_fef06908",
         "filename": "ffmpeg_generated.gni",
         "patchSetId": 1
