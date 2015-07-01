@@ -95,6 +95,24 @@
     },
     {
       "key": {
+        "uuid": "b3a6f9d3_314d18be",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 391,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-07-01T01:30:37Z",
+      "side": 1,
+      "message": "Make sure you\u0027re running ninja on the right output directory. I.e. ninja -C out_arm_generic/Release and not just out/Release.",
+      "parentUuid": "5383fd1c_9423c9b0",
+      "revId": "b0239d70820ea56fa03f5e2cdd1d52771173a563",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5383fd1c_1980f7d2",
         "filename": "ffmpeg_generated.gni",
         "patchSetId": 1
