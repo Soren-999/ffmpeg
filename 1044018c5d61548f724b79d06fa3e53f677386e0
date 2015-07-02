@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "33b12958_14e77ad4",
+        "filename": "chromium/scripts/generate_gyp_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-07-02T02:07:26Z",
+      "side": 1,
+      "message": "Dale/Matt, this unit test demonstrates the issue with the neon GN/GYP stanzas we saw in https://chromium-review.googlesource.com/#/c/282764/1/ffmpeg_generated.gni@391\n\nI think the right fix is to change the source set logic and gyp/gn stanza generation to use the entirety of the condition (cpu \u0026\u0026 os \u0026\u0026 branding) rather than or\u0027ing and anding things in the current fashion. Spoke with scherkus and he supports...\n\nI\u0027ll upload an update the generate_gyp script in the coming days.",
+      "range": {
+        "startLine": 218,
+        "startChar": 6,
+        "endLine": 218,
+        "endChar": 37
+      },
+      "revId": "1044018c5d61548f724b79d06fa3e53f677386e0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
