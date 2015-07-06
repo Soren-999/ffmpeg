@@ -22,6 +22,30 @@
       "revId": "1044018c5d61548f724b79d06fa3e53f677386e0",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "130345c0_3b46e324",
+        "filename": "chromium/scripts/generate_gyp_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-07-06T17:07:09Z",
+      "side": 1,
+      "message": "Sounds good to me. Thanks for investigating!",
+      "parentUuid": "33b12958_14e77ad4",
+      "range": {
+        "startLine": 218,
+        "startChar": 6,
+        "endLine": 218,
+        "endChar": 37
+      },
+      "revId": "1044018c5d61548f724b79d06fa3e53f677386e0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
