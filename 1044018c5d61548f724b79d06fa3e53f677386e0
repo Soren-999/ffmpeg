@@ -46,6 +46,30 @@
       "revId": "1044018c5d61548f724b79d06fa3e53f677386e0",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f356b1ec_afc9d921",
+        "filename": "chromium/scripts/generate_gyp_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-07-06T20:01:22Z",
+      "side": 1,
+      "message": "sgtm. it\u0027ll also make it trivially clear to read which cpu, os, branding every set is meant for.\nFrom offline chat, chcunningham confirmed this file is the only thing changed in patch set 1 versus previous https://chromium-review.googlesource.com/#/c/282764/.",
+      "parentUuid": "33b12958_14e77ad4",
+      "range": {
+        "startLine": 218,
+        "startChar": 6,
+        "endLine": 218,
+        "endChar": 37
+      },
+      "revId": "1044018c5d61548f724b79d06fa3e53f677386e0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
