@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "135425e3_5af74201",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 272,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-07-08T00:46:33Z",
+      "side": 1,
+      "message": "There may be a more pythonic way to do this. LMK if you\u0027re aware of a better way.",
+      "range": {
+        "startLine": 272,
+        "startChar": 24,
+        "endLine": 272,
+        "endChar": 45
+      },
+      "revId": "6899795323ad041708d2dc4408149a8fe2098b88",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
