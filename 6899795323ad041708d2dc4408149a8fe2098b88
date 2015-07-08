@@ -96,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "1859a245_9d758faa",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 277,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-07-08T23:11:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "534a1d43_cd3d3a80",
+      "range": {
+        "startLine": 277,
+        "startChar": 42,
+        "endLine": 277,
+        "endChar": 66
+      },
+      "revId": "6899795323ad041708d2dc4408149a8fe2098b88",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f80dae2c_b9f75250",
         "filename": "chromium/scripts/generate_gyp.py",
         "patchSetId": 2
@@ -107,6 +131,30 @@
       "writtenOn": "2015-07-08T22:03:04Z",
       "side": 1,
       "message": "nit: and platforms? Perhaps rephrase this to something like \"...that are built on each of the given set of combinations of architecture, target and platform.\" Or even \"...that are built on each of the given set of SourceListConditions.\"",
+      "range": {
+        "startLine": 307,
+        "startChar": 27,
+        "endLine": 307,
+        "endChar": 34
+      },
+      "revId": "6899795323ad041708d2dc4408149a8fe2098b88",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "534a1d43_a3b485bb",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 307,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-07-08T23:11:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f80dae2c_b9f75250",
       "range": {
         "startLine": 307,
         "startChar": 27,
@@ -142,6 +190,30 @@
     },
     {
       "key": {
+        "uuid": "534a1d43_237fb55d",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 343,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-07-08T23:11:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f80dae2c_d95686a1",
+      "range": {
+        "startLine": 343,
+        "startChar": 4,
+        "endLine": 343,
+        "endChar": 11
+      },
+      "revId": "6899795323ad041708d2dc4408149a8fe2098b88",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f356b1ec_e7113dde",
         "filename": "chromium/scripts/generate_gyp.py",
         "patchSetId": 2
@@ -159,6 +231,24 @@
     },
     {
       "key": {
+        "uuid": "135425e3_cb28bf14",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 434,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-07-08T23:11:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f356b1ec_e7113dde",
+      "revId": "6899795323ad041708d2dc4408149a8fe2098b88",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1859a245_08b72746",
         "filename": "chromium/scripts/generate_gyp.py",
         "patchSetId": 2
@@ -170,6 +260,30 @@
       "writtenOn": "2015-07-08T22:03:04Z",
       "side": 1,
       "message": "this is no longer precisely true. there is no (branding1 || branding2) within a single condition\u0027s conjunction string.",
+      "range": {
+        "startLine": 446,
+        "startChar": 30,
+        "endLine": 446,
+        "endChar": 31
+      },
+      "revId": "6899795323ad041708d2dc4408149a8fe2098b88",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1859a245_5dfcb768",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 446,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-07-08T23:11:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1859a245_08b72746",
       "range": {
         "startLine": 446,
         "startChar": 30,
@@ -205,6 +319,30 @@
     },
     {
       "key": {
+        "uuid": "1859a245_7d989b51",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 454,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-07-08T23:11:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "534a1d43_48fbf8b7",
+      "range": {
+        "startLine": 454,
+        "startChar": 0,
+        "endLine": 454,
+        "endChar": 30
+      },
+      "revId": "6899795323ad041708d2dc4408149a8fe2098b88",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f356b1ec_42fbd7b7",
         "filename": "chromium/scripts/generate_gyp_unittest.py",
         "patchSetId": 2
@@ -216,6 +354,30 @@
       "writtenOn": "2015-07-08T22:03:04Z",
       "side": 1,
       "message": "would it be just as fragile to add a positive check to this (for a good_condition)?\nAlso, ISTM that a less fragile test might be to extract the conditions from the stanza (e.g. exactly one \u0027if .... {\u0027 sequence should be in the stanza, and extract the \u0027....\u0027. Assert that only \u003d\u003d, (), \u0026\u0026, ||, identifiers and whitespace are in \u0027....\u0027. Then string replace each x86 clause with True, each Linux clause with False, and every other clause with True. Then evaluate and assert the result is false. Kind of hard, but not brutal :)",
+      "range": {
+        "startLine": 222,
+        "startChar": 35,
+        "endLine": 222,
+        "endChar": 36
+      },
+      "revId": "6899795323ad041708d2dc4408149a8fe2098b88",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f85bee3c_e70f6237",
+        "filename": "chromium/scripts/generate_gyp_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 222,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-07-08T23:11:42Z",
+      "side": 1,
+      "message": "Thought about this some. \n\nI think the negative condition is definitely the most fragile to regression (test passing when it shouldn\u0027t), but I think its also the most demonstrative as to the motivations for the change. And I think a regression of that sort is highly unlikely.\n\nA positive condition is less likely to pass when it shouldn\u0027t, but its more likely to fail a lot and generate noise. It also doesn\u0027t document very well why we made the change.\n\nThe True || False thing is clever. But I don\u0027t think its bullet proof to false negatives/positives if we re-work (further optimize) the logic. Also, I think I\u0027ve probably spent too much time on this already lol.",
+      "parentUuid": "f356b1ec_42fbd7b7",
       "range": {
         "startLine": 222,
         "startChar": 35,
