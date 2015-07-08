@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "135425e3_2b4ceb45",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 286,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-07-08T23:11:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "534a1d43_a8caa43c",
+      "revId": "856454285d114b0f376944f25e9b88088a1d944d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1859a245_8bb2f1ce",
         "filename": "chromium/scripts/generate_gyp.py",
         "patchSetId": 3
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "1859a245_026ede28",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 291,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-07-08T23:11:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1859a245_8bb2f1ce",
+      "revId": "856454285d114b0f376944f25e9b88088a1d944d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "534a1d43_a8e1c4be",
         "filename": "chromium/scripts/generate_gyp.py",
         "patchSetId": 3
@@ -47,6 +83,24 @@
       "writtenOn": "2015-07-08T21:47:19Z",
       "side": 1,
       "message": "Ditto. Should this be using super or something instead of hash() directly?",
+      "revId": "856454285d114b0f376944f25e9b88088a1d944d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1859a245_5d34b719",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 296,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-07-08T23:11:42Z",
+      "side": 1,
+      "message": "Done. I haven\u0027t seen any mention of calling the super method for hashing. I could see it making sense in cases of more interesting inheritance, but calling object\u0027s hash is probably not what we want here.",
+      "parentUuid": "534a1d43_a8e1c4be",
       "revId": "856454285d114b0f376944f25e9b88088a1d944d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
