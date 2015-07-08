@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "534a1d43_d20a3994",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 272,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-07-08T21:23:28Z",
+      "side": 1,
+      "message": "Cool, using those now.",
+      "parentUuid": "736d61b3_e7da138c",
+      "range": {
+        "startLine": 272,
+        "startChar": 24,
+        "endLine": 272,
+        "endChar": 45
+      },
+      "revId": "6899795323ad041708d2dc4408149a8fe2098b88",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "58e87a65_48b2b356",
         "filename": "ffmpeg_generated.gni",
         "patchSetId": 2
@@ -60,6 +84,24 @@
       "writtenOn": "2015-07-08T19:03:55Z",
       "side": 1,
       "message": "Surprised to see this generally. Do you know why configure adds this for non-h264 builds?",
+      "revId": "6899795323ad041708d2dc4408149a8fe2098b88",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f80dae2c_592956c0",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 2
+      },
+      "lineNbr": 140,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-07-08T21:23:28Z",
+      "side": 1,
+      "message": "It looks like this file is contains predicition logic for VP* codecs as well as h264. Lots of mention of VP8 and VP7. I see config.log mention it explicitly in like so:\n\nvp8_decoder_select\u003d\u0027h264pred videodsp\u0027\n\n... so it comes in with the VP* stuff",
+      "parentUuid": "58e87a65_48b2b356",
       "revId": "6899795323ad041708d2dc4408149a8fe2098b88",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
