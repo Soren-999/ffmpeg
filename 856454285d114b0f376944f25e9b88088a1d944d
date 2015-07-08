@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "534a1d43_a8caa43c",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 286,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-07-08T21:47:19Z",
+      "side": 1,
+      "message": "You should just be able to do self.PLATFORM since self will always have these from the constructor.",
+      "revId": "856454285d114b0f376944f25e9b88088a1d944d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1859a245_8bb2f1ce",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 291,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-07-08T21:47:19Z",
+      "side": 1,
+      "message": "Ditto here so long self and other are always SourceListConditions.",
+      "revId": "856454285d114b0f376944f25e9b88088a1d944d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "534a1d43_a8e1c4be",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 296,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-07-08T21:47:19Z",
+      "side": 1,
+      "message": "Ditto. Should this be using super or something instead of hash() directly?",
+      "revId": "856454285d114b0f376944f25e9b88088a1d944d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
