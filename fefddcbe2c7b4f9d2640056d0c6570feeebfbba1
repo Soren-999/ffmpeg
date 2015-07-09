@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "98a11261_3084905e",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 288,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-07-09T22:06:16Z",
+      "side": 1,
+      "message": "__rpr__ is still needed (for debugging) ... but it seems the others are generated nicely for free :)",
+      "parentUuid": "d8246aa6_4b5aa551",
+      "revId": "fefddcbe2c7b4f9d2640056d0c6570feeebfbba1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b81fb653_92346d1b",
         "filename": "chromium/scripts/generate_gyp.py",
         "patchSetId": 4
@@ -72,6 +90,24 @@
     },
     {
       "key": {
+        "uuid": "d8970a01_ad036942",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 292,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-07-09T22:06:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "98a11261_629b32f7",
+      "revId": "fefddcbe2c7b4f9d2640056d0c6570feeebfbba1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "58115a41_01cfe9d0",
         "filename": "chromium/scripts/generate_gyp.py",
         "patchSetId": 4
@@ -83,6 +119,24 @@
       "writtenOn": "2015-07-09T00:22:32Z",
       "side": 1,
       "message": "Remove all getattr, here and below?",
+      "revId": "fefddcbe2c7b4f9d2640056d0c6570feeebfbba1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "98a11261_d04d2cbe",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 364,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-07-09T22:06:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "58115a41_01cfe9d0",
       "revId": "fefddcbe2c7b4f9d2640056d0c6570feeebfbba1",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
