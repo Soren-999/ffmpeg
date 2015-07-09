@@ -36,6 +36,24 @@
     },
     {
       "key": {
+        "uuid": "d8970a01_c4ac9227",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 292,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-07-09T17:56:48Z",
+      "side": 1,
+      "message": "Do I understand your comment correctly that condition1 \u003d\u003d condition2 is only ever expected to occur in set membership operations where __hash__ has already indicated that condition1\u0027s hash \u003d\u003d condition2\u0027s hash, and an assert here in __eq__ would help identify if there is ever a hash collision?",
+      "parentUuid": "b81fb653_92346d1b",
+      "revId": "fefddcbe2c7b4f9d2640056d0c6570feeebfbba1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "58115a41_01cfe9d0",
         "filename": "chromium/scripts/generate_gyp.py",
         "patchSetId": 4
