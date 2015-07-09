@@ -54,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "98a11261_629b32f7",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 292,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-07-09T18:09:01Z",
+      "side": 1,
+      "message": "From quick chat with Dale, I did misunderstand! Dale\u0027s comment was specifically to assert that the type of self and other match, and to still keep the rest of the logic in __eq__ the same as-is now. No hash collision test was being suggested by him.",
+      "parentUuid": "d8970a01_c4ac9227",
+      "revId": "fefddcbe2c7b4f9d2640056d0c6570feeebfbba1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "58115a41_01cfe9d0",
         "filename": "chromium/scripts/generate_gyp.py",
         "patchSetId": 4
