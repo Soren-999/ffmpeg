@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d8970a01_38d8f916",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 900,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-07-09T23:03:57Z",
+      "side": 1,
+      "message": "remove redundant comment?",
+      "range": {
+        "startLine": 900,
+        "startChar": 35,
+        "endLine": 900,
+        "endChar": 41
+      },
+      "revId": "326c9fdf318e81d8697fd2e556bfddfab601f922",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "387026c3_cde7c921",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 901,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-07-09T23:03:57Z",
+      "side": 1,
+      "message": "does this progress indication collide with the --print-licenses option\u0027s output?",
+      "range": {
+        "startLine": 901,
+        "startChar": 11,
+        "endLine": 901,
+        "endChar": 32
+      },
+      "revId": "326c9fdf318e81d8697fd2e556bfddfab601f922",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "98a11261_ebab9d5e",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 904,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-07-09T23:03:57Z",
+      "side": 1,
+      "message": "nit: s/its/it\u0027s/",
+      "range": {
+        "startLine": 904,
+        "startChar": 39,
+        "endLine": 904,
+        "endChar": 40
+      },
+      "revId": "326c9fdf318e81d8697fd2e556bfddfab601f922",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
