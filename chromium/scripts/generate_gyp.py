@@ -884,7 +884,6 @@ def CheckLicenseForSource(source, source_dir, print_licenses):
 
 
 def CheckLicensesForStaticLinking(disjoint_sets, source_dir, print_licenses):
-  return True
   # Build up set of all sources and includes.
   sources_to_check = set()
   for source_set in disjoint_sets:
