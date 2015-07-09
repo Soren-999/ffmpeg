@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d8246aa6_4b5aa551",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 288,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-07-09T00:22:32Z",
+      "side": 1,
+      "message": "Out of curiosity are these three methods even needed anymore? I wonder if the pythonic presence of attributes mutates the object in such a way that these come for free.",
+      "revId": "fefddcbe2c7b4f9d2640056d0c6570feeebfbba1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b81fb653_92346d1b",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 292,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-07-09T00:22:32Z",
+      "side": 1,
+      "message": "I\u0027d just use assert.",
+      "revId": "fefddcbe2c7b4f9d2640056d0c6570feeebfbba1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "58115a41_01cfe9d0",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 364,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-07-09T00:22:32Z",
+      "side": 1,
+      "message": "Remove all getattr, here and below?",
+      "revId": "fefddcbe2c7b4f9d2640056d0c6570feeebfbba1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
