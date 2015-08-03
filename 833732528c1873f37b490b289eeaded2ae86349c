@@ -16,6 +16,24 @@
       "revId": "833732528c1873f37b490b289eeaded2ae86349c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4a5c2064_bfeedff8",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 294,
+      "author": {
+        "id": 1119171
+      },
+      "writtenOn": "2015-08-03T18:05:43Z",
+      "side": 0,
+      "message": "ok yeah, my guess is that this was needed when the yasm step was outputting to target_gen_dir rather than the build dir. I see no reason to have it now, so LGTM!",
+      "parentUuid": "ea523422_7b566337",
+      "revId": "833732528c1873f37b490b289eeaded2ae86349c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
