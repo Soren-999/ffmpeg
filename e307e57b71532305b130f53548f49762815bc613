@@ -22,6 +22,30 @@
       "revId": "e307e57b71532305b130f53548f49762815bc613",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ea1a34b3_2633f682",
+        "filename": "ffmpeg.gyp",
+        "patchSetId": 2
+      },
+      "lineNbr": 437,
+      "author": {
+        "id": 1128962
+      },
+      "writtenOn": "2015-08-04T21:24:39Z",
+      "side": 1,
+      "message": "This block is already in a condition \u0027ffmpeg_component \u003d\u003d \"shared_library\"\u0027.",
+      "parentUuid": "cadad034_f7fd00a7",
+      "range": {
+        "startLine": 437,
+        "startChar": 19,
+        "endLine": 437,
+        "endChar": 29
+      },
+      "revId": "e307e57b71532305b130f53548f49762815bc613",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
