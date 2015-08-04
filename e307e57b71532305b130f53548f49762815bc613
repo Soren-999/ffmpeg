@@ -46,6 +46,30 @@
       "revId": "e307e57b71532305b130f53548f49762815bc613",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4acfc072_b60d3e44",
+        "filename": "ffmpeg.gyp",
+        "patchSetId": 2
+      },
+      "lineNbr": 437,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-08-04T21:26:12Z",
+      "side": 1,
+      "message": ":facepalm:",
+      "parentUuid": "ea1a34b3_2633f682",
+      "range": {
+        "startLine": 437,
+        "startChar": 19,
+        "endLine": 437,
+        "endChar": 29
+      },
+      "revId": "e307e57b71532305b130f53548f49762815bc613",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
