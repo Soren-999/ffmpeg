@@ -11,6 +11,10 @@ Current patches:
   Change libavcodec/internal.h ff_tlong define from while(0) to (void(0)).
     This fixes "while loop has empty body" compile errors.
 
+  libavcodec/{autorename_libavcodec_}utils.c FRAME_PADDING
+    Magic numbers extracted into constant for the easy static asserting with
+    chromium constants. See https://crrev.com/1286623002/
+
   Changes/additions to libavutil/x86/x86inc.asm
     https://chromium-review.googlesource.com/#/c/272274/
     Fixes the conditionals on Linux so that these symbols are hidden and
