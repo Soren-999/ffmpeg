@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c7cf2b9d_099e79eb",
+        "filename": "libavcodec/internal.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-08-11T00:29:33Z",
+      "side": 1,
+      "message": "Add parens for sanity since this is a #define.",
+      "revId": "c18a1c684794dc3509cffaa4f48ae04cffbf71aa",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
