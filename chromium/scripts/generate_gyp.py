@@ -144,7 +144,6 @@ def CleanObjectFiles(object_files):
       'libavformat/sdp.o',
       'libavutil/adler32.o',
       'libavutil/audio_fifo.o',
-      'libavutil/aes.o',
       'libavutil/blowfish.o',
       'libavutil/cast5.o',
       'libavutil/des.o',
@@ -738,13 +737,16 @@ IGNORED_INCLUDE_FILES = [
   # of various defines) and we also don't generate them at all, so we will fail
   # to find these because they don't exist in our repository.
   os.path.join('libavcodec', 'aacps_tables.h'),
+  os.path.join('libavcodec', 'aacps_fixed_tables.h'),
   os.path.join('libavcodec', 'aacsbr_tables.h'),
   os.path.join('libavcodec', 'aac_tables.h'),
   os.path.join('libavcodec', 'cabac_tables.h'),
   os.path.join('libavcodec', 'cbrt_tables.h'),
+  os.path.join('libavcodec', 'cbrt_fixed_tables.h'),
   os.path.join('libavcodec', 'mpegaudio_tables.h'),
   os.path.join('libavcodec', 'pcm_tables.h'),
   os.path.join('libavcodec', 'sinewin_tables.h'),
+  os.path.join('libavcodec', 'sinewin_fixed_tables.h'),
 ]
 
 
@@ -841,7 +843,7 @@ def GetIncludedSources(file_path, source_dir, include_set):
     elif include_file_path in IGNORED_INCLUDE_FILES:
       continue
     else:
-      exit('Failed to find file', include_file_path)
+      exit('Failed to find file ' + include_file_path)
 
     # At this point we've found the file. Check if its in our ignore list which
     # means that the list should be updated to no longer mention this file.

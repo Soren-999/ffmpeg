@@ -12,130 +12,133 @@ ffmpeg_c_sources = []
 ffmpeg_gas_sources = []
 ffmpeg_yasm_sources = []
 
-ffmpeg_c_sources += [
-  "libavcodec/allcodecs.c",
-  "libavcodec/autorename_libavcodec_utils.c",
-  "libavcodec/avdct.c",
-  "libavcodec/avfft.c",
-  "libavcodec/avpacket.c",
-  "libavcodec/avpicture.c",
-  "libavcodec/bitstream.c",
-  "libavcodec/bitstream_filter.c",
-  "libavcodec/codec_desc.c",
-  "libavcodec/dirac.c",
-  "libavcodec/dv_profile.c",
-  "libavcodec/fft_fixed.c",
-  "libavcodec/fft_fixed_32.c",
-  "libavcodec/fft_float.c",
-  "libavcodec/fft_init_table.c",
-  "libavcodec/golomb.c",
-  "libavcodec/imgconvert.c",
-  "libavcodec/mathtables.c",
-  "libavcodec/mdct_fixed.c",
-  "libavcodec/mdct_fixed_32.c",
-  "libavcodec/mdct_float.c",
-  "libavcodec/mpeg12data.c",
-  "libavcodec/mpeg4audio.c",
-  "libavcodec/mpegaudiodata.c",
-  "libavcodec/options.c",
-  "libavcodec/opus.c",
-  "libavcodec/opus_parser.c",
-  "libavcodec/parser.c",
-  "libavcodec/pcm.c",
-  "libavcodec/pthread.c",
-  "libavcodec/pthread_frame.c",
-  "libavcodec/pthread_slice.c",
-  "libavcodec/qsv_api.c",
-  "libavcodec/raw.c",
-  "libavcodec/rdft.c",
-  "libavcodec/vorbis.c",
-  "libavcodec/vorbis_data.c",
-  "libavcodec/vorbis_parser.c",
-  "libavcodec/vorbisdec.c",
-  "libavcodec/vorbisdsp.c",
-  "libavcodec/xiph.c",
-  "libavformat/allformats.c",
-  "libavformat/autorename_libavformat_options.c",
-  "libavformat/autorename_libavformat_pcm.c",
-  "libavformat/autorename_libavformat_utils.c",
-  "libavformat/avio.c",
-  "libavformat/aviobuf.c",
-  "libavformat/cutils.c",
-  "libavformat/dump.c",
-  "libavformat/flac_picture.c",
-  "libavformat/format.c",
-  "libavformat/id3v1.c",
-  "libavformat/id3v2.c",
-  "libavformat/isom.c",
-  "libavformat/matroska.c",
-  "libavformat/matroskadec.c",
-  "libavformat/metadata.c",
-  "libavformat/mux.c",
-  "libavformat/oggdec.c",
-  "libavformat/oggparsecelt.c",
-  "libavformat/oggparsedirac.c",
-  "libavformat/oggparseflac.c",
-  "libavformat/oggparseogm.c",
-  "libavformat/oggparseopus.c",
-  "libavformat/oggparseskeleton.c",
-  "libavformat/oggparsespeex.c",
-  "libavformat/oggparsetheora.c",
-  "libavformat/oggparsevorbis.c",
-  "libavformat/oggparsevp8.c",
-  "libavformat/os_support.c",
-  "libavformat/replaygain.c",
-  "libavformat/riff.c",
-  "libavformat/riffdec.c",
-  "libavformat/rmsipr.c",
-  "libavformat/url.c",
-  "libavformat/vorbiscomment.c",
-  "libavformat/wavdec.c",
-  "libavutil/atomic.c",
-  "libavutil/autorename_libavutil_cpu.c",
-  "libavutil/avstring.c",
-  "libavutil/base64.c",
-  "libavutil/bprint.c",
-  "libavutil/buffer.c",
-  "libavutil/camellia.c",
-  "libavutil/channel_layout.c",
-  "libavutil/color_utils.c",
-  "libavutil/crc.c",
-  "libavutil/dict.c",
-  "libavutil/display.c",
-  "libavutil/downmix_info.c",
-  "libavutil/error.c",
-  "libavutil/eval.c",
-  "libavutil/fifo.c",
-  "libavutil/file_open.c",
-  "libavutil/fixed_dsp.c",
-  "libavutil/float_dsp.c",
-  "libavutil/frame.c",
-  "libavutil/imgutils.c",
-  "libavutil/intmath.c",
-  "libavutil/lfg.c",
-  "libavutil/log.c",
-  "libavutil/log2_tab.c",
-  "libavutil/mathematics.c",
-  "libavutil/md5.c",
-  "libavutil/mem.c",
-  "libavutil/opt.c",
-  "libavutil/parseutils.c",
-  "libavutil/pixdesc.c",
-  "libavutil/pixelutils.c",
-  "libavutil/random_seed.c",
-  "libavutil/rational.c",
-  "libavutil/samplefmt.c",
-  "libavutil/sha.c",
-  "libavutil/softfloat.c",
-  "libavutil/stereo3d.c",
-  "libavutil/threadmessage.c",
-  "libavutil/time.c",
-  "libavutil/timecode.c",
-  "libavutil/twofish.c",
-  "libavutil/utils.c",
-]
+if (() || (is_linux && current_cpu == "arm64") || (is_linux && current_cpu == "x64") || (is_linux && current_cpu == "x86")) {
+  ffmpeg_c_sources += [
+    "libavcodec/allcodecs.c",
+    "libavcodec/autorename_libavcodec_utils.c",
+    "libavcodec/avdct.c",
+    "libavcodec/avfft.c",
+    "libavcodec/avpacket.c",
+    "libavcodec/avpicture.c",
+    "libavcodec/bitstream.c",
+    "libavcodec/bitstream_filter.c",
+    "libavcodec/codec_desc.c",
+    "libavcodec/dirac.c",
+    "libavcodec/dv_profile.c",
+    "libavcodec/fft_fixed.c",
+    "libavcodec/fft_fixed_32.c",
+    "libavcodec/fft_float.c",
+    "libavcodec/fft_init_table.c",
+    "libavcodec/golomb.c",
+    "libavcodec/imgconvert.c",
+    "libavcodec/mathtables.c",
+    "libavcodec/mdct_fixed.c",
+    "libavcodec/mdct_fixed_32.c",
+    "libavcodec/mdct_float.c",
+    "libavcodec/mpeg12data.c",
+    "libavcodec/mpeg4audio.c",
+    "libavcodec/mpegaudiodata.c",
+    "libavcodec/options.c",
+    "libavcodec/opus.c",
+    "libavcodec/opus_parser.c",
+    "libavcodec/parser.c",
+    "libavcodec/pcm.c",
+    "libavcodec/pthread.c",
+    "libavcodec/pthread_frame.c",
+    "libavcodec/pthread_slice.c",
+    "libavcodec/qsv_api.c",
+    "libavcodec/raw.c",
+    "libavcodec/rdft.c",
+    "libavcodec/vorbis.c",
+    "libavcodec/vorbis_data.c",
+    "libavcodec/vorbis_parser.c",
+    "libavcodec/vorbisdec.c",
+    "libavcodec/vorbisdsp.c",
+    "libavcodec/xiph.c",
+    "libavformat/allformats.c",
+    "libavformat/autorename_libavformat_options.c",
+    "libavformat/autorename_libavformat_pcm.c",
+    "libavformat/autorename_libavformat_utils.c",
+    "libavformat/avio.c",
+    "libavformat/aviobuf.c",
+    "libavformat/cutils.c",
+    "libavformat/dump.c",
+    "libavformat/flac_picture.c",
+    "libavformat/format.c",
+    "libavformat/id3v1.c",
+    "libavformat/id3v2.c",
+    "libavformat/isom.c",
+    "libavformat/matroska.c",
+    "libavformat/matroskadec.c",
+    "libavformat/metadata.c",
+    "libavformat/mux.c",
+    "libavformat/oggdec.c",
+    "libavformat/oggparsecelt.c",
+    "libavformat/oggparsedirac.c",
+    "libavformat/oggparseflac.c",
+    "libavformat/oggparseogm.c",
+    "libavformat/oggparseopus.c",
+    "libavformat/oggparseskeleton.c",
+    "libavformat/oggparsespeex.c",
+    "libavformat/oggparsetheora.c",
+    "libavformat/oggparsevorbis.c",
+    "libavformat/oggparsevp8.c",
+    "libavformat/os_support.c",
+    "libavformat/replaygain.c",
+    "libavformat/riff.c",
+    "libavformat/riffdec.c",
+    "libavformat/rmsipr.c",
+    "libavformat/url.c",
+    "libavformat/vorbiscomment.c",
+    "libavformat/wavdec.c",
+    "libavutil/aes.c",
+    "libavutil/autorename_libavutil_cpu.c",
+    "libavutil/avstring.c",
+    "libavutil/base64.c",
+    "libavutil/bprint.c",
+    "libavutil/buffer.c",
+    "libavutil/camellia.c",
+    "libavutil/channel_layout.c",
+    "libavutil/color_utils.c",
+    "libavutil/crc.c",
+    "libavutil/dict.c",
+    "libavutil/display.c",
+    "libavutil/downmix_info.c",
+    "libavutil/error.c",
+    "libavutil/eval.c",
+    "libavutil/fifo.c",
+    "libavutil/file_open.c",
+    "libavutil/fixed_dsp.c",
+    "libavutil/float_dsp.c",
+    "libavutil/frame.c",
+    "libavutil/imgutils.c",
+    "libavutil/intmath.c",
+    "libavutil/lfg.c",
+    "libavutil/log.c",
+    "libavutil/log2_tab.c",
+    "libavutil/mathematics.c",
+    "libavutil/md5.c",
+    "libavutil/mem.c",
+    "libavutil/opt.c",
+    "libavutil/parseutils.c",
+    "libavutil/pixdesc.c",
+    "libavutil/pixelutils.c",
+    "libavutil/random_seed.c",
+    "libavutil/rational.c",
+    "libavutil/reverse.c",
+    "libavutil/samplefmt.c",
+    "libavutil/sha.c",
+    "libavutil/stereo3d.c",
+    "libavutil/tea.c",
+    "libavutil/threadmessage.c",
+    "libavutil/time.c",
+    "libavutil/timecode.c",
+    "libavutil/twofish.c",
+    "libavutil/utils.c",
+  ]
+}
 
-if ((is_linux) || (is_mac) || (is_win)) {
+if ((is_linux && current_cpu == "arm" && arm_use_neon) || (is_linux && current_cpu == "arm") || (is_linux && current_cpu == "arm64") || (is_linux && current_cpu == "x64") || (is_linux && current_cpu == "x86") || (is_mac) || (is_win)) {
   ffmpeg_c_sources += [
     "libavcodec/h264pred.c",
     "libavcodec/hpeldsp.c",
@@ -150,19 +153,19 @@ if ((is_linux) || (is_mac) || (is_win)) {
   ]
 }
 
-if ((ffmpeg_branding == "Chrome") || (is_linux && ffmpeg_branding == "ChromeOS") || (is_linux && ffmpeg_branding == "ChromiumOS")) {
+if ((ffmpeg_branding == "Chrome") || (is_linux && current_cpu == "arm" && arm_use_neon && ffmpeg_branding == "ChromeOS") || (is_linux && current_cpu == "arm" && arm_use_neon && ffmpeg_branding == "ChromiumOS") || (is_linux && current_cpu == "arm" && ffmpeg_branding == "ChromeOS") || (is_linux && current_cpu == "arm" && ffmpeg_branding == "ChromiumOS") || (is_linux && current_cpu == "arm64" && ffmpeg_branding == "ChromeOS") || (is_linux && current_cpu == "arm64" && ffmpeg_branding == "ChromiumOS") || (is_linux && current_cpu == "x64" && ffmpeg_branding == "ChromeOS") || (is_linux && current_cpu == "x64" && ffmpeg_branding == "ChromiumOS") || (is_linux && current_cpu == "x86" && ffmpeg_branding == "ChromeOS") || (is_linux && current_cpu == "x86" && ffmpeg_branding == "ChromiumOS")) {
   ffmpeg_c_sources += [
     "libavformat/rawdec.c",
   ]
 }
 
-if ((ffmpeg_branding == "Chrome") || (is_linux && ffmpeg_branding == "ChromeOS")) {
+if ((ffmpeg_branding == "Chrome") || (is_linux && current_cpu == "arm" && arm_use_neon && ffmpeg_branding == "ChromeOS") || (is_linux && current_cpu == "arm" && ffmpeg_branding == "ChromeOS") || (is_linux && current_cpu == "arm64" && ffmpeg_branding == "ChromeOS") || (is_linux && current_cpu == "x64" && ffmpeg_branding == "ChromeOS") || (is_linux && current_cpu == "x86" && ffmpeg_branding == "ChromeOS")) {
   ffmpeg_c_sources += [
     "libavcodec/aac_ac3_parser.c",
     "libavcodec/aac_parser.c",
     "libavcodec/aacadtsdec.c",
-    "libavcodec/aacps.c",
-    "libavcodec/aacpsdsp.c",
+    "libavcodec/aacps_float.c",
+    "libavcodec/aacpsdsp_float.c",
     "libavcodec/aacsbr.c",
     "libavcodec/aactab.c",
     "libavcodec/ac3tab.c",
@@ -182,6 +185,7 @@ if ((ffmpeg_branding == "Chrome") || (is_linux && ffmpeg_branding == "ChromeOS")
     "libavcodec/mpegaudiodsp_float.c",
     "libavcodec/sbrdsp.c",
     "libavcodec/sinewin.c",
+    "libavcodec/sinewin_fixed.c",
     "libavformat/aacdec.c",
     "libavformat/apetag.c",
     "libavformat/img2.c",
@@ -191,7 +195,23 @@ if ((ffmpeg_branding == "Chrome") || (is_linux && ffmpeg_branding == "ChromeOS")
   ]
 }
 
-if ((is_linux && ffmpeg_branding == "Chrome") || (is_linux && ffmpeg_branding == "ChromeOS") || (is_mac && ffmpeg_branding == "Chrome") || (is_win && ffmpeg_branding == "Chrome")) {
+if ((is_android && current_cpu == "arm") || (is_linux && current_cpu == "arm" && arm_use_neon) || (is_linux && current_cpu == "arm")) {
+  ffmpeg_c_sources += [
+    "libavcodec/arm/fft_fixed_init_arm.c",
+    "libavcodec/arm/fft_init_arm.c",
+    "libavcodec/arm/vorbisdsp_init_arm.c",
+    "libavutil/arm/autorename_libavutil_arm_cpu.c",
+    "libavutil/arm/float_dsp_init_arm.c",
+    "libavutil/arm/float_dsp_init_vfp.c",
+  ]
+  ffmpeg_gas_sources += [
+    "libavcodec/arm/fft_vfp.S",
+    "libavcodec/arm/mdct_vfp.S",
+    "libavutil/arm/float_dsp_vfp.S",
+  ]
+}
+
+if ((is_linux && current_cpu == "arm" && arm_use_neon && ffmpeg_branding == "Chrome") || (is_linux && current_cpu == "arm" && arm_use_neon && ffmpeg_branding == "ChromeOS") || (is_linux && current_cpu == "arm" && ffmpeg_branding == "Chrome") || (is_linux && current_cpu == "arm" && ffmpeg_branding == "ChromeOS") || (is_linux && current_cpu == "arm64" && ffmpeg_branding == "Chrome") || (is_linux && current_cpu == "arm64" && ffmpeg_branding == "ChromeOS") || (is_linux && current_cpu == "x64" && ffmpeg_branding == "Chrome") || (is_linux && current_cpu == "x64" && ffmpeg_branding == "ChromeOS") || (is_linux && current_cpu == "x86" && ffmpeg_branding == "Chrome") || (is_linux && current_cpu == "x86" && ffmpeg_branding == "ChromeOS") || (is_mac && ffmpeg_branding == "Chrome") || (is_win && ffmpeg_branding == "Chrome")) {
   ffmpeg_c_sources += [
     "libavcodec/cabac.c",
     "libavcodec/h264.c",
@@ -214,23 +234,7 @@ if ((is_linux && ffmpeg_branding == "Chrome") || (is_linux && ffmpeg_branding ==
   ]
 }
 
-if ((is_android && current_cpu == "arm") || (is_linux && current_cpu == "arm" && arm_use_neon) || (is_linux && current_cpu == "arm")) {
-  ffmpeg_c_sources += [
-    "libavcodec/arm/fft_fixed_init_arm.c",
-    "libavcodec/arm/fft_init_arm.c",
-    "libavcodec/arm/vorbisdsp_init_arm.c",
-    "libavutil/arm/autorename_libavutil_arm_cpu.c",
-    "libavutil/arm/float_dsp_init_arm.c",
-    "libavutil/arm/float_dsp_init_vfp.c",
-  ]
-  ffmpeg_gas_sources += [
-    "libavcodec/arm/fft_vfp.S",
-    "libavcodec/arm/mdct_vfp.S",
-    "libavutil/arm/float_dsp_vfp.S",
-  ]
-}
-
-if ((is_linux && ffmpeg_branding == "ChromeOS") || (is_linux && ffmpeg_branding == "ChromiumOS")) {
+if ((is_linux && current_cpu == "arm" && arm_use_neon && ffmpeg_branding == "ChromeOS") || (is_linux && current_cpu == "arm" && arm_use_neon && ffmpeg_branding == "ChromiumOS") || (is_linux && current_cpu == "arm" && ffmpeg_branding == "ChromeOS") || (is_linux && current_cpu == "arm" && ffmpeg_branding == "ChromiumOS") || (is_linux && current_cpu == "arm64" && ffmpeg_branding == "ChromeOS") || (is_linux && current_cpu == "arm64" && ffmpeg_branding == "ChromiumOS") || (is_linux && current_cpu == "x64" && ffmpeg_branding == "ChromeOS") || (is_linux && current_cpu == "x64" && ffmpeg_branding == "ChromiumOS") || (is_linux && current_cpu == "x86" && ffmpeg_branding == "ChromeOS") || (is_linux && current_cpu == "x86" && ffmpeg_branding == "ChromiumOS")) {
   ffmpeg_c_sources += [
     "libavcodec/flac.c",
     "libavcodec/flac_parser.c",
@@ -276,7 +280,6 @@ if ((is_linux && current_cpu == "x64") || (is_linux && current_cpu == "x86") || 
     "libavutil/x86/lls_init.c",
   ]
   ffmpeg_yasm_sources += [
-    "libavcodec/x86/deinterlace.asm",
     "libavcodec/x86/fft.asm",
     "libavcodec/x86/fpel.asm",
     "libavcodec/x86/h264_intrapred.asm",
@@ -325,7 +328,28 @@ if ((is_android && current_cpu == "arm" && ffmpeg_branding == "Chrome") || (is_l
   ]
 }
 
-if (is_linux && ffmpeg_branding == "ChromeOS") {
+if (is_linux && current_cpu == "arm64") {
+  ffmpeg_c_sources += [
+    "libavcodec/aarch64/fft_init_aarch64.c",
+    "libavcodec/aarch64/h264pred_init.c",
+    "libavcodec/aarch64/hpeldsp_init_aarch64.c",
+    "libavcodec/aarch64/videodsp_init.c",
+    "libavcodec/aarch64/vorbisdsp_init.c",
+    "libavutil/aarch64/cpu.c",
+    "libavutil/aarch64/float_dsp_init.c",
+  ]
+  ffmpeg_gas_sources += [
+    "libavcodec/aarch64/autorename_libavcodec_aarch64_h264pred_neon.S",
+    "libavcodec/aarch64/autorename_libavcodec_aarch64_hpeldsp_neon.S",
+    "libavcodec/aarch64/fft_neon.S",
+    "libavcodec/aarch64/mdct_neon.S",
+    "libavcodec/aarch64/videodsp.S",
+    "libavcodec/aarch64/vorbisdsp_neon.S",
+    "libavutil/aarch64/float_dsp_neon.S",
+  ]
+}
+
+if ((is_linux && current_cpu == "arm" && arm_use_neon && ffmpeg_branding == "ChromeOS") || (is_linux && current_cpu == "arm" && ffmpeg_branding == "ChromeOS") || (is_linux && current_cpu == "arm64" && ffmpeg_branding == "ChromeOS") || (is_linux && current_cpu == "x64" && ffmpeg_branding == "ChromeOS") || (is_linux && current_cpu == "x86" && ffmpeg_branding == "ChromeOS")) {
   ffmpeg_c_sources += [
     "libavcodec/acelp_filters.c",
     "libavcodec/acelp_pitch_delay.c",
@@ -380,32 +404,6 @@ if (is_linux && ffmpeg_branding == "ChromeOS") {
   ]
 }
 
-if (is_linux && current_cpu == "mipsel") {
-  ffmpeg_c_sources += [
-    "libavcodec/mips/h264pred_init_mips.c",
-    "libavutil/mips/float_dsp_mips.c",
-  ]
-}
-
-if (is_linux && current_cpu == "arm64") {
-  ffmpeg_c_sources += [
-    "libavcodec/aarch64/fft_init_aarch64.c",
-    "libavcodec/aarch64/hpeldsp_init_aarch64.c",
-    "libavcodec/aarch64/videodsp_init.c",
-    "libavcodec/aarch64/vorbisdsp_init.c",
-    "libavutil/aarch64/cpu.c",
-    "libavutil/aarch64/float_dsp_init.c",
-  ]
-  ffmpeg_gas_sources += [
-    "libavcodec/aarch64/autorename_libavcodec_aarch64_hpeldsp_neon.S",
-    "libavcodec/aarch64/fft_neon.S",
-    "libavcodec/aarch64/mdct_neon.S",
-    "libavcodec/aarch64/videodsp.S",
-    "libavcodec/aarch64/vorbisdsp_neon.S",
-    "libavutil/aarch64/float_dsp_neon.S",
-  ]
-}
-
 if ((is_linux && current_cpu == "arm" && arm_use_neon && ffmpeg_branding == "ChromeOS") || (is_linux && current_cpu == "arm" && arm_use_neon && ffmpeg_branding == "ChromiumOS") || (is_linux && current_cpu == "arm" && ffmpeg_branding == "ChromeOS") || (is_linux && current_cpu == "arm" && ffmpeg_branding == "ChromiumOS")) {
   ffmpeg_c_sources += [
     "libavcodec/arm/flacdsp_init_arm.c",
@@ -441,6 +439,7 @@ if (is_linux && current_cpu == "arm" && arm_use_neon) {
 
 if ((is_linux && current_cpu == "x64" && ffmpeg_branding == "Chrome") || (is_linux && current_cpu == "x64" && ffmpeg_branding == "ChromeOS") || (is_linux && current_cpu == "x86" && ffmpeg_branding == "Chrome") || (is_linux && current_cpu == "x86" && ffmpeg_branding == "ChromeOS") || (is_mac && ffmpeg_branding == "Chrome") || (is_win && ffmpeg_branding == "Chrome")) {
   ffmpeg_c_sources += [
+    "libavcodec/x86/aacpsdsp_init.c",
     "libavcodec/x86/dct_init.c",
     "libavcodec/x86/h264_qpel.c",
     "libavcodec/x86/h264chroma_init.c",
@@ -449,6 +448,7 @@ if ((is_linux && current_cpu == "x64" && ffmpeg_branding == "Chrome") || (is_lin
     "libavcodec/x86/sbrdsp_init.c",
   ]
   ffmpeg_yasm_sources += [
+    "libavcodec/x86/aacpsdsp.asm",
     "libavcodec/x86/dct32.asm",
     "libavcodec/x86/h264_chromamc.asm",
     "libavcodec/x86/h264_chromamc_10bit.asm",
@@ -485,18 +485,6 @@ if ((is_android && current_cpu == "arm" && ffmpeg_branding == "Chrome") || (is_l
   ffmpeg_gas_sources += [
     "libavcodec/arm/aacpsdsp_neon.S",
     "libavcodec/arm/sbrdsp_neon.S",
-  ]
-}
-
-if ((is_linux && current_cpu == "mipsel" && ffmpeg_branding == "Chrome") || (is_linux && current_cpu == "mipsel" && ffmpeg_branding == "ChromeOS")) {
-  ffmpeg_c_sources += [
-    "libavcodec/mips/aacdec_mips.c",
-    "libavcodec/mips/aacpsdsp_mips.c",
-    "libavcodec/mips/aacsbr_mips.c",
-    "libavcodec/mips/h264chroma_init_mips.c",
-    "libavcodec/mips/h264dsp_init_mips.c",
-    "libavcodec/mips/h264qpel_init_mips.c",
-    "libavcodec/mips/sbrdsp_mips.c",
   ]
 }
 
@@ -557,6 +545,12 @@ if ((is_linux && current_cpu == "arm" && arm_use_neon && ffmpeg_branding == "Chr
   ]
 }
 
+if (is_mac) {
+  ffmpeg_c_sources += [
+    "libavcodec/videotoolbox.c",
+  ]
+}
+
 if (is_win && current_cpu == "x64") {
   ffmpeg_yasm_sources += [
     "libavutil/x86/emms.asm",
@@ -586,12 +580,6 @@ if ((is_linux && current_cpu == "x64" && ffmpeg_branding == "ChromeOS") || (is_l
     "libavcodec/x86/pixblockdsp.asm",
     "libavcodec/x86/qpeldsp.asm",
     "libavcodec/x86/xvididct.asm",
-  ]
-}
-
-if (is_linux && current_cpu == "mipsel" && ffmpeg_branding == "ChromeOS") {
-  ffmpeg_c_sources += [
-    "libavcodec/mips/h263dsp_init_mips.c",
   ]
 }
 

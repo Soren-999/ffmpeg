@@ -202,9 +202,9 @@ def BuildFFmpeg(target_os, target_arch, host_os, host_arch, parallel_jobs,
 
   if target_os in (host_os, host_os + '-noasm', 'android') and not config_only:
     libraries = [
-        os.path.join('libavcodec', GetDsoName(target_os, 'avcodec', 56)),
-        os.path.join('libavformat', GetDsoName(target_os, 'avformat', 56)),
-        os.path.join('libavutil', GetDsoName(target_os, 'avutil', 54)),
+        os.path.join('libavcodec', GetDsoName(target_os, 'avcodec', 57)),
+        os.path.join('libavformat', GetDsoName(target_os, 'avformat', 57)),
+        os.path.join('libavutil', GetDsoName(target_os, 'avutil', 55)),
     ]
     PrintAndCheckCall(
         ['make', '-j%d' % parallel_jobs] + libraries, cwd=config_dir)
