@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "49c27358_c8f69f98",
+        "filename": "chromium/config/Chrome/mac/x64/config.asm",
+        "patchSetId": 1
+      },
+      "lineNbr": 591,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-09-18T20:19:52Z",
+      "side": 1,
+      "message": "We did have this, presumably this is just a refactoring that allows it to be disabled / resused for other components.",
+      "parentUuid": "c9ae6393_8168002c",
+      "range": {
+        "startLine": 591,
+        "startChar": 21,
+        "endLine": 591,
+        "endChar": 22
+      },
+      "revId": "703d465a5e4ffd326abb7b68e8541df370a26d55",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "69c3b75a_8f0bc962",
         "filename": "chromium/config/Chrome/win/ia32/config.asm",
         "patchSetId": 1
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "69c3b75a_ea4d0b5d",
+        "filename": "chromium/config/Chrome/win/ia32/config.asm",
+        "patchSetId": 1
+      },
+      "lineNbr": 518,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-09-18T20:19:52Z",
+      "side": 1,
+      "message": "Possibly just something different I have installed on my system -- it\u0027s just for generating docs though, so no worries.",
+      "parentUuid": "69c3b75a_8f0bc962",
+      "range": {
+        "startLine": 518,
+        "startChar": 8,
+        "endLine": 518,
+        "endChar": 22
+      },
+      "revId": "703d465a5e4ffd326abb7b68e8541df370a26d55",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "69dad736_11dfdc76",
         "filename": "chromium/config/ChromeOS/linux/ia32/config.asm",
         "patchSetId": 1
@@ -59,6 +107,30 @@
       "writtenOn": "2015-09-18T18:09:48Z",
       "side": 1,
       "message": "Expected? This is zero most other places.",
+      "range": {
+        "startLine": 535,
+        "startChar": 22,
+        "endLine": 535,
+        "endChar": 23
+      },
+      "revId": "703d465a5e4ffd326abb7b68e8541df370a26d55",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e9b7a7e1_8d3831b6",
+        "filename": "chromium/config/ChromeOS/linux/ia32/config.asm",
+        "patchSetId": 1
+      },
+      "lineNbr": 535,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-09-18T20:19:52Z",
+      "side": 1,
+      "message": "Yes, we ship Flac on CrOS",
+      "parentUuid": "69dad736_11dfdc76",
       "range": {
         "startLine": 535,
         "startChar": 22,
