@@ -28,7 +28,9 @@ __author__ = 'scherkus@chromium.org (Andrew Scherkus)'
 import collections
 import copy
 import datetime
+from enum import enum
 import fnmatch
+import credits_updater
 import itertools
 import optparse
 import os
@@ -37,11 +39,6 @@ import shutil
 import string
 import subprocess
 import sys
-
-# Python has enums now, but Goobuntu machines seem to run very old python. From:
-# http://stackoverflow.com/questions/36932/how-can-i-represent-an-enum-in-python
-def enum(*keys):
-  return collections.namedtuple('Enum', keys)(*keys)
 
 COPYRIGHT = """# Copyright %d The Chromium Authors. All rights reserved.
 # Use of this source code is governed by a BSD-style license that can be
@@ -963,6 +960,15 @@ def FixObjectBasenameCollisions(disjoint_sets, all_sources):
       print "WARNING: %s no longer collides. DELETE ME!" % source_name
 
 
+def UpdateCredits(disjoint_sets):
+  updater = credits_updater.CreditsUpdater()
+  for source_set in disjoint_sets:
+    for source_name in source_set.sources:
+      updater.ProcessFile(source_name)
+
+  updater.PrintStats()
+  updater.PrintCredits()
+
 def main():
   options, _ = ParseOptions()
 
@@ -1001,10 +1007,11 @@ def main():
 
   FixObjectBasenameCollisions(sets, source_files);
 
-  if not CheckLicensesForStaticLinking(sets, source_dir,
-                                       options.print_licenses):
-    exit ('GENERATE FAILED: invalid licenses detected.')
-  print 'License checks passed.'
+  UpdateCredits(sets)
+  # if not CheckLicensesForStaticLinking(sets, source_dir,
+  #                                      options.print_licenses):
+  #   exit ('GENERATE FAILED: invalid licenses detected.')
+  # print 'License checks passed.'
 
   def WriteOutputFile(outfile, func):
     output_name = os.path.join(options.source_dir, outfile)
