@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a905afc4_77419070",
+        "filename": "chromium/scripts/credits_updater.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-09-22T23:07:59Z",
+      "side": 1,
+      "message": "2015 no (c)",
+      "revId": "ac66f0f7852af48c8a236f49c69ece286583edd0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
