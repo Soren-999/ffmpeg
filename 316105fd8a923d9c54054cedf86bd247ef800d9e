@@ -22,6 +22,30 @@
       "revId": "316105fd8a923d9c54054cedf86bd247ef800d9e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ae5bf53d_bcfcd5a5",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 866,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-09-24T22:50:35Z",
+      "side": 1,
+      "message": "Its still just one source right? This function just gets called in parallel now",
+      "parentUuid": "4e4c398b_53870e04",
+      "range": {
+        "startLine": 866,
+        "startChar": 4,
+        "endLine": 866,
+        "endChar": 33
+      },
+      "revId": "316105fd8a923d9c54054cedf86bd247ef800d9e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
