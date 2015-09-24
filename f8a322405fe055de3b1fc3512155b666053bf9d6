@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ae5bf53d_4164d659",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 899,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-09-24T22:47:18Z",
+      "side": 1,
+      "message": "you can just make this a print(...) now",
+      "range": {
+        "startLine": 899,
+        "startChar": 13,
+        "endLine": 899,
+        "endChar": 18
+      },
+      "revId": "f8a322405fe055de3b1fc3512155b666053bf9d6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
