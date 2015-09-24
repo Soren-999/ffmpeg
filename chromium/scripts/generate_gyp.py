@@ -30,6 +30,7 @@ import copy
 import datetime
 import fnmatch
 import itertools
+import multiprocessing
 import optparse
 import os
 import re
@@ -880,6 +881,13 @@ def CheckLicenseForSource(source, source_dir, print_licenses):
   return False
 
 
+# Create globals for shard function; must be done this way so that Python can
+# Pickle the function appropriately.  |fn| is the filename to process.
+g_source_dir = ''
+g_print_licenses = ''
+def CheckLicenseForSourceShard(fn):
+  return CheckLicenseForSource(fn, g_source_dir, g_print_licenses)
+
 def CheckLicensesForStaticLinking(disjoint_sets, source_dir, print_licenses):
   # Build up set of all sources and includes.
   sources_to_check = set()
@@ -887,23 +895,13 @@ def CheckLicensesForStaticLinking(disjoint_sets, source_dir, print_licenses):
     for source in source_set.sources:
       GetIncludedSources(source, source_dir, sources_to_check)
 
-  # Tracking state to print percentage of licenses checked so far.
-  source_counter = 0
-  num_sources = len(sources_to_check)
-
-  # Check licenses for all included sources.
-  all_checks_passed = True
-  for source in sources_to_check:
-    if not CheckLicenseForSource(source, source_dir, print_licenses):
-      all_checks_passed = False
-
-    # Print percentage done so far (it's kind of slow).
-    source_counter += 1
-    percent_done = int((float(source_counter) * 100 / num_sources))
-    line_ending = '\r' if (source_counter != num_sources) else '\n'
-    sys.stdout.write('Checking licenses: %s%% %s' % (percent_done, line_ending))
-    sys.stdout.flush()
-
+  # Check licenses for all included sources, shard over all processors.
+  sys.stdout.write('Checking licenses...')
+  check_pool = multiprocessing.Pool(multiprocessing.cpu_count())
+  g_source_dir = source_dir
+  g_print_licenses = print_licenses
+  results = check_pool.map(CheckLicenseForSourceShard, sources_to_check)
+  all_checks_passed = False not in results
   return all_checks_passed
 
 
