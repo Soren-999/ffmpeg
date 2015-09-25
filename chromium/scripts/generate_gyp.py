@@ -277,28 +277,18 @@ def GetSourceFileSet(object_to_sources, object_files):
   return source_set
 
 
-class SourceListCondition(object):
-  """A SourceListCondition represents a combination of architecture, target, and
-  platform where a specific list of sources should be used. Attributes are setup
-  using the enum values to facilitate easy iteration over attributes for
-  condition reduction."""
-
-  def __init__(self, architecture, target, platform):
-    """Creates a SourceListCondition
-    Args:
-      architecture: a system architecture (e.g. arm or x64)
-      target: target ffmpeg branding type (e.g. Chromium or Chrome)
-      platform: system platform (e.g. win or linux)
-
-      For all args, '*' is also a valid value indicating that there is no
-      restriction on the given attribute for this condition.
-    """
-    setattr(self, Attr.ARCHITECTURE, architecture)
-    setattr(self, Attr.TARGET, target)
-    setattr(self, Attr.PLATFORM, platform)
-
-  def __repr__(self):
-    return '{%s, %s, %s}' % (self.PLATFORM, self.ARCHITECTURE, self.TARGET)
+# A SourceListCondition represents a combination of architecture, target, and
+# platform where a specific list of sources should be used. Attributes are setup
+# using the enum values to facilitate easy iteration over attributes for
+# condition reduction. Args:
+#
+#   architecture: a system architecture (e.g. arm or x64)
+#   target: target ffmpeg branding type (e.g. Chromium or Chrome)
+#   platform: system platform (e.g. win or linux)
+#
+# For all args, '*' is also a valid value indicating that there is no
+# restriction on the given attribute for this condition.
+SourceListCondition = collections.namedtuple('SourceListCondition', [Attr.ARCHITECTURE, Attr.TARGET, Attr.PLATFORM])
 
 
 class SourceSet(object):
@@ -627,39 +617,53 @@ def ReduceConditionalLogic(source_set):
   There is room for further reduction (e.g. Quine-McCluskey), not implemented
   at this time."""
 
+  # Prepopulate the value ranges. This must be done as a single pre-pass as the
+  # we can't reduce single conditions without knowing the value span across all
+  # conditionals for a given attribute.
+  # value_ranges = {}
+  # for condition in source_set.conditions:
+  #   for attribute in Attr:
+  #     value_ranges.setdefault(attribute, set()).update(GetAttributeValueRange(attribute, condition))
+
   removed_conditions = set()
   reduced_conditions = set()
 
+  print source_set.conditions
+
   for condition in source_set.conditions:
     # Skip already reduced conditions.
-    if (condition in removed_conditions):
+    if condition in removed_conditions:
+      print 'SKipping: ' + str(condition)
       continue
 
-    # Copy condition to avoid altering original value. This is important later
-    # when we check whether conditions matching our wild-card span the full
-    # range of values for a given attribute. We deepcopy because the condition
-    # contains an internal dictionary which we should not clobber.
-    condition = copy.deepcopy(condition)
-    did_condition_reduce = False
+    print 'Processing: ' + str(condition)
 
+    did_condition_reduce = False
     for attribute in Attr:
       # Set attribute value to wild-card and find matching attributes.
-      original_attribute_value = getattr(condition, attribute)
-      setattr(condition, attribute, '*')
+      new_dict = condition._asdict()
+      new_dict[attribute] = '*'
+      new_condition = SourceListCondition(**new_dict)
+      matches = GetAllMatchingConditions(source_set.conditions, new_condition)
 
-      matches = GetAllMatchingConditions(source_set.conditions, condition)
+      print 'Testing: ' + str(new_condition)
+      print 'matches: ' + str(matches)
 
       # Check to see if matches span all possible values for given attribute
-      values_range = GetAttributeValueRange(attribute, condition)
+      values_range = GetAttributeValueRange(attribute, new_condition)
+      print 'Span: ' + str(values_range)
       if DoConditionsSpanValuesRange(matches, attribute, values_range):
+        print 'Reduced'
         # Note conditions matches to add/remove when done iterating. We leave
         # the wild-card set for this attribute since it did reduce.
         did_condition_reduce = True
         removed_conditions.update(matches)
+        condition = new_condition
       else:
-        setattr(condition, attribute, original_attribute_value)
+        print 'Left alone'
 
     if did_condition_reduce:
+      print 'Final reduction: ' + str(condition)
       reduced_conditions.add(condition)
 
   # Update conditions, replacing verbose statements with reduced form.
@@ -863,7 +867,7 @@ def GetIncludedSources(file_path, source_dir, include_set):
     GetIncludedSources(resolved_include_path, source_dir, include_set)
 
 
-def CheckLicensesForSources(sources, source_dir, print_licenses):
+def CheckLicensesForSource(source, source_dir, print_licenses):
   # Assumed to be two back from source_dir (e.g. third_party/ffmpeg/../..).
   source_root = os.path.abspath(
       os.path.join(source_dir, os.path.pardir, os.path.pardir))
@@ -875,7 +879,7 @@ def CheckLicensesForSources(sources, source_dir, print_licenses):
 
   check_process = subprocess.Popen(
       [licensecheck_path, '-m', '-l', '100']
-      + [os.path.abspath(s) for s in sources], stdout=subprocess.PIPE,
+      + [os.path.abspath(s) for s in source], stdout=subprocess.PIPE,
       stderr=subprocess.PIPE)
   stdout, _ = check_process.communicate()
 
@@ -905,8 +909,8 @@ def CheckLicensesForStaticLinking(disjoint_sets, source_dir, print_licenses):
     for source in source_set.sources:
       GetIncludedSources(source, source_dir, sources_to_check)
 
-  print 'Checking licenses...'
-  return CheckLicensesForSources(sources_to_check, source_dir, print_licenses)
+  sys.stdout.write('Checking licenses...')
+  return CheckLicensesForSource(sources_to_check, source_dir, print_licenses)
 
 
 def FixObjectBasenameCollisions(disjoint_sets, all_sources):
