@@ -32,6 +32,7 @@ __author__ = 'chcunningham@chromium.org (Chris Cunningham)'
 import collections
 import difflib
 from enum import enum
+import hashlib
 import os
 import re
 
@@ -79,44 +80,45 @@ LIC = enum('LGPL', 'MIPS', 'JPEG', 'OGG_MA_MR_2005')
 
 # Tuple describing license and similarity to the FFmpeg LGPL reference for a
 # given file. See mapping of KNOWN_FILE_BUCKETS.
-FileInfo = collections.namedtuple("FileInfo", "license, lgpl_sim_ratio")
+FileInfo = collections.namedtuple("FileInfo", "license, license_digest")
 
 # Most files in FFmpeg are LGPL, but there are a few exceptions that are worth
-# bucketing together to avoid redundant license texts. The floating point number
-# is a record of their similarity to the LGPL header, which serves as a change
-# detector in the unlikely event that their license texts are altered.
+# bucketing together to avoid redundant license texts. The hex values are
+# digests of the comment header, used to detect changes in the unlikely event
+# that their license texts are altered. Any changes will require manual review
+# to decide whether the to update the bucketing.
 KNOWN_FILE_BUCKETS = {
   # Files that are LGPL but just miss the similarity cutoff.
-  os.path.join('libavcodec', 'codec_desc.c'): FileInfo(LIC.LGPL,  0.8667),
+  os.path.join('libavcodec', 'codec_desc.c'): FileInfo(LIC.LGPL,  '091f9c6d1efc62038e516f5c67263962'),
   # Files with MIPS license.
-  os.path.join('libavcodec', 'mdct_fixed_32.c'): FileInfo(LIC.MIPS, 0.4647),
-  os.path.join('libavcodec', 'fft_fixed_32.c'): FileInfo(LIC.MIPS, 0.4647),
-  os.path.join('libavcodec', 'fft_init_table.c'): FileInfo(LIC.MIPS, 0.4647),
-  os.path.join('libavcodec', 'mips', 'aacdec_mips.c'): FileInfo(LIC.MIPS, 0.4654),
-  os.path.join('libavcodec', 'mips', 'sbrdsp_mips.c'): FileInfo(LIC.MIPS, 0.4551),
-  os.path.join('libavcodec', 'mips', 'aacpsdsp_mips.c'): FileInfo(LIC.MIPS, 0.4654),
-  os.path.join('libavutil', 'mips', 'float_dsp_mips.c'): FileInfo(LIC.MIPS, 0.4701),
-  os.path.join('libavcodec', 'mips', 'aacsbr_mips.c'): FileInfo(LIC.MIPS, 0.4704),
-  os.path.join('libavutil', 'fixed_dsp.c'): FileInfo(LIC.MIPS, 0.4747),
-  os.path.join('libavcodec', 'mips', 'aacdec_mips.h'): FileInfo(LIC.MIPS, 0.4551),
-  os.path.join('libavcodec', 'mips', 'lsp_mips.h'): FileInfo(LIC.MIPS, 0.4675),
-  os.path.join('libavcodec', 'mips', 'aacsbr_mips.h'): FileInfo(LIC.MIPS, 0.4704),
-  os.path.join('libavutil', 'mips', 'libm_mips.h'): FileInfo(LIC.MIPS, 0.4762),
-  os.path.join('libavcodec', 'mips', 'amrwbdec_mips.h'): FileInfo(LIC.MIPS, 0.4762),
-  os.path.join('libavcodec', 'fft_table.h'): FileInfo(LIC.MIPS, 0.4647),
-  os.path.join('libavcodec', 'mips', 'compute_antialias_float.h'): FileInfo(LIC.MIPS, 0.4647),
-  os.path.join('libavcodec', 'mips', 'compute_antialias_fixed.h'): FileInfo(LIC.MIPS, 0.4652),
-  os.path.join('libavutil', 'softfloat_tables.h'): FileInfo(LIC.MIPS, 0.4742),
-  os.path.join('libavutil', 'fixed_dsp.h'): FileInfo(LIC.MIPS, 0.4762),
+  os.path.join('libavcodec', 'mdct_fixed_32.c'): FileInfo(LIC.MIPS, '179c17c9dab77f95dc6540709b5fb8cd'),
+  os.path.join('libavcodec', 'fft_fixed_32.c'): FileInfo(LIC.MIPS, '179c17c9dab77f95dc6540709b5fb8cd'),
+  os.path.join('libavcodec', 'fft_init_table.c'): FileInfo(LIC.MIPS, '179c17c9dab77f95dc6540709b5fb8cd'),
+  os.path.join('libavcodec', 'mips', 'aacdec_mips.c'): FileInfo(LIC.MIPS, 'a08afe43d908fe6625603d0cbc95da46'),
+  os.path.join('libavcodec', 'mips', 'sbrdsp_mips.c'): FileInfo(LIC.MIPS, 'c34ece06ebe27e5a7611ef362962b048'),
+  os.path.join('libavcodec', 'mips', 'aacpsdsp_mips.c'): FileInfo(LIC.MIPS, 'a08afe43d908fe6625603d0cbc95da46'),
+  os.path.join('libavutil', 'mips', 'float_dsp_mips.c'): FileInfo(LIC.MIPS, 'fb9f51968ec8289768547144b920cf79'),
+  os.path.join('libavcodec', 'mips', 'aacsbr_mips.c'): FileInfo(LIC.MIPS, '82c53533b2576fe5d2c04880a46595f2'),
+  os.path.join('libavutil', 'fixed_dsp.c'): FileInfo(LIC.MIPS, '7a521412ac91287b3e1026885f6bd56f'),
+  os.path.join('libavcodec', 'mips', 'aacdec_mips.h'): FileInfo(LIC.MIPS, 'c34ece06ebe27e5a7611ef362962b048'),
+  os.path.join('libavcodec', 'mips', 'lsp_mips.h'): FileInfo(LIC.MIPS, 'eef419f576f738e66ca3bfc975a37996'),
+  os.path.join('libavcodec', 'mips', 'aacsbr_mips.h'): FileInfo(LIC.MIPS, '82c53533b2576fe5d2c04880a46595f2'),
+  os.path.join('libavutil', 'mips', 'libm_mips.h'): FileInfo(LIC.MIPS, '4b408982f2aa83fac9c020c61853bdae'),
+  os.path.join('libavcodec', 'mips', 'amrwbdec_mips.h'): FileInfo(LIC.MIPS, '4b408982f2aa83fac9c020c61853bdae'),
+  os.path.join('libavcodec', 'fft_table.h'): FileInfo(LIC.MIPS, '179c17c9dab77f95dc6540709b5fb8cd'),
+  os.path.join('libavcodec', 'mips', 'compute_antialias_float.h'): FileInfo(LIC.MIPS, 'a7ff7e3157e3726cba79e022628d3b93'),
+  os.path.join('libavcodec', 'mips', 'compute_antialias_fixed.h'): FileInfo(LIC.MIPS, '97e366b4c71ad5ceca991d89044c414d'),
+  os.path.join('libavutil', 'softfloat_tables.h'): FileInfo(LIC.MIPS, 'de3e5c962caa5c8249bef3085ef36bc8'),
+  os.path.join('libavutil', 'fixed_dsp.h'): FileInfo(LIC.MIPS, '4b408982f2aa83fac9c020c61853bdae'),
   # Files with JPEG Group license.
-  os.path.join('libavcodec', 'jfdctint_template.c'): FileInfo(LIC.JPEG, 0.0390),
-  os.path.join('libavcodec', 'jfdctfst.c'): FileInfo(LIC.JPEG, 0.0342),
-  os.path.join('libavcodec', 'jrevdct.c'): FileInfo(LIC.JPEG, 0.0380),
+  os.path.join('libavcodec', 'jfdctint_template.c'): FileInfo(LIC.JPEG, 'd80cfd2e439eb700aed0f5bc44fef9b5'),
+  os.path.join('libavcodec', 'jfdctfst.c'): FileInfo(LIC.JPEG, '7dcfa68ad9c8fd940fb404ee3242e03f'),
+  os.path.join('libavcodec', 'jrevdct.c'): FileInfo(LIC.JPEG, 'a9b8f5dcb74fa76a72069306b841b042'),
   # Files written by Ahlberg and RullgAYrd for parsing Ogg (MIT/X11 license).
-  os.path.join('libavformat', 'oggparseogm.c'): FileInfo(LIC.OGG_MA_MR_2005, 0.0816),
-  os.path.join('libavformat', 'oggdec.c'): FileInfo(LIC.OGG_MA_MR_2005, 0.0141),
-  os.path.join('libavformat', 'oggdec.h'): FileInfo(LIC.OGG_MA_MR_2005, 0.0816),
-  os.path.join('libavformat', 'oggparsevorbis.c'): FileInfo(LIC.OGG_MA_MR_2005, 0.0826),
+  os.path.join('libavformat', 'oggparseogm.c'): FileInfo(LIC.OGG_MA_MR_2005, 'ee65196bafec5d8e871e64bb739bdc79'),
+  os.path.join('libavformat', 'oggdec.c'): FileInfo(LIC.OGG_MA_MR_2005, '43ed5da1268cb2f104095c79410fd394'),
+  os.path.join('libavformat', 'oggdec.h'): FileInfo(LIC.OGG_MA_MR_2005, 'ee65196bafec5d8e871e64bb739bdc79'),
+  os.path.join('libavformat', 'oggparsevorbis.c'): FileInfo(LIC.OGG_MA_MR_2005, '6c432580b4486564e43cd538370e3dbc'),
 }
 
 # Path describing 'license_texts' folder as a sibling of this script's location.
@@ -160,7 +162,6 @@ class CreditsUpdater(object):
     # Key: file path, Value: license text
     self.generated_credits = collections.defaultdict(list)
 
-
   def ProcessFile(self, file_path):
     """ Process the file updating credits.
     Args:
@@ -188,32 +189,30 @@ class CreditsUpdater(object):
         self.known_credits[LIC.LGPL].append(file_path)
       # File matches some LGPL, but has significant differences.
       else:
-        self.HandleNonLGPLFile(comment_lines, file_path, sim_ratio)
+        self.HandleNonLGPLFile(comment_lines, file_path)
     # File does not contain FFmpeg LGPL header in any form.
     else:
-      # Calculate similarity ratio to detect changes for files in
-      # KNOWN_FILE_BUCKETS table.
-      sim_ratio = difflib.SequenceMatcher(None,
-                                          ConcatLines(comment_lines),
-                                          FFMPEG_LGPL_REF).ratio()
-      self.HandleNonLGPLFile(comment_lines, file_path, sim_ratio)
+      self.HandleNonLGPLFile(comment_lines, file_path)
 
-  def HandleNonLGPLFile(self, comment_lines, file_path, similarity_ratio):
+  def HandleNonLGPLFile(self, comment_lines, file_path):
     # Make file_path relative to FFmpeg directory to lookup KNOWN_FILE_BUCKETS.
     rel_file_path = os.path.relpath(file_path, os.path.abspath(self.source_dir))
 
     # Many non-LGPL files fall into known groups (e.g. MIPS). We bucket these
     # together to avoid repeating the same license text in the credits.
     if rel_file_path in KNOWN_FILE_BUCKETS:
+      hasher = hashlib.md5()
+      hasher.update(ConcatLines(comment_lines))
+
       # Detect changes to file's licensing header.
       file_license_info = KNOWN_FILE_BUCKETS[rel_file_path]
-      if abs(similarity_ratio - file_license_info.lgpl_sim_ratio) > .0001:
-        exit('File %(file_path)s header has changed (was:%(old_ratio)s '
-             'now:%(new_ratio)0.4f). Inspect the header and update the '
+      if hasher.hexdigest() != file_license_info.license_digest:
+        print('File %(file_path)s header has changed (was: %(old_digest)s '
+             'now: %(new_digest)s). Inspect the header and update the '
              'exceptions table to continue generating credits.'
              % {'file_path': rel_file_path,
-                'old_ratio': file_license_info.lgpl_sim_ratio,
-                'new_ratio': similarity_ratio})
+                'old_digest': file_license_info.license_digest,
+                'new_digest': hasher.hexdigest()})
       # Store known files in a list for printing.
       self.known_credits[file_license_info.license].append(rel_file_path)
     else:
