@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "2e470569_f1782b8b",
+        "filename": "chromium/scripts/credits_updater.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-09-26T01:44:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a905afc4_77419070",
+      "revId": "ac66f0f7852af48c8a236f49c69ece286583edd0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4916f301_5d6c6ffa",
         "filename": "chromium/scripts/credits_updater.py",
         "patchSetId": 1
@@ -30,6 +48,30 @@
       "writtenOn": "2015-09-23T20:16:23Z",
       "side": 1,
       "message": "CREDITS.chromium?",
+      "range": {
+        "startLine": 7,
+        "startChar": 15,
+        "endLine": 7,
+        "endChar": 22
+      },
+      "revId": "ac66f0f7852af48c8a236f49c69ece286583edd0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2e2e2591_14f3b5d7",
+        "filename": "chromium/scripts/credits_updater.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-09-26T01:44:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4916f301_5d6c6ffa",
       "range": {
         "startLine": 7,
         "startChar": 15,
@@ -65,6 +107,30 @@
     },
     {
       "key": {
+        "uuid": "2e2e2591_f4ef09eb",
+        "filename": "chromium/scripts/credits_updater.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-09-26T01:44:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "699c97d8_73e53810",
+      "range": {
+        "startLine": 14,
+        "startChar": 46,
+        "endLine": 14,
+        "endChar": 51
+      },
+      "revId": "ac66f0f7852af48c8a236f49c69ece286583edd0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "09aebbf9_b89ae1aa",
         "filename": "chromium/scripts/credits_updater.py",
         "patchSetId": 1
@@ -76,6 +142,30 @@
       "writtenOn": "2015-09-23T20:16:23Z",
       "side": 1,
       "message": "I feel like it would make more sense to use a digest instead of this (for change detection) but it\u0027s not a big deal.",
+      "range": {
+        "startLine": 86,
+        "startChar": 72,
+        "endLine": 87,
+        "endChar": 10
+      },
+      "revId": "ac66f0f7852af48c8a236f49c69ece286583edd0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ce582944_08471c42",
+        "filename": "chromium/scripts/credits_updater.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-09-26T01:44:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "09aebbf9_b89ae1aa",
       "range": {
         "startLine": 86,
         "startChar": 72,
@@ -111,6 +201,30 @@
     },
     {
       "key": {
+        "uuid": "ce582944_12774914",
+        "filename": "chromium/scripts/credits_updater.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-09-26T01:44:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c9b7434b_99855ffc",
+      "range": {
+        "startLine": 142,
+        "startChar": 18,
+        "endLine": 142,
+        "endChar": 37
+      },
+      "revId": "ac66f0f7852af48c8a236f49c69ece286583edd0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c9b7434b_b98023ec",
         "filename": "chromium/scripts/credits_updater.py",
         "patchSetId": 1
@@ -122,6 +236,30 @@
       "writtenOn": "2015-09-23T20:16:23Z",
       "side": 1,
       "message": "\"header with\"",
+      "range": {
+        "startLine": 177,
+        "startChar": 36,
+        "endLine": 177,
+        "endChar": 54
+      },
+      "revId": "ac66f0f7852af48c8a236f49c69ece286583edd0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8e52b121_db59d772",
+        "filename": "chromium/scripts/credits_updater.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 177,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-09-26T01:44:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c9b7434b_b98023ec",
       "range": {
         "startLine": 177,
         "startChar": 36,
@@ -157,6 +295,30 @@
     },
     {
       "key": {
+        "uuid": "2e470569_51625fdf",
+        "filename": "chromium/scripts/credits_updater.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 185,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-09-26T01:44:50Z",
+      "side": 1,
+      "message": "Cool! didn\u0027t know this one. Done",
+      "parentUuid": "891c6b20_5fa627f5",
+      "range": {
+        "startLine": 184,
+        "startChar": 0,
+        "endLine": 185,
+        "endChar": 46
+      },
+      "revId": "ac66f0f7852af48c8a236f49c69ece286583edd0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e9b08755_458e6ab3",
         "filename": "chromium/scripts/credits_updater.py",
         "patchSetId": 1
@@ -168,6 +330,30 @@
       "writtenOn": "2015-09-23T20:16:23Z",
       "side": 1,
       "message": "Reminder to delete",
+      "range": {
+        "startLine": 246,
+        "startChar": 0,
+        "endLine": 247,
+        "endChar": 43
+      },
+      "revId": "ac66f0f7852af48c8a236f49c69ece286583edd0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ee86cdd4_b6ce5eba",
+        "filename": "chromium/scripts/credits_updater.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 247,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-09-26T01:44:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e9b08755_458e6ab3",
       "range": {
         "startLine": 246,
         "startChar": 0,
@@ -203,6 +389,30 @@
     },
     {
       "key": {
+        "uuid": "8e52b121_fb43737a",
+        "filename": "chromium/scripts/credits_updater.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 277,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-09-26T01:44:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "691737fc_7e9fa5c6",
+      "range": {
+        "startLine": 277,
+        "startChar": 0,
+        "endLine": 277,
+        "endChar": 36
+      },
+      "revId": "ac66f0f7852af48c8a236f49c69ece286583edd0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "699c97d8_9359c401",
         "filename": "chromium/scripts/credits_updater.py",
         "patchSetId": 1
@@ -214,6 +424,30 @@
       "writtenOn": "2015-09-23T20:16:23Z",
       "side": 1,
       "message": "10 doesn\u0027t match the code",
+      "range": {
+        "startLine": 292,
+        "startChar": 9,
+        "endLine": 292,
+        "endChar": 11
+      },
+      "revId": "ac66f0f7852af48c8a236f49c69ece286583edd0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4e4c398b_81988db3",
+        "filename": "chromium/scripts/credits_updater.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 292,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-09-26T01:44:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "699c97d8_9359c401",
       "range": {
         "startLine": 292,
         "startChar": 9,
