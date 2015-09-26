@@ -116,9 +116,9 @@ restrictions cause the resulting binary to be unredistributeable.
 
 ********************************************************************************
 
-libavcodec/arm/vp8dsp_armv6.S 
+libavcodec/arm/vp8dsp_armv6.S
 
- VP8 ARMv6 optimisations
+VP8 ARMv6 optimisations
 
 Copyright (c) 2010 Google Inc.
 Copyright (c) 2010 Rob Clark <rob@ti.com>
@@ -172,9 +172,9 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ********************************************************************************
 
-libavformat/oggparsespeex.c 
+libavformat/oggparsespeex.c
 
- Copyright (C) 2008  Reimar Döffinger
+Copyright (C) 2008  Reimar Döffinger
 
       Permission is hereby granted, free of charge, to any person
       obtaining a copy of this software and associated documentation
@@ -198,9 +198,9 @@ libavformat/oggparsespeex.c
 
 ********************************************************************************
 
-libavcodec/x86/xvididct.asm 
+libavcodec/x86/xvididct.asm
 
- XVID MPEG-4 VIDEO CODEC
+XVID MPEG-4 VIDEO CODEC
 
  Conversion from gcc syntax to x264asm syntax with modifications
  by Christophe Gisquet <christophe.gisquet@gmail.com>
@@ -268,9 +268,9 @@ libavcodec/x86/xvididct.asm
 
 ********************************************************************************
 
-libavcodec/arm/jrevdct_arm.S 
+libavcodec/arm/jrevdct_arm.S
 
- C-like prototype :
+C-like prototype :
         void j_rev_dct_arm(DCTBLOCK data)
 
    With DCTBLOCK being a pointer to an array of 64 'signed shorts'
@@ -296,9 +296,9 @@ libavcodec/arm/jrevdct_arm.S
 
 ********************************************************************************
 
-libswresample/version.h 
+libswresample/version.h
 
- Version macros.
+Version macros.
 
 This file is part of libswresample
 
@@ -318,9 +318,9 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA
 
 ********************************************************************************
 
-libavcodec/faandct.c 
+libavcodec/faandct.c
 
- Floating point AAN DCT
+Floating point AAN DCT
 this implementation is based upon the IJG integer AAN DCT (see jfdctfst.c)
 
 Copyright (c) 2003 Michael Niedermayer <michaelni@gmx.at>
@@ -340,9 +340,9 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 ********************************************************************************
 
-libavformat/oggparsetheora.c 
+libavformat/oggparsetheora.c
 
- Copyright (C) 2005  Matthieu CASTET, Alex Beregszaszi
+Copyright (C) 2005  Matthieu CASTET, Alex Beregszaszi
 
 Permission is hereby granted, free of charge, to any person
 obtaining a copy of this software and associated documentation
@@ -366,9 +366,9 @@ DEALINGS IN THE SOFTWARE.
 
 ********************************************************************************
 
-libswresample/swresample.h 
+libswresample/swresample.h
 
- Copyright (C) 2011-2013 Michael Niedermayer (michaelni@gmx.at)
+Copyright (C) 2011-2013 Michael Niedermayer (michaelni@gmx.at)
 
 This file is part of libswresample
 
@@ -385,6 +385,49 @@ Lesser General Public License for more details.
 You should have received a copy of the GNU Lesser General Public
 License along with libswresample; if not, write to the Free Software
 Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA
+
+********************************************************************************
+
+libavcodec/jfdctfst.c
+libavcodec/jfdctint_template.c
+libavcodec/jrevdct.c
+
+This file is part of the Independent JPEG Group's software.
+
+The authors make NO WARRANTY or representation, either express or implied,
+with respect to this software, its quality, accuracy, merchantability, or
+fitness for a particular purpose.  This software is provided "AS IS", and
+you, its user, assume the entire risk as to its quality and accuracy.
+
+This software is copyright (C) 1994-1996, Thomas G. Lane.
+All Rights Reserved except as specified below.
+
+Permission is hereby granted to use, copy, modify, and distribute this
+software (or portions thereof) for any purpose, without fee, subject to
+these conditions:
+(1) If any part of the source code for this software is distributed, then
+this README file must be included, with this copyright and no-warranty
+notice unaltered; and any additions, deletions, or changes to the original
+files must be clearly indicated in accompanying documentation.
+(2) If only executable code is distributed, then the accompanying
+documentation must state that "this software is based in part on the work
+of the Independent JPEG Group".
+(3) Permission for use of this software is granted only if the user accepts
+full responsibility for any undesirable consequences; the authors accept
+NO LIABILITY for damages of any kind.
+
+These conditions apply to any software derived from or based on the IJG
+code, not just to the unmodified library.  If you use our work, you ought
+to acknowledge us.
+
+Permission is NOT granted for the use of any IJG author's name or company
+name in advertising or publicity relating to this software or products
+derived from it.  This software may be referred to only as "the Independent
+JPEG Group's software".
+
+We specifically permit and encourage the use of this software as the basis
+of commercial products, provided that all warranty or liability claims are
+assumed by the product vendor.
 
 ********************************************************************************
 
@@ -473,50 +516,6 @@ HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
 WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
-
-********************************************************************************
-
-libavcodec/jfdctfst.c
-libavcodec/jfdctint_template.c
-libavcodec/jrevdct.c
-
-This file is part of the Independent JPEG Group's software.
-
-The authors make NO WARRANTY or representation, either express or implied,
-with respect to this software, its quality, accuracy, merchantability, or
-fitness for a particular purpose.  This software is provided "AS IS", and
-you, its user, assume the entire risk as to its quality and accuracy.
-
-This software is copyright (C) 1994-1996, Thomas G. Lane.
-All Rights Reserved except as specified below.
-
-Permission is hereby granted to use, copy, modify, and distribute this
-software (or portions thereof) for any purpose, without fee, subject to
-these conditions:
-(1) If any part of the source code for this software is distributed, then
-this README file must be included, with this copyright and no-warranty
-notice unaltered; and any additions, deletions, or changes to the original
-files must be clearly indicated in accompanying documentation.
-(2) If only executable code is distributed, then the accompanying
-documentation must state that "this software is based in part on the work
-of the Independent JPEG Group".
-(3) Permission for use of this software is granted only if the user accepts
-full responsibility for any undesirable consequences; the authors accept
-NO LIABILITY for damages of any kind.
-
-These conditions apply to any software derived from or based on the IJG
-code, not just to the unmodified library.  If you use our work, you ought
-to acknowledge us.
-
-Permission is NOT granted for the use of any IJG author's name or company
-name in advertising or publicity relating to this software or products
-derived from it.  This software may be referred to only as "the Independent
-JPEG Group's software".
-
-We specifically permit and encourage the use of this software as the basis
-of commercial products, provided that all warranty or liability claims are
-assumed by the product vendor.
-
 
 ********************************************************************************
 
