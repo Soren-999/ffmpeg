@@ -299,6 +299,24 @@
     },
     {
       "key": {
+        "uuid": "6e4d7d85_96356c0f",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 960,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-09-28T23:37:36Z",
+      "side": 1,
+      "message": "Not done, we chatted.",
+      "parentUuid": "4e4c398b_76d8ae08",
+      "revId": "61832ad66f3b34d721290c110fd5b38324e643a2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ee86cdd4_c396bdc8",
         "filename": "chromium/scripts/generate_gyp.py",
         "patchSetId": 6
@@ -310,6 +328,24 @@
       "writtenOn": "2015-09-28T21:17:27Z",
       "side": 1,
       "message": "Extra line.",
+      "revId": "61832ad66f3b34d721290c110fd5b38324e643a2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ee616dea_ddf9bdb4",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 1013,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-09-28T23:37:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ee86cdd4_c396bdc8",
       "revId": "61832ad66f3b34d721290c110fd5b38324e643a2",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
