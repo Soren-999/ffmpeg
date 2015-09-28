@@ -1,0 +1,174 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8e52b121_c3432909",
+        "filename": "chromium/scripts/credits_updater.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-09-28T21:17:27Z",
+      "side": 1,
+      "message": "I\u0027d name this License instead of all caps.",
+      "revId": "61832ad66f3b34d721290c110fd5b38324e643a2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ae5bf53d_c2e55ae1",
+        "filename": "chromium/scripts/credits_updater.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-09-28T21:17:27Z",
+      "side": 1,
+      "message": "Just using [\u0027libavcodec/codec_desc.c\u0027, License.LGPL, hash] seems more legible. You can then construct whatever you need during processing.",
+      "revId": "61832ad66f3b34d721290c110fd5b38324e643a2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4e4c398b_560b722e",
+        "filename": "chromium/scripts/credits_updater.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 176,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-09-28T21:17:27Z",
+      "side": 1,
+      "message": "Avoid unnecessary parenthesis.",
+      "revId": "61832ad66f3b34d721290c110fd5b38324e643a2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ae5bf53d_c20c3a4b",
+        "filename": "chromium/scripts/credits_updater.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-09-28T21:17:27Z",
+      "side": 1,
+      "message": "Lint should have suggested if self.difficult_files ? Avoid using len() when unncessary.",
+      "revId": "61832ad66f3b34d721290c110fd5b38324e643a2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ce582944_948201f3",
+        "filename": "chromium/scripts/credits_updater.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 273,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-09-28T21:17:27Z",
+      "side": 1,
+      "message": "Seems this should be a private lambda or something.",
+      "revId": "61832ad66f3b34d721290c110fd5b38324e643a2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6e4d7d85_d3c897e0",
+        "filename": "chromium/scripts/credits_updater.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 321,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-09-28T21:17:27Z",
+      "side": 1,
+      "message": "321 and 333 are the same code roughly, extract to lambda function or similar.",
+      "revId": "61832ad66f3b34d721290c110fd5b38324e643a2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0e5fa128_7611d55b",
+        "filename": "chromium/scripts/credits_updater.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 349,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-09-28T21:17:27Z",
+      "side": 1,
+      "message": "Don\u0027t use else after a return statement.",
+      "revId": "61832ad66f3b34d721290c110fd5b38324e643a2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4e4c398b_16f61a96",
+        "filename": "chromium/scripts/credits_updater.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 356,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-09-28T21:17:27Z",
+      "side": 1,
+      "message": "Always use xrange() and not range since this isn\u0027t python 3; range generates the full array versus a generator.",
+      "revId": "61832ad66f3b34d721290c110fd5b38324e643a2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4e4c398b_76d8ae08",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 960,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-09-28T21:17:27Z",
+      "side": 1,
+      "message": "This sounds like a great case for multiprocessing.Map?",
+      "revId": "61832ad66f3b34d721290c110fd5b38324e643a2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ee86cdd4_c396bdc8",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 1013,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-09-28T21:17:27Z",
+      "side": 1,
+      "message": "Extra line.",
+      "revId": "61832ad66f3b34d721290c110fd5b38324e643a2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
