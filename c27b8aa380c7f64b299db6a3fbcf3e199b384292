@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "8e52b121_c36fa9f2",
+        "filename": "chromium/scripts/credits_updater_unittest.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-09-28T20:23:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ee616dea_7758b321",
+      "range": {
+        "startLine": 3,
+        "startChar": 16,
+        "endLine": 3,
+        "endChar": 20
+      },
+      "revId": "c27b8aa380c7f64b299db6a3fbcf3e199b384292",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ce582944_bea286df",
         "filename": "chromium/scripts/credits_updater_unittest.py",
         "patchSetId": 3
@@ -36,6 +60,30 @@
       "writtenOn": "2015-09-28T18:53:35Z",
       "side": 1,
       "message": ".py",
+      "range": {
+        "startLine": 7,
+        "startChar": 16,
+        "endLine": 7,
+        "endChar": 31
+      },
+      "revId": "c27b8aa380c7f64b299db6a3fbcf3e199b384292",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2e2e2591_0d50489c",
+        "filename": "chromium/scripts/credits_updater_unittest.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-09-28T20:23:12Z",
+      "side": 1,
+      "message": "Removed outright. This comment doesn\u0027t belong here.",
+      "parentUuid": "ce582944_bea286df",
       "range": {
         "startLine": 7,
         "startChar": 16,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "ce582944_993a3cae",
+        "filename": "chromium/scripts/credits_updater_unittest.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-09-28T20:23:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6e4d7d85_98b23c65",
+      "range": {
+        "startLine": 17,
+        "startChar": 7,
+        "endLine": 17,
+        "endChar": 9
+      },
+      "revId": "c27b8aa380c7f64b299db6a3fbcf3e199b384292",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ee616dea_17bf3735",
         "filename": "chromium/scripts/credits_updater_unittest.py",
         "patchSetId": 3
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "2e470569_01648f2b",
+        "filename": "chromium/scripts/credits_updater_unittest.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-09-28T20:23:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ee616dea_17bf3735",
+      "range": {
+        "startLine": 101,
+        "startChar": 6,
+        "endLine": 101,
+        "endChar": 35
+      },
+      "revId": "c27b8aa380c7f64b299db6a3fbcf3e199b384292",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6e4d7d85_d832f487",
         "filename": "chromium/scripts/credits_updater_unittest.py",
         "patchSetId": 3
@@ -105,6 +201,30 @@
       "writtenOn": "2015-09-28T18:53:35Z",
       "side": 1,
       "message": "I think these blank lines are unconventional. Could you run the tool Dale in his recent CL? I\u0027m guessing it was pyformat which is installed on goobuntu machines, but not sure.",
+      "range": {
+        "startLine": 121,
+        "startChar": 0,
+        "endLine": 121,
+        "endChar": 0
+      },
+      "revId": "c27b8aa380c7f64b299db6a3fbcf3e199b384292",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ce582944_39b1105f",
+        "filename": "chromium/scripts/credits_updater_unittest.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-09-28T20:23:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6e4d7d85_d832f487",
       "range": {
         "startLine": 121,
         "startChar": 0,
