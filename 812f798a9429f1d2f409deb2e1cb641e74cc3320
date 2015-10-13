@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bfb7aeb4_c196a6bd",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 442,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-10-13T18:14:45Z",
+      "side": 1,
+      "message": "I don\u0027t know why mipsfpu, dspr1, dspr2 are disabled (I see this was actually added by you some time ago ;)). Do we not need similar for mips64?",
+      "range": {
+        "startLine": 442,
+        "startChar": 21,
+        "endLine": 442,
+        "endChar": 30
+      },
+      "revId": "812f798a9429f1d2f409deb2e1cb641e74cc3320",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9fae6a64_1a0aeda5",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 445,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-10-13T18:14:45Z",
+      "side": 1,
+      "message": "I\u0027m not familiar with the reach of mips64... are there any other target_os we should set? just android?",
+      "range": {
+        "startLine": 445,
+        "startChar": 52,
+        "endLine": 445,
+        "endChar": 53
+      },
+      "revId": "812f798a9429f1d2f409deb2e1cb641e74cc3320",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7f2b7617_58ad416d",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 448,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-10-13T18:14:45Z",
+      "side": 1,
+      "message": "Why do we specify this explicitly? Downsides to just leaving the default cpu\u003dgeneric?",
+      "range": {
+        "startLine": 448,
+        "startChar": 17,
+        "endLine": 448,
+        "endChar": 22
+      },
+      "revId": "812f798a9429f1d2f409deb2e1cb641e74cc3320",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
