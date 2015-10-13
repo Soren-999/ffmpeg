@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "9cf118a5_aeb5f70a",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 442,
+      "author": {
+        "id": 1002356
+      },
+      "writtenOn": "2015-10-13T22:04:25Z",
+      "side": 1,
+      "message": "This will be triggered with \"--cpu\u003di6400\".",
+      "parentUuid": "bfb7aeb4_c196a6bd",
+      "range": {
+        "startLine": 442,
+        "startChar": 21,
+        "endLine": 442,
+        "endChar": 30
+      },
+      "revId": "812f798a9429f1d2f409deb2e1cb641e74cc3320",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9fae6a64_1a0aeda5",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 1
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "aadf6a22_01ef8c72",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 445,
+      "author": {
+        "id": 1002356
+      },
+      "writtenOn": "2015-10-13T22:04:25Z",
+      "side": 1,
+      "message": "We will need a similar change for Linux later. At the moment, we need only Android for MIPS64.",
+      "parentUuid": "9fae6a64_1a0aeda5",
+      "range": {
+        "startLine": 445,
+        "startChar": 52,
+        "endLine": 445,
+        "endChar": 53
+      },
+      "revId": "812f798a9429f1d2f409deb2e1cb641e74cc3320",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7f2b7617_58ad416d",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 1
@@ -59,6 +107,30 @@
       "writtenOn": "2015-10-13T18:14:45Z",
       "side": 1,
       "message": "Why do we specify this explicitly? Downsides to just leaving the default cpu\u003dgeneric?",
+      "range": {
+        "startLine": 448,
+        "startChar": 17,
+        "endLine": 448,
+        "endChar": 22
+      },
+      "revId": "812f798a9429f1d2f409deb2e1cb641e74cc3320",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9cfbd833_1ec74d2e",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 448,
+      "author": {
+        "id": 1002356
+      },
+      "writtenOn": "2015-10-13T22:04:25Z",
+      "side": 1,
+      "message": "For Android MIPS64, we already know that MIPS64R6 I6400 cores will be the target (previous MIPS64 variants will not be supported), so we make use of that to place/pass appropriate configure flags to FFmpeg.",
+      "parentUuid": "7f2b7617_58ad416d",
       "range": {
         "startLine": 448,
         "startChar": 17,
