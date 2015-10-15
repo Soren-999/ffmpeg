@@ -164,6 +164,30 @@
       "revId": "812f798a9429f1d2f409deb2e1cb641e74cc3320",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f9cea675_61abf6af",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 448,
+      "author": {
+        "id": 1002356
+      },
+      "writtenOn": "2015-10-15T22:25:25Z",
+      "side": 1,
+      "message": "This will all depend on whether FFmpeg configure script changes and whether FFmpeg gets any i6400 core-specific optimization that is not applicable for follow-up cores, but I do not think we will need to modify it for a longer period of time. We will need to modify the script to support MIPS64 Linux though, but that\u0027s a different story.",
+      "parentUuid": "f9bdc694_8cc467c7",
+      "range": {
+        "startLine": 448,
+        "startChar": 17,
+        "endLine": 448,
+        "endChar": 22
+      },
+      "revId": "812f798a9429f1d2f409deb2e1cb641e74cc3320",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
