@@ -140,6 +140,30 @@
       "revId": "812f798a9429f1d2f409deb2e1cb641e74cc3320",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f9bdc694_8cc467c7",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 448,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-10-15T18:22:05Z",
+      "side": 1,
+      "message": "I think I follow. When newer cores come out will we need a new flag to indicate that we support \u003e\u003d i6400?",
+      "parentUuid": "9cfbd833_1ec74d2e",
+      "range": {
+        "startLine": 448,
+        "startChar": 17,
+        "endLine": 448,
+        "endChar": 22
+      },
+      "revId": "812f798a9429f1d2f409deb2e1cb641e74cc3320",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
