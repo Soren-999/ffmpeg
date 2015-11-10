@@ -84,6 +84,7 @@ will clear out all the patches which have been upstreamed.
 Performing An Upstream Merge
 ============================
 
+
 Currently this is an extremely tedious process that requires access to a Linux,
 Mac, and Windows development machine and lot of blood, sweat, and tears.
 
