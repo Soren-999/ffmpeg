@@ -22,6 +22,30 @@
       "revId": "d9dd2631d5da26ed8c1c10764de1e7f62f227804",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7689e6a7_e594f2b7",
+        "filename": "chromium/patches/README",
+        "patchSetId": 4
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2015-11-10T20:03:26Z",
+      "side": 1,
+      "message": "Hmm. I see f8b81a02c980609c450992a0c261330a1ae95d86 in origin/HEAD history now, so maybe it was done in a previous merge and that cherry pick line was stale. regardless, lgtm!",
+      "parentUuid": "76d4867d_7b806764",
+      "range": {
+        "startLine": 4,
+        "startChar": 6,
+        "endLine": 4,
+        "endChar": 7
+      },
+      "revId": "d9dd2631d5da26ed8c1c10764de1e7f62f227804",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
