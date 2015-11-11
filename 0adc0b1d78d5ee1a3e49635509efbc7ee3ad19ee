@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "76d4867d_f0ad91ac",
+        "filename": "chromium/patches/README",
+        "patchSetId": 2
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-11-11T03:10:38Z",
+      "side": 1,
+      "message": "I actually gave Dale a bug for some other changes to this file...\nhttps://code.google.com/p/chromium/issues/detail?id\u003d504623\n\nIt seems Dale initially commented this out in an earlier change than the hash you mention here... though he recommented it in your hash:\nhttps://chromium.googlesource.com/chromium/third_party/ffmpeg/+/9c1229094e135e155cb213be7d5b2ab9db9c7122%5E%21/#F0\n\nMatt made a change which is no longer present. Not sure when it was removed. See bug discussion.\n\nNot saying there\u0027s any action for you to take here (you are at worst preserving the status quo). Mostly just FYI.",
+      "range": {
+        "startLine": 40,
+        "startChar": 4,
+        "endLine": 40,
+        "endChar": 44
+      },
+      "revId": "0adc0b1d78d5ee1a3e49635509efbc7ee3ad19ee",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
