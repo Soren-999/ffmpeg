@@ -202,6 +202,9 @@
             # Disable deprecated features that generate spammy warnings.
             # BUILD.gn & media/ffmpeg/ffmpeg_common.h must be kept in sync.
             'FF_API_CONVERGENCE_DURATION=0',
+            # The following causes warnings, but the upstream code does not yet
+            # compile with it disabled. TODO(xhwang): Try again on next roll.
+            # 'FF_API_AVPACKET_OLD_API=0',
           ],
           'variables': {
             'clang_warning_flags': [
