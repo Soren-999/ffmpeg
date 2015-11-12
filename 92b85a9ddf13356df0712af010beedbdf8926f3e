@@ -22,6 +22,30 @@
       "revId": "92b85a9ddf13356df0712af010beedbdf8926f3e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bb3987d2_542b8229",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 150,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2015-11-12T02:12:34Z",
+      "side": 1,
+      "message": "IIRC, this was because we were using an implicit copy constructor or something like that. The deprecated attribute was being used in the generated constructor. Yes, strange.",
+      "parentUuid": "bb3987d2_7440c63a",
+      "range": {
+        "startLine": 150,
+        "startChar": 5,
+        "endLine": 150,
+        "endChar": 32
+      },
+      "revId": "92b85a9ddf13356df0712af010beedbdf8926f3e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
