@@ -1,0 +1,9 @@
+Code-Review+2: David Dorwin <ddorwin@chromium.org>
+Verified+1: David Dorwin <ddorwin@chromium.org>
+Commit-Queue+1: David Dorwin <ddorwin@chromium.org>
+Code-Review+2: Chrome Cunningham <chcunningham@chromium.org>
+Submitted-by: David Dorwin <ddorwin@chromium.org>
+Submitted-at: Thu, 12 Nov 2015 18:05:27 +0000
+Reviewed-on: https://chromium-review.googlesource.com/312242
+Project: chromium/third_party/ffmpeg
+Branch: refs/heads/merge-m48
