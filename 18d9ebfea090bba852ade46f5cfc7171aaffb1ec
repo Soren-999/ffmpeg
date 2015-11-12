@@ -16,6 +16,24 @@
       "revId": "18d9ebfea090bba852ade46f5cfc7171aaffb1ec",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bb3987d2_2572067f",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 2
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2015-11-12T20:51:26Z",
+      "side": 1,
+      "message": "Good catch. However, it seems that this is okay.\n\nThe decoder is not new - just this file. This file was is intentionally added to all configs upstream. It is essentially empty when not enabled.\n\nSee https://chromium.googlesource.com/chromium/third_party/ffmpeg/+/bb198c499%5E%21/.",
+      "parentUuid": "b6da7ea7_97ba478a",
+      "revId": "18d9ebfea090bba852ade46f5cfc7171aaffb1ec",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
