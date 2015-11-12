@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "76d4867d_9f3ffeb2",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2015-11-12T02:23:59Z",
+      "side": 1,
+      "message": "Done. WDYT?",
+      "parentUuid": "96d1fa8e_c521ade3",
+      "range": {
+        "startLine": 153,
+        "startChar": 7,
+        "endLine": 153,
+        "endChar": 30
+      },
+      "revId": "e28300632c66d08f94609e7a5ccec21fcc63c32f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "96d1fa8e_e5979127",
         "filename": "ffmpeg.gyp",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2015-11-12T01:31:21Z",
       "side": 1,
       "message": "ditto",
+      "range": {
+        "startLine": 205,
+        "startChar": 18,
+        "endLine": 205,
+        "endChar": 27
+      },
+      "revId": "e28300632c66d08f94609e7a5ccec21fcc63c32f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5b25eb9e_5cb0351f",
+        "filename": "ffmpeg.gyp",
+        "patchSetId": 1
+      },
+      "lineNbr": 205,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2015-11-12T02:23:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "96d1fa8e_e5979127",
       "range": {
         "startLine": 205,
         "startChar": 18,
