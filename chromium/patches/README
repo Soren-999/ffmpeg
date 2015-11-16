@@ -70,3 +70,6 @@ Current patches:
     Fixes the conditionals on Linux so that these symbols are hidden and
     adds the Chromium-specific private_extern extension for hiding these
     symbols on OSX.
+
+  Change to libavutil/x86/intmath.h
+    Avoid using the _tzcnt intrinsics (crbug.com/556735).
