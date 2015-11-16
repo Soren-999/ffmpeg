@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7b6aafda_97d56469",
+        "filename": "chromium/patches/README",
+        "patchSetId": 1
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2015-11-16T23:34:31Z",
+      "side": 1,
+      "message": "The paths are alphabetical (I\u0027ll add a comment as such). Please move above the previous patch.",
+      "revId": "8664a417a4ace05671de75fc6fc8298bcfec38a7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "76d4867d_76b06703",
+        "filename": "libavutil/x86/intmath.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2015-11-16T23:34:31Z",
+      "side": 1,
+      "message": "These are only used inside HAVE_FAST_CLZ. Should this be there too?",
+      "revId": "8664a417a4ace05671de75fc6fc8298bcfec38a7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5b2a4b7b_5fe034bc",
+        "filename": "libavutil/x86/intmath.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2015-11-16T23:34:31Z",
+      "side": 1,
+      "message": "Should these be undefined after we\u0027re dong using them?\n\nIf not, perhaps we should make this a global change. config.h or perhaps a build config (ffmpeg_generated.gypi/gni). Would an upstream fix be best as such a global fix?",
+      "revId": "8664a417a4ace05671de75fc6fc8298bcfec38a7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
