@@ -28,7 +28,7 @@
 #include "config.h"
 
 #if defined(__clang__)
-/* Work around http://crbug.com/60847: the _tzcnt intrinsics are not available
+/* Work around http://crbug.com/556735: the _tzcnt intrinsics are not available
    on non-BMI targets. */
 #   define _tzcnt_u32(v) __builtin_ctz(v)
 #   define _tzcnt_u64(v) __builtin_ctzll(v)
