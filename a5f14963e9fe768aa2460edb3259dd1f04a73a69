@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b6da7ea7_6f008add",
+        "filename": "libavutil/x86/intmath.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2015-11-16T23:55:07Z",
+      "side": 1,
+      "message": "Do you want to use this for Clang on platforms other than Windows? Those work, but I\u0027m not sure whether that\u0027s correct.",
+      "revId": "a5f14963e9fe768aa2460edb3259dd1f04a73a69",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "db847bce_719ea27a",
+        "filename": "libavutil/x86/intmath.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2015-11-16T23:55:07Z",
+      "side": 1,
+      "message": "Because this is a patch, and we have to review these every roll, please move this comment above the #ifdef. It\u0027s nice to have a comment at the top of the diff so we know exactly why the patch exists.",
+      "revId": "a5f14963e9fe768aa2460edb3259dd1f04a73a69",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
