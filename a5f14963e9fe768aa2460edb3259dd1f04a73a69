@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "5b2a4b7b_7f1c1047",
+        "filename": "libavutil/x86/intmath.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1002927
+      },
+      "writtenOn": "2015-11-17T00:07:24Z",
+      "side": 1,
+      "message": "No, the non-Windows code isn\u0027t using the _tzcnt intrinsics, so it should be fine.",
+      "parentUuid": "b6da7ea7_6f008add",
+      "revId": "a5f14963e9fe768aa2460edb3259dd1f04a73a69",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "db847bce_719ea27a",
         "filename": "libavutil/x86/intmath.h",
         "patchSetId": 2
@@ -30,6 +48,24 @@
       "writtenOn": "2015-11-16T23:55:07Z",
       "side": 1,
       "message": "Because this is a patch, and we have to review these every roll, please move this comment above the #ifdef. It\u0027s nice to have a comment at the top of the diff so we know exactly why the patch exists.",
+      "revId": "a5f14963e9fe768aa2460edb3259dd1f04a73a69",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "76d4867d_b65bff61",
+        "filename": "libavutil/x86/intmath.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1002927
+      },
+      "writtenOn": "2015-11-17T00:07:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "db847bce_719ea27a",
       "revId": "a5f14963e9fe768aa2460edb3259dd1f04a73a69",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
