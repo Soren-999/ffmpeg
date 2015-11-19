@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7b6aafda_29eaef9a",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 295,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2015-11-19T22:36:36Z",
+      "side": 1,
+      "message": "Should we file a bug for this and block the Mac transition to GN on it?",
+      "revId": "c438fc0cbc47473edd8b59cb01e37e10badd3e6e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
