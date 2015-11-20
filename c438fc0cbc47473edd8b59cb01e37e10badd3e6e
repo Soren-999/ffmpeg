@@ -16,6 +16,24 @@
       "revId": "c438fc0cbc47473edd8b59cb01e37e10badd3e6e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fb75bfb9_8190b975",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 295,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-11-20T00:29:32Z",
+      "side": 1,
+      "message": "I think we may be able to rip this out of the GYP file. GN is building fine on mac and has been for a while. You\u0027re comment motivated me to generally go further with this cleanup... I\u0027ll push an update shortly if I can make the trybots happy.",
+      "parentUuid": "7b6aafda_29eaef9a",
+      "revId": "c438fc0cbc47473edd8b59cb01e37e10badd3e6e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
