@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "1bfc537c_ccb5ef0b",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 266,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-11-20T21:14:23Z",
+      "side": 1,
+      "message": "Yeah, perhaps the comment is just saying that, while it is set in the gyp file, its never used in that same gyp file (though it definitely is used externally). Either way, this is no longer needed.",
+      "parentUuid": "9b3a03f5_a0619a17",
+      "revId": "c438fc0cbc47473edd8b59cb01e37e10badd3e6e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7b6aafda_29eaef9a",
         "filename": "BUILD.gn",
         "patchSetId": 1
@@ -71,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "1ba9b35f_e4197a63",
+        "filename": "ffmpeg.gyp",
+        "patchSetId": 1
+      },
+      "lineNbr": 352,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-11-20T21:14:23Z",
+      "side": 1,
+      "message": "Confirmed w/ Mark Mentovai (who added) that this is definitely not needed post-static linking. FFmpeg symbols will now be available as part of the same lib as the rest of media (not sure exactly where this is in mac)",
+      "parentUuid": "bb33471f_01868af9",
+      "revId": "c438fc0cbc47473edd8b59cb01e37e10badd3e6e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3baaf753_45716aeb",
         "filename": "ffmpeg.gyp",
         "patchSetId": 1
@@ -82,6 +118,24 @@
       "writtenOn": "2015-11-20T17:38:56Z",
       "side": 1,
       "message": "Why is this removed?",
+      "revId": "c438fc0cbc47473edd8b59cb01e37e10badd3e6e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9b3a03f5_c01c9e56",
+        "filename": "ffmpeg.gyp",
+        "patchSetId": 1
+      },
+      "lineNbr": 387,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-11-20T21:14:23Z",
+      "side": 1,
+      "message": "Appears to be not needed. Its not been present in GN file (commented) for sometime. Build appears unaffected when I pull it out.",
+      "parentUuid": "3baaf753_45716aeb",
       "revId": "c438fc0cbc47473edd8b59cb01e37e10badd3e6e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
