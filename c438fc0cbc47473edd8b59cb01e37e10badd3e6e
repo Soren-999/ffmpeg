@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "9b3a03f5_a0619a17",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 266,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2015-11-20T17:38:56Z",
+      "side": 1,
+      "message": "This comment is not accurate. \u0027mac_real_dsym\u0027 is used, though you are removing it.",
+      "revId": "c438fc0cbc47473edd8b59cb01e37e10badd3e6e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7b6aafda_29eaef9a",
         "filename": "BUILD.gn",
         "patchSetId": 1
@@ -31,6 +48,40 @@
       "side": 1,
       "message": "I think we may be able to rip this out of the GYP file. GN is building fine on mac and has been for a while. You\u0027re comment motivated me to generally go further with this cleanup... I\u0027ll push an update shortly if I can make the trybots happy.",
       "parentUuid": "7b6aafda_29eaef9a",
+      "revId": "c438fc0cbc47473edd8b59cb01e37e10badd3e6e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bb33471f_01868af9",
+        "filename": "ffmpeg.gyp",
+        "patchSetId": 1
+      },
+      "lineNbr": 352,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2015-11-20T17:38:56Z",
+      "side": 1,
+      "message": "Why is this removed?",
+      "revId": "c438fc0cbc47473edd8b59cb01e37e10badd3e6e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3baaf753_45716aeb",
+        "filename": "ffmpeg.gyp",
+        "patchSetId": 1
+      },
+      "lineNbr": 387,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2015-11-20T17:38:56Z",
+      "side": 1,
+      "message": "Why is this removed?",
       "revId": "c438fc0cbc47473edd8b59cb01e37e10badd3e6e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
