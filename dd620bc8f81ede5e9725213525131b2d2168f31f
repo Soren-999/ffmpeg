@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5b816bc7_8cc1d0a8",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-11-20T02:58:11Z",
+      "side": 0,
+      "message": "This can go. Cros no longer needs this target\nhttps://chromium-review.googlesource.com/#/c/276187/",
+      "range": {
+        "startLine": 66,
+        "startChar": 2,
+        "endLine": 66,
+        "endChar": 16
+      },
+      "revId": "dd620bc8f81ede5e9725213525131b2d2168f31f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3b2597a9_c9f45ef7",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 274,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-11-20T02:58:11Z",
+      "side": 0,
+      "message": "We don\u0027t build non x64 for mac, so this is noop.",
+      "revId": "dd620bc8f81ede5e9725213525131b2d2168f31f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "76d4867d_bbbe36ef",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 295,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-11-20T02:58:11Z",
+      "side": 0,
+      "message": "gn has built fine on mac for a while now and removing from gyp as well seems to not upset the try bots. GONE!",
+      "range": {
+        "startLine": 295,
+        "startChar": 34,
+        "endLine": 295,
+        "endChar": 41
+      },
+      "revId": "dd620bc8f81ede5e9725213525131b2d2168f31f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
