@@ -50,6 +50,13 @@ Current patches:
     Add call to matroska_read_close() to mitigate memory leak caught by
     Valgrind.
 
+  Changes to libavcodec/cabac.c
+    Add __attribute__((used)) to ff_h264_cabac_tables to prevent a link-time
+    error, if LTO is used. This is a fix / workaround for the upstream bug:
+    https://trac.ffmpeg.org/ticket/2941 which was fixed for GCC, but
+    not for Clang. In both cases, the issue is a non-ideal tracking of the
+    symbols used within inline assembly.
+
   Changes to libavformat/mp3dec.c
     TODO(chcunningham/dalecurtis): https://crbug.com/504623 - Determine whether
     these changes are still necessary and either remove or document them.
