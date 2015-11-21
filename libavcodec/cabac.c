@@ -32,6 +32,10 @@
 #include "cabac.h"
 #include "cabac_functions.h"
 
+// TODO(krasin): upstream this change. https://crbug.com/559255.
+#if defined(__clang__)
+__attribute__((used))
+#endif
 const uint8_t ff_h264_cabac_tables[512 + 4*2*64 + 4*64 + 63] = {
     9,8,7,7,6,6,6,6,5,5,5,5,5,5,5,5,
     4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,
