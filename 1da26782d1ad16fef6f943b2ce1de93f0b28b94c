@@ -34,6 +34,58 @@
       "revId": "1da26782d1ad16fef6f943b2ce1de93f0b28b94c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9b2123e5_de129a70",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 352,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2015-11-24T22:57:59Z",
+      "side": 1,
+      "message": "I see. It seems we should be correct, but that\u0027s not easy here. See comments below for options. We could also explicitly add to [\u0027Chromium\u0027] and [\u0027Chrome\u0027] here as a hack until we can remove it.",
+      "parentUuid": "5b1b2bb8_77fd8f24",
+      "revId": "1da26782d1ad16fef6f943b2ce1de93f0b28b94c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "db271bf3_b469cd3e",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 513,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2015-11-24T22:57:59Z",
+      "side": 1,
+      "message": "We could move the new code above here and add an entry for [\u0027Chromium\u0027]",
+      "revId": "1da26782d1ad16fef6f943b2ce1de93f0b28b94c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9b2123e5_be0fe644",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 568,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2015-11-24T22:57:59Z",
+      "side": 1,
+      "message": "We could move the new code above here.",
+      "revId": "1da26782d1ad16fef6f943b2ce1de93f0b28b94c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
