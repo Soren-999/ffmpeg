@@ -16,6 +16,24 @@
       "revId": "1da26782d1ad16fef6f943b2ce1de93f0b28b94c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5b1b2bb8_77fd8f24",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 352,
+      "author": {
+        "id": 1000331
+      },
+      "writtenOn": "2015-11-24T22:45:42Z",
+      "side": 1,
+      "message": "I would like to, but do_build_ffmpeg is currently set up in a way that there\u0027s no way to have a flag for Chrome that will not be used for Chrome OS.\n\nShould I change do_build_ffmpeg? I could probably add another list, like configure_flags[\"ChromeOnly\"] and configure_flags[\"ChromiumOnly\"]. Not sure.",
+      "parentUuid": "db271bf3_14e09917",
+      "revId": "1da26782d1ad16fef6f943b2ce1de93f0b28b94c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
