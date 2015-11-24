@@ -349,6 +349,8 @@ def main(argv):
         configure_flags['Common'].extend([
             '--arch=x86_64',
         ])
+      if target_os != 'android':
+        configure_flags['Common'].extend(['--enable-lto'])
       pass
     elif target_arch == 'ia32':
       configure_flags['Common'].extend([
