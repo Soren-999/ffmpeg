@@ -1,0 +1,7 @@
+Code-Review+2: David Dorwin <ddorwin@chromium.org>
+Verified+1: Ivan Krasin <krasin@chromium.org>
+Submitted-by: Ivan Krasin <krasin@chromium.org>
+Submitted-at: Tue, 24 Nov 2015 22:02:20 +0000
+Reviewed-on: https://chromium-review.googlesource.com/314321
+Project: chromium/third_party/ffmpeg
+Branch: refs/heads/master
