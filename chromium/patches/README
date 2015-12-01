@@ -1,11 +1,14 @@
 Current Status as of November 10, 2015
 
 Upstream cherry-picks:
-  Commit 17e394b99da027a9b31a9fd495add3137c0f0422 fixes crash in matroskadec.c.
+  Commit 1de28af528a87ac01a767eafabdb80c5c003ed35 fixes crash in matroskadec.c.
     See https://crbug.com/484423.
 
-  Commit 50ce510ac4e3ed093c051738242a9a75aeeb36ce fixes TSAN data race warning
+  Commit c21cf0893cb95476b2a902d6c06a5c2652b832cc fixes TSAN data race warning
     in pthread_slice.c. See https://crbug.com/448215.
+
+  Commit fb7955bdbebae5dcb1ed9fcd18652509e130e694 fixes mp3 seeking for CBR
+    content. See https://crbug.com/545914.
 
 Autorename:
   autorename_* files are renamed copies of various files that would cause
