@@ -1,6 +1,9 @@
 Current Status as of November 10, 2015
 
 Upstream cherry-picks:
+  Commit 5e6ce28dabe002a6130f17b59c454bdee33088f7 fixes mp3 seeking for CBR
+    content. See https://crbug.com/545914.
+
   Commit 17e394b99da027a9b31a9fd495add3137c0f0422 fixes crash in matroskadec.c.
     See https://crbug.com/484423.
 
