@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5b1deb19_1f6aef31",
+        "filename": "chromium/patches/README",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2015-12-02T19:41:42Z",
+      "side": 1,
+      "message": "Should these be in time order?",
+      "revId": "50909b9cca2ad773d8aee509f5686ae43c4f1e40",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
