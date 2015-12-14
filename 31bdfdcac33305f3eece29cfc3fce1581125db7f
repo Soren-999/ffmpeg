@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "45a7cad1_43ec5ae5",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2015-12-14T21:28:07Z",
+      "side": 1,
+      "message": "BUG\u003d568336",
+      "revId": "31bdfdcac33305f3eece29cfc3fce1581125db7f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "85a542c9_42a45476",
+        "filename": "chromium/patches/README",
+        "patchSetId": 1
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2015-12-14T21:28:07Z",
+      "side": 1,
+      "message": "Include the specific upstream commit revereted (like line 4)?",
+      "revId": "31bdfdcac33305f3eece29cfc3fce1581125db7f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
