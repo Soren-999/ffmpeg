@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "852462f4_0af19b51",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2015-12-14T21:41:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "45a7cad1_43ec5ae5",
+      "revId": "31bdfdcac33305f3eece29cfc3fce1581125db7f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "85a542c9_42a45476",
         "filename": "chromium/patches/README",
         "patchSetId": 1
