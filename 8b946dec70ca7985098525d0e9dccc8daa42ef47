@@ -16,6 +16,24 @@
       "revId": "8b946dec70ca7985098525d0e9dccc8daa42ef47",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "057b1238_6e32cf34",
+        "filename": "libavutil/log.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 384,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2015-12-16T18:52:40Z",
+      "side": 0,
+      "message": "IIUC this was needed for ffmpeg because ffmpeg was a separate dll. Now that we\u0027re statically linked, I expect the call in chrome_main.cc will have us covered.\n\nhttps://code.google.com/p/chromium/codesearch#chromium/src/chrome/app/chrome_main.cc\u0026q\u003dchrome_main.cc\u0026sq\u003dpackage:chromium\u0026type\u003dcs\u0026l\u003d40\n\nBut you\u0027ve caused me to think about it a bit more. I feel like its probably worth leaving in for the handful of scenarios where we still build ffmpeg as a dll, especially for the debug bot component build. So I\u0027m planning to revert this portion and the README. WDYT?",
+      "parentUuid": "858f027c_ef3c8112",
+      "revId": "8b946dec70ca7985098525d0e9dccc8daa42ef47",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
