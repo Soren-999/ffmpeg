@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "858f027c_ef3c8112",
+        "filename": "libavutil/log.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 384,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2015-12-16T07:27:35Z",
+      "side": 0,
+      "message": "I think this should be done separately and with reference to the BUG.\n\nHowever, I\u0027m not sure that this doesn\u0027t still apply, even in the static case, unless somehow we don\u0027t call this function (we appear to) or otherwise execute the problematic code.",
+      "revId": "8b946dec70ca7985098525d0e9dccc8daa42ef47",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
