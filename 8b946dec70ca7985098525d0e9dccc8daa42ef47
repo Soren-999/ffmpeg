@@ -34,6 +34,24 @@
       "revId": "8b946dec70ca7985098525d0e9dccc8daa42ef47",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0512320e_73052056",
+        "filename": "libavutil/log.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 384,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2015-12-16T21:23:09Z",
+      "side": 0,
+      "message": "If this is truly needed per DLL and not per process, then:\nIf we ever build FFmpeg.dll we should probably keep this.\n\nHowever, why would such a thing be per DLL instead of per process? The chrome_main and FFmpeg bugs were fixed within about a week of each other and with knowledge of each other, so it would seem this is necessary (unless maybe FFmpeg tests or unit tests needed this). I see libpeerconnection.dll was updated as well. Perhaps scottmg@ can provide an explanation.\n\nIf we don\u0027t remove it (or until then), both this and the README should be updated to mention why it\u0027s still here (i.e. in the case where we build as a DLL).",
+      "parentUuid": "057b1238_6e32cf34",
+      "revId": "8b946dec70ca7985098525d0e9dccc8daa42ef47",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
