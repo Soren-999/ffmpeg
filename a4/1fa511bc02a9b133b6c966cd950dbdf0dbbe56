@@ -1,0 +1,8 @@
+Code-Review+2: Abhishek Arya <inferno@chromium.org>
+Code-Review+2: Dale Curtis <dalecurtis@chromium.org>
+Verified+1: Evgeniy Stepanov <eugenis@chromium.org>
+Submitted-by: Evgeniy Stepanov <eugenis@chromium.org>
+Submitted-at: Mon, 11 Jan 2016 22:55:35 +0000
+Reviewed-on: https://chromium-review.googlesource.com/321412
+Project: chromium/third_party/ffmpeg
+Branch: refs/heads/master
