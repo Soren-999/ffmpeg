@@ -312,14 +312,14 @@
               ],
               'link_settings': {
                 'libraries': [
-                  '-lm',
-                  '-lz',
                 ],
               },
               'conditions': [
                 ['OS != "android"', {
                   'link_settings': {
                     'libraries': [
+                      '-lm',
+                      '-lz',
                       '-lrt',
                     ],
                   },
