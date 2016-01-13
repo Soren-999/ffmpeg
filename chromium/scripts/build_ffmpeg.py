@@ -452,7 +452,7 @@ def main(argv):
           '--arch=mips',
           '--extra-cflags=-mips32',
           '--disable-mipsfpu',
-          '--disable-mipsdspr1',
+          '--disable-mipsdsp',
           '--disable-mipsdspr2',
       ])
     elif target_arch == 'mips64el' and target_os == "android":
