@@ -2,6 +2,57 @@
   "comments": [
     {
       "key": {
+        "uuid": "4768b202_03da0c6c",
+        "filename": "chromium/config/Chrome/android/arm/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 564,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2016-01-14T22:20:52Z",
+      "side": 1,
+      "message": "Should this be enabled?",
+      "revId": "231043534c22d9abcd6fd4a0c2978357d8ba7b69",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e759a674_cb9e678a",
+        "filename": "chromium/config/Chrome/android/mipsel/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2016-01-14T22:20:52Z",
+      "side": 1,
+      "message": "Not sure what these changes mean.",
+      "revId": "231043534c22d9abcd6fd4a0c2978357d8ba7b69",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "07623a24_f00cf9c7",
+        "filename": "chromium/config/Chrome/linux-noasm/x64/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 238,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2016-01-14T22:20:52Z",
+      "side": 1,
+      "message": "Is this perhaps caused by your environment?",
+      "revId": "231043534c22d9abcd6fd4a0c2978357d8ba7b69",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "07495aa4_73775b6e",
         "filename": "chromium/config/Chrome/win/ia32/config.asm",
         "patchSetId": 2
@@ -48,6 +99,40 @@
     },
     {
       "key": {
+        "uuid": "27673e34_6ae8f8d1",
+        "filename": "chromium/config/Chrome/win/x64/config.asm",
+        "patchSetId": 2
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2016-01-14T22:20:52Z",
+      "side": 1,
+      "message": "Ditto.",
+      "revId": "231043534c22d9abcd6fd4a0c2978357d8ba7b69",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c75ca266_2cb3be54",
+        "filename": "chromium/config/Chrome/win/x64/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2016-01-14T22:20:52Z",
+      "side": 1,
+      "message": "The change in these two lines seems incorrect.",
+      "revId": "231043534c22d9abcd6fd4a0c2978357d8ba7b69",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "87562a44_d4844d38",
         "filename": "chromium/config/ChromeOS/linux/x64/config.asm",
         "patchSetId": 2
@@ -65,6 +150,120 @@
         "endLine": 548,
         "endChar": 26
       },
+      "revId": "231043534c22d9abcd6fd4a0c2978357d8ba7b69",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e759a674_cea4b5c7",
+        "filename": "chromium/config/Chromium/win/ia32/config.asm",
+        "patchSetId": 2
+      },
+      "lineNbr": 356,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2016-01-14T22:20:52Z",
+      "side": 1,
+      "message": "Is this caused by your environment?",
+      "revId": "231043534c22d9abcd6fd4a0c2978357d8ba7b69",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "274e5eac_e8709822",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 2
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2016-01-14T22:20:52Z",
+      "side": 1,
+      "message": "Should this file be used?",
+      "revId": "231043534c22d9abcd6fd4a0c2978357d8ba7b69",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "07623a24_d09e1dd7",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 2
+      },
+      "lineNbr": 215,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2016-01-14T22:20:52Z",
+      "side": 1,
+      "message": "This change looks questionable. The third segment has is_linux instead of is_android.",
+      "range": {
+        "startLine": 215,
+        "startChar": 149,
+        "endLine": 215,
+        "endChar": 157
+      },
+      "revId": "231043534c22d9abcd6fd4a0c2978357d8ba7b69",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "676db610_a4f7e0b1",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 2
+      },
+      "lineNbr": 336,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2016-01-14T22:20:52Z",
+      "side": 1,
+      "message": "Ditto, but the second segment.",
+      "range": {
+        "startLine": 336,
+        "startChar": 76,
+        "endLine": 336,
+        "endChar": 84
+      },
+      "revId": "231043534c22d9abcd6fd4a0c2978357d8ba7b69",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "87562a44_3492e97b",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 2
+      },
+      "lineNbr": 616,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2016-01-14T22:20:52Z",
+      "side": 1,
+      "message": "Any idea why emms.asm is removed?",
+      "revId": "231043534c22d9abcd6fd4a0c2978357d8ba7b69",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "27673e34_0f8fd650",
+        "filename": "ffmpeg_generated.gypi",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2016-01-14T22:20:52Z",
+      "side": 1,
+      "message": "Same comment x4 here.",
       "revId": "231043534c22d9abcd6fd4a0c2978357d8ba7b69",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
