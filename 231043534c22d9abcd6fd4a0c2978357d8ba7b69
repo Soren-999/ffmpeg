@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "07495aa4_73775b6e",
+        "filename": "chromium/config/Chrome/win/ia32/config.asm",
+        "patchSetId": 2
+      },
+      "lineNbr": 480,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2016-01-14T22:03:20Z",
+      "side": 1,
+      "message": "This looks like a [0] new autodected config. I don\u0027t know the details, but it seems to be about https and my guess is we don\u0027t want it since we do our resource loading. \n\n[0] http://lists.mplayerhq.hu/pipermail/mplayer-dev-eng/2015-November/073181.html\n\nMaybe we need to add --disable-schannel to the common config?",
+      "range": {
+        "startLine": 480,
+        "startChar": 8,
+        "endLine": 480,
+        "endChar": 23
+      },
+      "revId": "231043534c22d9abcd6fd4a0c2978357d8ba7b69",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "87562a44_8fa9209d",
+        "filename": "chromium/config/Chrome/win/ia32/config.asm",
+        "patchSetId": 2
+      },
+      "lineNbr": 536,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2016-01-14T22:03:20Z",
+      "side": 1,
+      "message": "Probably don\u0027t want this. Maybe this was automatically turned on because you\u0027re windows machine appears to have these things installed?",
+      "range": {
+        "startLine": 536,
+        "startChar": 8,
+        "endLine": 536,
+        "endChar": 22
+      },
+      "revId": "231043534c22d9abcd6fd4a0c2978357d8ba7b69",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "87562a44_d4844d38",
+        "filename": "chromium/config/ChromeOS/linux/x64/config.asm",
+        "patchSetId": 2
+      },
+      "lineNbr": 548,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2016-01-14T22:03:20Z",
+      "side": 1,
+      "message": "I see this newly added in several files. Not familiar with Dirac, but IIUC its a codec compatible with Ogg and MKV. Looking here [0] it seems Dirac was always used under the hood for parsing ogg? Can you look further and confirm we\u0027re not turning on something new that we don\u0027t want?\n\n[0] https://github.com/FFmpeg/FFmpeg/commit/efcc8fddd6b7d1f931ff349e195d78c3c943d7fd",
+      "range": {
+        "startLine": 548,
+        "startChar": 8,
+        "endLine": 548,
+        "endChar": 26
+      },
+      "revId": "231043534c22d9abcd6fd4a0c2978357d8ba7b69",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
