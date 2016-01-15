@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "4768b202_66914e3b",
+        "filename": "chromium/config/Chrome/android/arm/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 564,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2016-01-15T00:08:30Z",
+      "side": 1,
+      "message": "Looks like yes, the code is used by the OGG parser.",
+      "parentUuid": "4768b202_03da0c6c",
+      "revId": "231043534c22d9abcd6fd4a0c2978357d8ba7b69",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e759a674_cb9e678a",
         "filename": "chromium/config/Chrome/android/mipsel/config.h",
         "patchSetId": 2
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "4768b202_2660f60a",
+        "filename": "chromium/config/Chrome/android/mipsel/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2016-01-15T00:08:30Z",
+      "side": 1,
+      "message": "There were changes to how MIPS configuration works in general, but this particular define isn\u0027t used in the code (it just affects how the configure script branches), so it should be fine.",
+      "parentUuid": "e759a674_cb9e678a",
+      "revId": "231043534c22d9abcd6fd4a0c2978357d8ba7b69",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "07623a24_f00cf9c7",
         "filename": "chromium/config/Chrome/linux-noasm/x64/config.h",
         "patchSetId": 2
@@ -47,6 +83,24 @@
       "writtenOn": "2016-01-14T22:20:52Z",
       "side": 1,
       "message": "Is this perhaps caused by your environment?",
+      "revId": "231043534c22d9abcd6fd4a0c2978357d8ba7b69",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "07623a24_abbdf4d3",
+        "filename": "chromium/config/Chrome/linux-noasm/x64/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 238,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2016-01-15T00:08:30Z",
+      "side": 1,
+      "message": "I\u0027ve added --disable-valgrind-backtrace to prevent this change.",
+      "parentUuid": "07623a24_f00cf9c7",
       "revId": "231043534c22d9abcd6fd4a0c2978357d8ba7b69",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -76,6 +130,30 @@
     },
     {
       "key": {
+        "uuid": "4768b202_86274af3",
+        "filename": "chromium/config/Chrome/win/ia32/config.asm",
+        "patchSetId": 2
+      },
+      "lineNbr": 480,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2016-01-15T00:08:30Z",
+      "side": 1,
+      "message": "Probably doesn\u0027t matter if networking isn\u0027t build, but I\u0027ve made the change. (Done.)",
+      "parentUuid": "07495aa4_73775b6e",
+      "range": {
+        "startLine": 480,
+        "startChar": 8,
+        "endLine": 480,
+        "endChar": 23
+      },
+      "revId": "231043534c22d9abcd6fd4a0c2978357d8ba7b69",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "87562a44_8fa9209d",
         "filename": "chromium/config/Chrome/win/ia32/config.asm",
         "patchSetId": 2
@@ -87,6 +165,30 @@
       "writtenOn": "2016-01-14T22:03:20Z",
       "side": 1,
       "message": "Probably don\u0027t want this. Maybe this was automatically turned on because you\u0027re windows machine appears to have these things installed?",
+      "range": {
+        "startLine": 536,
+        "startChar": 8,
+        "endLine": 536,
+        "endChar": 22
+      },
+      "revId": "231043534c22d9abcd6fd4a0c2978357d8ba7b69",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "87562a44_4f91c83a",
+        "filename": "chromium/config/Chrome/win/ia32/config.asm",
+        "patchSetId": 2
+      },
+      "lineNbr": 536,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2016-01-15T00:08:30Z",
+      "side": 1,
+      "message": "Seems to have happened on every platform, and there is no flag for it. Doesn\u0027t seem to be related to my systems.",
+      "parentUuid": "87562a44_8fa9209d",
       "range": {
         "startLine": 536,
         "startChar": 8,
@@ -133,6 +235,24 @@
     },
     {
       "key": {
+        "uuid": "07623a24_8b2c7884",
+        "filename": "chromium/config/Chrome/win/x64/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2016-01-15T00:08:30Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "c75ca266_2cb3be54",
+      "revId": "231043534c22d9abcd6fd4a0c2978357d8ba7b69",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "87562a44_d4844d38",
         "filename": "chromium/config/ChromeOS/linux/x64/config.asm",
         "patchSetId": 2
@@ -144,6 +264,30 @@
       "writtenOn": "2016-01-14T22:03:20Z",
       "side": 1,
       "message": "I see this newly added in several files. Not familiar with Dirac, but IIUC its a codec compatible with Ogg and MKV. Looking here [0] it seems Dirac was always used under the hood for parsing ogg? Can you look further and confirm we\u0027re not turning on something new that we don\u0027t want?\n\n[0] https://github.com/FFmpeg/FFmpeg/commit/efcc8fddd6b7d1f931ff349e195d78c3c943d7fd",
+      "range": {
+        "startLine": 548,
+        "startChar": 8,
+        "endLine": 548,
+        "endChar": 26
+      },
+      "revId": "231043534c22d9abcd6fd4a0c2978357d8ba7b69",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "87562a44_cf7cb8c5",
+        "filename": "chromium/config/ChromeOS/linux/x64/config.asm",
+        "patchSetId": 2
+      },
+      "lineNbr": 548,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2016-01-15T00:08:30Z",
+      "side": 1,
+      "message": "Looks like it does switch all building, and the functions are indeed called by at least OGG parsing. I\u0027m assuming this is expected.",
+      "parentUuid": "87562a44_d4844d38",
       "range": {
         "startLine": 548,
         "startChar": 8,
@@ -173,6 +317,24 @@
     },
     {
       "key": {
+        "uuid": "676db610_446d2cd3",
+        "filename": "chromium/config/Chromium/win/ia32/config.asm",
+        "patchSetId": 2
+      },
+      "lineNbr": 356,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2016-01-15T00:08:30Z",
+      "side": 1,
+      "message": "Doesn\u0027t seem to be; affects all platforms.",
+      "parentUuid": "e759a674_cea4b5c7",
+      "revId": "231043534c22d9abcd6fd4a0c2978357d8ba7b69",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "274e5eac_e8709822",
         "filename": "ffmpeg_generated.gni",
         "patchSetId": 2
@@ -190,6 +352,24 @@
     },
     {
       "key": {
+        "uuid": "4768b202_66a5ce71",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 2
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2016-01-15T00:08:30Z",
+      "side": 1,
+      "message": "Looks standard to me (it computes QuickTime color tables).",
+      "parentUuid": "274e5eac_e8709822",
+      "revId": "231043534c22d9abcd6fd4a0c2978357d8ba7b69",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "07623a24_d09e1dd7",
         "filename": "ffmpeg_generated.gni",
         "patchSetId": 2
@@ -201,6 +381,30 @@
       "writtenOn": "2016-01-14T22:20:52Z",
       "side": 1,
       "message": "This change looks questionable. The third segment has is_linux instead of is_android.",
+      "range": {
+        "startLine": 215,
+        "startChar": 149,
+        "endLine": 215,
+        "endChar": 157
+      },
+      "revId": "231043534c22d9abcd6fd4a0c2978357d8ba7b69",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "678e9643_9afa0a60",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 2
+      },
+      "lineNbr": 215,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2016-01-15T00:08:30Z",
+      "side": 1,
+      "message": "Looks to be a result of Dale\u0027s change to work around link failures; he didn\u0027t update the generated files in that CL.",
+      "parentUuid": "07623a24_d09e1dd7",
       "range": {
         "startLine": 215,
         "startChar": 149,
