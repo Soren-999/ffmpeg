@@ -16,6 +16,24 @@
       "revId": "ecdd7a0c6daeaac727c4953334eca68decb698d4",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "274e5eac_22ebb808",
+        "filename": "chromium/patches/README",
+        "patchSetId": 1
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2016-01-15T23:05:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2752dead_6b694df9",
+      "revId": "ecdd7a0c6daeaac727c4953334eca68decb698d4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
