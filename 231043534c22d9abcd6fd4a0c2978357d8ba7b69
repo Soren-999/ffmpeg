@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "676db610_a7aec2b9",
+        "filename": "chromium/config/Chrome/android/arm/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 564,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2016-01-15T01:26:18Z",
+      "side": 1,
+      "message": "Okay. I commented in the other file.",
+      "parentUuid": "4768b202_66914e3b",
+      "revId": "231043534c22d9abcd6fd4a0c2978357d8ba7b69",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e759a674_cb9e678a",
         "filename": "chromium/config/Chrome/android/mipsel/config.h",
         "patchSetId": 2
@@ -253,6 +271,23 @@
     },
     {
       "key": {
+        "uuid": "27673e34_05b4d598",
+        "filename": "chromium/config/ChromeOS/linux/x64/config.asm",
+        "patchSetId": 2
+      },
+      "lineNbr": 536,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2016-01-15T01:26:18Z",
+      "side": 1,
+      "message": "This was added in https://github.com/FFmpeg/FFmpeg/commit/92f0abb27fe26efdf33bec51d1f583e46036ac74.",
+      "revId": "231043534c22d9abcd6fd4a0c2978357d8ba7b69",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "87562a44_d4844d38",
         "filename": "chromium/config/ChromeOS/linux/x64/config.asm",
         "patchSetId": 2
@@ -288,6 +323,30 @@
       "side": 1,
       "message": "Looks like it does switch all building, and the functions are indeed called by at least OGG parsing. I\u0027m assuming this is expected.",
       "parentUuid": "87562a44_d4844d38",
+      "range": {
+        "startLine": 548,
+        "startChar": 8,
+        "endLine": 548,
+        "endChar": 26
+      },
+      "revId": "231043534c22d9abcd6fd4a0c2978357d8ba7b69",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c75ca266_a75ec827",
+        "filename": "chromium/config/ChromeOS/linux/x64/config.asm",
+        "patchSetId": 2
+      },
+      "lineNbr": 548,
+      "author": {
+        "id": 1000158
+      },
+      "writtenOn": "2016-01-15T01:26:18Z",
+      "side": 1,
+      "message": "It appears this was added to ogg_demuxer_select, which I assume is selected based on --enable-demuxer\u003d\u0027ogg,...\u0027",
+      "parentUuid": "87562a44_cf7cb8c5",
       "range": {
         "startLine": 548,
         "startChar": 8,
