@@ -9,9 +9,11 @@ import("ffmpeg_generated.gni")
 platform_config_root =
     "chromium/config/$ffmpeg_branding/$os_config/$ffmpeg_arch"
 
-if ((current_cpu == "x86" || current_cpu == "x64") && os_config != "linux-noasm") {
+if ((current_cpu == "x86" || current_cpu == "x64") && !is_android &&
+    os_config != "linux-noasm") {
   import("//third_party/yasm/yasm_assemble.gni")
   yasm_assemble("ffmpeg_yasm") {
+
     sources = ffmpeg_yasm_sources
 
     # Ensure the architecture defines go in the command line before the -P
@@ -329,7 +331,7 @@ source_set("ffmpeg_internal") {
     }
   }
 
-  if ((current_cpu == "x86" || current_cpu == "x64") &&
+  if ((current_cpu == "x86" || current_cpu == "x64") && !is_android &&
       os_config != "linux-noasm") {
     deps += [ ":ffmpeg_yasm" ]
   }
