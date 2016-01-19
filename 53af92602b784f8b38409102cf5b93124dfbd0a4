@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2752dead_598784f8",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2016-01-19T19:22:57Z",
+      "side": 1,
+      "message": "We can probably simplify this to just ffmpeg_yasm_sources !\u003d [] \u0026\u0026 os_config !\u003d \"linux-noasm\"",
+      "revId": "53af92602b784f8b38409102cf5b93124dfbd0a4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
