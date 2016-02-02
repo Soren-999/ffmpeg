@@ -164,6 +164,10 @@ source_set("ffmpeg_internal") {
     ":ffmpegsumo_warnings",
   ]
 
+  if (is_win_analyze) {
+    cflags -= [ "/analyze:WX-" ]
+  }
+
   # Since we are not often debugging FFmpeg, and performance is
   # unacceptable without optimization, freeze the optimizations to -O2.
   # If someone really wants -O1 , they can change these in their checkout.
