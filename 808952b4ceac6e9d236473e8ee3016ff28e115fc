@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3115c084_79a2abbc",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1128439
+      },
+      "writtenOn": "2016-02-03T23:27:40Z",
+      "side": 1,
+      "message": "Can you clarify this comment? I think I know what you mean but I\u0027m not certain. I think this is suppressing the C++ 11 warnings on truncating conversions in {} initializations - yes?\n\nAlso, spelling error in the comment - conservion -\u003e conversion\n\nSo maybe \"Suppress C++ 11 warnings on integer literal conversions\"",
+      "revId": "808952b4ceac6e9d236473e8ee3016ff28e115fc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "71c9f878_eb0511f4",
+        "filename": "ffmpeg.gyp",
+        "patchSetId": 1
+      },
+      "lineNbr": 208,
+      "author": {
+        "id": 1128439
+      },
+      "writtenOn": "2016-02-03T23:27:40Z",
+      "side": 1,
+      "message": "Same as other comment.",
+      "revId": "808952b4ceac6e9d236473e8ee3016ff28e115fc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
