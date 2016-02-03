@@ -164,10 +164,6 @@ source_set("ffmpeg_internal") {
     ":ffmpegsumo_warnings",
   ]
 
-  if (is_win_analyze) {
-    cflags -= [ "/analyze:WX-" ]
-  }
-
   # Since we are not often debugging FFmpeg, and performance is
   # unacceptable without optimization, freeze the optimizations to -O2.
   # If someone really wants -O1 , they can change these in their checkout.
@@ -185,6 +181,13 @@ source_set("ffmpeg_internal") {
     configs += [ "//build/config/compiler:optimize" ]
   } else {
     configs += [ "//build/config/compiler:optimize_max" ]
+  }
+
+  if (is_win_analyze) {
+    # /analyze must be disabled for ffmpeg because of an internal compiler
+    # error in VS 2015 Update 1, fixed in Update 2.
+    # https://connect.microsoft.com/VisualStudio/feedback/details/2299303
+    configs -= [ "//build/config/win:win_analyze" ]
   }
 
   if (is_posix) {
