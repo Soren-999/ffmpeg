@@ -205,6 +205,8 @@
           'variables': {
             'clang_warning_flags': [
               '-Wno-absolute-value',
+              # Integer literal conservion are done (i.e. from int to uint8_t).
+              "-Wno-constant-conversion",
               # ffmpeg uses its own deprecated functions.
               '-Wno-deprecated-declarations',
               # ffmpeg doesn't care about pointer constness.

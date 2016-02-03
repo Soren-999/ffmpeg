@@ -87,6 +87,8 @@ config("ffmpegsumo_warnings") {
   if (is_clang) {
     cflags = [
       "-Wno-absolute-value",
+      # Integer literal conservion are done (i.e. from int to uint8_t).
+      "-Wno-constant-conversion",
       # ffmpeg uses its own deprecated functions.
       "-Wno-deprecated-declarations",
       # ffmpeg doesn't care about pointer constness.
@@ -113,6 +115,9 @@ config("ffmpegsumo_warnings") {
       # to unused function warnings. There are a few legit unused
       # functions too.
       "-Wno-unused-function",
+
+      # Temporary
+      "-Wno-constant-conversion",
     ]
     if (is_win) {
       # This corresponds to /wd4273 below.
