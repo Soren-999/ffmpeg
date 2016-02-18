@@ -188,7 +188,6 @@ source_set("ffmpeg_internal") {
     configs += [ "//build/config/compiler:optimize_max" ]
   }
 
-
   if (is_posix) {
     cflags += [
       "-fPIC",
