@@ -16,6 +16,24 @@
       "revId": "beef68513861e11156899b1f763097c31808c418",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d7de195a_a0c1b66c",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1129958
+      },
+      "writtenOn": "2016-03-09T23:18:14Z",
+      "side": 1,
+      "message": "Local verification shows that this define is being passed properly in the GYP build, showing that cflags are applied to the assembly file targets. \n\nI only see one instance of asmflags in a GYP file in Chrome:\nhttps://code.google.com/p/chromium/codesearch#search/\u0026q\u003dfile:gyp%20asmflags\u0026sq\u003dpackage:chromium\u0026type\u003dcs\n\nSo it looks like the convention is to pass via cflags?",
+      "parentUuid": "d7de195a_c0c722b7",
+      "revId": "beef68513861e11156899b1f763097c31808c418",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
