@@ -586,6 +586,7 @@
           'libavformat/url.c',
           'libavformat/vorbiscomment.c',
           'libavformat/wavdec.c',
+          'libavformat/w64.c',
           'libavutil/aes.c',
           'libavutil/aes_ctr.c',
           'libavutil/autorename_libavutil_cpu.c',
