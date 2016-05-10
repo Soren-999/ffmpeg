@@ -2,6 +2,7 @@ Current Status as of May 11, 2016
 
 Upstream cherry-picks:
   8efaee3710baa87af40556a622bf2d96a27c6425
+  ea791c080dd5494b3bee0c618a3f52e371b5f320
 
 Autorename:
   autorename_* files are renamed copies of various files that would cause
