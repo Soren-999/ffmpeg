@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5257a0e9_a3fc921b",
+        "filename": "chromium/patches/README",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2016-05-11T23:15:57Z",
+      "side": 1,
+      "message": "Sorry, I preempted you here.. rebase on top of my commit and add a little descriptive text.",
+      "range": {
+        "startLine": 5,
+        "startChar": 2,
+        "endLine": 5,
+        "endChar": 42
+      },
+      "revId": "fcab05d83d20fbdec809ac4b68d4b89bfdb5d155",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
