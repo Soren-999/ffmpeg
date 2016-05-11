@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "5257a0e9_c3f0b677",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2016-05-11T23:11:05Z",
+      "side": 1,
+      "message": "Can you add the bug number as well?",
+      "range": {
+        "startLine": 17,
+        "startChar": 68,
+        "endLine": 18,
+        "endChar": 0
+      },
+      "revId": "6d7b40a47aa46b6b5965a25efcf4f81889183647",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5257a0e9_232422ff",
         "filename": "chromium/patches/README",
         "patchSetId": 1
