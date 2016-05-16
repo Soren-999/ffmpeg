@@ -34,6 +34,24 @@
       "revId": "53c64939ac73d14473f6ab3bb3119048512e3c01",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7e8ce66_6b01f1f6",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 520,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2016-05-16T22:48:54Z",
+      "side": 1,
+      "message": "In practice, no: https://code.google.com/p/chromium/codesearch#chromium/src/third_party/ffmpeg/libavutil/x86/intmath.h\u0026l\u003d36 (which calls _tzcnt_u32) is behind an if(_MSC_VER), which is only true with msvc and clang-cl. On non-Windows, https://code.google.com/p/chromium/codesearch#chromium/src/third_party/ffmpeg/libavutil/intmath.h\u0026l\u003d92 goes to __builtin_ctz instead, and the compiler knows to not lower that to an actual tzcnt_u32 unless the arch we\u0027re targeting supports that.",
+      "parentUuid": "5257a0e9_1be743bf",
+      "revId": "53c64939ac73d14473f6ab3bb3119048512e3c01",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
