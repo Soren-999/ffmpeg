@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "5756b246_b770c863",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2016-05-17T21:32:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5257a0e9_d062fa2f",
+      "revId": "37e2458bd2269d22585709e6cbd8f6671ddfa99a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5257a0e9_3046e66d",
         "filename": "chromium/scripts/generate_gyp.py",
         "patchSetId": 2
@@ -30,6 +48,24 @@
       "writtenOn": "2016-05-16T22:24:32Z",
       "side": 1,
       "message": "Do we still have a problem with the generated GYP *not* triggering recompile of a changed pre-rename .c which is included in an unchanged autorename file version? This could also trip-up developers\u0027 testing to see if their locally changed pre-rename .c file fixes/regresses (they\u0027d expect the built binary to contain the change, but ninja wouldn\u0027t see the transitive pre-rename include as having \"changed\" and needing rebuild.",
+      "revId": "37e2458bd2269d22585709e6cbd8f6671ddfa99a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5756b246_77291029",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 946,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2016-05-17T21:32:28Z",
+      "side": 1,
+      "message": "We do not have this problem. I checked both gyp and gn by modifying the included file and rebuilding media_unittests. In both cases it picked up that it needed to remake the object for the associated autorename_",
+      "parentUuid": "5257a0e9_3046e66d",
       "revId": "37e2458bd2269d22585709e6cbd8f6671ddfa99a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
