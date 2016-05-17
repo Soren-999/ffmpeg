@@ -69,6 +69,24 @@
       "revId": "37e2458bd2269d22585709e6cbd8f6671ddfa99a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b727eef3_2a28dfde",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 946,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2016-05-17T22:01:25Z",
+      "side": 1,
+      "message": "Acknowledged.",
+      "parentUuid": "5756b246_77291029",
+      "revId": "37e2458bd2269d22585709e6cbd8f6671ddfa99a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
