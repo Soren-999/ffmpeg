@@ -1,9 +1,7 @@
-Current Status as of May 11, 2016
+Current Status as of May 18, 2016
 
 Upstream cherry-picks:
-  8efaee3710baa87af40556a622bf2d96a27c6425 - avformat/oggparseopus security fix.
-  542f725964e52201000ec34e2f23229cf534ad3a - avformat/oggdec security fix.
-  ea791c080dd5494b3bee0c618a3f52e371b5f320 - avformat/utils security fix.
+  None
 
 Autorename:
   autorename_* files are renamed copies of various files that would cause
@@ -17,20 +15,16 @@ Current patches:
     Commented out a section that creates symlink for source_path. Using symlink
     causes windows builds to fail (cl.exe cant find the files).
 
-  Remove add_cflags "-mips64" from configure
-    This conflicts with --extra-cflags=-mips64r6 for mips64el. There are a
-    series of upstream patches changing how mips arch selection works, this may
-    be resolved shortly. (Those patches are not by Google though, and are also
-    the reason it broke.)
-
   Changes/additions to compat/msvcrt/{snprintf.c,snprintf.h}
   Changes/additions to compat/{strtod.c,strtod.h}
-    Commit b5269bfb48c71fe17c02eee00c71b1e9762497db changes these files and
-    relevant build rules to fix inconsistent linkage when building with MSVC.
-    The rules/files expose overriden symbols as externs and force inject these
-    headers when building with the component build.
-    strtod.h was added, so it may not appear in diffs that ignore additions.
+    b5269bfb48c71fe17c02eee00c71b1e9762497db changes these files and relevant
+      build rules to fix inconsistent linkage when building with MSVC.  The
+      rules/files expose overriden symbols as externs and force inject these
+      headers when building with the component build.
+      strtod.h was added, so it may not appear in diffs that ignore additions.
     f3299330654ac1b40c50b3cbcae619f42eb7d838 added an include to snprintf.c.
+    4fe9bb85b83fffe4c3640493ef6655b0992a822c added back an undef and
+      declaration of strtod to strtod.c
 
   Fix pthreads emulation on Windows XP (compat/w32pthreads.h & libavcodec/vp8.c)
     Emulation assumes Vista+ inside (_WIN32_WINNT >= 0x0600) checks. Replace
@@ -73,7 +67,7 @@ Current patches:
 
   Disable FMA3 instructions in libavutil/log.c (http://crbug.com/440892)
     Remove call to _set_FMA3_enable() on Windows.
-    TODO: Remove once Chromium requires VS2015.
+    TODO: Remove once Chromium requires VS2015 (http://crbug.com/440500).
 
   Changes to libavutil/mem.c
     Enable av_max_alloc(0) to remove alloc size bound.
@@ -87,7 +81,3 @@ Current patches:
     Fixes the conditionals on Linux so that these symbols are hidden and
     adds the Chromium-specific private_extern extension for hiding these
     symbols on OSX.
-
-  Changes to libavformat/riffdec.c
-    Work around VC++ 2015 Update 1 compiler bug, crbug.com/581768 and
-    https://connect.microsoft.com/VisualStudio/feedback/details/2291638

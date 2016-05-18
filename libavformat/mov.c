@@ -5098,7 +5098,7 @@ static int mov_seek_stream(AVFormatContext *s, AVStream *st, int64_t timestamp, 
         }
     }
 
-    ret = mov_seek_auxiliary_info(s, sc);
+    int ret = mov_seek_auxiliary_info(s, sc);
     if (ret < 0) {
         return ret;
     }
