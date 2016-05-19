@@ -16,6 +16,24 @@
       "revId": "3c0702ae76d90aba53b4dd88baac9b02895ba0e1",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "17fefabc_c20a8311",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 5101,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2016-05-19T22:52:06Z",
+      "side": 1,
+      "message": "Indeed it does with ASAN toolchain, but I get your point.",
+      "parentUuid": "17fefabc_078c2d3e",
+      "revId": "3c0702ae76d90aba53b4dd88baac9b02895ba0e1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
