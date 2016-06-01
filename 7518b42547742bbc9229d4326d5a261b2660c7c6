@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f91f9d52_a4c96c8c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2016-06-01T21:30:52Z",
+      "side": 1,
+      "message": "Please mark this as cherry-picked from (upstream hash) with merge conflicts resolved manually.",
+      "revId": "7518b42547742bbc9229d4326d5a261b2660c7c6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f91f9d52_24e55c18",
+        "filename": "libavformat/movenc.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 2398,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2016-06-01T21:30:52Z",
+      "side": 1,
+      "message": "Why is 10000LL different than above (10000ULL)?",
+      "range": {
+        "startLine": 2398,
+        "startChar": 72,
+        "endLine": 2398,
+        "endChar": 80
+      },
+      "revId": "7518b42547742bbc9229d4326d5a261b2660c7c6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
