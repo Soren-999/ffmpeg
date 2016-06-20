@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a97a3831_8096e44f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2016-06-20T21:42:25Z",
+      "side": 1,
+      "message": "Can you make this a little more detailed? e.g. \"Add generated files to ffmpeg license whitelist.\"",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 19
+      },
+      "revId": "4f2afb7b61f5758ce0643f96ba8f9279d06ab314",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a97a3831_65866a2e",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 764,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2016-06-20T21:42:25Z",
+      "side": 1,
+      "message": "Can you point to an examples of files that produces this \"license\"?",
+      "range": {
+        "startLine": 764,
+        "startChar": 5,
+        "endLine": 764,
+        "endChar": 19
+      },
+      "revId": "4f2afb7b61f5758ce0643f96ba8f9279d06ab314",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a97a3831_a58bf236",
+        "filename": "chromium/scripts/generate_gyp.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 798,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2016-06-20T21:42:25Z",
+      "side": 1,
+      "message": "We definitely don\u0027t want to comment out this include. What do you mean for this to do? We include the original file in the autorename_ version to ensure things stay in sync.",
+      "range": {
+        "startLine": 798,
+        "startChar": 0,
+        "endLine": 798,
+        "endChar": 2
+      },
+      "revId": "4f2afb7b61f5758ce0643f96ba8f9279d06ab314",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
