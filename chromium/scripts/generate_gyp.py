@@ -761,6 +761,7 @@ LICENSE_WHITELIST = [
     'BSD (3 clause) LGPL (v2.1 or later)',
     'BSL (v1) LGPL (v2.1 or later)',
     'ISC GENERATED FILE',
+    'GENERATED FILE',
     'LGPL (v2.1 or later)',
     'LGPL (v2.1 or later) GENERATED FILE',
     'MIT/X11 (BSD like)',
@@ -792,7 +793,7 @@ RENAME_PREFIX = 'autorename'
 
 # Content for the rename file. #includes the original file to ensure the two
 # files stay in sync.
-RENAME_CONTENT = """// File automatically generated. See crbug.com/495833.
+RENAME_CONTENT = """/* File automatically generated. See crbug.com/495833. */
 #include "{0}"
 """
 
