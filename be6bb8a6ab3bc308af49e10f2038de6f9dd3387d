@@ -22,6 +22,30 @@
       "revId": "be6bb8a6ab3bc308af49e10f2038de6f9dd3387d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5b0fcfe2_b9967f9b",
+        "filename": "chromium/config/Chromium/linux/arm64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 347,
+      "author": {
+        "id": 1156939
+      },
+      "writtenOn": "2016-08-18T11:47:26Z",
+      "side": 1,
+      "message": "Other one seems to be coming from BUILD.gn/ffmpeg.GYP file. it is fixed this way also for all other architecture configs like  arm/config.h, arm-neon/config.h.\n\nHere is the exact error/warning we get:\n1 warning generated.\n[6143/23978] ASM obj/third_party/ffmpeg/ffmpeg_internal/videodsp_aarch64.o\nIn file included from ../../third_party/ffmpeg/libavcodec/aarch64/videodsp_aarch64.S:19:\nIn file included from ../../third_party/ffmpeg/libavutil/aarch64/asm.S:21:\n../../third_party/ffmpeg/chromium/config/Chromium/linux/arm64/config.h:348:9: warning: \u0027HAVE_VFP_ARGS\u0027 macro redefined [-Wmacro-redefined]\n#define HAVE_VFP_ARGS 0 -- Disabled to allow softfp/hardfp selection at gyp time \n        ^\n\u003cbuilt-in\u003e:383:9: note: previous definition is here\n#define HAVE_VFP_ARGS 1\n\nI remember it was error and not warning when i had built using GYP last time. GYP build seems to be broken so couldn\u0027t test it today.",
+      "parentUuid": "5bd8af08_5ac38458",
+      "range": {
+        "startLine": 347,
+        "startChar": 11,
+        "endLine": 347,
+        "endChar": 24
+      },
+      "revId": "be6bb8a6ab3bc308af49e10f2038de6f9dd3387d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
