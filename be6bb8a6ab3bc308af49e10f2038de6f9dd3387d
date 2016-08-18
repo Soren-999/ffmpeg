@@ -46,6 +46,30 @@
       "revId": "be6bb8a6ab3bc308af49e10f2038de6f9dd3387d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9b794741_742db93c",
+        "filename": "chromium/config/Chromium/linux/arm64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 347,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2016-08-18T21:01:41Z",
+      "side": 1,
+      "message": "Ah, thanks for explaining. This change looks good. I think you also need to make the same change for the file in \n\n.../ffmpeg/chromium/config/Chrome/linux/arm64/config.h\n\nAlso, I think you want to update the build script to do this for the future merges from upstream:\n\nhttps://cs.chromium.org/chromium/src/third_party/ffmpeg/chromium/scripts/build_ffmpeg.py?rcl\u003d0\u0026l\u003d238",
+      "parentUuid": "5b0fcfe2_b9967f9b",
+      "range": {
+        "startLine": 347,
+        "startChar": 11,
+        "endLine": 347,
+        "endChar": 24
+      },
+      "revId": "be6bb8a6ab3bc308af49e10f2038de6f9dd3387d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
