@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "88601be6_8d21e5b2",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 1156939
+      },
+      "writtenOn": "2016-08-19T14:41:01Z",
+      "side": 1,
+      "message": "I have one confusion here. This will now comment HAVE_VFP_ARGS for android arm64 as well. I have tried building arm64 android chrome_public_apk with this and it was built with no problems but I don\u0027t know why it was not commented earlier and whether it is correct to comment it now.. it is commented for arm android builds as well. Other option is to add !android/\u003d\u003dlinux check here.\n\nIf you think this is incorrect, I will look more into this next week.",
+      "range": {
+        "startLine": 235,
+        "startChar": 40,
+        "endLine": 235,
+        "endChar": 46
+      },
+      "revId": "7b0d90c53d3b2953b5ea9bca11680f589d5c155a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
