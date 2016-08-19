@@ -70,6 +70,30 @@
       "revId": "be6bb8a6ab3bc308af49e10f2038de6f9dd3387d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "88601be6_cd17dd58",
+        "filename": "chromium/config/Chromium/linux/arm64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 347,
+      "author": {
+        "id": 1156939
+      },
+      "writtenOn": "2016-08-19T14:36:40Z",
+      "side": 1,
+      "message": "Thanks, I have modified build_ffmpeg.py to include arm64 arch as well while commenting this particular warning.",
+      "parentUuid": "9b794741_742db93c",
+      "range": {
+        "startLine": 347,
+        "startChar": 11,
+        "endLine": 347,
+        "endChar": 24
+      },
+      "revId": "be6bb8a6ab3bc308af49e10f2038de6f9dd3387d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
