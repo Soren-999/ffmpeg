@@ -198,6 +198,10 @@ target(link_target_type, "ffmpeg_internal") {
     configs += [ "//build/config/compiler:optimize_max" ]
   }
 
+  # FFmpeg requires -fomit-frame-pointer to compile without running ouf of
+  # registers.  Remove default_stack_frames config.
+  configs -= [ "//build/config/compiler:default_stack_frames" ]
+
   if (is_posix) {
     cflags += [
       "-fPIC",
