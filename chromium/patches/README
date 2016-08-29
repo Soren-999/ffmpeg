@@ -103,3 +103,7 @@ Current patches:
     for arm64 linux. There is a conflict for generated videodsp.o as both
     libavcodec/videodsp.c and libavcodec/aarch64/videodsp.S tries to generate
     videodsp.o at same location.
+
+  Changes to libavutil/opt.c
+    Work around to make clang-style FORTIFY compile. See
+    http://crbug.com/640358.
