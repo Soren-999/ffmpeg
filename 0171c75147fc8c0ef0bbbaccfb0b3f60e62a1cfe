@@ -233,6 +233,24 @@
       "revId": "0171c75147fc8c0ef0bbbaccfb0b3f60e62a1cfe",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "11545d0d_0c5e1be7",
+        "filename": "chromium/scripts/generate_gn.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 609,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2016-08-30T21:39:50Z",
+      "side": 1,
+      "message": "Ah, didn\u0027t notice it was over :)",
+      "parentUuid": "11545d0d_09c84d66",
+      "revId": "0171c75147fc8c0ef0bbbaccfb0b3f60e62a1cfe",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
