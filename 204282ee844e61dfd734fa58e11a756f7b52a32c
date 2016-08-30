@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "25883aa4_b1a3fef2",
+        "filename": "chromium/scripts/generate_gn_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 360,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2016-08-30T19:18:22Z",
+      "side": 1,
+      "message": "FYI: This test demonstrates the bug in the algorithm. Prior to this latest change the algorithm would reduce the input rules to (\u0027*\u0027, \u0027*\u0027, win), because it found *incorrectly* that both architecture and target were spanned by the input rules, failing to consider the full matrix of possibilities to assess the span.",
+      "range": {
+        "startLine": 360,
+        "startChar": 9,
+        "endLine": 360,
+        "endChar": 24
+      },
+      "revId": "204282ee844e61dfd734fa58e11a756f7b52a32c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
