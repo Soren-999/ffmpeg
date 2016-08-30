@@ -101,6 +101,24 @@
     },
     {
       "key": {
+        "uuid": "11545d0d_0c229b13",
+        "filename": "chromium/scripts/generate_gn.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 500,
+      "author": {
+        "id": 1119171
+      },
+      "writtenOn": "2016-08-30T21:06:01Z",
+      "side": 1,
+      "message": "Oh, no differently, I was just intrigued to learn that you can put the values in a single comma separated string.",
+      "parentUuid": "11545d0d_4949a514",
+      "revId": "0171c75147fc8c0ef0bbbaccfb0b3f60e62a1cfe",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "11545d0d_662ece9d",
         "filename": "chromium/scripts/generate_gn.py",
         "patchSetId": 2
