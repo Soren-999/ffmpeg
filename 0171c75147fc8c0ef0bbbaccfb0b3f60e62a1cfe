@@ -36,6 +36,52 @@
     },
     {
       "key": {
+        "uuid": "11545d0d_c67d82bd",
+        "filename": "chromium/scripts/generate_gn.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 500,
+      "author": {
+        "id": 1119171
+      },
+      "writtenOn": "2016-08-30T20:00:30Z",
+      "side": 1,
+      "message": "huh, didn\u0027t know you could write it like this",
+      "range": {
+        "startLine": 500,
+        "startChar": 47,
+        "endLine": 500,
+        "endChar": 56
+      },
+      "revId": "0171c75147fc8c0ef0bbbaccfb0b3f60e62a1cfe",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "11545d0d_662ece9d",
+        "filename": "chromium/scripts/generate_gn.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 512,
+      "author": {
+        "id": 1119171
+      },
+      "writtenOn": "2016-08-30T20:00:30Z",
+      "side": 1,
+      "message": "super nit, feel free to ignore: we mix \"wild-card\" and \"wild card\" but it should probably be \"wildcard\" (https://en.wikipedia.org/wiki/Wildcard_character)",
+      "range": {
+        "startLine": 512,
+        "startChar": 24,
+        "endLine": 512,
+        "endChar": 28
+      },
+      "revId": "0171c75147fc8c0ef0bbbaccfb0b3f60e62a1cfe",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "11545d0d_c60a227e",
         "filename": "chromium/scripts/generate_gn.py",
         "patchSetId": 2
