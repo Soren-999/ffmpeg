@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "11cc5df8_0cb65bd7",
+        "filename": "chromium/scripts/generate_gn.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 784,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2016-09-01T23:10:16Z",
+      "side": 1,
+      "message": "super-tiny-nit: style: \"\"\" text, or \"\"\"text?",
+      "range": {
+        "startLine": 784,
+        "startChar": 6,
+        "endLine": 784,
+        "endChar": 9
+      },
+      "revId": "70652973547b6ebdbc22bf037be7bb802638ae29",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
