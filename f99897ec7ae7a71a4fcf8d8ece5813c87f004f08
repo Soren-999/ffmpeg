@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "11cc5df8_a6600637",
+        "filename": "chromium/scripts/generate_gn.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 777,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2016-09-01T21:23:36Z",
+      "side": 1,
+      "message": "What calls this?",
+      "revId": "f99897ec7ae7a71a4fcf8d8ece5813c87f004f08",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
