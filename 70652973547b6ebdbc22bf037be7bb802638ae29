@@ -22,6 +22,30 @@
       "revId": "70652973547b6ebdbc22bf037be7bb802638ae29",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "11cc5df8_baead9d5",
+        "filename": "chromium/scripts/generate_gn.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 784,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2016-09-02T00:07:30Z",
+      "side": 1,
+      "message": "Fixed. This file mixed the styles... removed the spaces globally.",
+      "parentUuid": "11cc5df8_0cb65bd7",
+      "range": {
+        "startLine": 784,
+        "startChar": 6,
+        "endLine": 784,
+        "endChar": 9
+      },
+      "revId": "70652973547b6ebdbc22bf037be7bb802638ae29",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
