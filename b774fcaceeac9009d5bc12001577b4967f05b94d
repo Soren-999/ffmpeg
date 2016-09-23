@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "706bd79b_47010cdd",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 563,
+      "author": {
+        "id": 1123449
+      },
+      "writtenOn": "2016-09-23T22:12:21Z",
+      "side": 1,
+      "message": "Should we remove this completely now, as this is exactly the same as pure Chromium?",
+      "range": {
+        "startLine": 562,
+        "startChar": 2,
+        "endLine": 563,
+        "endChar": 4
+      },
+      "revId": "b774fcaceeac9009d5bc12001577b4967f05b94d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
