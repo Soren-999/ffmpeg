@@ -324,11 +324,11 @@ def main(argv):
       '--disable-videotoolbox',
 
       # Common codecs.
-      '--enable-decoder=vorbis',
+      '--enable-decoder=vorbis,flac',
       '--enable-decoder=pcm_u8,pcm_s16le,pcm_s24le,pcm_s32le,pcm_f32le',
       '--enable-decoder=pcm_s16be,pcm_s24be,pcm_mulaw,pcm_alaw',
-      '--enable-demuxer=ogg,matroska,wav',
-      '--enable-parser=opus,vorbis',
+      '--enable-demuxer=ogg,matroska,wav,flac',
+      '--enable-parser=opus,vorbis,flac',
   ])
 
   if target_os == 'android':
@@ -559,11 +559,7 @@ def main(argv):
 
   # ChromiumOS specific configuration.
   # Warning: do *NOT* add avi, aac, h264, mp3, mp4, amr*
-  # Flac support.
   configure_flags['ChromiumOS'].extend([
-      '--enable-demuxer=flac',
-      '--enable-decoder=flac',
-      '--enable-parser=flac',
   ])
 
   # Google ChromeOS specific configuration.
@@ -577,10 +573,6 @@ def main(argv):
       # Enable playing Android 3gp files.
       '--enable-demuxer=amr',
       '--enable-decoder=amrnb,amrwb',
-      # Flac support.
-      '--enable-demuxer=flac',
-      '--enable-decoder=flac',
-      '--enable-parser=flac',
       # Wav files for playing phone messages.
       '--enable-decoder=gsm_ms',
       '--enable-demuxer=gsm',
