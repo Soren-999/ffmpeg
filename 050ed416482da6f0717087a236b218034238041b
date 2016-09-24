@@ -22,6 +22,30 @@
       "revId": "050ed416482da6f0717087a236b218034238041b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "706bd79b_f0b65892",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 563,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2016-09-24T00:13:39Z",
+      "side": 1,
+      "message": "I think you can remove it.",
+      "parentUuid": "706bd79b_90f6fc54",
+      "range": {
+        "startLine": 562,
+        "startChar": 1,
+        "endLine": 563,
+        "endChar": 4
+      },
+      "revId": "050ed416482da6f0717087a236b218034238041b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
