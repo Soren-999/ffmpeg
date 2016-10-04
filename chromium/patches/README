@@ -11,6 +11,10 @@ Upstream cherry-picks:
   7e01d48cfd168c3dfc663f03a3b6a98e0ecba328 - avformat/mov security fix.
   a867b948ed35b3f5b72ee714232c21d5f591e7aa - avformat/oggdec security fix.
   347cb14b7cba7560e53f4434b419b9d8800253e7 - avformat/mov security fix.
+  a1e3c7cf0fd982d4d82146c4cbe78f6255ae9ca2 - opusenc channel mapping 2.
+  37941878f193a2316c514bd5ba55bfe9d2dfdfcf - opusenc channel mapping 2.
+  5d054a1ac45248db9fd9ba4ea192147ad35aa54c - avcodec/opus channel mapping 2.
+  be07c25896bb608ee84a902e6a470b87c741115b - avcodec/opus channel mapping 2.
 
 Autorename:
   autorename_* files are renamed copies of various files that would cause
