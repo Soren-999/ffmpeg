@@ -19,7 +19,12 @@
  * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA
  */
 
+
+#ifdef USE_CHROMIUM_LIBOPUS
+#include "third_party/opus/src/include/opus_defines.h"
+#else
 #include <opus_defines.h>
+#endif
 
 #include "libavutil/common.h"
 #include "libavutil/error.h"

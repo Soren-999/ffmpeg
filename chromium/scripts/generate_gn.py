@@ -618,6 +618,11 @@ IGNORED_INCLUDE_FILES = [
     os.path.join('libavcodec', 'pcm_tables.h'),
     os.path.join('libavcodec', 'sinewin_tables.h'),
     os.path.join('libavcodec', 'sinewin_fixed_tables.h'),
+
+    # These are not part of the ffmpeg repository and thus don't need checking.
+    os.path.join('third_party', 'opus', 'src', 'include', 'opus.h'),
+    os.path.join('third_party', 'opus', 'src', 'include', 'opus_defines.h'),
+    os.path.join('third_party', 'opus', 'src', 'include', 'opus_multistream.h'),
 ]
 
 
