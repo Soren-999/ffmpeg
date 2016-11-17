@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "1042a47e_6a1c622e",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2016-11-17T04:13:12Z",
+      "side": 1,
+      "message": "libavcodec/bsf_list.c is now generated (per each config), and is included in lavc/bitstream_filters.c. Each lavc/bsf_list.c defines an array with just one entry, NULL, in every config variant. It looks like bitstream_filter.c is now FF_API_OLD_BSF, and wraps the new API defined in bitstream_filters.c",
+      "parentUuid": "1042a47e_aaa82a2a",
+      "revId": "4485f6068175caf000e9311a0adbbf58e2a44139",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1042a47e_caa3f64c",
         "filename": "ffmpeg_generated.gni",
         "patchSetId": 1
@@ -30,6 +48,24 @@
       "writtenOn": "2016-11-17T02:34:00Z",
       "side": 1,
       "message": "This seems surprising?",
+      "revId": "4485f6068175caf000e9311a0adbbf58e2a44139",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1042a47e_8a360ea1",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2016-11-17T04:13:12Z",
+      "side": 1,
+      "message": "Yeah - CONFIG_JNI is 0 for all config variants. But the file is still in the build, and when !CONFIG_JNI, just provides versions of av_jni_{set,get}_java_vm that just return AVERROR(ENOSYS) and NULL\u003c respectively (and do nothing otherwise).",
+      "parentUuid": "1042a47e_caa3f64c",
       "revId": "4485f6068175caf000e9311a0adbbf58e2a44139",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -53,6 +89,47 @@
     },
     {
       "key": {
+        "uuid": "1042a47e_4a0b66d7",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2016-11-17T04:13:12Z",
+      "side": 1,
+      "message": "Yeah - CONFIG_H264_MEDIACODEC_HWACCEL is 0 for all config variants. But the file is again still in the build, and when !CONFIG_H264_MEDIACODEC_HWACCEL, just provides noop/err returning versions of the methods (and does nothing otherwise that I can see.)",
+      "parentUuid": "1042a47e_0aae7e35",
+      "revId": "4485f6068175caf000e9311a0adbbf58e2a44139",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1042a47e_6db47cb1",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2016-11-17T04:13:12Z",
+      "side": 1,
+      "message": "(Similar to lavc/bitstream_filters.c, this includes a generated libavformat/protocol_list.c, and provides enumeration/search API over that list. For each of our config variants, that generated protocol_list.c defines an array with just 1 entry, NULL.)",
+      "range": {
+        "startLine": 102,
+        "startChar": 26,
+        "endLine": 102,
+        "endChar": 27
+      },
+      "revId": "4485f6068175caf000e9311a0adbbf58e2a44139",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1042a47e_eab23298",
         "filename": "ffmpeg_generated.gni",
         "patchSetId": 1
@@ -64,6 +141,24 @@
       "writtenOn": "2016-11-17T02:34:00Z",
       "side": 1,
       "message": "Surprising.",
+      "revId": "4485f6068175caf000e9311a0adbbf58e2a44139",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1042a47e_4ab9a6cb",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2016-11-17T04:13:12Z",
+      "side": 1,
+      "message": "At least flacdec uses at least ff_raw_read_partial_packet, and all config variants now support flac.",
+      "parentUuid": "1042a47e_eab23298",
       "revId": "4485f6068175caf000e9311a0adbbf58e2a44139",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -87,6 +182,24 @@
     },
     {
       "key": {
+        "uuid": "1042a47e_ad97a426",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2016-11-17T04:13:12Z",
+      "side": 1,
+      "message": "Not a typo, rather apparently ffmpeg\u0027s way of what looks like factoring of common pieces of parsing.\nConsulting lavc/Makefile, h2645_parse.o is needed to satisfy each of:\nCONFIG_H264_DECODER\nCONFIG_HEVC_DECODER\nCONFIG_HEVC_QSV_ENCODER\nCONFIG_SVQ3_DECODER\nCONFIG_H264_PARSER\nCONFIG_HEVC_PARSER\n\nIn our config variants, only the following two are ever nonzero (and those occurrences are only in non-android Chrome, and ChromeOS config variants):\nCONFIG_H264_DECODER\nCONFIG_H264_PARSER",
+      "parentUuid": "1042a47e_2ab41a82",
+      "revId": "4485f6068175caf000e9311a0adbbf58e2a44139",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1042a47e_8ac1eeed",
         "filename": "ffmpeg_generated.gni",
         "patchSetId": 1
@@ -98,6 +211,24 @@
       "writtenOn": "2016-11-17T02:34:00Z",
       "side": 1,
       "message": "Surprising.",
+      "revId": "4485f6068175caf000e9311a0adbbf58e2a44139",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1042a47e_cdb950b2",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 293,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2016-11-17T04:13:12Z",
+      "side": 1,
+      "message": "It looks like this is incorrect and I\u0027ll need to regenerate some configs. As far as I know right now, this is the only thing outstanding (besides getting your approval and bots passing on the result).",
+      "parentUuid": "1042a47e_8ac1eeed",
       "revId": "4485f6068175caf000e9311a0adbbf58e2a44139",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
