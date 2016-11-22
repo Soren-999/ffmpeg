@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b0355864_c45abc3c",
+        "filename": "libavformat/utils.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 1979,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2016-11-22T00:09:52Z",
+      "side": 1,
+      "message": "Doesn\u0027t this still cause issues here? I.e. m \u003d\u003d nb_entries? Seems like the fix should be to prevent m from ever becoming nb_entries.",
+      "revId": "9c065296d65be76af518a7e614806e9df981d6f4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
