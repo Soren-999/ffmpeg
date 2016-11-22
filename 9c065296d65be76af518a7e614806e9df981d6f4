@@ -16,6 +16,24 @@
       "revId": "9c065296d65be76af518a7e614806e9df981d6f4",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b0355864_0462e4bf",
+        "filename": "libavformat/utils.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 1979,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2016-11-22T00:20:12Z",
+      "side": 1,
+      "message": "The problem I fixed was OOB access on line 1973, above.\n\nNote that:\n(locally in l.1971-l.1977) m \u003c nb_entries. (b starts at nb_entries, and is non-increasing in the scope of the outer while loop, so the setter in l.1974 doesn\u0027t make m exceed upper bound.)\n\nThe only other setter of m in the outer while loop is l.1968, which similarly shouldn\u0027t let m become \u003e\u003d nb_entries.",
+      "parentUuid": "b0355864_c45abc3c",
+      "revId": "9c065296d65be76af518a7e614806e9df981d6f4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
