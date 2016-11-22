@@ -3028,7 +3028,11 @@ static void mov_fix_index(MOVContext *mov, AVStream *st)
             // Audio decoders like AAC need need a decoder delay samples previous to the current sample,
             // to correctly decode this frame. Hence for audio we seek to a frame 1 sec. before the
             // edit_list_media_time to cover the decoder delay.
-            search_timestamp = FFMAX(search_timestamp - mov->time_scale, e_old[0].timestamp);
+            if (nb_old > 0) {
+                search_timestamp = FFMAX(search_timestamp - mov->time_scale, e_old[0].timestamp);
+            } else {
+                search_timestamp -= mov->time_scale;
+            }
         }
 
         index = find_prev_closest_keyframe_index(st, e_old, nb_old, search_timestamp, 0);
