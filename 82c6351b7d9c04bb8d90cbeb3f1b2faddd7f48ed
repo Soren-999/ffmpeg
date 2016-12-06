@@ -16,6 +16,24 @@
       "revId": "82c6351b7d9c04bb8d90cbeb3f1b2faddd7f48ed",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d32ef87_a5ab0824",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 4359,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2016-12-06T20:33:38Z",
+      "side": 1,
+      "message": "Ah - yes, I\u0027ll drop this check. It looked similar to the one, below, but the check in l.4354 already takes care of potential size_t wrap-around + 1 case.",
+      "parentUuid": "2d32ef87_e50d80ae",
+      "revId": "82c6351b7d9c04bb8d90cbeb3f1b2faddd7f48ed",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
