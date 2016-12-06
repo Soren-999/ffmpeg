@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2d32ef87_4b8565ee",
+        "filename": "libavformat/oggparsespeex.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2016-12-06T22:41:59Z",
+      "side": 1,
+      "message": "Note, I\u0027m not sure why Michael reduced the max further here by 8 bits, leaving the maximum packet_size (line 89, below) to be 8MB. I\u0027ve queried him about this (cc\u0027ing you).",
+      "range": {
+        "startLine": 83,
+        "startChar": 73,
+        "endLine": 83,
+        "endChar": 76
+      },
+      "revId": "2f5b95aef35455c8f258b8f67a64aed1a72d9455",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
