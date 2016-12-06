@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "2d32ef87_a5cd4875",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 407,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2016-12-06T21:33:10Z",
+      "side": 1,
+      "message": "See the crbug. Looking around how c-\u003emeta_keys and meta_keys_count are set, it is a 1-based array. The info backing the 0th entry might not have been zero\u0027ed, so potential info leak.",
+      "parentUuid": "2d32ef87_251e1827",
+      "revId": "03edbdf4635863546f4f30515b4a8b4d8c41a106",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2d32ef87_653df07e",
         "filename": "libavformat/mov.c",
         "patchSetId": 1
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "2d32ef87_90a40c8b",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 4505,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2016-12-06T21:33:10Z",
+      "side": 1,
+      "message": "Report in the bug indicated probably not exploitable, but if atom.size is UINT_MAX + 8 here, then av_malloc(0), below would occur, and later users of cenc_auxiliary_info might expect at least a byte.",
+      "parentUuid": "2d32ef87_653df07e",
+      "revId": "03edbdf4635863546f4f30515b4a8b4d8c41a106",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2d32ef87_45347499",
         "filename": "libavformat/mov.c",
         "patchSetId": 1
@@ -47,6 +83,24 @@
       "writtenOn": "2016-12-06T21:17:00Z",
       "side": 1,
       "message": "Ditto.",
+      "revId": "03edbdf4635863546f4f30515b4a8b4d8c41a106",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d32ef87_b0c10823",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 4574,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2016-12-06T21:33:10Z",
+      "side": 1,
+      "message": "Ditto of possibly not-exploitable expectation of something actually allocated by later users of auxiliary_info_sizes when this is setup to allocate data_size of 0.",
+      "parentUuid": "2d32ef87_45347499",
       "revId": "03edbdf4635863546f4f30515b4a8b4d8c41a106",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
