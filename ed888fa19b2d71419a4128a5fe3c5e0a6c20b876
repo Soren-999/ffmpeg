@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "2d32ef87_9db3c49c",
+        "filename": "libavformat/utils.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 2590,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2016-12-07T00:02:58Z",
+      "side": 1,
+      "message": "I queried Michael:\n---\n\"Hmm. I\u0027m not sure this is the correct fix:\n\nWhat if p-\u003estart_time is negative? It seems there are more cases that just casting start_time to uint64_t might miss. For example:\n\nend\u003dINT64_MAX - 10\nstart\u003d-11\n\nOverflow would still occur.\"\n---\nHis reply:\n---\n\"end_time - (uint64_t)start_time \u003c\u003d INT64_MAX\n(INT64_MAX - 10) - (uint64_t)-11 \u003c\u003d INT64_MAX\n7FFFFFFFFFFFFFF5 - FFFFFFFFFFFFFFF5 \u003c\u003d INT64_MAX\n8000000000000000 \u003c\u003d INT64_MAX\n0\n\nthe subtraction is unsigned thus it is defined in C\"\n---\nI then further confirmed that usan doesn\u0027t show error for my example, but does with the old code. And simple cases like start\u003d-10, end \u003d 1, calculate duration correctly as 11 with new code.",
+      "parentUuid": "2d32ef87_65f3b0be",
+      "revId": "ed888fa19b2d71419a4128a5fe3c5e0a6c20b876",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2d32ef87_45ea34bd",
         "filename": "libavformat/utils.c",
         "patchSetId": 1
@@ -30,6 +48,24 @@
       "writtenOn": "2016-12-06T21:19:56Z",
       "side": 1,
       "message": "Ditto. What happens to duration if all these fail?",
+      "revId": "ed888fa19b2d71419a4128a5fe3c5e0a6c20b876",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d32ef87_9ddc24d0",
+        "filename": "libavformat/utils.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 2593,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2016-12-07T00:02:58Z",
+      "side": 1,
+      "message": "Per Michael:\n---\n\"it would be smaller\ntheres not really that much that can be done, if individual timestamps\ncan have values that lead to a unrepresentable duration\"\n---\nAlso, see line 2598, below, where this local duration calculation has some further sanity applied, especially it is ignored if \u003c\u003d 0, which could occur for the (now-defined) end - (unsigned) start calculation.",
+      "parentUuid": "2d32ef87_45ea34bd",
       "revId": "ed888fa19b2d71419a4128a5fe3c5e0a6c20b876",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
