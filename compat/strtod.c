@@ -43,8 +43,10 @@ static char *check_nan_suffix(char *s)
     return *s == ')' ? s + 1 : start;
 }
 
-#undef strtod
-double strtod(const char *, char **);
+// Removed originally in b5269bfb48c71fe17c02eee00c71b1e9762497db, but showed
+// back up in m57.
+//#undef strtod
+//double strtod(const char *, char **);
 
 double avpriv_strtod(const char *nptr, char **endptr)
 {
