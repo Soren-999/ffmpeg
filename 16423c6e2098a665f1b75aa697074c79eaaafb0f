@@ -1,0 +1,106 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "43c7f965_f7797397",
+        "filename": "CREDITS.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2017-01-13T22:58:05Z",
+      "side": 1,
+      "message": "f_ebur128.c looks like it had some license text change Nov 26 2016. It isn\u0027t in your nor origin/master\u0027s current ffmpeg_generated.gni, so I don\u0027t think the license change impacts us, but please check with dalecurtis@.",
+      "revId": "16423c6e2098a665f1b75aa697074c79eaaafb0f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "43c7f965_f7d0934f",
+        "filename": "CREDITS.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 208,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2017-01-13T22:58:05Z",
+      "side": 1,
+      "message": "This really seems strange. Why cuda stuff now being included (here and below and in rest of CL)?",
+      "revId": "16423c6e2098a665f1b75aa697074c79eaaafb0f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "43c7f965_b7ad3bdd",
+        "filename": "CREDITS.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 307,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2017-01-13T22:58:05Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "16423c6e2098a665f1b75aa697074c79eaaafb0f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "43c7f965_37012bee",
+        "filename": "CREDITS.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 408,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2017-01-13T22:58:05Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "16423c6e2098a665f1b75aa697074c79eaaafb0f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "43c7f965_b7f45bd9",
+        "filename": "CREDITS.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 437,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2017-01-13T22:58:05Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "16423c6e2098a665f1b75aa697074c79eaaafb0f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "43c7f965_f7fed3b6",
+        "filename": "CREDITS.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 492,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2017-01-13T22:58:05Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "16423c6e2098a665f1b75aa697074c79eaaafb0f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
