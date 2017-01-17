@@ -22,6 +22,30 @@
       "revId": "fe27bd58c8b8cdcab9d73e8bc7e3f06eb6675818",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a3ed1509_2ac7f31c",
+        "filename": "compat/strtod.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2017-01-17T17:39:05Z",
+      "side": 1,
+      "message": "it looked like it was re-added due to merge weirdness.  however, it turns out that it was the original (2012) commit showing back up in the diffs.  i added a note so that it would be clear why the delete conflict happened for future rolls.\n\ni removed the comment.",
+      "parentUuid": "43c7f965_14c42d3e",
+      "range": {
+        "startLine": 46,
+        "startChar": 3,
+        "endLine": 46,
+        "endChar": 10
+      },
+      "revId": "fe27bd58c8b8cdcab9d73e8bc7e3f06eb6675818",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
