@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "a3ed1509_bf68c39d",
+        "filename": "CREDITS.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2017-01-17T17:08:56Z",
+      "side": 1,
+      "message": "i\u0027ll add dale.  the change seems to be gpl v2 \u003d\u003e lgpl v2.1 :\n\n- * FFmpeg is free software; you can redistribute it and/or modify\n- * it under the terms of the GNU General Public License as published by\n- * the Free Software Foundation; either version 2 of the License, or\n- * (at your option) any later version.\n+ * FFmpeg is free software; you can redistribute it and/or\n+ * modify it under the terms of the GNU Lesser General Public\n+ * License as published by the Free Software Foundation; either\n+ * version 2.1 of the License, or (at your option) any later version.",
+      "parentUuid": "43c7f965_f7797397",
+      "revId": "16423c6e2098a665f1b75aa697074c79eaaafb0f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "43c7f965_f7d0934f",
         "filename": "CREDITS.chromium",
         "patchSetId": 1
@@ -30,6 +48,24 @@
       "writtenOn": "2017-01-13T22:58:05Z",
       "side": 1,
       "message": "This really seems strange. Why cuda stuff now being included (here and below and in rest of CL)?",
+      "revId": "16423c6e2098a665f1b75aa697074c79eaaafb0f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a3ed1509_bf93239e",
+        "filename": "CREDITS.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 208,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2017-01-17T17:08:56Z",
+      "side": 1,
+      "message": "5c02d2827bef81ba3f3582d67ec7693067985f9e, which contains most of these, landed in upstream on Nov 22, after the m56 merge.  \u0027git log\u0027, however, shows the author date by default, rather than the commit date.  that\u0027s october, prior to the merge.\n\n325e56479ff64c884f3bcccf922a7f7163488b89 (nvEncodeAPI) landed on aug. 28, so i\u0027ve no idea why that\u0027s only showing up here now.  probably it was in the 56 upstream tree, but our tooling decided to exclude it from this list for some reason.  i don\u0027t know how the tooling works yet to confirm this.",
+      "parentUuid": "43c7f965_f7d0934f",
       "revId": "16423c6e2098a665f1b75aa697074c79eaaafb0f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
