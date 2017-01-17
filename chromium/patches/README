@@ -84,9 +84,6 @@ Current patches:
     text tracks.  crbug.com/681886 .
 
   Changes to libavformat/mp3dec.c
-    Fixes for MSAN Use-of-uninitialized-value. http://crbug.com/666874.
-    TODO(chcunningham): Submit upstream.
-
     Other changes: TODO(chcunningham/dalecurtis): https://crbug.com/504623 -
     Determine whether these changes are still necessary and either remove or
     document them.
