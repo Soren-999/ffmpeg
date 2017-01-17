@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e399cd94_364cf0d6",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 3
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2017-01-17T22:38:27Z",
+      "side": 1,
+      "message": "This file\u0027s review is best done in a CL that contains mac and windows config updates, too. Perhaps it\u0027ll be best to await landing this CL until mac and windows configs (and regen\u0027ed gni) is included for comprehensive review of this file.",
+      "range": {
+        "startLine": 1,
+        "startChar": 2,
+        "endLine": 1,
+        "endChar": 11
+      },
+      "revId": "c5040f7395a214bd8d22066dbf27a5567a4592d7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
