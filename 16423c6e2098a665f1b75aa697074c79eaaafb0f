@@ -90,6 +90,24 @@
     },
     {
       "key": {
+        "uuid": "a3ed1509_0d38c63f",
+        "filename": "CREDITS.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 208,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2017-01-17T19:30:03Z",
+      "side": 1,
+      "message": "5c02d2827bef81ba3f3582d67ec7693067985f9e is indeed missing from the git log history as of the last merge commit from upstream (134233972e7961d9a41c67d27da505e459d5edfa, Oct 25 2016).\n\n325e564 *is* in the git history of the that Oct 25 last merge from upstream, but I apparently didn\u0027t have the stuff on my local machine that enabled autodetection of nvenc\u0027s inclusion by configure when building ffmpeg locally for producing the configs when I did the last roll. To explicitly exclude nvenc from the configs, it looks like you\u0027ll need to add a \u0027--disable-nvenc\u0027 into build_ffmpeg.py and rerun the config generation on affected builds.",
+      "parentUuid": "a3ed1509_bf93239e",
+      "revId": "16423c6e2098a665f1b75aa697074c79eaaafb0f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "43c7f965_b7ad3bdd",
         "filename": "CREDITS.chromium",
         "patchSetId": 1
