@@ -52,6 +52,47 @@
       "revId": "65d55e6e21ea7eaeef9324641aef36524fdd477f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "239765c6_9166062a",
+        "filename": "compat/atomics/win32/stdatomic.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1001562
+      },
+      "writtenOn": "2017-01-18T20:26:30Z",
+      "side": 1,
+      "message": "Yes, I submitted a patch to libav-dev in December:\n\nhttps://lists.libav.org/pipermail/libav-devel/2016-December/080991.html\n\nIt seems that that patch hasn\u0027t been committed.",
+      "parentUuid": "239765c6_e5a94c82",
+      "revId": "65d55e6e21ea7eaeef9324641aef36524fdd477f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "239765c6_11a3d640",
+        "filename": "libavutil/cpu.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1001562
+      },
+      "writtenOn": "2017-01-18T20:26:30Z",
+      "side": 1,
+      "message": "FFmpeg upstream does not need this change. The configure script and makefile in FFmpeg upstream check whether MSVC provides stdatomic.h and uses compat/atomics/win32/stdatomic.h as a substitute. So this change should be a Chromium-local change.\n\nA better Chromium change would be to change the Chromium build system to add something like\n    -I compat/atomics/win32\nto the compiler command line on Windows.",
+      "range": {
+        "startLine": 20,
+        "startChar": 0,
+        "endLine": 25,
+        "endChar": 6
+      },
+      "revId": "65d55e6e21ea7eaeef9324641aef36524fdd477f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
