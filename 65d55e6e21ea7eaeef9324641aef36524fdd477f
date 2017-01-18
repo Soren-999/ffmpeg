@@ -16,6 +16,24 @@
       "revId": "65d55e6e21ea7eaeef9324641aef36524fdd477f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "239765c6_a52ca46b",
+        "filename": "compat/atomics/win32/stdatomic.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2017-01-18T18:02:30Z",
+      "side": 1,
+      "message": "the compile error was a mis-match in levels of pointer indirection.  InterlockedCompare...Pointer doesn\u0027t like being given an intptr_t* .  expects a PVOID*, which seems like the same level of indirection to me.\n\nso i\u0027m not sure what it was mad about, but i didn\u0027t spend too much time on it since nobody calls this anyway.",
+      "parentUuid": "239765c6_25aed4d7",
+      "revId": "65d55e6e21ea7eaeef9324641aef36524fdd477f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
