@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "239765c6_25aed4d7",
+        "filename": "compat/atomics/win32/stdatomic.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-01-18T17:52:16Z",
+      "side": 1,
+      "message": "What part of this is in std::atomic? Or rather, what was the compile error?",
+      "revId": "65d55e6e21ea7eaeef9324641aef36524fdd477f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
