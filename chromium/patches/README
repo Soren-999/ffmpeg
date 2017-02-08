@@ -79,9 +79,6 @@ Current patches:
     Avoid heap allocation wrap when allocating title_str in mov_read_hdlr().
     TODO: push upstream.
 
-    Avoid heap allocation wraps when allocating buffers in mov_read_uuid().
-    TODO: push upstream.
-
     Avoid heap allocation wraps and OOB in mov_read_{senc,saiz,udta_string}().
     TODO: push upstream.
 
