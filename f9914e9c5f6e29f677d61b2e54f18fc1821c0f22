@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "65bbadc1_2c1ea233",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 4603,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2017-02-09T22:02:04Z",
+      "side": 1,
+      "message": "Does this work?\nSeems like this will do a signed comparison and find that (int)SIZE_MAX is less than INT_MAX.\nThen it will compare atom.size to -1, right?",
+      "range": {
+        "startLine": 4603,
+        "startChar": 55,
+        "endLine": 4603,
+        "endChar": 62
+      },
+      "revId": "f9914e9c5f6e29f677d61b2e54f18fc1821c0f22",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
