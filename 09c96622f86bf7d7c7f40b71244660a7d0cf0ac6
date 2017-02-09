@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "79afc10d_322a7b1e",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 745,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2017-02-09T22:02:57Z",
+      "side": 1,
+      "message": "Does this actually work?\nI imagine SIZE_MAX is unsigned, so SIZE_MAX-1 would be 0xfffffffe.\nHowever INT_MAX is probably signed.\nI haven\u0027t looked what FFMIN does, but if it does INT_MAX \u003c SIZE_MAX -1 ? INT_MAX : SIZE_MAX -1, wouldn\u0027t the result be SIZE_MAX -1 ?",
+      "range": {
+        "startLine": 745,
+        "startChar": 25,
+        "endLine": 745,
+        "endChar": 30
+      },
+      "revId": "09c96622f86bf7d7c7f40b71244660a7d0cf0ac6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
