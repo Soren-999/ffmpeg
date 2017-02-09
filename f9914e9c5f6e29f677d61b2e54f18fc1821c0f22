@@ -22,6 +22,30 @@
       "revId": "f9914e9c5f6e29f677d61b2e54f18fc1821c0f22",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bdd07bbd_df82509b",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 4603,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2017-02-09T22:42:09Z",
+      "side": 1,
+      "message": "tl;dr I think this works due to type promotion of comparands.\n\nDetail:\nWhen I tried this out using the FFMIN definition from ffmpeg, clang, on linux x64:\n\n#include \u003cinttypes.h\u003e\n#include \u003climits.h\u003e\n#include \u003cstdint.h\u003e\n#include \u003cstdio.h\u003e\n\n#define FFMIN(a,b) ((a) \u003e (b) ? (b) : (a))\n\nint main(int argc, char **argv) {\n\n  fprintf(stdout, \"SIZE_MAX as INT64 is %\" PRId64 \"\\n\", SIZE_MAX);\n  fprintf(stdout, \"SIZE_MAX as UINT64 is %\" PRIu64 \"\\n\", SIZE_MAX);\n\n  fprintf(stdout, \"INT_MAX as INT64 is %\" PRId64 \"\\n\", INT_MAX);\n  fprintf(stdout, \"INT_MAX as UINT64 is %\" PRIu64 \"\\n\", INT_MAX);\n\n  fprintf(stdout, \"FFMIN(INT_MAX, SIZE_MAX) as INT64 is %\" PRId64 \"\\n\", FFMIN(INT_MAX, SIZE_MAX));\n  fprintf(stdout, \"FFMIN(INT_MAX, SIZE_MAX) as UINT64 is %\" PRIu64 \"\\n\", FFMIN(INT_MAX, SIZE_MAX));\n\n  return 0;\n}\n\nyields:\nSIZE_MAX as INT64 is -1\nSIZE_MAX as UINT64 is 18446744073709551615\nINT_MAX as INT64 is 2147483647\nINT_MAX as UINT64 is 2147483647\nFFMIN(INT_MAX, SIZE_MAX) as INT64 is 2147483647\nFFMIN(INT_MAX, SIZE_MAX) as UINT64 is 2147483647\n\nInterestingly, ((int64_t) -1) compares as \u003e\u003d FFMIN(INT_MAX, SIZE_MAX), due to the promotion yielding 8 bytes storage for each comparand in that comparison.",
+      "parentUuid": "65bbadc1_2c1ea233",
+      "range": {
+        "startLine": 4603,
+        "startChar": 55,
+        "endLine": 4603,
+        "endChar": 62
+      },
+      "revId": "f9914e9c5f6e29f677d61b2e54f18fc1821c0f22",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
