@@ -22,6 +22,30 @@
       "revId": "e79b002ecea3dff91d431c8eefc3df9856aee48e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d9813579_1021c5e1",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 414,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2017-02-13T19:56:20Z",
+      "side": 1,
+      "message": "This is the only difference between the previous downstream patch and the upstream version of it. The goal of this CL is to align with the upstream version (and remove the entry in the downstream patches README) to assist future downstream ffmpeg rollers.",
+      "parentUuid": "e1682511_39777471",
+      "range": {
+        "startLine": 414,
+        "startChar": 10,
+        "endLine": 414,
+        "endChar": 11
+      },
+      "revId": "e79b002ecea3dff91d431c8eefc3df9856aee48e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
