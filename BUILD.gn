@@ -223,6 +223,14 @@ target(link_target_type, "ffmpeg_internal") {
     configs += [ "//build/config/compiler:optimize_max" ]
   }
 
+  if (is_posix && !is_clang) {
+    # GCC didn't add stdatomic.h until version 4.9.
+    include_dirs += [ "compat/atomics/gcc" ]
+  } else if(is_win && !is_clang) {
+    # Windows doesn't provide stdatomic.h, so use the compat version.
+    include_dirs += [ "compat/atomics/win" ]
+  }
+
   if (is_posix) {
     # Remove default stack frames config so we can force -fomit-frame-pointer.
     configs -= [ "//build/config/compiler:default_stack_frames" ]
