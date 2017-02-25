@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "40d489e9_67404c6c",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 226,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-02-25T01:20:16Z",
+      "side": 1,
+      "message": "This seems insufficient? We don\u0027t want this added unless it\u0027s \u003c gcc 4.9 right?",
+      "revId": "1fd098d43019f5012dc659760dab8d60770c2730",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "733f6e30_6cad0e95",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 229,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-02-25T01:20:16Z",
+      "side": 1,
+      "message": "Needs gn format. Also, again this is insufficient since we compile with clang in some cases. So needs !is_clang",
+      "revId": "1fd098d43019f5012dc659760dab8d60770c2730",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
