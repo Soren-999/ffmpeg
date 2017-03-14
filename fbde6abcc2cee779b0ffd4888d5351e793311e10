@@ -22,6 +22,30 @@
       "revId": "fbde6abcc2cee779b0ffd4888d5351e793311e10",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2cd63f12_bef647c8",
+        "filename": "chromium/config/Chrome/android/arm-neon/libavutil/ffversion.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2017-03-14T19:48:32Z",
+      "side": 1,
+      "message": "I do not. However, from:\nhttps://cs.chromium.org/chromium/src/third_party/ffmpeg/version.sh?l\u003d8, it seems like this format should take precedence over the the other \u0027git-YYYY-...\u0027 format.",
+      "parentUuid": "2fa1d7c4_c25a8326",
+      "range": {
+        "startLine": 4,
+        "startChar": 44,
+        "endLine": 4,
+        "endChar": 0
+      },
+      "revId": "fbde6abcc2cee779b0ffd4888d5351e793311e10",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
