@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2ebc4f68_e6029c6a",
+        "filename": "libavformat/mp3dec.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 360,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2017-03-20T18:28:53Z",
+      "side": 1,
+      "message": "I think what you have will work but we can probably make it more generic and get it accepted upstream. I would instead update this line to only set s-\u003emetadata if s-\u003einternal-\u003eid3v2_metadata is non-null. Potentially also only if s-\u003emetadata is not already set to something (pending discussion with folks upstream - I may miss something subtle).",
+      "range": {
+        "startLine": 360,
+        "startChar": 16,
+        "endLine": 360,
+        "endChar": 17
+      },
+      "revId": "58f1f650e4c8d07b5afaa2bba86d5c358ca53da0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
