@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0e2f89cb_b82f081b",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2017-03-22T19:30:48Z",
+      "side": 1,
+      "message": "I\u0027d add a comment like\n\n  # clock_gettime is marked as 10.12+ in the 10.12 SDK, but ffmpeg does correctly check\n  # for that before calling.",
+      "revId": "b03e3d73b2121f4774d28cd93b6e0a1b0f7be1fc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
