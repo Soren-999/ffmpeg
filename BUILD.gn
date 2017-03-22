@@ -95,6 +95,8 @@ if (is_win) {
 config("ffmpegsumo_warnings") {
   if (is_clang) {
     cflags = [
+      "-Wno-unguarded-availability",
+
       "-Wno-absolute-value",
 
       # ffmpeg uses its own deprecated functions.
