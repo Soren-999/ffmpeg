@@ -1,0 +1,130 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bc82e3e9_43a680de",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2017-04-11T22:51:34Z",
+      "side": 1,
+      "message": "What is the upstream hash corresponding to this portion of the cherry-pick batch?",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 5
+      },
+      "revId": "30b4dfe00fc6fd6de7491c634b570f8fc3125124",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "80f4736d_8228b94c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2017-04-11T22:51:34Z",
+      "side": 1,
+      "message": "nit:s/matches/patches/, and put the upstream hash on its own line, usually this is done with git cherry-pick -x \u003cupstream_hash\u003e, resulting in a commit description line like:\n\"(cherry-picked from commit \u003cupstream_hash\u003e)\" in the resulting commit. Then, if you want to combine multiple cherry-picks into one gerrit, just git rebase -i to squash them into one.",
+      "revId": "30b4dfe00fc6fd6de7491c634b570f8fc3125124",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bbdc0486_1e0bd4fd",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2017-04-11T22:51:34Z",
+      "side": 1,
+      "message": "nit: remove this line to prevent gerrit confusion please",
+      "range": {
+        "startLine": 23,
+        "startChar": 0,
+        "endLine": 23,
+        "endChar": 8
+      },
+      "revId": "30b4dfe00fc6fd6de7491c634b570f8fc3125124",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bbe223f2_182e0bfc",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2017-04-11T22:51:34Z",
+      "side": 1,
+      "message": "What is the upstream hash corresponding to this portion of the cherry-pick batch?",
+      "revId": "30b4dfe00fc6fd6de7491c634b570f8fc3125124",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "43a152b8_167a8ebd",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2017-04-11T22:51:34Z",
+      "side": 1,
+      "message": "I suspect this Change-Id should be the last line, since it\u0027s for this entire patch batch, not just the 3rd sub-patch.",
+      "range": {
+        "startLine": 31,
+        "startChar": 7,
+        "endLine": 31,
+        "endChar": 9
+      },
+      "revId": "30b4dfe00fc6fd6de7491c634b570f8fc3125124",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ddb0ba85_350fd46c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2017-04-11T22:51:34Z",
+      "side": 1,
+      "message": "nit: remove this line to prevent gerrit confusion please",
+      "range": {
+        "startLine": 33,
+        "startChar": 13,
+        "endLine": 33,
+        "endChar": 22
+      },
+      "revId": "30b4dfe00fc6fd6de7491c634b570f8fc3125124",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
