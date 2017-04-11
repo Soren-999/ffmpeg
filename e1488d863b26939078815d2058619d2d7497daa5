@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e86a0255_46619175",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2017-04-11T22:58:51Z",
+      "side": 1,
+      "message": "nit: \"dictionary\"",
+      "range": {
+        "startLine": 7,
+        "startChar": 4,
+        "endLine": 7,
+        "endChar": 15
+      },
+      "revId": "e1488d863b26939078815d2058619d2d7497daa5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "241becc3_50d32580",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2017-04-11T22:58:51Z",
+      "side": 1,
+      "message": "nit ditto",
+      "range": {
+        "startLine": 11,
+        "startChar": 27,
+        "endLine": 11,
+        "endChar": 38
+      },
+      "revId": "e1488d863b26939078815d2058619d2d7497daa5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "33eea78d_4ba3f377",
+        "filename": "chromium/patches/README",
+        "patchSetId": 1
+      },
+      "lineNbr": 85,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2017-04-11T22:58:51Z",
+      "side": 1,
+      "message": "nit: \"overwriting\"",
+      "revId": "e1488d863b26939078815d2058619d2d7497daa5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bd5e5b70_a07b2e7c",
+        "filename": "chromium/patches/README",
+        "patchSetId": 1
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2017-04-11T22:58:51Z",
+      "side": 1,
+      "message": "The link to the upstream review would be better. Best would be to put both links here and also link the upstream review in the crbug itself. Why? It\u0027s entirely possible they may not take the fix upstream, but we\u0027ll still want it downstream in perpetuity.",
+      "range": {
+        "startLine": 86,
+        "startChar": 14,
+        "endLine": 86,
+        "endChar": 17
+      },
+      "revId": "e1488d863b26939078815d2058619d2d7497daa5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
