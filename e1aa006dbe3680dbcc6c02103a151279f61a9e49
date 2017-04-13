@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "6d5aa8f2_191ccd1d",
+        "filename": "libavcodec/libopusdec.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1132474
+      },
+      "writtenOn": "2017-04-13T23:51:50Z",
+      "side": 1,
+      "message": "Sorry this wasn\u0027t clear. ch_count could contain ambisonics channels (which is always a squared number) and up to 2 extra channels (for stereo). The aim is to ensure that we don\u0027t have any other possible combination.\n\nIn the comment, \u0027n\u0027 in the ambisoincs order. I\u0027ve also fixed a typo in the equation.\n\nAgreed the logic could be refactored to be simpler, this was originally chosen so it\u0027s clear we\u0027re checking based on the ambisonics order and to be consistent with libavcodec/opus.c:375. Happy to refactor both if you think that would be better.\n\nRe: precision, not sure what\u0027s the best way around it? If ch_count is a valid squared int, ff_sqrt() should give the correct int sqrt?",
+      "parentUuid": "bef1da80_27d7fc24",
+      "range": {
+        "startLine": 101,
+        "startChar": 28,
+        "endLine": 101,
+        "endChar": 74
+      },
+      "revId": "e1aa006dbe3680dbcc6c02103a151279f61a9e49",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "168dea90_826d09a9",
         "filename": "libavcodec/libopusdec.c",
         "patchSetId": 2
@@ -42,6 +66,24 @@
     },
     {
       "key": {
+        "uuid": "bc20fb77_85829e7b",
+        "filename": "libavcodec/libopusdec.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1132474
+      },
+      "writtenOn": "2017-04-13T23:51:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "168dea90_826d09a9",
+      "revId": "e1aa006dbe3680dbcc6c02103a151279f61a9e49",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d14a30fc_c510bc7e",
         "filename": "libavcodec/libopusdec.c",
         "patchSetId": 2
@@ -53,6 +95,24 @@
       "writtenOn": "2017-04-13T22:03:51Z",
       "side": 1,
       "message": "Note if we receive this value we will try to guess a channel layout: https://cs.chromium.org/chromium/src/media/ffmpeg/ffmpeg_common.cc?l\u003d640",
+      "revId": "e1aa006dbe3680dbcc6c02103a151279f61a9e49",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e86df7ae_c5d13741",
+        "filename": "libavcodec/libopusdec.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1132474
+      },
+      "writtenOn": "2017-04-13T23:51:50Z",
+      "side": 1,
+      "message": "Yep, the change in [1] should intercept and check for discrete layout, in which case we don\u0027t guess channel layout.\n\n[1] https://codereview.chromium.org/2752323002/diff/240001/media/ffmpeg/ffmpeg_common.cc",
+      "parentUuid": "d14a30fc_c510bc7e",
       "revId": "e1aa006dbe3680dbcc6c02103a151279f61a9e49",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
