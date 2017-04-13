@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "f5a836fd_9883ee99",
+        "filename": "libavcodec/libopusdec.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-04-13T23:58:39Z",
+      "side": 1,
+      "message": "Definitely prefer w/o the -1 then +1 and storing only the square of the integer root. as written it\u0027s more confusing than necessary.",
+      "parentUuid": "6d5aa8f2_191ccd1d",
+      "range": {
+        "startLine": 101,
+        "startChar": 28,
+        "endLine": 101,
+        "endChar": 74
+      },
+      "revId": "e1aa006dbe3680dbcc6c02103a151279f61a9e49",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "168dea90_826d09a9",
         "filename": "libavcodec/libopusdec.c",
         "patchSetId": 2
