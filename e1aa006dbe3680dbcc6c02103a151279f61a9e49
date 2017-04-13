@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bef1da80_27d7fc24",
+        "filename": "libavcodec/libopusdec.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-04-13T22:03:51Z",
+      "side": 1,
+      "message": "ao \u003d\u003d sqrt(ch_count) - 1 so the comparison is ch_count !\u003d sqrt(ch_count)^2 ? Presumably you\u0027re looking at precision loss.\n\nYou don\u0027t use ao anywhere, so why not just compute ao \u003d sqrt(ch_count); ao *\u003d ao; Then it\u0027s just if (ch_count !\u003d ao \u0026\u0026 ch_count !\u003d ao + 2).\n\nAlso the comment seems to say something different than what you\u0027re checking; is n supposed to be the channel count?",
+      "range": {
+        "startLine": 101,
+        "startChar": 28,
+        "endLine": 101,
+        "endChar": 74
+      },
+      "revId": "e1aa006dbe3680dbcc6c02103a151279f61a9e49",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "168dea90_826d09a9",
+        "filename": "libavcodec/libopusdec.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-04-13T22:03:51Z",
+      "side": 1,
+      "message": "Check before doing the math heavier check?",
+      "revId": "e1aa006dbe3680dbcc6c02103a151279f61a9e49",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d14a30fc_c510bc7e",
+        "filename": "libavcodec/libopusdec.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-04-13T22:03:51Z",
+      "side": 1,
+      "message": "Note if we receive this value we will try to guess a channel layout: https://cs.chromium.org/chromium/src/media/ffmpeg/ffmpeg_common.cc?l\u003d640",
+      "revId": "e1aa006dbe3680dbcc6c02103a151279f61a9e49",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
