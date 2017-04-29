@@ -22,6 +22,30 @@
       "revId": "9e121aedad3503aaff1db9bf15ca21b5e85fb494",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "43871ad1_1e403a96",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 446,
+      "author": {
+        "id": 1161304
+      },
+      "writtenOn": "2017-04-29T20:06:34Z",
+      "side": 1,
+      "message": "I do not fully understand your question.\nThis change applies only to the case when the build machine is ARM. For non-ARM machines everything works as before  (using cross-compilation).\nThere is no need to add all of these \"--enable-cross-compile\" when we do native ARM build.",
+      "parentUuid": "212fa235_7119dde5",
+      "range": {
+        "startLine": 446,
+        "startChar": 10,
+        "endLine": 446,
+        "endChar": 26
+      },
+      "revId": "9e121aedad3503aaff1db9bf15ca21b5e85fb494",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
