@@ -57,18 +57,15 @@ Current patches:
     Change to 'return' in read_chapter to 'goto end' to fix a minor memory leak.
     crbug.com/689339
 
-  libavformat/isom.h, libavformat/mov.c
-    Revert 'sidx' processing for .mov containers.
-    8b946dec reverts commit 4ab56667594842283dc5ae07f0daba2a2cb4d3af.
+  libavformat/mov.c
     'sidx' box processing is broken for MOV containers. http://crbug.com/568336.
     Reported: http://ffmpeg.org/pipermail/ffmpeg-devel/2015-December/185040.html
+    Partial revert of commit 4ab56667594842283dc5ae07f0daba2a2cb4d3af to only
+    remove mov_read_sidx() but leave additional fields in MOVFragmentIndexItem
+    and MOVContext to make future merges easier.
 
     Upstream ffplay as of 134233972e7961d9a41c67d27da505e459d5edfa still
     reproduces this problem.
-
-    That revert removed a local |ret| needed by later dd34e89f, so M56 merge
-    commit e4decbe7 includes a downstream declaration of |ret| in
-    mov_seek_stream in mov.c.
 
   libavformat/matroskadec.c
     Add CONFIG_LZO and CONFIG_SIPR_DECODER (and other CONFIG_*) checks to remove
