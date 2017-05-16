@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6883d64a_f4a5cfa8",
+        "filename": "chromium/patches/README",
+        "patchSetId": 1
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2017-05-16T18:28:16Z",
+      "side": 1,
+      "message": "Does this problem reproduce on current upstream ffplay? If so, please also update this comment. If not, then we might not need to revert sidx still. Please confirm.",
+      "range": {
+        "startLine": 67,
+        "startChar": 4,
+        "endLine": 67,
+        "endChar": 12
+      },
+      "revId": "c49bbf028d69213116ec8fe6a7da80ae8206e646",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
