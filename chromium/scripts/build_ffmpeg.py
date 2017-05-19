@@ -652,6 +652,7 @@ def main(argv):
     # ChromeOS enables MPEG4 which requires error resilience :(
     chrome_os_flags = (configure_flags['Common'] +
                        configure_flags['Chrome'] +
+                       configure_flags['EnableLTO'] +
                        configure_flags['ChromeOS'] +
                        configure_args)
     chrome_os_flags.remove('--disable-error-resilience')
