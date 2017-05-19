@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9b9b908c_8c428931",
+        "filename": "chromium/config/ChromeOS/linux/x64/config.asm",
+        "patchSetId": 1
+      },
+      "lineNbr": 332,
+      "author": {
+        "id": 1171009
+      },
+      "writtenOn": "2017-05-19T17:53:58Z",
+      "side": 0,
+      "message": "why is this change necessary?",
+      "range": {
+        "startLine": 332,
+        "startChar": 0,
+        "endLine": 332,
+        "endChar": 44
+      },
+      "revId": "bb7fe72a56eb574429887af24a3772b810024e9f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
