@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "82c36cd8_38094122",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 1656,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2017-05-31T21:46:22Z",
+      "side": 1,
+      "message": "Is there a reason why this av_freep is needed? If st-\u003ecodecpar-\u003eextradata_size is 0, can there ever be valid information extradata?",
+      "range": {
+        "startLine": 1656,
+        "startChar": 16,
+        "endLine": 1656,
+        "endChar": 24
+      },
+      "revId": "cf1ea103e7bf0bcaebb0d62e9e5428af3057c831",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
