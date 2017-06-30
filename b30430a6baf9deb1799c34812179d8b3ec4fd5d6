@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ab21864a_c2da2985",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 5382,
+      "author": {
+        "id": 1003189
+      },
+      "writtenOn": "2017-06-30T22:37:21Z",
+      "side": 1,
+      "message": "Doesn\u0027t the compiler complain that mov_read_sidx() is not called?",
+      "range": {
+        "startLine": 5382,
+        "startChar": 29,
+        "endLine": 5382,
+        "endChar": 42
+      },
+      "revId": "b30430a6baf9deb1799c34812179d8b3ec4fd5d6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
