@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a7809212_aa68f37a",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 313,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-07-10T18:48:14Z",
+      "side": 1,
+      "message": "Update comment.",
+      "revId": "1fdc64ac3aeb24f825be9620cd80ce9dc611f4b8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
