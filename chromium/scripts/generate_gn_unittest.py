@@ -210,11 +210,11 @@ class SourceSetUnittest(unittest.TestCase):
     if len(missing_elements):
       msg += 'Missing expected elements:\n'
       for e in missing_elements:
-        msg += SetToString(e) + '\n'
+        msg += str(e) + '\n'
     if len(extra_elements):
       msg += 'Found extra elements:\n'
       for e in extra_elements:
-        msg += SetToString(e) + '\n'
+        msg += str(e) + '\n'
 
     self.assertTrue(expected == actual, msg = msg)
 
@@ -344,7 +344,8 @@ class SourceSetUnittest(unittest.TestCase):
                   set([SourceListCondition('x64', 'Chromium', 'win'),
                        SourceListCondition('x64', 'Chromium', 'mac'),
                        SourceListCondition('x64', 'Chromium', 'linux'),
-                       SourceListCondition('x64', 'Chromium', 'android')]))
+                       SourceListCondition('x64', 'Chromium', 'android'),
+                       SourceListCondition('x64', 'Chromium', 'fuchsia')]))
     gg.ReduceConditionalLogic(c)
     expected = set([SourceListCondition('x64', 'Chromium', '*')])
     self.assertEqualSets(expected, c.conditions)

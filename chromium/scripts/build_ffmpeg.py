@@ -38,6 +38,7 @@ Valid combinations are android     [ia32|x64|mipsel|mips64el|arm-neon|arm64]
                        linux-noasm [x64]
                        mac         [x64]
                        win         [ia32|x64]
+                       fuchsia     [x64|arm64]
 
 Platform specific build notes:
   android:
@@ -199,6 +200,31 @@ def SetupAndroidToolchain(target_arch):
   ]
 
 
+# Sets up cross-compilation (regardless of host arch) for compiling Fuchsia.
+# Returns the necessary configure flags as a list.
+def SetupFuchsiaToolchain(target_arch):
+  if target_arch == 'x64':
+    target = 'x86_64-fuchsia'
+  else:
+    target = target_arch + '-fuchsia'
+
+  sdk_root = CHROMIUM_ROOT_DIR + '/third_party/fuchsia-sdk'
+  sysroot = sdk_root + '/sysroot/' + target
+  clang = CHROMIUM_ROOT_DIR + '/third_party/llvm-build/Release+Asserts/bin/clang'
+  target_flag = '--target=' + target
+
+  return [
+      '--enable-cross-compile',
+      '--sysroot=' + sysroot,
+      '--cc=' + clang,
+      '--cxx=' + clang,
+      '--extra-cflags=' + target_flag,
+      '--extra-ldflags=' + target_flag + ' -resource-dir=' +
+          sdk_root +'/toolchain_libs/clang/5.0.0',
+      '--target-os=none',
+  ]
+
+
 def BuildFFmpeg(target_os, target_arch, host_os, host_arch, parallel_jobs,
                 config_only, config, configure_flags):
   config_dir = 'build.%s.%s/%s' % (target_arch, target_os, config)
@@ -277,7 +303,7 @@ def main(argv):
   target_arch = args[1]
   configure_args = args[2:]
 
-  if target_os not in ('android', 'linux', 'linux-noasm', 'mac', 'win'):
+  if target_os not in ('android', 'linux', 'linux-noasm', 'mac', 'win', 'fuchsia'):
     parser.print_help()
     return 1
 
@@ -289,8 +315,9 @@ def main(argv):
   host_os, host_arch = host_tuple
   parallel_jobs = multiprocessing.cpu_count()
 
-  if target_os == 'android' and host_os != 'linux' and host_arch != 'x64':
-    print('Android cross compilation can only be done from a linux x64 host.')
+  if target_os in ('android', 'fuchsia') and host_os != 'linux' and host_arch != 'x64':
+    print('Android and Fuchsia cross compilation can only be done from a ' +
+          'linux x64 host.')
     return 1
 
   print('System information:\n'
@@ -360,13 +387,16 @@ def main(argv):
   ])
 
   if target_os == 'android':
+    configure_flags['Common'].extend(SetupAndroidToolchain(target_arch))
+  elif target_os == 'fuchsia':
+    configure_flags['Common'].extend(SetupFuchsiaToolchain(target_arch))
+
+  if target_os == 'android':
     configure_flags['Common'].extend([
         # --optflags doesn't append multiple entries, so set all at once.
         '--optflags="-Os"',
         '--enable-small',
     ])
-
-    configure_flags['Common'].extend(SetupAndroidToolchain(target_arch))
   else:
     configure_flags['Common'].extend([
         # --optflags doesn't append multiple entries, so set all at once.
@@ -376,9 +406,9 @@ def main(argv):
         '--enable-parser=vp3,vp8',
     ])
 
-  if target_os in ('linux', 'linux-noasm', 'android'):
+  if target_os in ('linux', 'linux-noasm', 'android', 'fuchsia'):
     if target_arch == 'x64':
-      if target_os == 'android':
+      if target_os in ('android', 'fuchsia'):
         configure_flags['Common'].extend([
             '--arch=x86_64',
         ])
@@ -463,7 +493,7 @@ def main(argv):
               '--extra-cflags=-mfpu=vfpv3-d16',
           ])
     elif target_arch == 'arm64':
-      if target_os != 'android':
+      if target_os in ('android', 'fuchsia'):
         configure_flags['Common'].extend([
             '--enable-cross-compile',
             '--cross-prefix=/usr/bin/aarch64-linux-gnu-',
