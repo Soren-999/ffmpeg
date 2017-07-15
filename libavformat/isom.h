@@ -53,6 +53,7 @@ struct AVAESCTR;
 typedef struct MOVStts {
     int count;
     int duration;
+    int index;
 } MOVStts;
 
 typedef struct MOVStsc {
@@ -93,6 +94,10 @@ typedef struct MOVFragment {
     unsigned size;
     unsigned flags;
     int64_t time;
+    unsigned int ctts_index;
+    unsigned int ctts_count;
+    unsigned int ctts_sample;
+    MOVStts *ctts_data;
 } MOVFragment;
 
 typedef struct MOVTrackExt {

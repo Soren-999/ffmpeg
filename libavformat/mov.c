@@ -4168,6 +4168,12 @@ static int mov_read_tfhd(MOVContext *c, AVIOContext *pb, MOVAtom atom)
                 break;
         }
     }
+
+    frag->ctts_index = 0;
+    frag->ctts_count = 0;
+    frag->ctts_sample = 0;
+    av_freep(&frag->ctts_data);
+
     if (index && !found) {
         av_log(c->fc, AV_LOG_DEBUG, "track %u has a fragment index but "
                "it doesn't have an (in-order) entry for moof_offset "
@@ -4282,27 +4288,30 @@ static int mov_read_trun(MOVContext *c, AVIOContext *pb, MOVAtom atom)
     entries = avio_rb32(pb);
     av_log(c->fc, AV_LOG_TRACE, "flags 0x%x entries %u\n", flags, entries);
 
+    av_log(c->fc, AV_LOG_ERROR, "updating fragment index %p\n", frag);
+
     /* Always assume the presence of composition time offsets.
      * Without this assumption, for instance, we cannot deal with a track in fragmented movies that meet the following.
      *  1) in the initial movie, there are no samples.
      *  2) in the first movie fragment, there is only one sample without composition time offset.
      *  3) in the subsequent movie fragments, there are samples with composition time offset. */
-    if (!sc->ctts_count && sc->sample_count)
+    if (!sc->ctts_count && sc->sample_count && !frag->ctts_count)
     {
-        /* Complement ctts table if moov atom doesn't have ctts atom. */
-        ctts_data = av_realloc(NULL, sizeof(*sc->ctts_data));
+        /* Store ctts in fragment if moov atom doesn't have ctts atom. */
+        ctts_data = av_realloc(NULL, sizeof(*frag->ctts_data));
         if (!ctts_data)
             return AVERROR(ENOMEM);
-        sc->ctts_data = ctts_data;
-        sc->ctts_data[sc->ctts_count].count = sc->sample_count;
-        sc->ctts_data[sc->ctts_count].duration = 0;
-        sc->ctts_count++;
+        frag->ctts_data = ctts_data;
+        frag->ctts_data[frag->ctts_count].count = sc->sample_count;
+        frag->ctts_data[frag->ctts_count].duration = 0;
+        frag->ctts_count++;
     }
-    if ((uint64_t)entries+sc->ctts_count >= UINT_MAX/sizeof(*sc->ctts_data))
+    if ((uint64_t)entries+sc->ctts_count >= UINT_MAX/sizeof(*sc->ctts_data) ||
+        (uint64_t)entries+frag->ctts_count >= UINT_MAX/sizeof(*frag->ctts_data))
         return AVERROR_INVALIDDATA;
-    if ((err = av_reallocp_array(&sc->ctts_data, entries + sc->ctts_count,
-                                 sizeof(*sc->ctts_data))) < 0) {
-        sc->ctts_count = 0;
+    if ((err = av_reallocp_array(&frag->ctts_data, entries + frag->ctts_count,
+                                 sizeof(*frag->ctts_data))) < 0) {
+        frag->ctts_count = 0;
         return err;
     }
     if (flags & MOV_TRUN_DATA_OFFSET)        data_offset        = avio_rb32(pb);
@@ -4320,33 +4329,34 @@ static int mov_read_trun(MOVContext *c, AVIOContext *pb, MOVAtom atom)
         if (flags & MOV_TRUN_SAMPLE_DURATION) sample_duration = avio_rb32(pb);
         if (flags & MOV_TRUN_SAMPLE_SIZE)     sample_size     = avio_rb32(pb);
         if (flags & MOV_TRUN_SAMPLE_FLAGS)    sample_flags    = avio_rb32(pb);
-        sc->ctts_data[sc->ctts_count].count = 1;
-        sc->ctts_data[sc->ctts_count].duration = (flags & MOV_TRUN_SAMPLE_CTS) ?
+        frag->ctts_data[frag->ctts_count].count = 1;
+        frag->ctts_data[frag->ctts_count].duration = (flags & MOV_TRUN_SAMPLE_CTS) ?
                                                   avio_rb32(pb) : 0;
-        mov_update_dts_shift(sc, sc->ctts_data[sc->ctts_count].duration);
+
+        mov_update_dts_shift(sc, frag->ctts_data[frag->ctts_count].duration);
         if (frag->time != AV_NOPTS_VALUE) {
             if (c->use_mfra_for == FF_MOV_FLAG_MFRA_PTS) {
                 int64_t pts = frag->time;
-                av_log(c->fc, AV_LOG_DEBUG, "found frag time %"PRId64
+                av_log(c->fc, AV_LOG_ERROR, "found frag time %"PRId64
                         " sc->dts_shift %d ctts.duration %d"
                         " sc->time_offset %"PRId64" flags & MOV_TRUN_SAMPLE_CTS %d\n", pts,
-                        sc->dts_shift, sc->ctts_data[sc->ctts_count].duration,
+                        sc->dts_shift, frag->ctts_data[frag->ctts_count].duration,
                         sc->time_offset, flags & MOV_TRUN_SAMPLE_CTS);
                 dts = pts - sc->dts_shift;
                 if (flags & MOV_TRUN_SAMPLE_CTS) {
-                    dts -= sc->ctts_data[sc->ctts_count].duration;
+                    dts -= frag->ctts_data[frag->ctts_count].duration;
                 } else {
                     dts -= sc->time_offset;
                 }
-                av_log(c->fc, AV_LOG_DEBUG, "calculated into dts %"PRId64"\n", dts);
+                av_log(c->fc, AV_LOG_ERROR, "calculated into dts %"PRId64"\n", dts);
             } else {
                 dts = frag->time - sc->time_offset;
-                av_log(c->fc, AV_LOG_DEBUG, "found frag time %"PRId64
+                av_log(c->fc, AV_LOG_ERROR, "found frag time %"PRId64
                         ", using it for dts\n", dts);
             }
             frag->time = AV_NOPTS_VALUE;
         }
-        sc->ctts_count++;
+
         if (st->codecpar->codec_type == AVMEDIA_TYPE_AUDIO)
             keyframe = 1;
         else
@@ -4360,6 +4370,9 @@ static int mov_read_trun(MOVContext *c, AVIOContext *pb, MOVAtom atom)
         if (err < 0) {
             av_log(c->fc, AV_LOG_ERROR, "Failed to add index entry\n");
         }
+
+        frag->ctts_data[frag->ctts_count].index = err;
+        frag->ctts_count++;
         av_log(c->fc, AV_LOG_TRACE, "AVIndex stream %d, sample %u, offset %"PRIx64", dts %"PRId64", "
                 "size %u, distance %d, keyframe %d\n", st->index, sc->sample_count+i,
                 offset, dts, sample_size, distance, keyframe);
@@ -5379,7 +5392,7 @@ static const MOVParseTableEntry mov_default_parse_table[] = {
 { MKTAG('a','v','c','C'), mov_read_glbl },
 { MKTAG('p','a','s','p'), mov_read_pasp },
 // Chromium: Repeated frames while seeking video. http://crbug.com/568336.
-// { MKTAG('s','i','d','x'), mov_read_sidx },
+{ MKTAG('s','i','d','x'), mov_read_sidx },
 { MKTAG('s','t','b','l'), mov_read_default },
 { MKTAG('s','t','c','o'), mov_read_stco },
 { MKTAG('s','t','p','s'), mov_read_stps },
@@ -5876,6 +5889,8 @@ static int mov_read_close(AVFormatContext *s)
     av_freep(&mov->aes_decrypt);
     av_freep(&mov->chapter_tracks);
 
+    av_freep(&mov->fragment.ctts_data);
+
     return 0;
 }
 
@@ -6263,9 +6278,9 @@ static int mov_switch_root(AVFormatContext *s, int64_t target)
                 break; // Advance to next index in outer loop
             } else if (item->moof_offset == target) {
                 index->current_item = FFMIN(j, index->current_item);
-                if (item->headers_read)
-                    already_read = 1;
-                item->headers_read = 1;
+                // if (item->headers_read)
+                //     already_read = 1;
+                // item->headers_read = 1;
                 found = 1;
             }
         }
@@ -6392,7 +6407,17 @@ static int mov_read_packet(AVFormatContext *s, AVPacket *pkt)
     if (sample->flags & AVINDEX_DISCARD_FRAME) {
         pkt->flags |= AV_PKT_FLAG_DISCARD;
     }
-    if (sc->ctts_data && sc->ctts_index < sc->ctts_count) {
+    if (mov->fragment.ctts_data && mov->fragment.ctts_index < mov->fragment.ctts_count) {
+        pkt->pts = pkt->dts + sc->dts_shift + mov->fragment.ctts_data[mov->fragment.ctts_index].duration;
+        av_log(s, AV_LOG_ERROR, "pts calc pts: %"PRId64", dts:%"PRId64", dts_shift:%d, duration:%d, index:%d\n", pkt->pts, pkt->dts, sc->dts_shift, mov->fragment.ctts_data[mov->fragment.ctts_index].duration, mov->fragment.ctts_index);
+        mov->fragment.ctts_sample++;
+        if (mov->fragment.ctts_index < mov->fragment.ctts_count &&
+            mov->fragment.ctts_data[mov->fragment.ctts_index].count == mov->fragment.ctts_sample) {
+            mov->fragment.ctts_index++;
+            mov->fragment.ctts_sample = 0;
+        }
+    } else if (sc->ctts_data && sc->ctts_index < sc->ctts_count) {
+        av_log(s, AV_LOG_ERROR, "pts calc dts:%"PRId64", dts_shift:%d, duration:%d, index: %d\n", pkt->dts, sc->dts_shift, sc->ctts_data[sc->ctts_index].duration, sc->ctts_index);
         pkt->pts = pkt->dts + sc->dts_shift + sc->ctts_data[sc->ctts_index].duration;
         /* update ctts context */
         sc->ctts_sample++;
@@ -6472,33 +6497,49 @@ static int mov_seek_fragment(AVFormatContext *s, AVStream *st, int64_t timestamp
 
 static int mov_seek_stream(AVFormatContext *s, AVStream *st, int64_t timestamp, int flags)
 {
+    MOVContext *mc = s->priv_data;
     MOVStreamContext *sc = st->priv_data;
     int sample, time_sample;
     int i;
 
     int ret = mov_seek_fragment(s, st, timestamp);
-    if (ret < 0)
+    if (ret < 0) {
+        av_log(s, AV_LOG_ERROR, "fragment seek failed\n");
         return ret;
+    }
 
     sample = av_index_search_timestamp(st, timestamp, flags);
-    av_log(s, AV_LOG_TRACE, "stream %d, timestamp %"PRId64", sample %d\n", st->index, timestamp, sample);
+    av_log(s, AV_LOG_ERROR, "stream %d, timestamp %"PRId64", sample %d\n", st->index, timestamp, sample);
     if (sample < 0 && st->nb_index_entries && timestamp < st->index_entries[0].timestamp)
         sample = 0;
     if (sample < 0) /* not sure what to do */
         return AVERROR_INVALIDDATA;
     mov_current_sample_set(sc, sample);
-    av_log(s, AV_LOG_TRACE, "stream %d, found sample %d\n", st->index, sc->current_sample);
+    av_log(s, AV_LOG_ERROR, "stream %d, found sample %d\n", st->index, sc->current_sample);
     /* adjust ctts index */
     if (sc->ctts_data) {
         time_sample = 0;
         for (i = 0; i < sc->ctts_count; i++) {
             int next = time_sample + sc->ctts_data[i].count;
             if (next > sc->current_sample) {
+                av_log(s, AV_LOG_ERROR, "adjusting ctts index... old: %d, new:%d, count:%d\n", sc->ctts_index, i, sc->ctts_count);
                 sc->ctts_index = i;
                 sc->ctts_sample = sc->current_sample - time_sample;
                 break;
             }
             time_sample = next;
+        }
+    }
+
+    /* adjust ctts index */
+    if (mc->fragment.ctts_data) {
+        for (i = 0; i < mc->fragment.ctts_count; i++) {
+            if (mc->fragment.ctts_data[i].index == sc->current_sample) {
+                av_log(s, AV_LOG_ERROR, "adjusting ctts index... old: %d, new:%d, count:%d\n", sc->ctts_index, i, sc->ctts_count);
+                mc->fragment.ctts_index = i;
+                //mc->fragment.ctts_sample = sc->current_sample - time_sample;
+                break;
+            }
         }
     }
 
@@ -6524,13 +6565,17 @@ static int mov_read_seek(AVFormatContext *s, int stream_index, int64_t sample_ti
     int sample;
     int i;
 
+    av_log(s, AV_LOG_ERROR, "seeking to %"PRId64".\n", sample_time);
+
     if (stream_index >= s->nb_streams)
         return AVERROR_INVALIDDATA;
 
     st = s->streams[stream_index];
     sample = mov_seek_stream(s, st, sample_time, flags);
-    if (sample < 0)
+    if (sample < 0) {
+        av_log(s, AV_LOG_ERROR, "mov_seek_stream failed.\n");
         return sample;
+    }
 
     if (mc->seek_individually) {
         /* adjust seek timestamp to found sample timestamp */
@@ -6566,6 +6611,7 @@ static int mov_read_seek(AVFormatContext *s, int stream_index, int64_t sample_ti
             mov_current_sample_inc(sc);
         }
     }
+    av_log(s, AV_LOG_ERROR, "mov_seek_stream complete.\n");
     return 0;
 }
 
