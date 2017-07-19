@@ -1,0 +1,84 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "607991b3_be4f997b",
+        "filename": "chromium/patches/README",
+        "patchSetId": 4
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2017-07-19T23:12:49Z",
+      "side": 1,
+      "message": "Add some comment about this current patch (which has not yet been successfully landed upstream, IIUC).",
+      "revId": "beb0587c88d2b1b66dfbfbf4ea1f0dfc1e5cc5c8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d0da7d8f_aaef7e3d",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 4
+      },
+      "lineNbr": 4293,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2017-07-19T23:12:49Z",
+      "side": 1,
+      "message": "Why \"fast\" realloc here? Since ptr argument is NULL, if sc-\u003ectts_allocated_size is 0, then av_fast_realloc will return NULL and we\u0027ll return error here. This would happen in the example case laid out in the comments above (l.4286-4289). Is sc-\u003ectts_allocated_size nonzero always in this path?",
+      "range": {
+        "startLine": 4293,
+        "startChar": 20,
+        "endLine": 4293,
+        "endChar": 35
+      },
+      "revId": "beb0587c88d2b1b66dfbfbf4ea1f0dfc1e5cc5c8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "eede07c7_e8091a11",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 4
+      },
+      "lineNbr": 4297,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2017-07-19T23:12:49Z",
+      "side": 1,
+      "message": "nit/aside: sc-\u003ectts_count is 0 in this scope, so why not just use [0] here and next line?",
+      "revId": "beb0587c88d2b1b66dfbfbf4ea1f0dfc1e5cc5c8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "33b5374d_906faa03",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 4
+      },
+      "lineNbr": 4321,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2017-07-19T23:12:49Z",
+      "side": 1,
+      "message": "aside: isobmff spec and many demuxer implementations have problems with \u0027signed-ness\u0027 based on trun box version. if version \u003d\u003d 0, the ctts offset is \"supposed to be\" unsigned int (32), otherwise, it\u0027s signed int (32). For most media, this shouldn\u0027t matter though.",
+      "range": {
+        "startLine": 4321,
+        "startChar": 46,
+        "endLine": 4321,
+        "endChar": 59
+      },
+      "revId": "beb0587c88d2b1b66dfbfbf4ea1f0dfc1e5cc5c8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
