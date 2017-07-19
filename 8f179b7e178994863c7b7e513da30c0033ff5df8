@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3c9c5392_25f726e3",
+        "filename": "chromium/patches/README",
+        "patchSetId": 5
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2017-07-19T23:35:26Z",
+      "side": 1,
+      "message": "Just to re-confirm, jrummell@\u0027s recent ffmpeg roll pulled in all the current upstream sidx processing, mov_read_sidx, mov_seek_fragment, etc, right (if it didn\u0027t, does some portion of the large entry you removed from this file in this CL need to remain?)",
+      "range": {
+        "startLine": 67,
+        "startChar": 13,
+        "endLine": 67,
+        "endChar": 23
+      },
+      "revId": "8f179b7e178994863c7b7e513da30c0033ff5df8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

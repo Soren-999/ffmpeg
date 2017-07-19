@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "809418b3_29422184",
+        "filename": "chromium/patches/README",
+        "patchSetId": 4
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2017-07-19T23:35:26Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "9ae06126_334a6a98",
+      "revId": "beb0587c88d2b1b66dfbfbf4ea1f0dfc1e5cc5c8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d0da7d8f_aaef7e3d",
         "filename": "libavformat/mov.c",
         "patchSetId": 4
@@ -108,6 +126,30 @@
     },
     {
       "key": {
+        "uuid": "3a1bfb7b_84eca5f7",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 4
+      },
+      "lineNbr": 4293,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2017-07-19T23:35:26Z",
+      "side": 1,
+      "message": "Oh oops! I misread the av_fast_realloc implementation (swapped min_size and *size in my reading of https://cs.chromium.org/chromium/src/third_party/ffmpeg/libavutil/mem.c?rcl\u003df82eb1989c0cdd5ed179ee4979ffb18a8030c78a\u0026l\u003d453).\nDisregard my initial comment.",
+      "parentUuid": "ec3f2606_78442be6",
+      "range": {
+        "startLine": 4293,
+        "startChar": 20,
+        "endLine": 4293,
+        "endChar": 35
+      },
+      "revId": "beb0587c88d2b1b66dfbfbf4ea1f0dfc1e5cc5c8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "eede07c7_e8091a11",
         "filename": "libavformat/mov.c",
         "patchSetId": 4
@@ -140,6 +182,24 @@
       "revId": "beb0587c88d2b1b66dfbfbf4ea1f0dfc1e5cc5c8",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "19ec6de0_42c0fd93",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 4
+      },
+      "lineNbr": 4297,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2017-07-19T23:35:26Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "f739bd5d_862c5bb5",
+      "revId": "beb0587c88d2b1b66dfbfbf4ea1f0dfc1e5cc5c8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
