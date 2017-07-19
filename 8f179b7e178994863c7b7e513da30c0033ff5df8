@@ -22,6 +22,30 @@
       "revId": "8f179b7e178994863c7b7e513da30c0033ff5df8",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "20042b94_21dba13e",
+        "filename": "chromium/patches/README",
+        "patchSetId": 5
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-07-19T23:37:53Z",
+      "side": 1,
+      "message": "No, everything should be resolved now once this patch is upstreamed.",
+      "parentUuid": "3c9c5392_25f726e3",
+      "range": {
+        "startLine": 67,
+        "startChar": 13,
+        "endLine": 67,
+        "endChar": 23
+      },
+      "revId": "8f179b7e178994863c7b7e513da30c0033ff5df8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
