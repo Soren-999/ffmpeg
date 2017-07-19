@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "9ae06126_334a6a98",
+        "filename": "chromium/patches/README",
+        "patchSetId": 4
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-07-19T23:25:07Z",
+      "side": 1,
+      "message": "Good point, I was hoping this would be landed by then so I didn\u0027t put anything in, but updated now.",
+      "parentUuid": "607991b3_be4f997b",
+      "revId": "beb0587c88d2b1b66dfbfbf4ea1f0dfc1e5cc5c8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "d0da7d8f_aaef7e3d",
         "filename": "libavformat/mov.c",
         "patchSetId": 4
@@ -42,6 +60,30 @@
     },
     {
       "key": {
+        "uuid": "ec3f2606_78442be6",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 4
+      },
+      "lineNbr": 4293,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-07-19T23:25:07Z",
+      "side": 1,
+      "message": "Used fast_realloc since that\u0027s the pattern used by av_add_index_entry() and for consistency with the rest of the allocation methods.",
+      "parentUuid": "d0da7d8f_aaef7e3d",
+      "range": {
+        "startLine": 4293,
+        "startChar": 20,
+        "endLine": 4293,
+        "endChar": 35
+      },
+      "revId": "beb0587c88d2b1b66dfbfbf4ea1f0dfc1e5cc5c8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "eede07c7_e8091a11",
         "filename": "libavformat/mov.c",
         "patchSetId": 4
@@ -53,6 +95,24 @@
       "writtenOn": "2017-07-19T23:12:49Z",
       "side": 1,
       "message": "nit/aside: sc-\u003ectts_count is 0 in this scope, so why not just use [0] here and next line?",
+      "revId": "beb0587c88d2b1b66dfbfbf4ea1f0dfc1e5cc5c8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f739bd5d_862c5bb5",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 4
+      },
+      "lineNbr": 4297,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-07-19T23:25:07Z",
+      "side": 1,
+      "message": "Didn\u0027t want to get into any style arguments with ffmpeg folk so avoided touching any unnecessary code :)",
+      "parentUuid": "eede07c7_e8091a11",
       "revId": "beb0587c88d2b1b66dfbfbf4ea1f0dfc1e5cc5c8",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
