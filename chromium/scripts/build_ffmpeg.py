@@ -213,6 +213,11 @@ def BuildFFmpeg(target_os, target_arch, host_os, host_arch, parallel_jobs,
       r'(#define HAVE_VALGRIND_VALGRIND_H [01])',
       (r'#define HAVE_VALGRIND_VALGRIND_H 0 /* \1 -- forced to 0. See https://crbug.com/590440 */'))
 
+  RewriteFile(
+      os.path.join(config_dir, 'config.h'),
+      r'#define FFMPEG_CONFIGURATION ".*"',
+      r'#define FFMPEG_CONFIGURATION ""')
+
   if target_os == 'android':
       RewriteFile(
           os.path.join(config_dir, 'config.h'),
@@ -329,6 +334,7 @@ def main(argv):
       '--enable-avutil',
       '--enable-fft',
       '--enable-rdft',
+      '--enable-small',
       '--enable-static',
       '--enable-libopus',
 
@@ -373,7 +379,6 @@ def main(argv):
     configure_flags['Common'].extend([
         # --optflags doesn't append multiple entries, so set all at once.
         '--optflags="-Os"',
-        '--enable-small',
     ])
 
     configure_flags['Common'].extend(SetupAndroidToolchain(target_arch))
