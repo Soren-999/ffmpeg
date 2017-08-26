@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "aaae0e8d_4e9ff7dd",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2017-08-26T01:30:58Z",
+      "side": 1,
+      "message": "Does this save on size too? I\u0027d expect it to be optimized out (no references in chrome)",
+      "range": {
+        "startLine": 219,
+        "startChar": 16,
+        "endLine": 219,
+        "endChar": 36
+      },
+      "revId": "1087d2b663d39ceb22e5ff34a0bfc9147a85974b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6346e65f_8a66ed56",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 337,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2017-08-26T01:30:58Z",
+      "side": 1,
+      "message": "The configure docs mention that this will \"optimize for size instead of speed\" - no clue how much speed is lost here, but not sure thats a trade off we want to start making on desktop? Even if telemetry shows things aren\u0027t too bad, we might be blind to some future size/speed optimization and just end up in the slower \"size\" group.",
+      "range": {
+        "startLine": 337,
+        "startChar": 0,
+        "endLine": 337,
+        "endChar": 23
+      },
+      "revId": "1087d2b663d39ceb22e5ff34a0bfc9147a85974b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
