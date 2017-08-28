@@ -93,6 +93,30 @@
       "revId": "1087d2b663d39ceb22e5ff34a0bfc9147a85974b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "de71cf0c_8016a465",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 337,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2017-08-28T23:34:26Z",
+      "side": 1,
+      "message": "I\u0027m still worried about the future though. What happens when someone adds a sweet optimization to some codec we use, but it goes quietly unnoticed by us because the optimization isn\u0027t \"small\". \n\nI guess we could audit in our generate_gn script? Look for mention of this flag in the files we\u0027re including. Compare to known usage.",
+      "parentUuid": "f35b053f_aa96ad6a",
+      "range": {
+        "startLine": 337,
+        "startChar": 0,
+        "endLine": 337,
+        "endChar": 23
+      },
+      "revId": "1087d2b663d39ceb22e5ff34a0bfc9147a85974b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
