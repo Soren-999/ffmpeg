@@ -117,6 +117,30 @@
       "revId": "1087d2b663d39ceb22e5ff34a0bfc9147a85974b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b51dac95_f45b93d7",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 337,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2017-08-28T23:36:03Z",
+      "side": 1,
+      "message": "Perhaps the bigger issue is conflating size-vs-speed with including strings. The best thing is probably to separate those entirely using different flags (no small task I\u0027m sure)",
+      "parentUuid": "de71cf0c_8016a465",
+      "range": {
+        "startLine": 337,
+        "startChar": 0,
+        "endLine": 337,
+        "endChar": 23
+      },
+      "revId": "1087d2b663d39ceb22e5ff34a0bfc9147a85974b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
