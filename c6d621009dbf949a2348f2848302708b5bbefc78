@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "ada94078_ddd5cf56",
+        "filename": "chromium/config/Chrome/linux/ia32/config.asm",
+        "patchSetId": 1
+      },
+      "lineNbr": 229,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2017-10-05T23:01:21Z",
+      "side": 1,
+      "message": "Probably. Looks like the asm files didn\u0027t get munged by our build_ffmpeg.py. And previous roles somehow didn\u0027t need the munging - probably some detection logic changed. Added munging \u0026\u0026 updated these configs.",
+      "parentUuid": "c21d3ed5_c57b6ee3",
+      "range": {
+        "startLine": 229,
+        "startChar": 8,
+        "endLine": 229,
+        "endChar": 34
+      },
+      "revId": "c6d621009dbf949a2348f2848302708b5bbefc78",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "923cbc2f_aca6e650",
         "filename": "chromium/config/Chrome/win/ia32/config.h",
         "patchSetId": 1
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "d9e25f2b_420f1f87",
+        "filename": "chromium/config/Chrome/win/ia32/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2017-10-05T23:01:21Z",
+      "side": 1,
+      "message": "weird. Done",
+      "parentUuid": "923cbc2f_aca6e650",
+      "range": {
+        "startLine": 9,
+        "startChar": 88,
+        "endLine": 9,
+        "endChar": 89
+      },
+      "revId": "c6d621009dbf949a2348f2848302708b5bbefc78",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6e8a7838_9def0d9e",
         "filename": "chromium/config/Chrome/win/ia32/libavutil/ffversion.h",
         "patchSetId": 1
@@ -59,6 +107,30 @@
       "writtenOn": "2017-09-27T23:35:32Z",
       "side": 1,
       "message": "Any idea why this doesn\u0027t have the SHA value?",
+      "range": {
+        "startLine": 4,
+        "startChar": 24,
+        "endLine": 4,
+        "endChar": 31
+      },
+      "revId": "c6d621009dbf949a2348f2848302708b5bbefc78",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3a725cbf_35289c6d",
+        "filename": "chromium/config/Chrome/win/ia32/libavutil/ffversion.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2017-10-05T23:01:21Z",
+      "side": 1,
+      "message": "OK\u0027d this via chat. Shouldn\u0027t matter because we don\u0027t use this value in chrome.\n\nI think its just tiny differences in the state of my git repo at the time of the build. For windows, I know I had some uncommitted files due to updating cygwin wrappers.",
+      "parentUuid": "6e8a7838_9def0d9e",
       "range": {
         "startLine": 4,
         "startChar": 24,
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "4816374d_83da71be",
+        "filename": "chromium/config/Chrome/win/x64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2017-10-05T23:01:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0a2f6eb0_4106a96e",
+      "range": {
+        "startLine": 9,
+        "startChar": 88,
+        "endLine": 9,
+        "endChar": 89
+      },
+      "revId": "c6d621009dbf949a2348f2848302708b5bbefc78",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3691c5df_0ad5e092",
         "filename": "chromium/config/Chromium/win/ia32/config.h",
         "patchSetId": 1
@@ -114,6 +210,30 @@
       "revId": "c6d621009dbf949a2348f2848302708b5bbefc78",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1bac4d61_95e532ec",
+        "filename": "chromium/config/Chromium/win/ia32/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2017-10-05T23:01:21Z",
+      "side": 1,
+      "message": "Done. Also did the chromium/win/x64/",
+      "parentUuid": "3691c5df_0ad5e092",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 89
+      },
+      "revId": "c6d621009dbf949a2348f2848302708b5bbefc78",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -140,6 +260,30 @@
     },
     {
       "key": {
+        "uuid": "504cb314_7cf1f194",
+        "filename": "chromium/config/Chromium/win/ia32/libavutil/ffversion.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2017-10-05T23:01:21Z",
+      "side": 1,
+      "message": "Ditto",
+      "parentUuid": "1a11d5aa_16371bab",
+      "range": {
+        "startLine": 4,
+        "startChar": 23,
+        "endLine": 4,
+        "endChar": 32
+      },
+      "revId": "c6d621009dbf949a2348f2848302708b5bbefc78",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ada9af39_af3347a6",
         "filename": "chromium/config/Chromium/win/x64/libavutil/ffversion.h",
         "patchSetId": 1
@@ -151,6 +295,30 @@
       "writtenOn": "2017-09-27T23:35:32Z",
       "side": 1,
       "message": "and here.",
+      "range": {
+        "startLine": 4,
+        "startChar": 24,
+        "endLine": 4,
+        "endChar": 31
+      },
+      "revId": "c6d621009dbf949a2348f2848302708b5bbefc78",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ebdaf2bc_34b285fe",
+        "filename": "chromium/config/Chromium/win/x64/libavutil/ffversion.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2017-10-05T23:01:21Z",
+      "side": 1,
+      "message": "ditto",
+      "parentUuid": "ada9af39_af3347a6",
       "range": {
         "startLine": 4,
         "startChar": 24,
