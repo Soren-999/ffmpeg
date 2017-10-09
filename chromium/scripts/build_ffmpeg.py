@@ -223,13 +223,20 @@ def BuildFFmpeg(target_os, target_arch, host_os, host_arch, parallel_jobs,
 
 
   # Linux configs is also used on Fuchsia. They are mostly compatible with
-  # Fuchsia except that Fuchsia doesn't support sysctl(). On Linux sysctl()
-  # isn't actually used, so it's safe to set HAVE_SYSCTL to 0.
+  # Fuchsia except that Fuchsia doesn't support sysctl(), and builds with
+  # Clang's integrated assembler.
   if target_os == 'linux':
+      # On Linux sysctl() isn't actually used, so it's safe to set HAVE_SYSCTL
+      # to 0.
       RewriteFile(
           os.path.join(config_dir, 'config.h'),
           r'(#define HAVE_SYSCTL [01])',
           (r'#define HAVE_SYSCTL 0 /* \1 -- forced to 0 for Fuchsia */'))
+      # .func/.endfunc are not required, so we can omit them even under Linux.
+      RewriteFile(
+          os.path.join(config_dir, 'config.h'),
+          r'(#define HAVE_AS_FUNC [01])',
+          (r'#define HAVE_AS_FUNC 0 /* \1 -- forced to 0 for Fuchsia */'))
 
   # Windows linking resolves external symbols. Since generate_gn.py does not
   # need a functioning set of libraries, ignore unresolved symbols here.
