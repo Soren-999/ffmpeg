@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "76a67f12_2e6f25ea",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-10-10T22:45:12Z",
+      "side": 1,
+      "message": "Can probably just say forced to 0 for clang and put this block under !win. Also why not change this so that the clang/clang++ is chosen for !win so these are set implicitly?",
+      "revId": "86cf4e3ea284d24563acbf4655647f2be076a0d9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
