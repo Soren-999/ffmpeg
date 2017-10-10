@@ -16,6 +16,24 @@
       "revId": "86cf4e3ea284d24563acbf4655647f2be076a0d9",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ad60e527_05808933",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 1001385
+      },
+      "writtenOn": "2017-10-10T23:55:37Z",
+      "side": 1,
+      "message": "I have a separate patch in-progress which uses --cc\u003dclang, but I\u0027ve not yet coaxed it into working (getting build failures under x64 and C compiler check failing under arm64 :P), so this seemed more expedient.",
+      "parentUuid": "76a67f12_2e6f25ea",
+      "revId": "86cf4e3ea284d24563acbf4655647f2be076a0d9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
