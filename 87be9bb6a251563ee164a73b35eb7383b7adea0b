@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2b045f8c_f4b6dbc4",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 400,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-10-11T22:44:25Z",
+      "side": 1,
+      "message": "I believe it sets some HAVE_XXX flags, so we do in that case.",
+      "revId": "87be9bb6a251563ee164a73b35eb7383b7adea0b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "12d4e0ca_05126244",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 491,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-10-11T22:44:25Z",
+      "side": 1,
+      "message": "Did you pull these from an Android clang build? I.e. build chrome and run ninja -v to get the args from a ToT build?",
+      "revId": "87be9bb6a251563ee164a73b35eb7383b7adea0b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6eba09ac_a8c8644e",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 576,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-10-11T22:44:25Z",
+      "side": 1,
+      "message": "Ditto, is this what a normal Chrome build passes?",
+      "revId": "87be9bb6a251563ee164a73b35eb7383b7adea0b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
