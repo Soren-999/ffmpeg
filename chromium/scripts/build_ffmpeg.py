@@ -89,7 +89,7 @@ Resulting binaries will be placed in:
 
 
 def PrintAndCheckCall(argv, *args, **kwargs):
-  print('Running %r' % argv)
+  print('Running %s' % '\n '.join(argv))
   subprocess.check_call(argv, *args, **kwargs)
 
 
@@ -214,10 +214,11 @@ def BuildFFmpeg(target_os, target_arch, host_os, host_arch, parallel_jobs,
       os.path.join(config_dir, 'config.h'),
       r'(#define HAVE_VALGRIND_VALGRIND_H [01])',
       (r'#define HAVE_VALGRIND_VALGRIND_H 0 /* \1 -- forced to 0. See https://crbug.com/590440 */'))
-  RewriteFile(
-      os.path.join(config_dir, 'config.asm'),
-      r'(%define HAVE_VALGRIND_VALGRIND_H [01])',
-      (r'%define HAVE_VALGRIND_VALGRIND_H 0 ; \1 -- forced to 0. See https://crbug.com/590440'))
+  if target_arch != 'arm64':
+    RewriteFile(
+        os.path.join(config_dir, 'config.asm'),
+        r'(%define HAVE_VALGRIND_VALGRIND_H [01])',
+        (r'%define HAVE_VALGRIND_VALGRIND_H 0 ; \1 -- forced to 0. See https://crbug.com/590440'))
 
   if target_os == 'android':
       RewriteFile(
@@ -396,8 +397,9 @@ def main(argv):
         configure_flags['Common'].extend([
             '--arch=x86_64',
         ])
-      if target_os != 'android':
-        configure_flags['Common'].extend(['--enable-lto'])
+      # TODO(wez): Do we care about enabling LTO in the ./configure build?
+      #if target_os != 'android':
+      #  configure_flags['Common'].extend(['--enable-lto'])
       pass
     elif target_arch == 'ia32':
       configure_flags['Common'].extend([
@@ -486,7 +488,8 @@ def main(argv):
       configure_flags['Common'].extend([
           '--arch=aarch64',
           '--enable-armv8',
-          '--extra-cflags=-march=armv8-a',
+          '--extra-cflags=--target=aarch64-linux-gnu',
+          '--extra-ldflags=--target=aarch64-linux-gnu',
       ])
     elif target_arch == 'mipsel':
       if target_os != 'android':
@@ -561,6 +564,21 @@ def main(argv):
   if 'win' not in target_os:
     configure_flags['Common'].append('--enable-pic')
 
+  # Chromium builds with Clang on all platforms, except Windows, so configure
+  # FFmpeg using Clang, for consistency.
+  if 'win' not in target_os:
+    configure_flags['Common'].extend([
+        '--cc=clang',
+        '--cxx=clang++',
+        '--ld=clang',
+    ])
+
+    # Clang Linux will use the first 'ld' it finds on the path, which will typically
+    # be the system one, so explicitly configure use of Clang's ld.lld, to ensure
+    # that things like cross-compilation and LTO work.
+    if target_os == 'linux':
+      configure_flags['Common'].append('--extra-cflags=-Bld.lld')
+
   # Should be run on Mac.
   if target_os == 'mac':
     if host_os != 'mac':
@@ -568,12 +586,6 @@ def main(argv):
             'try a merge of config files with new linux ia32 config.h\n'
             'by hand.\n', file=sys.stderr)
       return 1
-
-    configure_flags['Common'].extend([
-        '--enable-yasm',
-        '--cc=clang',
-        '--cxx=clang++',
-    ])
 
     # Mac dylib building resolves external symbols. We need to explicitly
     # include -lopus to point to the system libopus so we can build
