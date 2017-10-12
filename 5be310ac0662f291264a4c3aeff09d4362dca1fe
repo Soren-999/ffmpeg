@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "de79b326_ebf91fbd",
+        "filename": "chromium/config/Chrome/linux/x64/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 245,
+      "author": {
+        "id": 1001385
+      },
+      "writtenOn": "2017-10-12T01:23:47Z",
+      "side": 1,
+      "message": "Excellent; looks like we can remove this Rewrite from the script if we can land this change!",
+      "revId": "5be310ac0662f291264a4c3aeff09d4362dca1fe",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

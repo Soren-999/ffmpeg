@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "daf6be89_8cdb7e4d",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 400,
+      "author": {
+        "id": 1001385
+      },
+      "writtenOn": "2017-10-12T01:23:47Z",
+      "side": 1,
+      "message": "Ah, that\u0027s unfortunate; I haven\u0027t worked out the runes to get LTO working with Clang yet, alas.",
+      "parentUuid": "2b045f8c_f4b6dbc4",
+      "revId": "87be9bb6a251563ee164a73b35eb7383b7adea0b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "12d4e0ca_05126244",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 1
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "9777d1eb_9053853f",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 491,
+      "author": {
+        "id": 1001385
+      },
+      "writtenOn": "2017-10-12T01:23:47Z",
+      "side": 1,
+      "message": "These come from inspection of the Chromium build/config/compiler/BUILD.gn, for Linux ARM, so essentially yes.\n\nIt does look like there\u0027s an explicit aarch64-linux-android in there, though, so perhaps this should just be aarch64-linux, to prevent Clang making Android-hostile assumptions?",
+      "parentUuid": "12d4e0ca_05126244",
+      "revId": "87be9bb6a251563ee164a73b35eb7383b7adea0b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "6eba09ac_a8c8644e",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 1
@@ -47,6 +83,24 @@
       "writtenOn": "2017-10-11T22:44:25Z",
       "side": 1,
       "message": "Ditto, is this what a normal Chrome build passes?",
+      "revId": "87be9bb6a251563ee164a73b35eb7383b7adea0b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "03428aa6_390806a8",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 576,
+      "author": {
+        "id": 1001385
+      },
+      "writtenOn": "2017-10-12T01:23:47Z",
+      "side": 1,
+      "message": "Good point; I awas using the wrong option. If you look at:\n\nhttps://cs.chromium.org/chromium/src/build/config/compiler/compiler.gni?type\u003dcs\u0026q\u003duse_lld\u0026sq\u003dpackage:chromium\u0026l\u003d155\n\nessentially Chromium uses --use-ld\u003dldd, to get the desired effect.\n\nWithout this, Clang will use \u0027ld\u0027, which in particular won\u0027t work with LLVM LTO.",
+      "parentUuid": "6eba09ac_a8c8644e",
       "revId": "87be9bb6a251563ee164a73b35eb7383b7adea0b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
