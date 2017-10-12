@@ -46,6 +46,30 @@
       "revId": "a01a535a9290d1b438eb2995aca9f908324b887e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0739e88d_29fa023c",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 217,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2017-10-12T21:06:46Z",
+      "side": 1,
+      "message": "ACK - I guess I only re-ran build_ffmpeg.py for the archs that had a config.asm. Can you instead wrap this call in a check for whether config.asm exists? It may be that other architecture are also missing it. And in the future arm64 may add it.",
+      "parentUuid": "46c0725b_0dca5f91",
+      "range": {
+        "startLine": 217,
+        "startChar": 0,
+        "endLine": 217,
+        "endChar": 28
+      },
+      "revId": "a01a535a9290d1b438eb2995aca9f908324b887e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
