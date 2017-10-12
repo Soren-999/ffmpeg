@@ -22,6 +22,30 @@
       "revId": "a01a535a9290d1b438eb2995aca9f908324b887e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "46c0725b_0dca5f91",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 217,
+      "author": {
+        "id": 1001385
+      },
+      "writtenOn": "2017-10-12T20:41:31Z",
+      "side": 1,
+      "message": "This seems to be required to fix your change of 2017-10-05 for ARM64, which doesn\u0027t have a config.asm file.\n\nWould you prefer to land it as a separate fix?",
+      "parentUuid": "c3c193ca_9808f4fc",
+      "range": {
+        "startLine": 217,
+        "startChar": 0,
+        "endLine": 217,
+        "endChar": 28
+      },
+      "revId": "a01a535a9290d1b438eb2995aca9f908324b887e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
