@@ -18,6 +18,7 @@ def _WarnIfReadmeIsUnchanged(input_api, output_api):
   has_ffmpeg_changes = False
   chromium_re = re.compile(r'.*[/\\]?chromium.*|PRESUBMIT.py$|.*\.chromium$')
   readme_re = re.compile(r'.*[/\\]?chromium[/\\]patches[/\\]README$')
+
   for f in input_api.AffectedFiles():
     if readme_re.match(f.LocalPath()):
       return []
