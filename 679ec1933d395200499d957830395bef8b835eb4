@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0b93b134_17377cd9",
+        "filename": "BUILD.gn",
+        "patchSetId": 3
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2017-10-23T23:09:01Z",
+      "side": 1,
+      "message": "+mmoroz@ -- is this the correct flag to cover any kind of our UBSan fuzzing (libfuzzer, inferno fuzzer, etc), or do we also need to include:\n|| is_ubsan_security\nand/or\n|| is_ubsan_vptr\n\nOr is there some better build config variable we should use in this condition?",
+      "range": {
+        "startLine": 206,
+        "startChar": 6,
+        "endLine": 206,
+        "endChar": 14
+      },
+      "revId": "679ec1933d395200499d957830395bef8b835eb4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
