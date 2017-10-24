@@ -371,9 +371,9 @@ def main(argv):
 
       # Common codecs.
       '--enable-decoder=vorbis,libopus,flac',
-      '--enable-decoder=pcm_u8,pcm_s16le,pcm_s24le,pcm_s32le,pcm_f32le',
+      '--enable-decoder=pcm_u8,pcm_s16le,pcm_s24le,pcm_s32le,pcm_f32le,mp3',
       '--enable-decoder=pcm_s16be,pcm_s24be,pcm_mulaw,pcm_alaw',
-      '--enable-demuxer=ogg,matroska,wav,flac',
+      '--enable-demuxer=ogg,matroska,wav,flac,mp3,mov',
       '--enable-parser=opus,vorbis,flac',
 
       # Setup include path so Chromium's libopus can be used.
@@ -627,8 +627,8 @@ def main(argv):
 
   # Google Chrome & ChromeOS specific configuration.
   configure_flags['Chrome'].extend([
-      '--enable-decoder=aac,h264,mp3',
-      '--enable-demuxer=aac,mp3,mov',
+      '--enable-decoder=aac,h264',
+      '--enable-demuxer=aac',
       '--enable-parser=aac,h264,mpegaudio',
   ])
 
@@ -649,9 +649,9 @@ def main(argv):
   ])
 
   configure_flags['ChromeAndroid'].extend([
-      '--enable-demuxer=aac,mp3,mov',
+      '--enable-demuxer=aac',
       '--enable-parser=aac,mpegaudio',
-      '--enable-decoder=aac,mp3',
+      '--enable-decoder=aac',
 
       # TODO(dalecurtis, watk): Figure out if we need h264 parser for now?
   ])
