@@ -22,6 +22,30 @@
       "revId": "679ec1933d395200499d957830395bef8b835eb4",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e61df6c8_a76c78a3",
+        "filename": "BUILD.gn",
+        "patchSetId": 3
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1149974
+      },
+      "writtenOn": "2017-10-24T16:07:46Z",
+      "side": 1,
+      "message": "I don\u0027t think that this is a good flag to rely on, as there is a bunch of different UBSan configs as you noticed. We have the following options:\n\n1) using_sanitizer (https://cs.chromium.org/chromium/src/build/config/sanitizers/sanitizers.gni?l\u003d160)\nBut it seems that you don\u0027t need this CHECKED define for non-UBSan builds?\n\n2) use_fuzzing_engine (https://cs.chromium.org/chromium/src/build/config/sanitizers/sanitizers.gni?l\u003d167)\nBut that also seems wrong, since you refer to inferno_fuzzer that is neither libFuzzer- nor AFL-based thing.\n\nIf none of the above works for you, I think we should introduce one more flag into sanitizers.gni, something like:\n\nusing_undefined_sanitizer \u003d is_ubsan  || is_ubsan_null || is_ubsan_no_recover || is_ubsan_security || is_ubsan_vptr",
+      "parentUuid": "0b93b134_17377cd9",
+      "range": {
+        "startLine": 206,
+        "startChar": 6,
+        "endLine": 206,
+        "endChar": 14
+      },
+      "revId": "679ec1933d395200499d957830395bef8b835eb4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
