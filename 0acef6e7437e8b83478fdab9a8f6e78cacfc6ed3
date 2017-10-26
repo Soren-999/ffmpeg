@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "307d3ce5_3d0ed5e4",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 585,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2017-10-26T16:47:40Z",
+      "side": 0,
+      "message": "Is yasm no longer used? We have a few other mentions of yasm in this file - not sure if they need an update.",
+      "range": {
+        "startLine": 585,
+        "startChar": 18,
+        "endLine": 585,
+        "endChar": 22
+      },
+      "revId": "0acef6e7437e8b83478fdab9a8f6e78cacfc6ed3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
