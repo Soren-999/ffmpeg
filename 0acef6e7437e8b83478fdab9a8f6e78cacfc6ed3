@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "1b1167e4_d4bb630f",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 501,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-10-26T17:52:04Z",
+      "side": 0,
+      "message": "Can you explain a bit more about this change?",
+      "revId": "0acef6e7437e8b83478fdab9a8f6e78cacfc6ed3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "307d3ce5_3d0ed5e4",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 3
