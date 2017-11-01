@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "0a9a19a0_71c2544c",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 400,
+      "author": {
+        "id": 1001385
+      },
+      "writtenOn": "2017-11-01T03:45:04Z",
+      "side": 1,
+      "message": "Resolving - we tell Clang to look for lld rather than ld.",
+      "parentUuid": "daf6be89_8cdb7e4d",
+      "revId": "87be9bb6a251563ee164a73b35eb7383b7adea0b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "12d4e0ca_05126244",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 1
@@ -72,6 +90,24 @@
     },
     {
       "key": {
+        "uuid": "2bcb285a_f375aceb",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 491,
+      "author": {
+        "id": 1001385
+      },
+      "writtenOn": "2017-11-01T03:45:04Z",
+      "side": 1,
+      "message": "Marking resolved, since it seems this isn\u0027t an issue, hopefully.",
+      "parentUuid": "9777d1eb_9053853f",
+      "revId": "87be9bb6a251563ee164a73b35eb7383b7adea0b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6eba09ac_a8c8644e",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 1
@@ -104,6 +140,24 @@
       "revId": "87be9bb6a251563ee164a73b35eb7383b7adea0b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a37e20b8_40d1d034",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 576,
+      "author": {
+        "id": 1001385
+      },
+      "writtenOn": "2017-11-01T03:45:04Z",
+      "side": 1,
+      "message": "Dealt with in latest patchset.",
+      "parentUuid": "03428aa6_390806a8",
+      "revId": "87be9bb6a251563ee164a73b35eb7383b7adea0b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

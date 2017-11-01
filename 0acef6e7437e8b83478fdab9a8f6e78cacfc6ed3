@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "294f8628_fb06ec00",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 501,
+      "author": {
+        "id": 1001385
+      },
+      "writtenOn": "2017-11-01T03:45:04Z",
+      "side": 0,
+      "message": "This is trying to tell GCC _not_ to emit any ARM v8.1 or above features.\n\nI\u0027m not sure whether we actually need this; if we _do_ need to limit the emitted machine-code in that way then we\u0027ll need to find the Clang equivalent; AFAICT the issue is just that our toolchain doesn\u0027t know about armv8-a, but I\u0027m not sure what revision of the architecture it _does_ know about, since that\u0027s not something it provides a way to list.\n\nWe\u0027re instead configuring Clang using --target, which is what Clang expects.",
+      "parentUuid": "1b1167e4_d4bb630f",
+      "revId": "0acef6e7437e8b83478fdab9a8f6e78cacfc6ed3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "307d3ce5_3d0ed5e4",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 3
@@ -30,6 +48,30 @@
       "writtenOn": "2017-10-26T16:47:40Z",
       "side": 0,
       "message": "Is yasm no longer used? We have a few other mentions of yasm in this file - not sure if they need an update.",
+      "range": {
+        "startLine": 585,
+        "startChar": 18,
+        "endLine": 585,
+        "endChar": 22
+      },
+      "revId": "0acef6e7437e8b83478fdab9a8f6e78cacfc6ed3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1dcb5167_faed35d1",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 585,
+      "author": {
+        "id": 1001385
+      },
+      "writtenOn": "2017-11-01T03:45:04Z",
+      "side": 0,
+      "message": "I\u0027m afraid I don\u0027t know; Clang inline ASM work for Linux, but I don\u0027t have Mac handy to check a build with.",
+      "parentUuid": "307d3ce5_3d0ed5e4",
       "range": {
         "startLine": 585,
         "startChar": 18,

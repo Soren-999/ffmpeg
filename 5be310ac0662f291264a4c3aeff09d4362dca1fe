@@ -34,6 +34,24 @@
       "revId": "5be310ac0662f291264a4c3aeff09d4362dca1fe",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d0799338_1075332c",
+        "filename": "chromium/config/Chrome/linux/x64/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 245,
+      "author": {
+        "id": 1001385
+      },
+      "writtenOn": "2017-11-01T03:45:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2387e7fa_145695e9",
+      "revId": "5be310ac0662f291264a4c3aeff09d4362dca1fe",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
