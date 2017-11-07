@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a950d1f9_10a0d881",
+        "filename": "chromium/config/Chrome/android/arm-neon/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 345,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-11-07T21:59:36Z",
+      "side": 1,
+      "message": "Harmless, results from change to clang:\n\nhttps://cs.chromium.org/chromium/src/third_party/ffmpeg/libavutil/internal.h?l\u003d182",
+      "revId": "afea594a35193345caaf1075283bcb35c6f57fa6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "26b2d978_4627f98d",
+        "filename": "chromium/config/Chrome/android/arm-neon/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 546,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-11-07T21:59:36Z",
+      "side": 1,
+      "message": "Experimental DCT, not sure why this was enabled previously.\n\nhttps://cs.chromium.org/chromium/src/third_party/ffmpeg/libavcodec/avdct.c?l\u003d42",
+      "revId": "afea594a35193345caaf1075283bcb35c6f57fa6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

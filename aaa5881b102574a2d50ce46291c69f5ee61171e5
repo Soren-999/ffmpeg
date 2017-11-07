@@ -1,0 +1,208 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "021917c6_a017d9c7",
+        "filename": "chromium/config/Chrome/android/arm-neon/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 226,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-11-07T21:59:36Z",
+      "side": 1,
+      "message": "Allowed by Chromium now: https://chromium-cpp.appspot.com/#library-whitelist",
+      "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8a5e393c_87112ccb",
+        "filename": "chromium/config/Chrome/android/ia32/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 336,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-11-07T21:59:36Z",
+      "side": 1,
+      "message": "Another improvement of switching to Clang; more efficient register allocation.",
+      "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cd9b328e_c7e8f782",
+        "filename": "chromium/config/Chrome/android/mips64el/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-11-07T21:59:36Z",
+      "side": 1,
+      "message": "These should all be correct. I compared against what Chrome builds for it standard .cc files using target_cpu\u003d\u0027mips64el\u0027 and it enabled all of this stuff. The old settings I think are holdovers from our external MIPS contributor who was compiling for a custom device.",
+      "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "07620c7f_c7939370",
+        "filename": "chromium/config/Chrome/android/mipsel/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-11-07T21:59:36Z",
+      "side": 1,
+      "message": "Again, similar to what Chrome is building. This is a result of reverting the custom patch we had for configure.",
+      "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "39377d0f_851c9e34",
+        "filename": "chromium/config/Chrome/linux-noasm/x64/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-11-07T21:59:36Z",
+      "side": 1,
+      "message": "Both of these don\u0027t do anything; i.e. have no .c, .h code attached :|",
+      "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2294fc89_473203dc",
+        "filename": "chromium/config/Chrome/linux-noasm/x64/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 238,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-11-07T21:59:36Z",
+      "side": 1,
+      "message": "Seems always zero now, so we may not need this anymore...",
+      "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "32fb0442_0bb8e856",
+        "filename": "chromium/config/Chrome/linux/ia32/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-11-07T21:59:36Z",
+      "side": 1,
+      "message": "Not sure why this was zero before, but it\u0027s just the _mm_empty() intrinsic which should have always been available since it\u0027s MMX and we target SSE2+.",
+      "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b318741f_6900f88e",
+        "filename": "chromium/config/Chrome/linux/ia32/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 349,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-11-07T21:59:36Z",
+      "side": 1,
+      "message": "Artifact of switching to clang.",
+      "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "273886f7_6276d3ee",
+        "filename": "chromium/config/Chrome/linux/x64/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 483,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-11-07T21:59:36Z",
+      "side": 1,
+      "message": "Doesn\u0027t do anything.",
+      "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2334ca01_6a4cb91f",
+        "filename": "chromium/config/Chrome/win/x64/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-11-07T21:59:36Z",
+      "side": 1,
+      "message": "This is okay now that upstream has been fixed to not use _tzcnt intrinsics with __clang__.",
+      "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "859f0122_21674981",
+        "filename": "chromium/config/Chrome/win/x64/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 344,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-11-07T21:59:36Z",
+      "side": 1,
+      "message": "Useless.",
+      "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ac314338_46116e2d",
+        "filename": "chromium/config/Chrome/win/x64/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 369,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-11-07T21:59:36Z",
+      "side": 1,
+      "message": "Useless.",
+      "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
