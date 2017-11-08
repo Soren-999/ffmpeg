@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "65c6a52e_f2706c8e",
+        "filename": "chromium/config/Chrome/android/arm-neon/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 226,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-11-08T21:19:59Z",
+      "side": 1,
+      "message": "Thought I scrubbed those on the branch, but will do so if not.",
+      "parentUuid": "fcb48512_ceec2f67",
+      "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8a5e393c_87112ccb",
         "filename": "chromium/config/Chrome/android/ia32/config.h",
         "patchSetId": 2
@@ -314,6 +332,24 @@
       "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0123d903_33a3c468",
+        "filename": "chromium/config/Chrome/linux/x64/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 483,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-11-08T21:19:59Z",
+      "side": 1,
+      "message": "Looks like there\u0027s a flag for it, so I\u0027ll toss it in build_ffmpeg for future generations.",
+      "parentUuid": "0228d2e6_fcb3473c",
+      "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
