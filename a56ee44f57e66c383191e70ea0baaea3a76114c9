@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "05eaee23_288b4780",
+        "filename": "chromium/config/Chrome/android/arm-neon/config.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 578,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2017-11-08T21:05:05Z",
+      "side": 1,
+      "message": "This got added everywhere - but looks OK - just a new flag for the same old logic.",
+      "range": {
+        "startLine": 578,
+        "startChar": 0,
+        "endLine": 578,
+        "endChar": 28
+      },
+      "revId": "a56ee44f57e66c383191e70ea0baaea3a76114c9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "52356320_5d8cfdb5",
+        "filename": "chromium/config/ChromeOS/linux-noasm/x64/config.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 591,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2017-11-08T21:05:05Z",
+      "side": 1,
+      "message": "Any idea why these were turned off for all ChromeOS configs. I think they are already off everywhere else.",
+      "range": {
+        "startLine": 591,
+        "startChar": 8,
+        "endLine": 591,
+        "endChar": 22
+      },
+      "revId": "a56ee44f57e66c383191e70ea0baaea3a76114c9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

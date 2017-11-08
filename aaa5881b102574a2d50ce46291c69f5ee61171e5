@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "fcb48512_ceec2f67",
+        "filename": "chromium/config/Chrome/android/arm-neon/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 226,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2017-11-08T21:05:05Z",
+      "side": 1,
+      "message": "There are some mentions of stdatomic in chromium/patches/README - do those need updating?",
+      "parentUuid": "021917c6_a017d9c7",
+      "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "8a5e393c_87112ccb",
         "filename": "chromium/config/Chrome/android/ia32/config.h",
         "patchSetId": 2
@@ -30,6 +48,24 @@
       "writtenOn": "2017-11-07T21:59:36Z",
       "side": 1,
       "message": "Another improvement of switching to Clang; more efficient register allocation.",
+      "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8bf2f059_1ade394d",
+        "filename": "chromium/config/Chrome/android/ia32/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 336,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2017-11-08T21:05:05Z",
+      "side": 1,
+      "message": "Sweet",
+      "parentUuid": "8a5e393c_87112ccb",
       "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "54590c67_ae1f8227",
+        "filename": "chromium/config/Chrome/android/mips64el/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2017-11-08T21:05:05Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "cd9b328e_c7e8f782",
+      "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "07620c7f_c7939370",
         "filename": "chromium/config/Chrome/android/mipsel/config.h",
         "patchSetId": 2
@@ -64,6 +118,24 @@
       "writtenOn": "2017-11-07T21:59:36Z",
       "side": 1,
       "message": "Again, similar to what Chrome is building. This is a result of reverting the custom patch we had for configure.",
+      "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "925b489e_c652d488",
+        "filename": "chromium/config/Chrome/android/mipsel/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2017-11-08T21:05:05Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "07620c7f_c7939370",
       "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -87,6 +159,24 @@
     },
     {
       "key": {
+        "uuid": "c0c40ac0_608abdc4",
+        "filename": "chromium/config/Chrome/linux-noasm/x64/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2017-11-08T21:05:05Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "39377d0f_851c9e34",
+      "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2294fc89_473203dc",
         "filename": "chromium/config/Chrome/linux-noasm/x64/config.h",
         "patchSetId": 2
@@ -98,6 +188,24 @@
       "writtenOn": "2017-11-07T21:59:36Z",
       "side": 1,
       "message": "Seems always zero now, so we may not need this anymore...",
+      "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ae562025_2b86052b",
+        "filename": "chromium/config/Chrome/linux-noasm/x64/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 238,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2017-11-08T21:05:05Z",
+      "side": 1,
+      "message": "Maybe you just don\u0027t have valgrind? These 1\u0027s are pretty recent (either from my roll or wez. can\u0027t recall)",
+      "parentUuid": "2294fc89_473203dc",
       "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
@@ -121,6 +229,24 @@
     },
     {
       "key": {
+        "uuid": "4fb0564d_9ad81a1c",
+        "filename": "chromium/config/Chrome/linux/ia32/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2017-11-08T21:05:05Z",
+      "side": 1,
+      "message": "Ack. Maybe we\u0027ll see a nice performance boost when this lands.",
+      "parentUuid": "32fb0442_0bb8e856",
+      "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b318741f_6900f88e",
         "filename": "chromium/config/Chrome/linux/ia32/config.h",
         "patchSetId": 2
@@ -132,6 +258,24 @@
       "writtenOn": "2017-11-07T21:59:36Z",
       "side": 1,
       "message": "Artifact of switching to clang.",
+      "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "129cca9b_59fa046a",
+        "filename": "chromium/config/Chrome/linux/ia32/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 349,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2017-11-08T21:05:05Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "b318741f_6900f88e",
       "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -155,6 +299,24 @@
     },
     {
       "key": {
+        "uuid": "0228d2e6_fcb3473c",
+        "filename": "chromium/config/Chrome/linux/x64/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 483,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2017-11-08T21:05:05Z",
+      "side": 1,
+      "message": "Ack. Do we need to preemptively disable in case it gets used down the road? I think we will never want alsa from ffmpeg",
+      "parentUuid": "273886f7_6276d3ee",
+      "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "2334ca01_6a4cb91f",
         "filename": "chromium/config/Chrome/win/x64/config.h",
         "patchSetId": 2
@@ -166,6 +328,24 @@
       "writtenOn": "2017-11-07T21:59:36Z",
       "side": 1,
       "message": "This is okay now that upstream has been fixed to not use _tzcnt intrinsics with __clang__.",
+      "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7c156b11_d0e2c685",
+        "filename": "chromium/config/Chrome/win/x64/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2017-11-08T21:05:05Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "2334ca01_6a4cb91f",
       "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -189,6 +369,24 @@
     },
     {
       "key": {
+        "uuid": "9ff99984_a4a93fbb",
+        "filename": "chromium/config/Chrome/win/x64/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 344,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2017-11-08T21:05:05Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "859f0122_21674981",
+      "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ac314338_46116e2d",
         "filename": "chromium/config/Chrome/win/x64/config.h",
         "patchSetId": 2
@@ -200,6 +398,24 @@
       "writtenOn": "2017-11-07T21:59:36Z",
       "side": 1,
       "message": "Useless.",
+      "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "070db571_a1925d41",
+        "filename": "chromium/config/Chrome/win/x64/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 369,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2017-11-08T21:05:05Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "ac314338_46116e2d",
       "revId": "aaa5881b102574a2d50ce46291c69f5ee61171e5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
