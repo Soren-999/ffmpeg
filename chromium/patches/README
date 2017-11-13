@@ -36,6 +36,7 @@ Current patches:
 
   libavformat/mov.c
     Always use av_realloc() for |extradata|. https://crbug.com/721872
+    Check size of allocations in mov_read_stsc https://crbug.com/770588
 
   libavformat/matroskadec.c
     Add CONFIG_LZO and CONFIG_SIPR_DECODER (and other CONFIG_*) checks to remove
