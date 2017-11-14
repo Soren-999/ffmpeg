@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0182b9e3_853b1459",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-11-14T18:03:08Z",
+      "side": 1,
+      "message": "Just bundle this with the arm/arm-neon/arm64 set below and add the installer link at the end.\n\nNo mips64el?",
+      "revId": "926281757b986f60bcb582d00f35374385e40636",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1b430f36_e7994a9c",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 561,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-11-14T18:03:08Z",
+      "side": 1,
+      "message": "Want to extract the common set of flags between the two out of the conditional?",
+      "revId": "926281757b986f60bcb582d00f35374385e40636",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
