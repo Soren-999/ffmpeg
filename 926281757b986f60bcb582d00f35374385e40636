@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "31d2a4ad_fb8bd113",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1117686
+      },
+      "writtenOn": "2017-11-15T11:26:26Z",
+      "side": 1,
+      "message": "Bundling done.\n\nWe have to use debian stretch sysroot for mips64, so we want to support that in install-sysroot.py before adding mips64 Linux configuration in ffmpeg.",
+      "parentUuid": "0182b9e3_853b1459",
+      "revId": "926281757b986f60bcb582d00f35374385e40636",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "1b430f36_e7994a9c",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 1
@@ -33,6 +51,24 @@
       "revId": "926281757b986f60bcb582d00f35374385e40636",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3faee618_60d65c28",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 561,
+      "author": {
+        "id": 1117686
+      },
+      "writtenOn": "2017-11-15T11:26:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1b430f36_e7994a9c",
+      "revId": "926281757b986f60bcb582d00f35374385e40636",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
