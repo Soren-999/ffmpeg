@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e92c01c3_0c026c8e",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 577,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2017-11-15T20:23:12Z",
+      "side": 1,
+      "message": "This is wrong and doesn\u0027t seem to work, should be stretch? Did you make sure this actually builds ffmpeg?",
+      "revId": "df3d41dff6c8f9ac76b4b1a629cc5f9311a49a3f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
