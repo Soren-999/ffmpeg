@@ -16,6 +16,24 @@
       "revId": "df3d41dff6c8f9ac76b4b1a629cc5f9311a49a3f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "da0094a4_92d65703",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 577,
+      "author": {
+        "id": 1117686
+      },
+      "writtenOn": "2017-11-16T11:34:24Z",
+      "side": 1,
+      "message": "You are right, Chromium has switched to stretch sysroot for all architectures.\nI had previously downloaded jessie sysroot thus ps #2 worked for me.\nCorrected now.",
+      "parentUuid": "e92c01c3_0c026c8e",
+      "revId": "df3d41dff6c8f9ac76b4b1a629cc5f9311a49a3f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
