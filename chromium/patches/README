@@ -83,3 +83,7 @@ Current patches:
   libavformat/utils.c
     av_read_frame() : Prevent undefined shift with wrap_bits > 63. Pushed to
     upstream, so should be upstream by M65 roll. http://crbug.com/783459
+
+  libavformat/oggdec.c
+    Removes CELT, DIRAC, DAALA, and SPEEX support form the ogg parser. We don't
+    support these codecs and the parsers have bugs. http://crbug.com/654612
