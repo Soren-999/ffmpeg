@@ -61,6 +61,9 @@ Platform specific build notes:
       build/linux/sysroot_scripts/install-sysroot.py --arch=mips
       build/linux/sysroot_scripts/install-sysroot.py --arch=mips64el
 
+  linux loongson3:
+    Script must run on Feodra21(Loongnix1.0): http://loongnix.org
+
   mac:
     Script must be run on OSX.  Additionally, ensure the Chromium (not Apple)
     version of clang is in the path; usually found under
@@ -616,6 +619,11 @@ def ConfigureAndBuild(target_arch, target_os, host_os, host_arch, parallel_jobs,
             '--extra-cflags=--target=mips64el-linux-gnuabi64',
             '--extra-ldflags=--target=mips64el-linux-gnuabi64',
         ])
+    elif target_arch == 'loongson3':
+      configure_flags['Common'].extend([
+        '--cpu=loongson3',
+        '--enable-mmi',
+      ])
     else:
       print(
           'Error: Unknown target arch %r for target OS %r!' % (target_arch,
