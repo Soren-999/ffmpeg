@@ -16,6 +16,24 @@
       "revId": "967c232a71edc411edc9ab009f483ec38670f318",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "79eb25d8_7698705d",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1230571
+      },
+      "writtenOn": "2018-01-09T02:46:32Z",
+      "side": 1,
+      "message": "We need a separate config for loongson3, and it is effective when build chromium with mips_arch_variant \u003d \"loongson3\"\n\nlinux loongson3:\n    Script must run on Loongnix-1.0",
+      "parentUuid": "f6f35cc1_47ee5718",
+      "revId": "967c232a71edc411edc9ab009f483ec38670f318",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
