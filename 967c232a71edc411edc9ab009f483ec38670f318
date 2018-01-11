@@ -34,6 +34,24 @@
       "revId": "967c232a71edc411edc9ab009f483ec38670f318",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3e562ba9_732586d2",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2018-01-11T22:01:28Z",
+      "side": 1,
+      "message": "Which toolchain is that using though? I.e. is there a:\n\nbuild/linux/sysroot_scripts/install-sysroot.py --arch\u003dloongson3",
+      "parentUuid": "79eb25d8_7698705d",
+      "revId": "967c232a71edc411edc9ab009f483ec38670f318",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
