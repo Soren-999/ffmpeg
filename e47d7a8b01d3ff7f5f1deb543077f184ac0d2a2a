@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "c755903f_8f8d874d",
+        "filename": "CREDITS.chromium",
+        "patchSetId": 3
+      },
+      "lineNbr": 482,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2018-01-11T21:19:16Z",
+      "side": 1,
+      "message": "OpusStreamContext now includes a SwrContext*. It actually looks like it is used unconditionally in Opus decoding now.",
+      "parentUuid": "35657a3b_1dd719a5",
+      "revId": "e47d7a8b01d3ff7f5f1deb543077f184ac0d2a2a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "66973b5f_fbc9d0aa",
         "filename": "chromium/config/Chrome/android/arm-neon/config.h",
         "patchSetId": 3
@@ -30,6 +48,24 @@
       "writtenOn": "2018-01-11T19:58:59Z",
       "side": 1,
       "message": "Probably add disable-examples to build_ffmpeg for future rolls.",
+      "revId": "e47d7a8b01d3ff7f5f1deb543077f184ac0d2a2a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a3b1afd8_a5ee67c6",
+        "filename": "chromium/config/Chrome/android/arm-neon/config.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 400,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2018-01-11T21:19:16Z",
+      "side": 1,
+      "message": "Sounds reasonable, but I can\u0027t find a config flag that toggles this. It seems to be part of the documentation, but we already pass --disable-doc and the related flags.",
+      "parentUuid": "66973b5f_fbc9d0aa",
       "revId": "e47d7a8b01d3ff7f5f1deb543077f184ac0d2a2a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "34033073_3f2e9ef0",
+        "filename": "chromium/config/Chromium/win/x64/config.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2018-01-11T21:19:16Z",
+      "side": 1,
+      "message": "I\u0027ll give this a test on the bots once the rest is reviewed.",
+      "parentUuid": "810ccee3_232cdb31",
+      "revId": "e47d7a8b01d3ff7f5f1deb543077f184ac0d2a2a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "f9c40679_534e4061",
         "filename": "chromium/config/Chromium/win/x64/config.h",
         "patchSetId": 3
@@ -64,6 +118,24 @@
       "writtenOn": "2018-01-11T20:05:09Z",
       "side": 1,
       "message": "Hmm never noticed that these are zero. I wonder if they should be... Most don\u0027t seem to be used, but HAVE_SSE_INLINE is. This is probably an artifact of MSVC x64 not supporting inline assembly.\n\nI think we should probably munge all of these to be enabled when used with clang; similar to how we munge HAVE_EBP_AVAILABLE. If we get clang-cl working later that should resolve this too.",
+      "revId": "e47d7a8b01d3ff7f5f1deb543077f184ac0d2a2a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bce40e0b_3d3b2276",
+        "filename": "chromium/config/Chromium/win/x64/config.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 148,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2018-01-11T21:19:16Z",
+      "side": 1,
+      "message": "(Same again)",
+      "parentUuid": "f9c40679_534e4061",
       "revId": "e47d7a8b01d3ff7f5f1deb543077f184ac0d2a2a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
@@ -128,6 +200,30 @@
       "side": 1,
       "message": "If something is failing and the script isn\u0027t making it clear we should change that too.",
       "parentUuid": "00e8f2a0_cba081aa",
+      "range": {
+        "startLine": 146,
+        "startChar": 3,
+        "endLine": 146,
+        "endChar": 701
+      },
+      "revId": "e47d7a8b01d3ff7f5f1deb543077f184ac0d2a2a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "99e6261a_ed3592e5",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 3
+      },
+      "lineNbr": 146,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2018-01-11T21:19:16Z",
+      "side": 1,
+      "message": "Looks like it fails with an exception inside the subprocess module, and I just wasn\u0027t paying enough attention.",
+      "parentUuid": "9e3777a9_be24c8f8",
       "range": {
         "startLine": 146,
         "startChar": 3,
