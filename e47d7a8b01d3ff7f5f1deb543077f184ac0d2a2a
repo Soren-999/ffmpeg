@@ -36,6 +36,40 @@
     },
     {
       "key": {
+        "uuid": "810ccee3_232cdb31",
+        "filename": "chromium/config/Chromium/win/x64/config.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2018-01-11T20:05:09Z",
+      "side": 1,
+      "message": "Why is this zero? Maybe our yasm doesn\u0027t have avx512?",
+      "revId": "e47d7a8b01d3ff7f5f1deb543077f184ac0d2a2a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f9c40679_534e4061",
+        "filename": "chromium/config/Chromium/win/x64/config.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 148,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2018-01-11T20:05:09Z",
+      "side": 1,
+      "message": "Hmm never noticed that these are zero. I wonder if they should be... Most don\u0027t seem to be used, but HAVE_SSE_INLINE is. This is probably an artifact of MSVC x64 not supporting inline assembly.\n\nI think we should probably munge all of these to be enabled when used with clang; similar to how we munge HAVE_EBP_AVAILABLE. If we get clang-cl working later that should resolve this too.",
+      "revId": "e47d7a8b01d3ff7f5f1deb543077f184ac0d2a2a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "41a6728b_045d9075",
         "filename": "chromium/scripts/win_env.sh",
         "patchSetId": 3
