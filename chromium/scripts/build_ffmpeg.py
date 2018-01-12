@@ -603,6 +603,12 @@ def ConfigureAndBuild(target_arch, target_os, host_os, host_arch, parallel_jobs,
           # Required to avoid errors about dynamic relocation w/o -fPIC.
           '--extra-ldflags=-z notext',
       ])
+      # Detected loongson CPU and enable mmi optimization support.
+      if 'loongson' in os.uname()[2]:
+        configure_flags['Common'].extend([
+          '--cpu=loongson3',
+          '--enable-mmi',
+        ])
       if target_os == 'android':
         configure_flags['Common'].extend([
             '--enable-mips64r6',
