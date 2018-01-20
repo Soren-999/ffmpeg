@@ -52,6 +52,24 @@
       "revId": "8b946dec70ca7985098525d0e9dccc8daa42ef47",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fc42948f_64f34b1e",
+        "filename": "libavutil/log.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 384,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2018-01-20T01:25:56Z",
+      "side": 0,
+      "message": "Now deleted by some other patch.",
+      "parentUuid": "0512320e_73052056",
+      "revId": "8b946dec70ca7985098525d0e9dccc8daa42ef47",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
