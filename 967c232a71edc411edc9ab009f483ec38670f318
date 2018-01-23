@@ -88,6 +88,24 @@
       "revId": "967c232a71edc411edc9ab009f483ec38670f318",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bddcaf9c_ed1e2a66",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2018-01-23T17:50:39Z",
+      "side": 1,
+      "message": "Sorry if I was unclear, I wasn\u0027t asking you to delete it. Instead I was noting that you must have a sysroot installation available or we won\u0027t accept this patch. It must be part of the normal Chromium sysroot procedure just like the other ones on l.58-l.62",
+      "parentUuid": "334dbab8_c55038c6",
+      "revId": "967c232a71edc411edc9ab009f483ec38670f318",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
