@@ -46,6 +46,30 @@
       "revId": "69a2be8d04a28550541a6ee7029c8f1764b9c8f9",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "265e59c3_4dc73f0f",
+        "filename": "chromium/config/Chromium/win/ia32/config.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1002182
+      },
+      "writtenOn": "2018-01-31T20:13:42Z",
+      "side": 1,
+      "message": "This string is coming from here:\n\nhttps://cs.chromium.org/chromium/src/third_party/ffmpeg/configure?rcl\u003d3e444ad8860b5d90d40a5c6e19947aba376a976b\u0026l\u003d4289\n\nThe first line of the license ends with CRLF, then \n\n_ident\u003d$($_cc 2\u003e\u00261 | head -n1)\n\ngets the first line, but I think it keeps the CR, because when I do\n\necho \"$_ident endendend\"\n\nit ends up with \"endendend (R) C/C++...\".\n\nAnyway, the following trick seems to work for me (remove CR explicitly). It should be relatively safe since you shouldn\u0027t have CR in the middle of the string anyways.\n\n_ident\u003d$($_cc 2\u003e\u00261 | head -n1 | tr -d \u0027\\r\u0027)\n\nFor the current roll. Can I just manually update these config files? Then I can send an upstream CL to remove the CR and see how people think about it?",
+      "parentUuid": "52ceae01_cae5c0b3",
+      "range": {
+        "startLine": 9,
+        "startChar": 84,
+        "endLine": 9,
+        "endChar": 89
+      },
+      "revId": "69a2be8d04a28550541a6ee7029c8f1764b9c8f9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
