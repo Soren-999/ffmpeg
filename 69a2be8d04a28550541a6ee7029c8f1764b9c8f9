@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1a016ca7_ae348fe6",
+        "filename": "chromium/config/Chromium/win/ia32/config.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1002182
+      },
+      "writtenOn": "2018-01-31T05:04:30Z",
+      "side": 1,
+      "message": "It seems there\u0027s a \\n between \"x86\" and \u0027\"\u0027:\n\n00000000: 2364 6566 696e 6520 4343 5f49 4445 4e54  #define CC_IDENT\n00000010: 2022 4d69 6372 6f73 6f66 7420 2852 2920   \"Microsoft (R)\n00000020: 432f 432b 2b20 4f70 7469 6d69 7a69 6e67  C/C++ Optimizing\n00000030: 2043 6f6d 7069 6c65 7220 5665 7273 696f   Compiler Versio\n00000040: 6e20 3139 2e31 312e 3235 3530 372e 3120  n 19.11.25507.1\n00000050: 666f 7220 7838 360a 220a                 for x86.\".\n\nThis is actually causing build failure on Windows.\n\nI am not sure where the \\n is coming from. Will take a look tomorrow.",
+      "range": {
+        "startLine": 9,
+        "startChar": 84,
+        "endLine": 9,
+        "endChar": 89
+      },
+      "revId": "69a2be8d04a28550541a6ee7029c8f1764b9c8f9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
