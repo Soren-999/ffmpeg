@@ -70,6 +70,30 @@
       "revId": "69a2be8d04a28550541a6ee7029c8f1764b9c8f9",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6f055ada_81fcc028",
+        "filename": "chromium/config/Chromium/win/ia32/config.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2018-01-31T20:16:12Z",
+      "side": 1,
+      "message": "Yeah just manually update them.",
+      "parentUuid": "265e59c3_4dc73f0f",
+      "range": {
+        "startLine": 9,
+        "startChar": 84,
+        "endLine": 9,
+        "endChar": 89
+      },
+      "revId": "69a2be8d04a28550541a6ee7029c8f1764b9c8f9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
