@@ -2734,6 +2734,7 @@ int ff_h264_execute_decode_slices(H264Context *h)
     H264SliceContext *sl;
     int context_count = h->nb_slice_ctx_queued;
     int ret = 0;
+    int *ret_array = NULL;
     int i, j;
 
     h->slice_ctx[0].next_slice_idx = INT_MAX;
@@ -2776,8 +2777,21 @@ int ff_h264_execute_decode_slices(H264Context *h)
             sl->next_slice_idx = next_slice_idx;
         }
 
+        ret_array = av_malloc_array(context_count, sizeof(int));
+        if (!ret_array) {
+            ret = AVERROR(ENOMEM);
+            goto finish;
+        }
+
         avctx->execute(avctx, decode_slice, h->slice_ctx,
-                       NULL, context_count, sizeof(h->slice_ctx[0]));
+                       ret_array, context_count, sizeof(h->slice_ctx[0]));
+
+        for (i = 0; i < context_count; i++) {
+            if (ret_array[i] < 0) {
+                ret = ret_array[i];
+                goto finish;
+            }
+        }
 
         /* pull back stuff from slices to master context */
         sl                   = &h->slice_ctx[context_count - 1];
@@ -2808,5 +2822,6 @@ int ff_h264_execute_decode_slices(H264Context *h)
 
 finish:
     h->nb_slice_ctx_queued = 0;
+    av_free(ret_array);
     return ret;
 }
