@@ -81,3 +81,6 @@ Current patches:
     Removes CELT, DIRAC, DAALA, and SPEEX support form the ogg parser. We don't
     support these codecs and the parsers have bugs. http://crbug.com/654612
 
+  libavcodec/h264_slice.c
+    ff_h264_execute_decode_slices(): Should abort early after decode_slice()
+    failed when context_count > 1. https://crbug.com/806122
