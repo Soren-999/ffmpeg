@@ -3148,7 +3148,7 @@ static int find_prev_closest_index(AVStream *st,
         *ctts_index = 0;
         *ctts_sample = 0;
         for (index_ctts_count = 0; index_ctts_count < *index; index_ctts_count++) {
-            if (*ctts_index < ctts_count) {
+            if (*ctts_index < ctts_count - 1) {
                 (*ctts_sample)++;
                 if (ctts_data[*ctts_index].count == *ctts_sample) {
                     (*ctts_index)++;
