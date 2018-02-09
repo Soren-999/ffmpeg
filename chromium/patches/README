@@ -81,3 +81,6 @@ Current patches:
     Removes CELT, DIRAC, DAALA, and SPEEX support form the ogg parser. We don't
     support these codecs and the parsers have bugs. http://crbug.com/654612
 
+  libavformat/mov.c
+    find_prev_closest_index(): When initializing |*ctts_index|, it should always
+    be strictly less than ctts_count. https://crbug.com/804097
