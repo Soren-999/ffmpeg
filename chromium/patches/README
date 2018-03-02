@@ -114,3 +114,8 @@ Current patches:
 
   libavformat/mov.c
     mov_read_trun(): Fix memset size on ctts_data. https://crbug.com/812567
+
+  libavformat/mov.c
+    mov_build_index(): Initialize a potential gap in ctts_data if mov_read_ctts
+    didn't get enough information to 1-1 match the corresponding samples.
+    https://crbug.com/816787

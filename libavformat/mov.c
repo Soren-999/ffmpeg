@@ -3770,6 +3770,7 @@ static void mov_build_index(MOVContext *mov, AVStream *st)
                 av_free(ctts_data_old);
                 return;
             }
+
             for (i = 0; i < ctts_count_old &&
                         sc->ctts_count < sc->sample_count; i++)
                 for (j = 0; j < ctts_data_old[i].count &&
@@ -3778,6 +3779,17 @@ static void mov_build_index(MOVContext *mov, AVStream *st)
                                    &sc->ctts_allocated_size, 1,
                                    ctts_data_old[i].duration);
             av_free(ctts_data_old);
+
+            if (sc->ctts_count < sc->sample_count) {
+                // In case there were ignored CTTS entries in mov_read_ctts, or
+                // generally if the sum of all old ctts entry count fields is
+                // less than the number of samples, ensure the tail samples get
+                // zero valued ctts_data entries. This ensures corresponding
+                // samples don't pickup uninitialized data when we have
+                // incomplete data for a full 1-1 mapping with samples.
+                unsigned int tail_count = sc->sample_count - sc->ctts_count;
+                memset((uint8_t*)(sc->ctts_data + sc->ctts_count), 0, tail_count * sizeof(*sc->ctts_data));
+            }
         }
 
         for (i = 0; i < sc->chunk_count; i++) {
