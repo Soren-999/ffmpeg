@@ -22,6 +22,30 @@
       "revId": "4ed9d28829181082ccd9961d3d4a8eaa22f2b3e9",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "30cfe971_e1645cac",
+        "filename": "libavcodec/libopusdec.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2018-04-11T21:34:57Z",
+      "side": 1,
+      "message": "opus_multistream_decoder_destroy is in //third_party/opus. This ffmpeg method here calls that other libraries\u0027 method. What I\u0027m really trying to do here is prevent unnecessary call to destroy, since destroy itself doesn\u0027t NULL the argument (we don\u0027t pass \u0026opus-\u003edec here). This change aligns to ffmpeg\u0027s internal av_freep(...), which *does* NULL the argument.  It\u0027s entirely likely that the change to this method in this CL isn\u0027t required.\n\nRegardless, upstream already landed this, so I\u0027ll cherry-pick instead.",
+      "parentUuid": "fd255cdb_fcde310f",
+      "range": {
+        "startLine": 164,
+        "startChar": 8,
+        "endLine": 164,
+        "endChar": 40
+      },
+      "revId": "4ed9d28829181082ccd9961d3d4a8eaa22f2b3e9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
