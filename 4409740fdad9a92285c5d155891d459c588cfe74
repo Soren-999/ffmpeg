@@ -1,0 +1,308 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "82e720d7_0223332b",
+        "filename": "chromium/config/Chrome/android/arm-neon/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2018-05-07T22:03:20Z",
+      "side": 1,
+      "message": "Are these 1-\u003e0 HAVE_*_INLINE changes intentional and expected?",
+      "range": {
+        "startLine": 131,
+        "startChar": 1,
+        "endLine": 131,
+        "endChar": 7
+      },
+      "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1c96d545_a4180cac",
+        "filename": "chromium/config/Chrome/android/arm-neon/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 520,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2018-05-07T22:03:20Z",
+      "side": 1,
+      "message": "Is this benign, or is it intentional and expected?",
+      "range": {
+        "startLine": 520,
+        "startChar": 8,
+        "endLine": 520,
+        "endChar": 23
+      },
+      "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4bb4efa0_b54ebc3b",
+        "filename": "chromium/config/Chrome/linux-noasm/x64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 1157,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2018-05-07T22:03:20Z",
+      "side": 1,
+      "message": "Interesting. I wonder about the perf/functionality/constraints of using our own (wrapper of libaom) aom_video_decoder versus ffmpeg\u0027s wrapper of libaom. From chat w/sandersd@, ditto for libvpx (though there might have been/still may be some constraint around the ffmpeg *encode* api for libvpx that we needed but ffmpeg didn\u0027t provide (?? bitrate control ??).",
+      "range": {
+        "startLine": 1157,
+        "startChar": 8,
+        "endLine": 1157,
+        "endChar": 33
+      },
+      "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d7215088_9901fc8c",
+        "filename": "chromium/config/Chrome/linux/ia32/config.asm",
+        "patchSetId": 1
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2018-05-07T22:03:20Z",
+      "side": 1,
+      "message": "Is this problematic (do we also need to force it to 0 in .asm like we to in .h?)",
+      "range": {
+        "startLine": 218,
+        "startChar": 8,
+        "endLine": 218,
+        "endChar": 32
+      },
+      "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d3bceb5a_f1d521cc",
+        "filename": "chromium/config/Chrome/mac/x64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2018-05-07T22:03:20Z",
+      "side": 1,
+      "message": "Was this truly done cross-compile, from glinux, or was this on MacOS? If the former, at least the comment in build_ffmpeg.py for mac need updating (currently, it says the script must be run on OSX).",
+      "range": {
+        "startLine": 4,
+        "startChar": 1065,
+        "endLine": 4,
+        "endChar": 1098
+      },
+      "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7602ed0a_a6da1b56",
+        "filename": "chromium/config/Chrome/mac/x64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 276,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2018-05-07T22:03:20Z",
+      "side": 1,
+      "message": "Is this change benign?",
+      "range": {
+        "startLine": 276,
+        "startChar": 8,
+        "endLine": 276,
+        "endChar": 26
+      },
+      "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "53669697_b61b37f3",
+        "filename": "chromium/config/Chrome/mac/x64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 345,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2018-05-07T22:03:20Z",
+      "side": 1,
+      "message": "I believe this is a benign change. Please double-check.",
+      "range": {
+        "startLine": 345,
+        "startChar": 8,
+        "endLine": 345,
+        "endChar": 29
+      },
+      "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "22f85849_b99824ae",
+        "filename": "chromium/config/Chrome/mac/x64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 367,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2018-05-07T22:03:20Z",
+      "side": 1,
+      "message": "ditto please double-check this is benign",
+      "range": {
+        "startLine": 367,
+        "startChar": 8,
+        "endLine": 367,
+        "endChar": 26
+      },
+      "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8cc6e380_ec296d37",
+        "filename": "chromium/config/Chrome/win/ia32/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 322,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2018-05-07T22:03:20Z",
+      "side": 1,
+      "message": "Is this change benign?",
+      "range": {
+        "startLine": 322,
+        "startChar": 8,
+        "endLine": 322,
+        "endChar": 19
+      },
+      "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "04587cbe_474858e5",
+        "filename": "chromium/config/Chromium/linux/arm64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 338,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2018-05-07T22:03:20Z",
+      "side": 1,
+      "message": "Is this benign?",
+      "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c0dc68e5_39495386",
+        "filename": "chromium/config/Chromium/win/x64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 193,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2018-05-07T22:03:20Z",
+      "side": 1,
+      "message": "Please double-check this is benign/correct.",
+      "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "03a653df_25e2f505",
+        "filename": "chromium/patches/README",
+        "patchSetId": 1
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2018-05-07T22:03:20Z",
+      "side": 1,
+      "message": "The crbug referenced here looks like the wrong bug. Also, in what change did the corresponding downstream code get patched? Maybe refer to that revision/hash in this file\u0027s update, since this CL is otherwise just a set of newly generated configs without any code chanbe.",
+      "range": {
+        "startLine": 100,
+        "startChar": 53,
+        "endLine": 100,
+        "endChar": 59
+      },
+      "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "396b1b96_3cfd9aa7",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2018-05-07T22:03:20Z",
+      "side": 1,
+      "message": "This is new. Do our fuzzers cover this? Does FFmpegDemuxer understand this? Does this enable src\u003d EME for at least mp4/mov?",
+      "range": {
+        "startLine": 151,
+        "startChar": 15,
+        "endLine": 151,
+        "endChar": 30
+      },
+      "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "791760fd_03b9bd1b",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 188,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2018-05-07T22:03:20Z",
+      "side": 1,
+      "message": "Do we need this v4l2 stuff included? This appears suspiciously not benign.",
+      "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
