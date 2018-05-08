@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "953e34ae_a7296cd6",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 280,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2018-05-08T20:21:10Z",
+      "side": 1,
+      "message": "this argument is unused. Is it required?",
+      "range": {
+        "startLine": 280,
+        "startChar": 34,
+        "endLine": 280,
+        "endChar": 45
+      },
+      "revId": "4de92d95644670c6a169db60fa127b39ef439430",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "57585b8e_1d3f1b83",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 282,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2018-05-08T20:21:10Z",
+      "side": 1,
+      "message": "Is this something defined somewhere else in Chrome build? (so that we move forward in lock-step with Chrome mac_min_ver)",
+      "range": {
+        "startLine": 282,
+        "startChar": 17,
+        "endLine": 282,
+        "endChar": 22
+      },
+      "revId": "4de92d95644670c6a169db60fa127b39ef439430",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5c983143_3f5a7bd4",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 283,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2018-05-08T20:21:10Z",
+      "side": 1,
+      "message": "for mac, using a folder named like this is weird. Must it be named win_files? Does this align with any similar cross-compile for mac work that the build/infra team might be working on?",
+      "range": {
+        "startLine": 283,
+        "startChar": 54,
+        "endLine": 283,
+        "endChar": 63
+      },
+      "revId": "4de92d95644670c6a169db60fa127b39ef439430",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e0fa5bc9_adb4baed",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 359,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2018-05-08T20:21:10Z",
+      "side": 1,
+      "message": "TODO+crbug?",
+      "range": {
+        "startLine": 359,
+        "startChar": 54,
+        "endLine": 359,
+        "endChar": 60
+      },
+      "revId": "4de92d95644670c6a169db60fa127b39ef439430",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c96f88d1_ea38ec73",
+        "filename": "chromium/scripts/fake_linker.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2018-05-08T20:21:10Z",
+      "side": 1,
+      "message": "nit: s/copying/creating fake linker output file/",
+      "range": {
+        "startLine": 10,
+        "startChar": 12,
+        "endLine": 10,
+        "endChar": 19
+      },
+      "revId": "4de92d95644670c6a169db60fa127b39ef439430",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "afb055a2_96270cf8",
+        "filename": "chromium/scripts/fake_linker.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2018-05-08T20:21:10Z",
+      "side": 1,
+      "message": "this could be dangerous if the referenced file is, say ~/.bashrc or worse. Can you think of a reasonable way to sanitize filename?  Perhaps at minimum, maybe do something like touch does?",
+      "range": {
+        "startLine": 11,
+        "startChar": 4,
+        "endLine": 11,
+        "endChar": 8
+      },
+      "revId": "4de92d95644670c6a169db60fa127b39ef439430",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
