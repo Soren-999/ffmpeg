@@ -146,13 +146,11 @@ def GetDsoName(target_os, dso_name, dso_version):
     raise ValueError('Unexpected target_os %s' % target_os)
 
 
-def RewriteFile(path, search_replace):
+def RewriteFile(path, search, replace):
   with open(path) as f:
     contents = f.read()
   with open(path, 'w') as f:
-    for search, replace in search_replace:
-      contents = re.sub(search, replace, contents)
-    f.write(contents)
+    f.write(re.sub(search, replace, contents))
 
 
 # Extracts the Android toolchain version and api level from the Android
@@ -261,7 +259,8 @@ def SetupWindowsCrossCompileToolchain(target_arch):
       'python',
       os.path.join(CHROMIUM_ROOT_DIR, 'build', 'toolchain', 'win',
                    'setup_toolchain.py'), win_dirs['vs_path'],
-      win_dirs['sdk_path'], win_dirs['runtime_dirs'], 'win', target_arch, 'none'
+      win_dirs['sdk_path'], win_dirs['runtime_dirs'], 'win', target_arch,
+      'none'
   ])
 
   flags = gn_helpers.FromGNArgs(output)
@@ -277,6 +276,41 @@ def SetupWindowsCrossCompileToolchain(target_arch):
       new_args += ['--extra-ldflags=-libpath:' + flags[k]]
   return new_args
 
+def SetupMacCrossCompileToolchain(target_arch):
+  # First compute the various SDK paths.
+  mac_min_ver = '10.10'
+  sdk_dir = os.path.join(CHROMIUM_ROOT_DIR, 'build', 'win_files',
+          'Xcode.app', 'Contents', 'Developer', 'Platforms', 'MacOSX.platform',
+          'Developer', 'SDKs', 'MacOSX' + mac_min_ver + '.sdk')
+  frameworks_dir = os.path.join(sdk_dir, "System", "Library", "Frameworks")
+  libs_dir = os.path.join(sdk_dir, "usr", "lib")
+
+  # ld64.lld is a symlink to clang's ld
+  new_args = [
+      '--enable-cross-compile',
+      '--cc=clang',
+      '--ld=ld64.lld',
+      '--nm=llvm-nm',
+      '--ar=llvm-ar',
+      '--target-os=darwin',
+
+#      '--extra-cflags=-O2',
+      '--extra-cflags=--target=i686-apple-darwin-macho',
+      '--extra-cflags=-F' + frameworks_dir,
+      '--extra-cflags=-mmacosx-version-min=' + mac_min_ver,
+#      '--extra-cflags=--no-standard-includes'
+  ]
+
+  new_args += [
+      '--extra-cflags=-fblocks',
+      '--extra-ldflags=-syslibroot', '--extra-ldflags=' + sdk_dir,
+      '--extra-ldflags=' + '-L' + libs_dir,
+      '--extra-ldflags=-lSystem',
+      '--extra-ldflags=-macosx_version_min', '--extra-ldflags=' + mac_min_ver,
+      '--extra-ldflags=-sdk_version', '--extra-ldflags=' + mac_min_ver]
+
+  return new_args
+
 
 def BuildFFmpeg(target_os, target_arch, host_os, host_arch, parallel_jobs,
                 config_only, config, configure_flags):
@@ -287,31 +321,26 @@ def BuildFFmpeg(target_os, target_arch, host_os, host_arch, parallel_jobs,
   PrintAndCheckCall(
       [os.path.join(FFMPEG_DIR, 'configure')] + configure_flags, cwd=config_dir)
 
-  # These rewrites force disable various features and should be applied before
-  # attempting the standalone ffmpeg build to make sure compilation succeeds.
-  pre_make_rewrites = [
-      (r'(#define HAVE_VALGRIND_VALGRIND_H [01])',
-       r'#define HAVE_VALGRIND_VALGRIND_H 0 /* \1 -- forced to 0. See '
-       r'https://crbug.com/590440 */')
-  ]
+  RewriteFile(
+      os.path.join(config_dir,
+                   'config.h'), r'(#define HAVE_VALGRIND_VALGRIND_H [01])',
+      (r'#define HAVE_VALGRIND_VALGRIND_H 0 /* \1 -- forced to 0. See https://crbug.com/590440 */'
+      ))
 
   if target_os == 'android':
-    pre_make_rewrites += [
-        (r'(#define HAVE_POSIX_MEMALIGN [01])',
-         r'#define HAVE_POSIX_MEMALIGN 0 /* \1 -- forced to 0. See '
-         r'https://crbug.com/604451 */')
-    ]
+    RewriteFile(
+        os.path.join(config_dir,
+                     'config.h'), r'(#define HAVE_POSIX_MEMALIGN [01])',
+        (r'#define HAVE_POSIX_MEMALIGN 0 /* \1 -- forced to 0. See https://crbug.com/604451 */'
+        ))
 
   # Linux configs is also used on Fuchsia. They are mostly compatible with
   # Fuchsia except that Fuchsia doesn't support sysctl(). On Linux sysctl()
   # isn't actually used, so it's safe to set HAVE_SYSCTL to 0.
   if target_os == 'linux':
-    pre_make_rewrites += [
-        (r'(#define HAVE_SYSCTL [01])',
-         r'#define HAVE_SYSCTL 0 /* \1 -- forced to 0 for Fuchsia */')
-    ]
-
-  RewriteFile(os.path.join(config_dir, 'config.h'), pre_make_rewrites)
+    RewriteFile(
+        os.path.join(config_dir, 'config.h'), r'(#define HAVE_SYSCTL [01])',
+        (r'#define HAVE_SYSCTL 0 /* \1 -- forced to 0 for Fuchsia */'))
 
   # Windows linking resolves external symbols. Since generate_gn.py does not
   # need a functioning set of libraries, ignore unresolved symbols here.
@@ -321,10 +350,17 @@ def BuildFFmpeg(target_os, target_arch, host_os, host_arch, parallel_jobs,
   if target_os == 'win':
     RewriteFile(
         os.path.join(config_dir, 'ffbuild/config.mak'), r'(LDFLAGS=.*)',
-        r'\1 -FORCE:UNRESOLVED')
+        (r'\1 -FORCE:UNRESOLVED'))
+
+  # Linking when targetting mac on linux is currently broken (crbug.com/....).
+  # Replace the linker step with something that just creates the target.
+  if target_os == 'mac' and host_os == 'linux':
+    RewriteFile(
+        os.path.join(config_dir, 'ffbuild/config.mak'), r'LD=ld64.lld',
+        (r'LD=' + os.path.join(SCRIPTS_DIR, 'fake_linker.py')))
 
   if target_os in (host_os, host_os + '-noasm', 'android',
-                   'win') and not config_only:
+                   'win', 'mac') and not config_only:
     libraries = [
         os.path.join('libavcodec', GetDsoName(target_os, 'avcodec', 58)),
         os.path.join('libavformat', GetDsoName(target_os, 'avformat', 58)),
@@ -346,26 +382,26 @@ def BuildFFmpeg(target_os, target_arch, host_os, host_arch, parallel_jobs,
           'Host arch : %s\n'
           'Target arch : %s\n' % (host_os, target_os, host_arch, target_arch))
 
-  # These rewrites are necessary to faciliate various Chrome build options.
-  post_make_rewrites = [
-      (r'(#define FFMPEG_CONFIGURATION .*)',
-       r'/* \1 -- elide long configuration string from binary */')
-  ]
+  RewriteFile(
+      os.path.join(config_dir,
+                   'config.h'), r'(#define FFMPEG_CONFIGURATION .*)',
+      (r'/* \1 -- elide long configuration string from binary */'))
 
   # Sanitizers can't compile the h264 code when EBP is used.
   if target_arch == 'ia32':
-    post_make_rewrites += [
-        (r'(#define HAVE_EBP_AVAILABLE [01])',
-         r'/* \1 -- ebp selection is done by the chrome build */')
-    ]
+    RewriteFile(
+        os.path.join(config_dir,
+                     'config.h'), r'(#define HAVE_EBP_AVAILABLE [01])',
+        (r'/* \1 -- ebp selection is done by the chrome build */'))
 
   if target_arch in ('arm', 'arm-neon', 'arm64'):
-    post_make_rewrites += [
-        (r'(#define HAVE_VFP_ARGS [01])',
-         r'/* \1 -- softfp/hardfp selection is done by the chrome build */')
-    ]
-
-  RewriteFile(os.path.join(config_dir, 'config.h'), post_make_rewrites)
+    RewriteFile(
+        os.path.join(config_dir, 'config.h'), r'(#define HAVE_VFP_ARGS [01])',
+        (r'/* \1 -- softfp/hardfp selection is done by the chrome build */'))
+  if target_os == 'win':
+    RewriteFile(
+        os.path.join(config_dir, 'config.h'), r'(#define HAVE_INLINE_ASM [01])',
+        (r'/* \1 -- inline asm selection is done by the chrome build */'))
 
 
 def main(argv):
@@ -735,22 +771,25 @@ def ConfigureAndBuild(target_arch, target_os, host_os, host_arch, parallel_jobs,
     if target_arch not in ['arm64', 'ia32', 'mipsel'] and target_os != 'mac':
       configure_flags['Common'].append('--extra-ldflags=-fuse-ld=lld')
 
-  # Should be run on Mac.
+  # Should be run on Mac, unless we're cross-compiling on Linux.
   if target_os == 'mac':
-    if host_os != 'mac':
+    if host_os != 'mac' and host_os != 'linux':
       print(
-          'Script should be run on a Mac host. If this is not possible\n'
-          'try a merge of config files with new linux ia32 config.h\n'
-          'by hand.\n',
+          'Script should be run on a Mac or Linux host.\n',
           file=sys.stderr)
       return 1
 
-    # Mac dylib building resolves external symbols. We need to explicitly
-    # include -lopus to point to the system libopus so we can build
-    # libavcodec.XX.dylib.
-    configure_flags['Common'].extend([
-        '--extra-libs=-lopus',
-    ])
+    if host_os != 'mac':
+      configure_flags['Common'].extend(
+          SetupMacCrossCompileToolchain(target_arch))
+    else:
+      # Mac dylib building resolves external symbols. We need to explicitly
+      # include -lopus to point to the system libopus so we can build
+      # libavcodec.XX.dylib.A
+      # For cross-compiling, this doesn't work, and doesn't seem to be needed.
+      configure_flags['Common'].extend([
+          '--extra-libs=-lopus',
+      ])
 
     if target_arch == 'x64':
       configure_flags['Common'].extend([
