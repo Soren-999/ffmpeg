@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "47453a73_a5b9a450",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 282,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2018-05-09T22:10:20Z",
+      "side": 1,
+      "message": "In the ffmpeg roll doc where the TBD instructions for obtaining the SDK will be, please include a note to ensure that the 3 following items remain in lock step:\n1) SDK version fetched\n2) Chrome\u0027s mac_min_ver (TBD where to find this info)\n3) and the mac_min_ver value used here in this script.\n\nIf you need, TODO + crbug both in that doc and here in the script if pieces of 1-3 (like #2) remain unclear.",
+      "range": {
+        "startLine": 282,
+        "startChar": 15,
+        "endLine": 282,
+        "endChar": 8
+      },
+      "revId": "5d58e618e7776d73cfa321ad3186f5f16f93f663",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "698022af_c91f2b6a",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 283,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2018-05-09T22:10:20Z",
+      "side": 1,
+      "message": "ditto, from earlier version of this CL (https://chromium-review.googlesource.com/c/chromium/third_party/ffmpeg/+/1050605/2/chromium/scripts/build_ffmpeg.py#283)\nit looks like a TODO + crbug to get this unified w/path used in Chromium is appropriate to help reduce fragility.",
+      "range": {
+        "startLine": 283,
+        "startChar": 54,
+        "endLine": 283,
+        "endChar": 63
+      },
+      "revId": "5d58e618e7776d73cfa321ad3186f5f16f93f663",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "88dd9c47_c90d70bf",
+        "filename": "chromium/scripts/fake_linker.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2018-05-09T22:10:20Z",
+      "side": 1,
+      "message": "Add standard Chromium Copyright.",
+      "revId": "5d58e618e7776d73cfa321ad3186f5f16f93f663",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
