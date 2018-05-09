@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "997ac70b_3a372439",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 280,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-05-09T16:38:10Z",
+      "side": 1,
+      "message": "since we only support x64, i suppose not.  just seems weird not to pass it.",
+      "parentUuid": "953e34ae_a7296cd6",
+      "range": {
+        "startLine": 280,
+        "startChar": 34,
+        "endLine": 280,
+        "endChar": 45
+      },
+      "revId": "4de92d95644670c6a169db60fa127b39ef439430",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "57585b8e_1d3f1b83",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 2
@@ -45,6 +69,30 @@
       "revId": "4de92d95644670c6a169db60fa127b39ef439430",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2ef3efda_8d7edb81",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 282,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-05-09T16:38:10Z",
+      "side": 1,
+      "message": "not that i found.",
+      "parentUuid": "57585b8e_1d3f1b83",
+      "range": {
+        "startLine": 282,
+        "startChar": 17,
+        "endLine": 282,
+        "endChar": 22
+      },
+      "revId": "4de92d95644670c6a169db60fa127b39ef439430",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "49711d9a_be50e1ac",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 283,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-05-09T16:38:10Z",
+      "side": 1,
+      "message": "that\u0027s where chrome put the xcode sdk; i have no idea why it chose that name.  i would rather figure out how to get the path from a chromiums script, like we do for msvc, but i didn\u0027t see a way to do it.\n\ni\u0027ve emailed thakis@ a week or so ago, and i didn\u0027t get that impression.",
+      "parentUuid": "5c983143_3f5a7bd4",
+      "range": {
+        "startLine": 283,
+        "startChar": 54,
+        "endLine": 283,
+        "endChar": 63
+      },
+      "revId": "4de92d95644670c6a169db60fa127b39ef439430",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e0fa5bc9_adb4baed",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 2
@@ -91,6 +163,30 @@
       "revId": "4de92d95644670c6a169db60fa127b39ef439430",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "679af344_5c72a3cd",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 359,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-05-09T16:38:10Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e0fa5bc9_adb4baed",
+      "range": {
+        "startLine": 359,
+        "startChar": 54,
+        "endLine": 359,
+        "endChar": 60
+      },
+      "revId": "4de92d95644670c6a169db60fa127b39ef439430",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "c711d323_71c7338a",
+        "filename": "chromium/scripts/fake_linker.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-05-09T16:38:10Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c96f88d1_ea38ec73",
+      "range": {
+        "startLine": 10,
+        "startChar": 12,
+        "endLine": 10,
+        "endChar": 19
+      },
+      "revId": "4de92d95644670c6a169db60fa127b39ef439430",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "afb055a2_96270cf8",
         "filename": "chromium/scripts/fake_linker.py",
         "patchSetId": 2
@@ -137,6 +257,30 @@
       "revId": "4de92d95644670c6a169db60fa127b39ef439430",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8e40bc69_32f535c8",
+        "filename": "chromium/scripts/fake_linker.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-05-09T16:38:10Z",
+      "side": 1,
+      "message": "the real ld will, i think, happily overwrite .bashrc if asked, so i\u0027m not sure this is any worse than what it\u0027s replacing.\n\ni\u0027ll add a check anyway.",
+      "parentUuid": "afb055a2_96270cf8",
+      "range": {
+        "startLine": 11,
+        "startChar": 4,
+        "endLine": 11,
+        "endChar": 8
+      },
+      "revId": "4de92d95644670c6a169db60fa127b39ef439430",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
