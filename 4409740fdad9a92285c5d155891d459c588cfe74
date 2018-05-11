@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "16c6caec_b70ef77e",
+        "filename": "chromium/config/Chrome/android/arm-neon/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-05-11T15:45:30Z",
+      "side": 1,
+      "message": "this is part of the inline asm bug.",
+      "parentUuid": "82e720d7_0223332b",
+      "range": {
+        "startLine": 131,
+        "startChar": 1,
+        "endLine": 131,
+        "endChar": 7
+      },
+      "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1c96d545_a4180cac",
         "filename": "chromium/config/Chrome/android/arm-neon/config.h",
         "patchSetId": 1
@@ -45,6 +69,30 @@
       "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "11a825a9_07f4db10",
+        "filename": "chromium/config/Chrome/android/arm-neon/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 520,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-05-11T15:45:30Z",
+      "side": 1,
+      "message": "this is part of the v4l2 configure bug.",
+      "parentUuid": "1c96d545_a4180cac",
+      "range": {
+        "startLine": 520,
+        "startChar": 8,
+        "endLine": 520,
+        "endChar": 23
+      },
+      "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "d22e111f_bf1bfb5d",
+        "filename": "chromium/config/Chrome/linux-noasm/x64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 1157,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-05-11T15:45:30Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "4bb4efa0_b54ebc3b",
+      "range": {
+        "startLine": 1157,
+        "startChar": 8,
+        "endLine": 1157,
+        "endChar": 33
+      },
+      "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d7215088_9901fc8c",
         "filename": "chromium/config/Chrome/linux/ia32/config.asm",
         "patchSetId": 1
@@ -91,6 +163,30 @@
       "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "504aa091_37106f0e",
+        "filename": "chromium/config/Chrome/linux/ia32/config.asm",
+        "patchSetId": 1
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-05-11T15:45:30Z",
+      "side": 1,
+      "message": "i\u0027d expect it\u0027s harmless; asm can\u0027t include the .h anyway.",
+      "parentUuid": "d7215088_9901fc8c",
+      "range": {
+        "startLine": 218,
+        "startChar": 8,
+        "endLine": 218,
+        "endChar": 32
+      },
+      "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "42018ed9_cf02f796",
+        "filename": "chromium/config/Chrome/mac/x64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-05-11T15:45:30Z",
+      "side": 1,
+      "message": "it was a cross-compile.  i have many changes to build_ffmpeg to support it, but i want to see it get through the deps roller first.",
+      "parentUuid": "d3bceb5a_f1d521cc",
+      "range": {
+        "startLine": 4,
+        "startChar": 1065,
+        "endLine": 4,
+        "endChar": 1098
+      },
+      "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7602ed0a_a6da1b56",
         "filename": "chromium/config/Chrome/mac/x64/config.h",
         "patchSetId": 1
@@ -137,6 +257,30 @@
       "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e8ccd219_151615bc",
+        "filename": "chromium/config/Chrome/mac/x64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 276,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-05-11T15:45:30Z",
+      "side": 1,
+      "message": "yes.  10.10 doesn\u0027t have clock_gettime; the old config was probably generated on 10.12.",
+      "parentUuid": "7602ed0a_a6da1b56",
+      "range": {
+        "startLine": 276,
+        "startChar": 8,
+        "endLine": 276,
+        "endChar": 26
+      },
+      "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -163,6 +307,30 @@
     },
     {
       "key": {
+        "uuid": "26089ddb_0ab03ab2",
+        "filename": "chromium/config/Chrome/mac/x64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 345,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-05-11T15:45:30Z",
+      "side": 1,
+      "message": "it\u0027s talking about a command-line argument to rsync, i think.",
+      "parentUuid": "53669697_b61b37f3",
+      "range": {
+        "startLine": 345,
+        "startChar": 8,
+        "endLine": 345,
+        "endChar": 29
+      },
+      "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "22f85849_b99824ae",
         "filename": "chromium/config/Chrome/mac/x64/config.h",
         "patchSetId": 1
@@ -183,6 +351,30 @@
       "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d805806e_6836d1aa",
+        "filename": "chromium/config/Chrome/mac/x64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 367,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-05-11T15:45:30Z",
+      "side": 1,
+      "message": "it\u0027s for making man pages.",
+      "parentUuid": "22f85849_b99824ae",
+      "range": {
+        "startLine": 367,
+        "startChar": 8,
+        "endLine": 367,
+        "endChar": 26
+      },
+      "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -209,6 +401,30 @@
     },
     {
       "key": {
+        "uuid": "948f5944_e80f09e0",
+        "filename": "chromium/config/Chrome/win/ia32/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 322,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-05-11T15:45:30Z",
+      "side": 1,
+      "message": "i think s/WINCRYPT/BCRYPT in this roll, and WINCRYPT was enabled before.  other configs have the same, just turned off.",
+      "parentUuid": "8cc6e380_ec296d37",
+      "range": {
+        "startLine": 322,
+        "startChar": 8,
+        "endLine": 322,
+        "endChar": 19
+      },
+      "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "04587cbe_474858e5",
         "filename": "chromium/config/Chromium/linux/arm64/config.h",
         "patchSetId": 1
@@ -220,6 +436,24 @@
       "writtenOn": "2018-05-07T22:03:20Z",
       "side": 1,
       "message": "Is this benign?",
+      "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "147f8251_f0d30d16",
+        "filename": "chromium/config/Chromium/linux/arm64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 338,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-05-11T15:45:30Z",
+      "side": 1,
+      "message": "we use yasm for everything in ffmpeg, don\u0027t we?  so seems better like this than enabled.",
+      "parentUuid": "04587cbe_474858e5",
       "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
@@ -240,6 +474,24 @@
       "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "97401e5d_e199b4d8",
+        "filename": "chromium/config/Chromium/win/x64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 193,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-05-11T15:45:30Z",
+      "side": 1,
+      "message": "seems that origin/master has new stuff on it, after i did the merge.  :(",
+      "parentUuid": "c0dc68e5_39495386",
+      "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -266,6 +518,30 @@
     },
     {
       "key": {
+        "uuid": "b157902c_5c00f534",
+        "filename": "chromium/patches/README",
+        "patchSetId": 1
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-05-11T15:45:30Z",
+      "side": 1,
+      "message": "last two digits are transposed.  should be https://crbug.com/826648\n\nanyway, it\u0027ll now be part of a separate cl, so removed.",
+      "parentUuid": "03a653df_25e2f505",
+      "range": {
+        "startLine": 100,
+        "startChar": 53,
+        "endLine": 100,
+        "endChar": 59
+      },
+      "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "396b1b96_3cfd9aa7",
         "filename": "ffmpeg_generated.gni",
         "patchSetId": 1
@@ -277,6 +553,30 @@
       "writtenOn": "2018-05-07T22:03:20Z",
       "side": 1,
       "message": "This is new. Do our fuzzers cover this? Does FFmpegDemuxer understand this? Does this enable src\u003d EME for at least mp4/mov?",
+      "range": {
+        "startLine": 151,
+        "startChar": 15,
+        "endLine": 151,
+        "endChar": 30
+      },
+      "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e639e89c_3ab4f7dd",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-05-11T15:45:30Z",
+      "side": 1,
+      "message": "fuzzers: i don\u0027t know.  does that block the roll?\n\nffmpegdemuxer / src\u003d: after looking for a few minutes, i don\u0027t see how we set the key, so i\u0027m going to guess no.  the rest looks fairly automatic, so if we do that, then probably yes.",
+      "parentUuid": "396b1b96_3cfd9aa7",
       "range": {
         "startLine": 151,
         "startChar": 15,
@@ -303,6 +603,24 @@
       "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "51de8259_40025d15",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 188,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-05-11T15:45:30Z",
+      "side": 1,
+      "message": "configure seems to be ignoring command line args for v4l2.  i\u0027ll address separately.",
+      "parentUuid": "791760fd_03b9bd1b",
+      "revId": "4409740fdad9a92285c5d155891d459c588cfe74",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

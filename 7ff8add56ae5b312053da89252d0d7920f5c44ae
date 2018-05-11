@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "37c0a4ae_c8ce1462",
+        "filename": "configure",
+        "patchSetId": 3
+      },
+      "lineNbr": 6202,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-05-11T15:45:30Z",
+      "side": 1,
+      "message": "note that this is included in a separate cl too -- it was easier just to cherry-pick it here for testing.",
+      "range": {
+        "startLine": 6202,
+        "startChar": 2,
+        "endLine": 6202,
+        "endChar": 7
+      },
+      "revId": "7ff8add56ae5b312053da89252d0d7920f5c44ae",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

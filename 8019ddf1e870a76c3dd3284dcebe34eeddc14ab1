@@ -22,6 +22,30 @@
       "revId": "8019ddf1e870a76c3dd3284dcebe34eeddc14ab1",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "60e0d5f5_0e7ce18f",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 627,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-05-11T15:45:30Z",
+      "side": 0,
+      "message": "it\u0027s because we have inline asm now for win, so this is a good thing i think.  this is the first roll with the win cross-compilation.",
+      "parentUuid": "aca8bc3b_326b0a70",
+      "range": {
+        "startLine": 627,
+        "startChar": 0,
+        "endLine": 627,
+        "endChar": 29
+      },
+      "revId": "8019ddf1e870a76c3dd3284dcebe34eeddc14ab1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
