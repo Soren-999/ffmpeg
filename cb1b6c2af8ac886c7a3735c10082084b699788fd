@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cd93539b_32954d6f",
+        "filename": "chromium/patches/README",
+        "patchSetId": 2
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2018-05-24T19:26:37Z",
+      "side": 1,
+      "message": "Is this being upstreamed?",
+      "range": {
+        "startLine": 114,
+        "startChar": 13,
+        "endLine": 114,
+        "endChar": 18
+      },
+      "revId": "cb1b6c2af8ac886c7a3735c10082084b699788fd",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
