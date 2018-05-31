@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5d7fc162_f8bdad77",
+        "filename": "chromium/scripts/check_merge.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-05-31T23:19:15Z",
+      "side": 1,
+      "message": "let main() take sys.argv as an argument and then extract NEW_COMMIT from there",
+      "revId": "63c616c59ae9b57e2a18b48d35bbb571b8cc5261",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a7e930bf_0da91f96",
+        "filename": "chromium/scripts/check_merge.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-05-31T23:19:15Z",
+      "side": 1,
+      "message": "how about filename\u003dNone ?",
+      "revId": "63c616c59ae9b57e2a18b48d35bbb571b8cc5261",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4eef33f6_b6b3bca0",
+        "filename": "chromium/scripts/check_merge.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-05-31T23:19:15Z",
+      "side": 1,
+      "message": "maybe make a helper function:\n\ndef match_regexps(text, regexps):\n   return [r for r in regexps if r.search(r, text)]\n\nthen use it for both exclusions and tripwires?",
+      "range": {
+        "startLine": 77,
+        "startChar": 12,
+        "endLine": 77,
+        "endChar": 20
+      },
+      "revId": "63c616c59ae9b57e2a18b48d35bbb571b8cc5261",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
