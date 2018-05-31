@@ -1,0 +1,250 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a447363f_b7b8547f",
+        "filename": "chromium/scripts/check_merge.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-05-31T21:48:46Z",
+      "side": 1,
+      "message": "add usage/examples?",
+      "range": {
+        "startLine": 8,
+        "startChar": 7,
+        "endLine": 8,
+        "endChar": 11
+      },
+      "revId": "1b48cf26be6c7782ce351a107f6da0b4a59a419b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "24040896_ec7de5ac",
+        "filename": "chromium/scripts/check_merge.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-05-31T21:48:46Z",
+      "side": 1,
+      "message": "command line flag?",
+      "revId": "1b48cf26be6c7782ce351a107f6da0b4a59a419b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d1eba6a3_991bb1f4",
+        "filename": "chromium/scripts/check_merge.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-05-31T21:48:46Z",
+      "side": 1,
+      "message": "Just add a comment before each line which explains it it\u0027s reason for existence?",
+      "range": {
+        "startLine": 27,
+        "startChar": 7,
+        "endLine": 27,
+        "endChar": 15
+      },
+      "revId": "1b48cf26be6c7782ce351a107f6da0b4a59a419b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "416a51d1_018f078a",
+        "filename": "chromium/scripts/check_merge.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-05-31T21:48:46Z",
+      "side": 1,
+      "message": "global variables should be named in allcaps",
+      "revId": "1b48cf26be6c7782ce351a107f6da0b4a59a419b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "79d8a746_e0247b4d",
+        "filename": "chromium/scripts/check_merge.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-05-31T21:48:46Z",
+      "side": 1,
+      "message": "all the stuff below should be moved into a main() function and then add\n\nif __name__ \u003d\u003d \u0027__main__\u0027:\n  main()\n\nat the end.",
+      "range": {
+        "startLine": 46,
+        "startChar": 0,
+        "endLine": 46,
+        "endChar": 5
+      },
+      "revId": "1b48cf26be6c7782ce351a107f6da0b4a59a419b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b8e88adc_7b0da797",
+        "filename": "chromium/scripts/check_merge.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-05-31T21:48:46Z",
+      "side": 1,
+      "message": "Why not line.split(\"/\", 1)[1] ?",
+      "range": {
+        "startLine": 58,
+        "startChar": 23,
+        "endLine": 58,
+        "endChar": 28
+      },
+      "revId": "1b48cf26be6c7782ce351a107f6da0b4a59a419b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "abdb3595_90d1fba7",
+        "filename": "chromium/scripts/check_merge.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-05-31T21:48:46Z",
+      "side": 1,
+      "message": "files_encountered +\u003d 1",
+      "range": {
+        "startLine": 60,
+        "startChar": 6,
+        "endLine": 60,
+        "endChar": 23
+      },
+      "revId": "1b48cf26be6c7782ce351a107f6da0b4a59a419b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4d94b2a9_851c791e",
+        "filename": "chromium/scripts/check_merge.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-05-31T21:48:46Z",
+      "side": 1,
+      "message": "files_skipped +\u003d 1\nbreak",
+      "revId": "1b48cf26be6c7782ce351a107f6da0b4a59a419b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c127818e_fcf10ce8",
+        "filename": "chromium/scripts/check_merge.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-05-31T21:48:46Z",
+      "side": 1,
+      "message": "?",
+      "revId": "1b48cf26be6c7782ce351a107f6da0b4a59a419b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c4d768f7_911b80bb",
+        "filename": "chromium/scripts/check_merge.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-05-31T21:48:46Z",
+      "side": 1,
+      "message": "failures.add(....)",
+      "range": {
+        "startLine": 70,
+        "startChar": 12,
+        "endLine": 70,
+        "endChar": 20
+      },
+      "revId": "1b48cf26be6c7782ce351a107f6da0b4a59a419b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1be1b2e5_4cd40d8d",
+        "filename": "chromium/scripts/check_merge.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-05-31T21:48:46Z",
+      "side": 1,
+      "message": "if failures:",
+      "revId": "1b48cf26be6c7782ce351a107f6da0b4a59a419b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f6f8580a_f27cc801",
+        "filename": "chromium/scripts/check_merge.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-05-31T21:48:46Z",
+      "side": 1,
+      "message": "I don\u0027t think we should be using exeptions for this.\nI think we just want to sys.exit(1) or something instead.",
+      "range": {
+        "startLine": 77,
+        "startChar": 7,
+        "endLine": 77,
+        "endChar": 8
+      },
+      "revId": "1b48cf26be6c7782ce351a107f6da0b4a59a419b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
