@@ -1,0 +1,244 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "76a8607f_6b64967a",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-06-01T23:26:07Z",
+      "side": 1,
+      "message": "actually, this should probably be a docstring",
+      "range": {
+        "startLine": 7,
+        "startChar": 9,
+        "endLine": 7,
+        "endChar": 21
+      },
+      "revId": "212fb57ee3ad36f0b737f26e7951cc8842f98ff8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3f294482_9d99ae39",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-06-01T23:26:07Z",
+      "side": 1,
+      "message": "this should probably go before main()",
+      "revId": "212fb57ee3ad36f0b737f26e7951cc8842f98ff8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "96c96b1e_83fe59dd",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-06-01T23:26:07Z",
+      "side": 1,
+      "message": "add docstring",
+      "range": {
+        "startLine": 61,
+        "startChar": 8,
+        "endLine": 61,
+        "endChar": 17
+      },
+      "revId": "212fb57ee3ad36f0b737f26e7951cc8842f98ff8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "eef7850c_d3af22dc",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-06-01T23:26:07Z",
+      "side": 1,
+      "message": "does_insert -\u003e _does_insert\n(same for deleted_lines below)",
+      "revId": "212fb57ee3ad36f0b737f26e7951cc8842f98ff8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5b163236_ed883f71",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-06-01T23:26:07Z",
+      "side": 1,
+      "message": "docstring instead of comment?",
+      "range": {
+        "startLine": 74,
+        "startChar": 13,
+        "endLine": 74,
+        "endChar": 16
+      },
+      "revId": "212fb57ee3ad36f0b737f26e7951cc8842f98ff8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d0630965_96778786",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-06-01T23:26:07Z",
+      "side": 1,
+      "message": "use collections.defaultdict(set), I think that will simplify the code below\nalternatively, make this a sha-\u003epatchinfo dict and stick the list of files in the patchinfo object.",
+      "range": {
+        "startLine": 93,
+        "startChar": 2,
+        "endLine": 93,
+        "endChar": 13
+      },
+      "revId": "212fb57ee3ad36f0b737f26e7951cc8842f98ff8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5b7ededa_baad0ee8",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-06-01T23:26:07Z",
+      "side": 1,
+      "message": "string separators should be consistent in the whole file, either use \" or \u0027 everywhere",
+      "range": {
+        "startLine": 102,
+        "startChar": 27,
+        "endLine": 102,
+        "endChar": 28
+      },
+      "revId": "212fb57ee3ad36f0b737f26e7951cc8842f98ff8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d953952a_ed799930",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-06-01T23:26:07Z",
+      "side": 1,
+      "message": "maybe make a helper function that takes a command and returns it\u0027s output?",
+      "revId": "212fb57ee3ad36f0b737f26e7951cc8842f98ff8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d73e9c65_fa160e3a",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-06-01T23:26:07Z",
+      "side": 1,
+      "message": "usually, you can avoid read, then split, then iterate by using something like:\n\nfor blame_line in file.readlines():",
+      "revId": "212fb57ee3ad36f0b737f26e7951cc8842f98ff8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "db0a36f3_1682f0f0",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-06-01T23:26:07Z",
+      "side": 1,
+      "message": "split(\" \", 1)",
+      "revId": "212fb57ee3ad36f0b737f26e7951cc8842f98ff8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d03371c5_d0b708dd",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-06-01T23:26:07Z",
+      "side": 1,
+      "message": "for filename, deleted_lines in files_to_deleted_lines.items():",
+      "revId": "212fb57ee3ad36f0b737f26e7951cc8842f98ff8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "96718471_ca28d39b",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 182,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-06-01T23:26:07Z",
+      "side": 1,
+      "message": "probably do sha1_to_date instead, or possibly an array of (date, sha1) tuples\nif you use sha1_to_date, you can use something like sorted(sha1s, key\u003dsha1_to_date.__getattr__) below.",
+      "range": {
+        "startLine": 182,
+        "startChar": 2,
+        "endLine": 182,
+        "endChar": 14
+      },
+      "revId": "212fb57ee3ad36f0b737f26e7951cc8842f98ff8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
