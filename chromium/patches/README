@@ -114,3 +114,6 @@ Current patches:
     Add null check for encryption info.  Sent for upstream approval.
     https://crbug.com/846009 .
 
+  libavcodec/vp3.c
+    Fix end of bitstream check in unpack_superblocks() (michael@niedermayer.cc)
+    Patch is pending upstream.  https://crbug.com/848795 .
