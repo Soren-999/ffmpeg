@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "084621c2_18284711",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-06-04T22:30:30Z",
+      "side": 1,
+      "message": "I\u0027m not going to be picky about in for this CL, but these docstrings aren\u0027t really in the right format. Please read this for the next CL: \n\nhttps://engdoc.corp.google.com/eng/doc/devguide/py/style/index.md#383-functions-and-methods",
+      "revId": "16fd2f8218eb1b7df373977bf0edbe8e4d489fd5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f51a7794_e7ddcbaf",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 160,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-06-04T22:30:30Z",
+      "side": 1,
+      "message": "for blame_line in blame.splitlines():",
+      "revId": "16fd2f8218eb1b7df373977bf0edbe8e4d489fd5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "70daac1f_ae59ec38",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 162,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-06-04T22:30:30Z",
+      "side": 1,
+      "message": "if sha1:",
+      "range": {
+        "startLine": 162,
+        "startChar": 11,
+        "endLine": 162,
+        "endChar": 15
+      },
+      "revId": "16fd2f8218eb1b7df373977bf0edbe8e4d489fd5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
