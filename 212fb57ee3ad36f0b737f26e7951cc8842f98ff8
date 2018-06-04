@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "5d48cbb9_5329e1bd",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-06-04T22:10:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "76a8607f_6b64967a",
+      "range": {
+        "startLine": 7,
+        "startChar": 9,
+        "endLine": 7,
+        "endChar": 21
+      },
+      "revId": "212fb57ee3ad36f0b737f26e7951cc8842f98ff8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3f294482_9d99ae39",
         "filename": "chromium/scripts/find_patches.py",
         "patchSetId": 4
@@ -65,6 +89,48 @@
     },
     {
       "key": {
+        "uuid": "157c5e4a_a36adbda",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-06-04T22:10:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3f294482_9d99ae39",
+      "revId": "212fb57ee3ad36f0b737f26e7951cc8842f98ff8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "25ba9611_951b11a1",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-06-04T22:10:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "96c96b1e_83fe59dd",
+      "range": {
+        "startLine": 61,
+        "startChar": 8,
+        "endLine": 61,
+        "endChar": 17
+      },
+      "revId": "212fb57ee3ad36f0b737f26e7951cc8842f98ff8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "eef7850c_d3af22dc",
         "filename": "chromium/scripts/find_patches.py",
         "patchSetId": 4
@@ -79,6 +145,24 @@
       "revId": "212fb57ee3ad36f0b737f26e7951cc8842f98ff8",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e7dcfba9_700b9e6f",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-06-04T22:10:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "eef7850c_d3af22dc",
+      "revId": "212fb57ee3ad36f0b737f26e7951cc8842f98ff8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -105,6 +189,30 @@
     },
     {
       "key": {
+        "uuid": "ad5bdf07_8552b9f2",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-06-04T22:10:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5b163236_ed883f71",
+      "range": {
+        "startLine": 74,
+        "startChar": 13,
+        "endLine": 74,
+        "endChar": 16
+      },
+      "revId": "212fb57ee3ad36f0b737f26e7951cc8842f98ff8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d0630965_96778786",
         "filename": "chromium/scripts/find_patches.py",
         "patchSetId": 4
@@ -125,6 +233,30 @@
       "revId": "212fb57ee3ad36f0b737f26e7951cc8842f98ff8",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "eb0dd4c2_a4bf9ae4",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-06-04T22:10:06Z",
+      "side": 1,
+      "message": "Done.  patchinfo isn\u0027t per sha-1, unfortunately, so the first one is the way to go.  that\u0027s a neat trick.",
+      "parentUuid": "d0630965_96778786",
+      "range": {
+        "startLine": 93,
+        "startChar": 2,
+        "endLine": 93,
+        "endChar": 13
+      },
+      "revId": "212fb57ee3ad36f0b737f26e7951cc8842f98ff8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -151,6 +283,30 @@
     },
     {
       "key": {
+        "uuid": "fd9f5dd0_4990ccf0",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-06-04T22:10:06Z",
+      "side": 1,
+      "message": "\u0027 \u003d\u003e \", done.",
+      "parentUuid": "5b7ededa_baad0ee8",
+      "range": {
+        "startLine": 102,
+        "startChar": 27,
+        "endLine": 102,
+        "endChar": 28
+      },
+      "revId": "212fb57ee3ad36f0b737f26e7951cc8842f98ff8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d953952a_ed799930",
         "filename": "chromium/scripts/find_patches.py",
         "patchSetId": 4
@@ -165,6 +321,24 @@
       "revId": "212fb57ee3ad36f0b737f26e7951cc8842f98ff8",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "83f3bf23_b808d923",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-06-04T22:10:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d953952a_ed799930",
+      "revId": "212fb57ee3ad36f0b737f26e7951cc8842f98ff8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -185,6 +359,24 @@
     },
     {
       "key": {
+        "uuid": "547d1bda_45ddae9e",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-06-04T22:10:06Z",
+      "side": 1,
+      "message": "now that it calls a helper fn, i didn\u0027t see how to avoid the split.  so, left as is.",
+      "parentUuid": "d73e9c65_fa160e3a",
+      "revId": "212fb57ee3ad36f0b737f26e7951cc8842f98ff8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "db0a36f3_1682f0f0",
         "filename": "chromium/scripts/find_patches.py",
         "patchSetId": 4
@@ -202,6 +394,24 @@
     },
     {
       "key": {
+        "uuid": "ab1214de_1e83fb14",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-06-04T22:10:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "db0a36f3_1682f0f0",
+      "revId": "212fb57ee3ad36f0b737f26e7951cc8842f98ff8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d03371c5_d0b708dd",
         "filename": "chromium/scripts/find_patches.py",
         "patchSetId": 4
@@ -216,6 +426,24 @@
       "revId": "212fb57ee3ad36f0b737f26e7951cc8842f98ff8",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b104b85a_0f62c352",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-06-04T22:10:06Z",
+      "side": 1,
+      "message": "ah, items() is the trick.",
+      "parentUuid": "d03371c5_d0b708dd",
+      "revId": "212fb57ee3ad36f0b737f26e7951cc8842f98ff8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -239,6 +467,30 @@
       "revId": "212fb57ee3ad36f0b737f26e7951cc8842f98ff8",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e87842e2_4f78f27e",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 182,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-06-04T22:10:06Z",
+      "side": 1,
+      "message": "switched to to_date, though i didn\u0027t figure out how to use __getattr__.",
+      "parentUuid": "96718471_ca28d39b",
+      "range": {
+        "startLine": 182,
+        "startChar": 2,
+        "endLine": 182,
+        "endChar": 14
+      },
+      "revId": "212fb57ee3ad36f0b737f26e7951cc8842f98ff8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
