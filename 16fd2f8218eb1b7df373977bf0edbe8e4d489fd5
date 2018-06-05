@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "00310b33_94abd23c",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-06-05T15:48:22Z",
+      "side": 1,
+      "message": "tried to make it somewhat closer to the doc.",
+      "parentUuid": "084621c2_18284711",
+      "revId": "16fd2f8218eb1b7df373977bf0edbe8e4d489fd5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f51a7794_e7ddcbaf",
         "filename": "chromium/scripts/find_patches.py",
         "patchSetId": 5
@@ -33,6 +51,24 @@
       "revId": "16fd2f8218eb1b7df373977bf0edbe8e4d489fd5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8509b122_d0173b60",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 160,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-06-05T15:48:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f51a7794_e7ddcbaf",
+      "revId": "16fd2f8218eb1b7df373977bf0edbe8e4d489fd5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -56,6 +92,30 @@
       "revId": "16fd2f8218eb1b7df373977bf0edbe8e4d489fd5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "639cdfcb_519b83f2",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 162,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-06-05T15:48:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "70daac1f_ae59ec38",
+      "range": {
+        "startLine": 162,
+        "startChar": 11,
+        "endLine": 162,
+        "endChar": 15
+      },
+      "revId": "16fd2f8218eb1b7df373977bf0edbe8e4d489fd5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
