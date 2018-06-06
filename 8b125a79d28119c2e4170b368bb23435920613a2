@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7ef22b47_0a312c35",
+        "filename": "chromium/scripts/robo_build.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-06-06T23:24:11Z",
+      "side": 1,
+      "message": "if architecture:",
+      "revId": "8b125a79d28119c2e4170b368bb23435920613a2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "da551a13_3feeec03",
+        "filename": "chromium/scripts/robo_build.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-06-06T23:24:11Z",
+      "side": 1,
+      "message": "using None instead of empty string would be more pythonic, but not a big deal",
+      "range": {
+        "startLine": 60,
+        "startChar": 58,
+        "endLine": 60,
+        "endChar": 59
+      },
+      "revId": "8b125a79d28119c2e4170b368bb23435920613a2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "12b6f6a1_eabb0ebe",
+        "filename": "chromium/scripts/robo_build.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-06-06T23:24:11Z",
+      "side": 1,
+      "message": "line too long",
+      "revId": "8b125a79d28119c2e4170b368bb23435920613a2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
