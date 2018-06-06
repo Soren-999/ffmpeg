@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2233c62a_c544fa45",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 793,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2018-06-06T18:45:24Z",
+      "side": 1,
+      "message": "liberato@ / hubbe@ : Does this break target_arch mips64el builds when host_arch *isn\u0027t* mips64el? See also the notes / llvm bug reference in go/ffmpeg-roll doc\u0027s mipsel notes.",
+      "range": {
+        "startLine": 793,
+        "startChar": 55,
+        "endLine": 793,
+        "endChar": 63
+      },
+      "revId": "6e4b7cf8c43f46185e16a524f2a1cd84facc98e7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
