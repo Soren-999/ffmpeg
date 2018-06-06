@@ -1,0 +1,199 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "03329db4_5bef7f39",
+        "filename": "chromium/scripts/robo_build.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-06-06T21:47:33Z",
+      "side": 1,
+      "message": "Should be ConfigureAndBuildFFmpeg\n\nBoth CapWords and lower_with_underscore styles are ok, but smallThenLarge is not.\n\nAlso, plat should be platform, abbreviations are discouraged.",
+      "revId": "7d3f18df72e4e3fd095fa5f3dc440907980b434f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "71bd6c8f_06598499",
+        "filename": "chromium/scripts/robo_build.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-06-06T21:47:33Z",
+      "side": 1,
+      "message": "is this a chdir?\nIf so, maybe the function should be called chdir_to_ffmpeg_home() ?",
+      "range": {
+        "startLine": 26,
+        "startChar": 6,
+        "endLine": 26,
+        "endChar": 20
+      },
+      "revId": "7d3f18df72e4e3fd095fa5f3dc440907980b434f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "05e16bc4_28c2f02d",
+        "filename": "chromium/scripts/robo_build.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-06-06T21:47:33Z",
+      "side": 1,
+      "message": "how about you put the command in here to and rename args to cmd?",
+      "revId": "7d3f18df72e4e3fd095fa5f3dc440907980b434f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "75566d1f_516c9db5",
+        "filename": "chromium/scripts/robo_build.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-06-06T21:47:33Z",
+      "side": 1,
+      "message": "args.append(arch)",
+      "range": {
+        "startLine": 29,
+        "startChar": 4,
+        "endLine": 29,
+        "endChar": 8
+      },
+      "revId": "7d3f18df72e4e3fd095fa5f3dc440907980b434f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "96ccff79_6f176f64",
+        "filename": "chromium/scripts/robo_build.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-06-06T21:47:33Z",
+      "side": 1,
+      "message": "when I see a lot of functions that take the same first argument, I always ask: Should these function be methods on RoboConfig ?",
+      "range": {
+        "startLine": 33,
+        "startChar": 36,
+        "endLine": 33,
+        "endChar": 39
+      },
+      "revId": "7d3f18df72e4e3fd095fa5f3dc440907980b434f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "20289281_7d987e9b",
+        "filename": "chromium/scripts/robo_build.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-06-06T21:47:33Z",
+      "side": 1,
+      "message": "Remove extra spaces in the beginning of docstring.",
+      "range": {
+        "startLine": 90,
+        "startChar": 7,
+        "endLine": 90,
+        "endChar": 12
+      },
+      "revId": "7d3f18df72e4e3fd095fa5f3dc440907980b434f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "395cf53b_68c9b8d2",
+        "filename": "chromium/scripts/robo_lib.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-06-06T21:47:33Z",
+      "side": 1,
+      "message": "Why does this use a dict instead of just storing things in self.VARIABLE ?",
+      "range": {
+        "startLine": 24,
+        "startChar": 13,
+        "endLine": 24,
+        "endChar": 14
+      },
+      "revId": "7d3f18df72e4e3fd095fa5f3dc440907980b434f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "16694b93_53f55fce",
+        "filename": "chromium/scripts/robo_lib.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-06-06T21:47:33Z",
+      "side": 1,
+      "message": "When the docstring only has one line, it should be:\n\n\"\"\"Return /path/to/chromium/src\"\"\"",
+      "range": {
+        "startLine": 35,
+        "startChar": 5,
+        "endLine": 35,
+        "endChar": 6
+      },
+      "revId": "7d3f18df72e4e3fd095fa5f3dc440907980b434f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fe91ccf4_a9f259da",
+        "filename": "chromium/scripts/robo_lib.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-06-06T21:47:33Z",
+      "side": 1,
+      "message": "Isn\u0027t this os.path.join(self.chrome_src(), relative_asan_dir()) ?",
+      "range": {
+        "startLine": 57,
+        "startChar": 22,
+        "endLine": 57,
+        "endChar": 39
+      },
+      "revId": "7d3f18df72e4e3fd095fa5f3dc440907980b434f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
