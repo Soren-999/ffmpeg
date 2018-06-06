@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "52d14725_539bf97f",
+        "filename": "chromium/scripts/robo_build.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-06-06T22:27:30Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "03329db4_5bef7f39",
+      "revId": "7d3f18df72e4e3fd095fa5f3dc440907980b434f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "71bd6c8f_06598499",
         "filename": "chromium/scripts/robo_build.py",
         "patchSetId": 4
@@ -42,6 +60,30 @@
     },
     {
       "key": {
+        "uuid": "e4b5a2b0_c02aeb7c",
+        "filename": "chromium/scripts/robo_build.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-06-06T22:27:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "71bd6c8f_06598499",
+      "range": {
+        "startLine": 26,
+        "startChar": 6,
+        "endLine": 26,
+        "endChar": 20
+      },
+      "revId": "7d3f18df72e4e3fd095fa5f3dc440907980b434f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "05e16bc4_28c2f02d",
         "filename": "chromium/scripts/robo_build.py",
         "patchSetId": 4
@@ -56,6 +98,24 @@
       "revId": "7d3f18df72e4e3fd095fa5f3dc440907980b434f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b5c22da2_631b7e41",
+        "filename": "chromium/scripts/robo_build.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-06-06T22:27:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "05e16bc4_28c2f02d",
+      "revId": "7d3f18df72e4e3fd095fa5f3dc440907980b434f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -82,6 +142,30 @@
     },
     {
       "key": {
+        "uuid": "613434fc_481b45b8",
+        "filename": "chromium/scripts/robo_build.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-06-06T22:27:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "75566d1f_516c9db5",
+      "range": {
+        "startLine": 29,
+        "startChar": 4,
+        "endLine": 29,
+        "endChar": 8
+      },
+      "revId": "7d3f18df72e4e3fd095fa5f3dc440907980b434f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "96ccff79_6f176f64",
         "filename": "chromium/scripts/robo_build.py",
         "patchSetId": 4
@@ -102,6 +186,30 @@
       "revId": "7d3f18df72e4e3fd095fa5f3dc440907980b434f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0a27a518_e6259040",
+        "filename": "chromium/scripts/robo_build.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-06-06T22:27:30Z",
+      "side": 1,
+      "message": "no, i don\u0027t think so.  i think it would be more appropriate to make these things methods on some other object, which has a RoboConfig.\n\nhowever, i also didn\u0027t think that buys us much for these particular functions.",
+      "parentUuid": "96ccff79_6f176f64",
+      "range": {
+        "startLine": 33,
+        "startChar": 36,
+        "endLine": 33,
+        "endChar": 39
+      },
+      "revId": "7d3f18df72e4e3fd095fa5f3dc440907980b434f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -128,6 +236,30 @@
     },
     {
       "key": {
+        "uuid": "1c383d27_cf42c65b",
+        "filename": "chromium/scripts/robo_build.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-06-06T22:27:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "20289281_7d987e9b",
+      "range": {
+        "startLine": 90,
+        "startChar": 7,
+        "endLine": 90,
+        "endChar": 12
+      },
+      "revId": "7d3f18df72e4e3fd095fa5f3dc440907980b434f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "395cf53b_68c9b8d2",
         "filename": "chromium/scripts/robo_lib.py",
         "patchSetId": 4
@@ -148,6 +280,30 @@
       "revId": "7d3f18df72e4e3fd095fa5f3dc440907980b434f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e19a19f4_89d62e34",
+        "filename": "chromium/scripts/robo_lib.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-06-06T22:27:30Z",
+      "side": 1,
+      "message": "because it originally wrote the dict out to a file, back when it could remember what (slow) steps didn\u0027t need to be repeated.  i suppose it has no value now.\n\ndone.",
+      "parentUuid": "395cf53b_68c9b8d2",
+      "range": {
+        "startLine": 24,
+        "startChar": 13,
+        "endLine": 24,
+        "endChar": 14
+      },
+      "revId": "7d3f18df72e4e3fd095fa5f3dc440907980b434f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -174,6 +330,30 @@
     },
     {
       "key": {
+        "uuid": "5cd9a105_23a478dc",
+        "filename": "chromium/scripts/robo_lib.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-06-06T22:27:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "16694b93_53f55fce",
+      "range": {
+        "startLine": 35,
+        "startChar": 5,
+        "endLine": 35,
+        "endChar": 6
+      },
+      "revId": "7d3f18df72e4e3fd095fa5f3dc440907980b434f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fe91ccf4_a9f259da",
         "filename": "chromium/scripts/robo_lib.py",
         "patchSetId": 4
@@ -194,6 +374,30 @@
       "revId": "7d3f18df72e4e3fd095fa5f3dc440907980b434f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "445b9a02_72a34d54",
+        "filename": "chromium/scripts/robo_lib.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-06-06T22:27:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fe91ccf4_a9f259da",
+      "range": {
+        "startLine": 57,
+        "startChar": 22,
+        "endLine": 57,
+        "endChar": 39
+      },
+      "revId": "7d3f18df72e4e3fd095fa5f3dc440907980b434f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
