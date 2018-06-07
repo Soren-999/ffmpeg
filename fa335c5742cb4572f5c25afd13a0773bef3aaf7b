@@ -22,6 +22,30 @@
       "revId": "fa335c5742cb4572f5c25afd13a0773bef3aaf7b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3eac59f9_832e50d7",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 6055,
+      "author": {
+        "id": 1140225
+      },
+      "writtenOn": "2018-06-07T20:39:08Z",
+      "side": 1,
+      "message": "saio/saiz are valid in clear content, but I can add a check for the common encryption aux_info_type values.",
+      "parentUuid": "a758b884_eeb74f6f",
+      "range": {
+        "startLine": 6054,
+        "startChar": 0,
+        "endLine": 6055,
+        "endChar": 17
+      },
+      "revId": "fa335c5742cb4572f5c25afd13a0773bef3aaf7b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
