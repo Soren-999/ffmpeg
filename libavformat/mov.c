@@ -6050,6 +6050,11 @@ static int mov_read_saiz(MOVContext *c, AVIOContext *pb, MOVAtom atom)
     if (ret != 1)
         return ret;
 
+    if (!sc->cenc.default_encrypted_sample) {
+        // Didn't see a 'schm' or 'tenc' atom, so it isn't encrypted.
+        return 0;
+    }
+
     if (encryption_index->nb_encrypted_samples) {
         // This can happen if we have both saio/saiz and senc atoms.
         av_log(c->fc, AV_LOG_DEBUG, "Ignoring duplicate encryption info in saiz\n");
@@ -6103,6 +6108,11 @@ static int mov_read_saio(MOVContext *c, AVIOContext *pb, MOVAtom atom)
     ret = get_current_encryption_info(c, &encryption_index, &sc);
     if (ret != 1)
         return ret;
+
+    if (!sc->cenc.default_encrypted_sample) {
+        // Didn't see a 'schm' or 'tenc' atom, so it isn't encrypted.
+        return 0;
+    }
 
     if (encryption_index->nb_encrypted_samples) {
         // This can happen if we have both saio/saiz and senc atoms.
