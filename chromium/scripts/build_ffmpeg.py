@@ -739,7 +739,6 @@ def ConfigureAndBuild(target_arch, target_os, host_os, host_arch, parallel_jobs,
           '--enable-mipsfpu',
           '--disable-mipsdsp',
           '--disable-mipsdspr2',
-          '--extra-cflags=-march=mips64el',
           # Required to avoid errors about dynamic relocation w/o -fPIC.
           '--extra-ldflags=-z notext',
       ])
@@ -751,18 +750,20 @@ def ConfigureAndBuild(target_arch, target_os, host_os, host_arch, parallel_jobs,
             '--enable-msa',
         ])
       if target_os == 'linux':
-        configure_flags['Common'].extend([
-            '--enable-cross-compile',
-            '--target-os=linux',
-            '--sysroot=' + os.path.join(
-                CHROMIUM_ROOT_DIR, 'build/linux/debian_sid_mips64el-sysroot'),
-            '--enable-mips64r2',
-            '--disable-mips64r6',
-            '--disable-msa',
-            '--extra-cflags=-mcpu=mips64r2',
-            '--extra-cflags=--target=mips64el-linux-gnuabi64',
-            '--extra-ldflags=--target=mips64el-linux-gnuabi64',
-        ])
+        if host_arch != 'mips64el':
+          configure_flags['Common'].extend([
+              '--enable-cross-compile',
+              '--target-os=linux',
+              '--sysroot=' + os.path.join(
+                  CHROMIUM_ROOT_DIR, 'build/linux/debian_sid_mips64el-sysroot'),
+              '--enable-mips64r2',
+              '--disable-mips64r6',
+              '--disable-msa',
+              '--extra-cflags=-march=mips64el',
+              '--extra-cflags=-mcpu=mips64r2',
+              '--extra-cflags=--target=mips64el-linux-gnuabi64',
+              '--extra-ldflags=--target=mips64el-linux-gnuabi64',
+          ])
     else:
       print(
           'Error: Unknown target arch %r for target OS %r!' % (target_arch,
@@ -777,19 +778,21 @@ def ConfigureAndBuild(target_arch, target_os, host_os, host_arch, parallel_jobs,
     ])
 
   if 'win' not in target_os:
-    configure_flags['Common'].extend([
-        '--enable-pic',
-        '--cc=clang',
-        '--cxx=clang++',
-        '--ld=clang',
-    ])
+    if host_arch != 'mips64el':
+      configure_flags['Common'].extend([
+          '--enable-pic',
+          '--cc=clang',
+          '--cxx=clang++',
+          '--ld=clang',
+      ])
 
     # Clang Linux will use the first 'ld' it finds on the path, which will
     # typically be the system one, so explicitly configure use of Clang's
     # ld.lld, to ensure that things like cross-compilation and LTO work.
     # This does not work for arm64, ia32 and is always used on mac.
     if target_arch not in ['arm64', 'ia32', 'mipsel'] and target_os != 'mac':
-      configure_flags['Common'].append('--extra-ldflags=-fuse-ld=lld')
+      if host_arch != 'mips64el':
+        configure_flags['Common'].append('--extra-ldflags=-fuse-ld=lld')
 
   # Should be run on Mac, unless we're cross-compiling on Linux.
   if target_os == 'mac':
