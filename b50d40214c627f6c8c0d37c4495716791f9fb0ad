@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "06a8c6a9_0fd41771",
+        "filename": "chromium/patches/README",
+        "patchSetId": 3
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1209910
+      },
+      "writtenOn": "2018-06-07T21:04:56Z",
+      "side": 1,
+      "message": "xhwang@ I wonder how it is handled when we update from upstream. Do we go through the list here and remove the entries that are present every time sync happens?",
+      "range": {
+        "startLine": 125,
+        "startChar": 0,
+        "endLine": 127,
+        "endChar": 30
+      },
+      "revId": "b50d40214c627f6c8c0d37c4495716791f9fb0ad",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0f66b80a_34da1afb",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 6082,
+      "author": {
+        "id": 1209910
+      },
+      "writtenOn": "2018-06-07T21:04:56Z",
+      "side": 1,
+      "message": "nit: move to a function",
+      "range": {
+        "startLine": 6079,
+        "startChar": 0,
+        "endLine": 6082,
+        "endChar": 62
+      },
+      "revId": "b50d40214c627f6c8c0d37c4495716791f9fb0ad",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
