@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a758b884_eeb74f6f",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 6055,
+      "author": {
+        "id": 1209910
+      },
+      "writtenOn": "2018-06-07T19:12:22Z",
+      "side": 1,
+      "message": "Shouldn\u0027t this be an error instead, i.e. AVERROR_INVALIDDATA? At least when aux_info_type is set to a recognized type, e.g. cenc.",
+      "range": {
+        "startLine": 6054,
+        "startChar": 0,
+        "endLine": 6055,
+        "endChar": 17
+      },
+      "revId": "fa335c5742cb4572f5c25afd13a0773bef3aaf7b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
