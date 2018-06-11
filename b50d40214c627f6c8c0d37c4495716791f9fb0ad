@@ -45,6 +45,30 @@
       "revId": "b50d40214c627f6c8c0d37c4495716791f9fb0ad",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d4278054_f8b4855d",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 6082,
+      "author": {
+        "id": 1140225
+      },
+      "writtenOn": "2018-06-11T19:15:30Z",
+      "side": 1,
+      "message": "This was merged upstream as-is before I was able to change it.  So it would be easier to just keep it this way to make merging easier later.",
+      "parentUuid": "0f66b80a_34da1afb",
+      "range": {
+        "startLine": 6079,
+        "startChar": 0,
+        "endLine": 6082,
+        "endChar": 62
+      },
+      "revId": "b50d40214c627f6c8c0d37c4495716791f9fb0ad",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
