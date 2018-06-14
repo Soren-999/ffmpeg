@@ -68,6 +68,14 @@ def BuildAndImportAllFFmpegConfigs(robo_configuration):
   # Now that we've built everything, import them and build the gn config.
   ImportFFmpegConfigsIntoChromium(robo_configuration)
 
+def BuildAndImportAllFFmpegConfigsIfNeeded(robo_configuration):
+  flag_name = "build_and_import"
+  if robo_configuration.has_built_all_configs():
+    BuildAndImportAllFFmpegConfigs(robo_configuration)
+    robo_configuration.set_has_built_all_configs(true)
+  else:
+    log("Skipping build and import of all configs -- already complete")
+
 # Build and import just the single ffmpeg version our host uses for testing.
 def BuildAndImportFFmpegConfigForHost(robo_configuration):
   """Build and import FFmpeg for our host only.
@@ -80,12 +88,14 @@ def BuildAndImportFFmpegConfigForHost(robo_configuration):
   Args:
     robo_configuration: RoboConfiguration.
   """
-  # TODO: optimize this out if we've done it already -- it's only needed if the
-  # ffmpeg build config changes.  If you just change ffmpeg source files, then
-  # just re-build chrome and it'll rebuild the library.
-  ConfigureAndBuildFFmpeg(robo_configuration,
-          robo_configuration.host_operating_system(),
-          robo_configuration.host_architecture())
+
+  if not robo_configuration.has_built_for_host():
+    ConfigureAndBuildFFmpeg(robo_configuration,
+            robo_configuration.host_operating_system(),
+            robo_configuration.host_architecture())
+    robo_configuration.set_has_build_for_host(True)
+  else:
+    log("Skipping build and import of host config -- already complete")
 
   # Note that this will import anything that you've built, but that's okay.
   ImportFFmpegConfigsIntoChromium(robo_configuration)
