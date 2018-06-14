@@ -17,6 +17,7 @@ import getopt
 import os
 import sys
 
+import robo_branch
 from robo_lib import log
 import robo_lib
 import robo_build
@@ -27,7 +28,7 @@ def main(argv):
   robo_configuration.chdir_to_ffmpeg_home();
 
   parsed, remaining = getopt.getopt(argv, "",
-          ["setup", "test", "build", "all"])
+          ["setup", "test", "build", "branch", "auto-merge"])
 
   for opt, arg in parsed:
     if opt == "--setup":
@@ -36,17 +37,39 @@ def main(argv):
       # TODO: make sure that we have 'win' and 'darwin' in .gclient
       robo_setup.EnsureASANDirWorks(robo_configuration)
     elif opt == "--test":
-      robo_build.BuildAndImportFFmpegConfigForHost(robo_configuration)
+      robo_build.BuildAndImportFFmpegConfigForHostIfNeeded(robo_configuration)
       robo_build.RunTests(robo_configuration)
     elif opt == "--build":
+      # Unconditionally build all the configs and import them.
       robo_build.BuildAndImportAllFFmpegConfigs(robo_configuration)
-      # TODO: run check_merge.py
-      # TODO: run find_patches.py
-    elif opt == "--all":
-      robo_build.BuildAndImportFFmpegConfigForHost(robo_configuration)
+    elif opt == "--branch":
+      # Useful if you want to do something besides a merge.
+      # --branch; cherry pick / fix / commit; --verify
+      robo_branch.CreateAndCheckoutDatedSushiBranch(robo_configuration)
+    elif opt == "--auto-merge":
+      # Start a branch (if needed), merge (if needed), and try to verify it.
+      # TODO: should we verify that the working directory is clean?
+      robo_branch.CreateAndCheckoutDatedSushiBranchIfNeeded(robo_configuration)
+      robo_branch.MergeUpstreamToSushiBranchIfNeeded(robo_configuration)
+      # TODO: push merge commit to origin?  i'm not sure that we want to add
+      # more commits on top of it, though i suppose we could always push just
+      # the merge at any time by sha1.
+      VerifyCurrentBranch(robo_configuration)
+      robo_build.BuildAndImportAllFFmpegConfigsIfNeeded(robo_configuration)
+      # TODO: handle autorename.  i think that means we need to write a commit
+      # of the build configs too.  otherwise, i don't see how we handle deleted
+      # ones.  However, we shouldn't do this if we're also going to create a
+      # patches file.  It would be nice if it were all at once.  then again,
+      # maybe we just add commits, and the user has to 'git cl upload' it before
+      # doing anything else.
+      #
+      # They will get squashed together anyway, though the cl message will need
+      # to be edited manually, i suppose.
+      # robo_branch.AddAndCommit("GN Configuration")
+      robo_branch.CheckMerge(robo_configuration)
+      robo_branch.WritePatchesReadme(robo_configuration)
+      # robo_branch.AddAndCommit("Chromium patches file")
       robo_build.RunTests(robo_configuration)
-      robo_build.BuildAndImportAllFFmpegConfigs(robo_configuration)
-      # TODO: run some sanity checks to see if this might be okay to auto-roll.
     else:
       raise Exception("Unknown option '%s'" % opt);
 
