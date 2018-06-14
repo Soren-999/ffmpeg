@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8316474d_aa42b76e",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 471,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-06-14T18:31:39Z",
+      "side": 1,
+      "message": "if one specifies \u0027all\u0027, then it seems to mean \"everything target / arch that i know about\" not \"every target / arch that can be built on this host\".  in that case, one should probably get mad and exit before the loop if one specifies \"all\" and it\u0027s not x64 linux.  win, mac, android all only build there.",
+      "revId": "1c5cffaf32f2c2ec1aa98b4d6fa0deb224a90255",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
