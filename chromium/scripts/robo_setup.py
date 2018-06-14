@@ -87,3 +87,51 @@ def EnsureASANDirWorks(robo_configuration):
     if call(["gn", "gen", robo_configuration.local_asan_directory()]):
       raise Exception("Unable to gn gen %s" %
               robo_configuration.local_asan_directory())
+
+def EnsureGClientTargets(robo_configuration):
+  """Make sure that we've got the right sdks if we're on a linux host."""
+  if not robo_configuration.host_operating_system() == "linux":
+    log("Not changing gclient target_os list on a non-linux host")
+    return
+  log("Checking gclient target_os list")
+  gclient_filename = os.path.join(robo_configuration.chrome_src(), "..",
+    ".gclient")
+  with open(gclient_filename, "r") as f:
+    gclient_lines = f.readlines();
+  # Ensure that we've got our target_os line
+  target_os_line = "target_os = [ 'android', 'win', 'darwin' ]\n"
+  changed = False
+  for i in range(len(gclient_lines)):
+    if "target_os" in gclient_lines[i] and not gclient_lines[i] == target_os_line:
+        gclient_lines[i] = target_os_line
+        changed = True
+        break;
+
+  if changed:
+    log("Re-writing .gclient with correct target_os list")
+    with open(gclient_filename, "w") as f:
+      for line in gclient_lines:
+        f.write(line)
+    robo_configuration.chdir_to_chrome_src()
+    if call(["gclient", "sync"], env={"FORCE_MAC_TOOLCHAIN", "1"}):
+      raise Exception("gclient sync failed")
+    if call(["tools/clang/scripts/download_objdump.py"]):
+      raise Exception("download_objdump.py failed")
+
+def EnsureLLVMSymlinks(robo_configuration):
+  os.chdir(os.path.join(robo_configuration.chrome_src(), "third_party", "llvm-build", "Release+Asserts", "bin"))
+  def EnsureSymlink(source, link_name):
+    if not os.path.exists(link_name):
+      os.symlink(source, link_name)
+  # For windows.
+  EnsureSymlink("clang", "clang-cl")
+  EnsureSymlink("clang", "clang++")
+  # For mac.
+  EnsureSymlink("lld", "lld-link")
+  EnsureSymlink("lld", "ld.lld")
+
+def EnsureToolchains(robo_configuration):
+  """Make sure that we have all the toolchains for cross-compilation"""
+  EnsureGClientTargets(robo_configuration)
+  EnsureLLVMSymlinks(robo_configuration)
+
