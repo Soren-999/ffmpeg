@@ -6,6 +6,7 @@
 #
 # Various utility fns for robosushi.
 
+import json
 import os
 from subprocess import call
 import subprocess
@@ -21,6 +22,8 @@ class RoboConfiguration:
     Important: We might be doing --setup, so these sanity checks should only be
     for things that we don't plan for fix as part of that.
     """
+    # This is the prefix that our branches start with.
+    self._sushi_branch_prefix = "sushi-"
     self.EnsureHostInfo()
     self.EnsureChromeSrc()
     self.EnsurePathContainsLLVM()
@@ -28,6 +31,10 @@ class RoboConfiguration:
     self.EnsureFFmpegHome()
     log("Using ffmpeg home: %s" % self.ffmpeg_home())
     self.EnsureASANConfig()
+    self.ComputeBranchName()
+    log("On branch: %s" % self.branch_name())
+    log("On sushi branch: %s" % self.sushi_branch_name())
+    self.LoadFlags()
 
   def chrome_src(self):
     """Return /path/to/chromium/src"""
@@ -56,6 +63,15 @@ class RoboConfiguration:
 
   def chdir_to_ffmpeg_home(self):
     os.chdir(self.ffmpeg_home())
+
+  def branch_name(self):
+    return self._branch_name
+
+  def sushi_branch_name(self):
+    return self._sushi_branch_name
+
+  def sushi_branch_prefix(self):
+    return self._sushi_branch_prefix
 
   def EnsureHostInfo(self):
     """Ensure that the host architecture and platform are set."""
@@ -96,4 +112,71 @@ class RoboConfiguration:
             "llvm-build", "Release+Asserts", "bin")
     if llvm_path not in os.environ["PATH"]:
       raise Exception("Please add %s to the beginning of $PATH" % llvm_path)
+
+  def ComputeBranchName(self):
+    """Get the current branch name and set it."""
+    self.chdir_to_ffmpeg_home()
+    branch_name = subprocess.Popen(["git", "rev-parse", "--abbrev-ref", "HEAD"],
+          stdout=subprocess.PIPE).communicate()[0].strip()
+    self.SetBranchName(branch_name)
+
+  def SetBranchName(self, name):
+    """Set our branch name, which may be a sushi branch or not."""
+    self._branch_name = name
+    # If this is one of our branches, then record that too.
+    if name and not name.startswith(self.sushi_branch_prefix()):
+      name = None
+    self._sushi_branch_name = name
+
+  def flags_filename(self):
+    """Return the filename of our flags file.  Probably, this should be saved
+    with a filename that depends on the branch.  We could check it in, but it's
+    not useful except locally."""
+    return os.path.join(self.ffmpeg_home(), ".robosushi." + self.branch_name() + ".json")
+
+  def LoadFlags(self):
+    """Read our flags back."""
+    self._flags = {}
+    filename = self.flags_filename()
+    if os.path.exists(filename):
+      with open(self.flags_filename(), "r") as f:
+        json.loads(f.read())
+
+  def SaveFlags(self):
+    """Write our flags out to a file."""
+    with open(self.flags_filename(), "w") as f:
+      f.write(json.dumps(self._flags))
+
+  def get_flag(self, flag):
+    if not flag in self._flags:
+      return None
+    return self._flags[flag]
+
+  def set_flag(self, flag, value):
+    self._flags[flag] = value
+    self.SaveFlags()
+
+  def set_has_built_config_for_host(self, value):
+    """Record whether or not we've successfully built and imported a config for
+    the host."""
+    self.set_flag("has_built_config_for_host", value)
+    # If we failed to build the config for the host, then we've also failed to
+    # build all configs.
+    if not value:
+      self.set_flag("has_built_all_configs", value)
+
+  def has_built_config_for_host():
+    """Return whether we've successfully built and imported the host config."""
+    return self.get_flag("has_built_config_for_host")
+    
+  def set_has_built_all_configs(self, value):
+    """Record whether we've successfully built all configs."""
+    self.set_flag("has_built_all_configs", value)
+    # If we've failed to build all configs, then clear the host config just to
+    # be safe.
+    self.set_flag("has_built_config_for_host", value)
+
+  def has_built_all_configs(self):
+    """Return whether we've successfully built and imported all configs."""
+    return self.get_flag("has_built_all_configs")
 
