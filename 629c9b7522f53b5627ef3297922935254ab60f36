@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5426286f_208d8810",
+        "filename": "chromium/scripts/robo_setup.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-06-14T20:51:06Z",
+      "side": 1,
+      "message": "I think you meant {\"FORCE_MAC_TOOLCHAIN\" : 1}",
+      "range": {
+        "startLine": 116,
+        "startChar": 59,
+        "endLine": 116,
+        "endChar": 60
+      },
+      "revId": "629c9b7522f53b5627ef3297922935254ab60f36",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
