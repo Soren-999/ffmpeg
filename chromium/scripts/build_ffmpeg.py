@@ -264,7 +264,11 @@ def SetupWindowsCrossCompileToolchain(target_arch):
   ])
 
   flags = gn_helpers.FromGNArgs(output)
+  cwd = os.getcwd():
   for cflag in flags['include_flags_imsvc'].split(' '):
+    cflag = cflag.strip('"')
+     if cflag.startswith("-imsvc"):
+       cflag = "-imsvc" + os.path.join(cwd, cflag[6:])
     new_args += ['--extra-cflags=' + cflag.strip('"')]
 
   # TODO(dalecurtis): Why isn't the ucrt path printed?
