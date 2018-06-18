@@ -22,6 +22,30 @@
       "revId": "eb6cd0df918599bf88f2fe0cbd3f1321fba8d642",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d872b0b5_f69c1f92",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 314,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-06-18T17:57:10Z",
+      "side": 1,
+      "message": "Not really. Maybe it\u0027s the xcode version.",
+      "parentUuid": "16c49d08_eec92da0",
+      "range": {
+        "startLine": 314,
+        "startChar": 22,
+        "endLine": 314,
+        "endChar": 27
+      },
+      "revId": "eb6cd0df918599bf88f2fe0cbd3f1321fba8d642",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
