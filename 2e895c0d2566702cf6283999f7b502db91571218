@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ce94dc5f_a3067b7b",
+        "filename": "chromium/scripts/robo_setup.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-06-18T18:30:02Z",
+      "side": 1,
+      "message": "since your not modifying gclient_lines anymore, how about:\n\nfor line in open(gclient_filename):",
+      "range": {
+        "startLine": 102,
+        "startChar": 7,
+        "endLine": 102,
+        "endChar": 8
+      },
+      "revId": "2e895c0d2566702cf6283999f7b502db91571218",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
