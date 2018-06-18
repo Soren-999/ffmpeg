@@ -22,6 +22,30 @@
       "revId": "2e895c0d2566702cf6283999f7b502db91571218",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5ca19c35_67da6891",
+        "filename": "chromium/scripts/robo_setup.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-06-18T18:40:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ce94dc5f_a3067b7b",
+      "range": {
+        "startLine": 102,
+        "startChar": 7,
+        "endLine": 102,
+        "endChar": 8
+      },
+      "revId": "2e895c0d2566702cf6283999f7b502db91571218",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
