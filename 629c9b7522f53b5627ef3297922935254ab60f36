@@ -22,6 +22,30 @@
       "revId": "629c9b7522f53b5627ef3297922935254ab60f36",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "99c2b299_4b56824a",
+        "filename": "chromium/scripts/robo_setup.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-06-18T18:19:27Z",
+      "side": 1,
+      "message": "removed in favor of your mac sdk code.",
+      "parentUuid": "5426286f_208d8810",
+      "range": {
+        "startLine": 116,
+        "startChar": 59,
+        "endLine": 116,
+        "endChar": 60
+      },
+      "revId": "629c9b7522f53b5627ef3297922935254ab60f36",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

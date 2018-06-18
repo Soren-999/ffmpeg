@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "3fc6acbf_e6768602",
+        "filename": "chromium/scripts/robo_setup.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-06-18T18:19:27Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "594160c7_5e649869",
+      "range": {
+        "startLine": 99,
+        "startChar": 6,
+        "endLine": 99,
+        "endChar": 7
+      },
+      "revId": "c290547ad5055f80ca904f6dbcd6c021a4d19611",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "44fe91fd_b0f4f794",
         "filename": "chromium/scripts/robo_setup.py",
         "patchSetId": 2
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "a84cae86_a12caa47",
+        "filename": "chromium/scripts/robo_setup.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-06-18T18:19:27Z",
+      "side": 1,
+      "message": "i went back and forth on this.  mostly, i wanted to avoid anything too fancy when auto-editing the file.  i\u0027ll make it check, then output an error that tells the user to go fix it.",
+      "parentUuid": "44fe91fd_b0f4f794",
+      "range": {
+        "startLine": 105,
+        "startChar": 17,
+        "endLine": 105,
+        "endChar": 18
+      },
+      "revId": "c290547ad5055f80ca904f6dbcd6c021a4d19611",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bbaceb5b_ff17bbd8",
         "filename": "chromium/scripts/robo_setup.py",
         "patchSetId": 2
@@ -62,6 +110,24 @@
       "revId": "c290547ad5055f80ca904f6dbcd6c021a4d19611",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b3717e95_67639a0c",
+        "filename": "chromium/scripts/robo_setup.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-06-18T18:19:27Z",
+      "side": 1,
+      "message": "i\u0027ve documented it as much as the ffmpeg doc explains it to me.  also, moved to a new function.",
+      "parentUuid": "bbaceb5b_ff17bbd8",
+      "revId": "c290547ad5055f80ca904f6dbcd6c021a4d19611",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
