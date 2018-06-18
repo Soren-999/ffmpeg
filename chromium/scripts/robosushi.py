@@ -17,6 +17,7 @@ import getopt
 import os
 import sys
 
+import robo_branch
 from robo_lib import log
 import robo_lib
 import robo_build
@@ -27,7 +28,7 @@ def main(argv):
   robo_configuration.chdir_to_ffmpeg_home();
 
   parsed, remaining = getopt.getopt(argv, "",
-          ["setup", "test", "build", "all"])
+          ["setup", "test", "build", "auto-merge"])
 
   for opt, arg in parsed:
     if opt == "--setup":
@@ -35,17 +36,27 @@ def main(argv):
       robo_setup.EnsureToolchains(robo_configuration)
       robo_setup.EnsureASANDirWorks(robo_configuration)
     elif opt == "--test":
-      robo_build.BuildAndImportFFmpegConfigForHost(robo_configuration)
+      robo_build.BuildAndImportFFmpegConfigForHostIfNeeded(robo_configuration)
       robo_build.RunTests(robo_configuration)
     elif opt == "--build":
+      # Unconditionally build all the configs and import them.
       robo_build.BuildAndImportAllFFmpegConfigs(robo_configuration)
-      # TODO: run check_merge.py
-      # TODO: run find_patches.py
-    elif opt == "--all":
-      robo_build.BuildAndImportFFmpegConfigForHost(robo_configuration)
+    elif opt == "--auto-merge":
+      # Start a branch (if needed), merge (if needed), and try to verify it.
+      # TODO: Verify that the working directory is clean.
+      robo_branch.CreateAndCheckoutDatedSushiBranchIfNeeded(robo_configuration)
+      robo_branch.MergeUpstreamToSushiBranchIfNeeded(robo_configuration)
+      # TODO: push merge commit to origin?
+      VerifyCurrentBranch(robo_configuration)
+      robo_build.BuildAndImportAllFFmpegConfigsIfNeeded(robo_configuration)
+      # TODO: handle autorename.
+      # robo_branch.AddAndCommit("GN Configuration")
+      robo_branch.CheckMerge(robo_configuration)
+      robo_branch.WritePatchesReadme(robo_configuration)
+      # robo_branch.AddAndCommit("Chromium patches file")
       robo_build.RunTests(robo_configuration)
-      robo_build.BuildAndImportAllFFmpegConfigs(robo_configuration)
-      # TODO: run some sanity checks to see if this might be okay to auto-roll.
+      # Note that the user can squash the above CLs with a 'git cl upload'.
+      # Maybe we should just make one big CL?
     else:
       raise Exception("Unknown option '%s'" % opt);
 
