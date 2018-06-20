@@ -812,3 +812,7 @@ libavutil/encryption_info.c
   libavformat/mov.c
     Fix saio/saiz with some clear content.  Sent for upstream approval.
     https://crbug.com/850389 .
+
+  libavformat/mov.c
+    Add check for per-sample IV size.  Already merged upstream.
+    https://crbug.com/849062 .
