@@ -77,7 +77,7 @@ GN_SOURCE_END = """]
 Attr = enum('ARCHITECTURE', 'TARGET', 'PLATFORM')
 SUPPORT_MATRIX = {
     Attr.ARCHITECTURE:
-        set(['ia32', 'x64', 'arm', 'arm64', 'arm-neon', 'mipsel', 'mips64el']),
+        set(['ia32', 'x64', 'arm', 'arm64', 'arm-neon', 'mipsel', 'mips64el', 'loongson3']),
     Attr.TARGET:
         set(['Chromium', 'Chrome', 'ChromeOS']),
     Attr.PLATFORM:
@@ -319,6 +319,8 @@ class SourceSet(object):
         arch_condition = 'current_cpu == "arm" && arm_use_neon'
       elif condition.ARCHITECTURE == 'ia32':
         arch_condition = 'current_cpu == "x86"'
+      elif condition.ARCHITECTURE == 'loongson3':
+        arch_condition = 'current_cpu == "mips64el"'
       else:
         arch_condition = 'current_cpu == "%s"' % condition.ARCHITECTURE
 

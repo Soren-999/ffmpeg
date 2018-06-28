@@ -36,7 +36,7 @@ ARCH_MAP = {
     'android': ['ia32', 'x64', 'mipsel', 'mips64el', 'arm-neon', 'arm64'],
     'linux': [
         'ia32', 'x64', 'mipsel', 'mips64el', 'noasm-x64', 'arm', 'arm-neon',
-        'arm64'
+        'arm64', 'loongson3'
     ],
     'mac': ['x64'],
     'win': ['ia32', 'x64'],
@@ -59,7 +59,7 @@ Platform specific build notes:
   linux ia32/x64:
     Script can run on a normal Ubuntu box.
 
-  linux arm/arm-neon/arm64/mipsel/mips64el:
+  linux arm/arm-neon/arm64/mipsel/mips64el/loongson3:
     Script can run on a normal Ubuntu with ARM/ARM64 or MIPS32/MIPS64 ready Chromium checkout:
       build/linux/sysroot_scripts/install-sysroot.py --arch=arm
       build/linux/sysroot_scripts/install-sysroot.py --arch=arm64
@@ -746,6 +746,35 @@ def ConfigureAndBuild(target_arch, target_os, host_os, host_arch, parallel_jobs,
             '--extra-cflags=--target=mips64el-linux-gnuabi64',
             '--extra-ldflags=--target=mips64el-linux-gnuabi64',
         ])
+    elif target_arch == 'loongson3':
+      # These flags taken from chrome build with target_cpu='loongson3'
+      configure_flags['Common'].extend([
+          '--arch=mips64el',
+          '--cpu=loongson3',
+          '--enable-mmi',
+          '--enable-mipsfpu',
+          '--disable-mipsdsp',
+          '--disable-mipsdspr2',
+          '--extra-cflags=-march=loongson3a',
+          # Required to avoid errors about dynamic relocation w/o -fPIC.
+          '--extra-ldflags=-z notext',
+      ])
+      if target_os == 'linux':
+        if host_arch != 'mips64el':
+          configure_flags['Common'].extend([
+              '--enable-cross-compile',
+              '--target-os=linux',
+              '--cpu=loongson3',
+              '--enable-mmi',
+              '--sysroot=' + os.path.join(
+                  CHROMIUM_ROOT_DIR, 'build/linux/debian_sid_mips64el-sysroot'),
+              '--enable-mips64r2',
+              '--disable-mips64r6',
+              '--disable-msa',
+              '--extra-cflags=-mcpu=mips64r2',
+              '--extra-cflags=--target=mips64el-linux-gnuabi64',
+              '--extra-ldflags=--target=mips64el-linux-gnuabi64',
+          ])
     else:
       print(
           'Error: Unknown target arch %r for target OS %r!' % (target_arch,
@@ -760,18 +789,19 @@ def ConfigureAndBuild(target_arch, target_os, host_os, host_arch, parallel_jobs,
     ])
 
   if 'win' not in target_os:
-    configure_flags['Common'].extend([
-        '--enable-pic',
-        '--cc=clang',
-        '--cxx=clang++',
-        '--ld=clang',
-    ])
+    if target_arch != 'loongson3':
+      configure_flags['Common'].extend([
+          '--enable-pic',
+          '--cc=clang',
+          '--cxx=clang++',
+          '--ld=clang',
+      ])
 
     # Clang Linux will use the first 'ld' it finds on the path, which will
     # typically be the system one, so explicitly configure use of Clang's
     # ld.lld, to ensure that things like cross-compilation and LTO work.
     # This does not work for arm64, ia32 and is always used on mac.
-    if target_arch not in ['arm64', 'ia32', 'mipsel'] and target_os != 'mac':
+    if target_arch not in ['arm64', 'ia32', 'mipsel', 'loongson3'] and target_os != 'mac':
       configure_flags['Common'].append('--extra-ldflags=-fuse-ld=lld')
 
   # Should be run on Mac, unless we're cross-compiling on Linux.
