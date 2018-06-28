@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9532c919_026768fb",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 792,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-06-28T17:59:12Z",
+      "side": 1,
+      "message": "why does this exclude loongson3 from selecting clang?",
+      "range": {
+        "startLine": 792,
+        "startChar": 4,
+        "endLine": 792,
+        "endChar": 34
+      },
+      "revId": "62c4dd233a34a90d18101d6a422bb646398cd99f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
