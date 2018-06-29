@@ -22,6 +22,30 @@
       "revId": "62c4dd233a34a90d18101d6a422bb646398cd99f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7f7ffcd4_8dba47e2",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 792,
+      "author": {
+        "id": 1230571
+      },
+      "writtenOn": "2018-06-29T01:27:50Z",
+      "side": 1,
+      "message": "Loongson3 requires \"-march\u003dloongson3a\" option and clang is currently not supported,\nSo，currently use gcc on loongson3 to compile and then consider clang later。",
+      "parentUuid": "9532c919_026768fb",
+      "range": {
+        "startLine": 792,
+        "startChar": 4,
+        "endLine": 792,
+        "endChar": 34
+      },
+      "revId": "62c4dd233a34a90d18101d6a422bb646398cd99f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
