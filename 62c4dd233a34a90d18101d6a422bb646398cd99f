@@ -46,6 +46,30 @@
       "revId": "62c4dd233a34a90d18101d6a422bb646398cd99f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6ae99e4b_478b67bd",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 792,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2018-06-29T17:08:55Z",
+      "side": 1,
+      "message": "Hmm, clang support is required for Chrome. Does the build/linux/sysroot_scripts/install-sysroot.py  even install the gcc pathway?",
+      "parentUuid": "7f7ffcd4_8dba47e2",
+      "range": {
+        "startLine": 792,
+        "startChar": 4,
+        "endLine": 792,
+        "endChar": 34
+      },
+      "revId": "62c4dd233a34a90d18101d6a422bb646398cd99f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
