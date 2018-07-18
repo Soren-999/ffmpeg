@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "156937db_307bec75",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 15
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-07-18T16:52:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "abdea46e_1874d481",
+      "range": {
+        "startLine": 216,
+        "startChar": 12,
+        "endLine": 216,
+        "endChar": 19
+      },
+      "revId": "80dd8f51a045645940d6ebf25a41d69131b4d93d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "53137044_99ec5d6a",
         "filename": "chromium/scripts/robo_branch.py",
         "patchSetId": 15
@@ -36,6 +60,30 @@
       "writtenOn": "2018-07-18T07:14:09Z",
       "side": 1,
       "message": "I assume that python in chromium doesn\u0027t follow the style guide, but in the off chance it does: https://engdoc.corp.google.com/eng/doc/devguide/py/style/index.md#22-imports",
+      "range": {
+        "startLine": 18,
+        "startChar": 0,
+        "endLine": 18,
+        "endChar": 27
+      },
+      "revId": "80dd8f51a045645940d6ebf25a41d69131b4d93d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bb86fc89_c4ae5778",
+        "filename": "chromium/scripts/robo_branch.py",
+        "patchSetId": 15
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-07-18T16:52:37Z",
+      "side": 1,
+      "message": "i\u0027ve no idea if we follow that or not.  i don\u0027t see more than one or two other instances of \"from x import y\" for functions in other, non-robosushi, scripts in this dir.",
+      "parentUuid": "53137044_99ec5d6a",
       "range": {
         "startLine": 18,
         "startChar": 0,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "ee9382db_824f94fd",
+        "filename": "chromium/scripts/robo_branch.py",
+        "patchSetId": 15
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-07-18T16:52:37Z",
+      "side": 1,
+      "message": "done, though \"return not ...\", i think.",
+      "parentUuid": "490021ae_7d3f427c",
+      "range": {
+        "startLine": 23,
+        "startChar": 0,
+        "endLine": 26,
+        "endChar": 26
+      },
+      "revId": "80dd8f51a045645940d6ebf25a41d69131b4d93d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "227ba166_40be08a4",
         "filename": "chromium/scripts/robo_branch.py",
         "patchSetId": 15
@@ -91,6 +163,30 @@
       "revId": "80dd8f51a045645940d6ebf25a41d69131b4d93d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "87037979_5c34e0b7",
+        "filename": "chromium/scripts/robo_branch.py",
+        "patchSetId": 15
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-07-18T16:52:37Z",
+      "side": 1,
+      "message": "nifty trick.  no idea if it\u0027s more readable, but it\u0027s cooler.  done.",
+      "parentUuid": "227ba166_40be08a4",
+      "range": {
+        "startLine": 28,
+        "startChar": 0,
+        "endLine": 31,
+        "endChar": 54
+      },
+      "revId": "80dd8f51a045645940d6ebf25a41d69131b4d93d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "0141362e_29e242b4",
+        "filename": "chromium/scripts/robo_branch.py",
+        "patchSetId": 15
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-07-18T16:52:37Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "43ea6630_3a18f4b7",
+      "range": {
+        "startLine": 63,
+        "startChar": 28,
+        "endLine": 63,
+        "endChar": 30
+      },
+      "revId": "80dd8f51a045645940d6ebf25a41d69131b4d93d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e8ec33e3_7e4903f0",
         "filename": "chromium/scripts/robo_branch.py",
         "patchSetId": 15
@@ -137,6 +257,30 @@
       "revId": "80dd8f51a045645940d6ebf25a41d69131b4d93d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "822fa373_f51ec5b9",
+        "filename": "chromium/scripts/robo_branch.py",
+        "patchSetId": 15
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-07-18T16:52:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e8ec33e3_7e4903f0",
+      "range": {
+        "startLine": 87,
+        "startChar": 30,
+        "endLine": 87,
+        "endChar": 48
+      },
+      "revId": "80dd8f51a045645940d6ebf25a41d69131b4d93d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -163,6 +307,30 @@
     },
     {
       "key": {
+        "uuid": "14d5883f_34fdc289",
+        "filename": "chromium/scripts/robo_branch.py",
+        "patchSetId": 15
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-07-18T16:52:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5978ca3e_ab738200",
+      "range": {
+        "startLine": 96,
+        "startChar": 22,
+        "endLine": 96,
+        "endChar": 25
+      },
+      "revId": "80dd8f51a045645940d6ebf25a41d69131b4d93d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "696557a0_50496748",
         "filename": "chromium/scripts/robo_branch.py",
         "patchSetId": 15
@@ -186,6 +354,30 @@
     },
     {
       "key": {
+        "uuid": "dc9c516c_d5c8b204",
+        "filename": "chromium/scripts/robo_branch.py",
+        "patchSetId": 15
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-07-18T16:52:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "696557a0_50496748",
+      "range": {
+        "startLine": 109,
+        "startChar": 4,
+        "endLine": 110,
+        "endChar": 27
+      },
+      "revId": "80dd8f51a045645940d6ebf25a41d69131b4d93d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b428c94f_f5848cfd",
         "filename": "chromium/scripts/robo_lib.py",
         "patchSetId": 15
@@ -206,6 +398,30 @@
       "revId": "80dd8f51a045645940d6ebf25a41d69131b4d93d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6d7f86c0_2f8ffd9c",
+        "filename": "chromium/scripts/robo_lib.py",
+        "patchSetId": 15
+      },
+      "lineNbr": 144,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-07-18T16:52:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b428c94f_f5848cfd",
+      "range": {
+        "startLine": 135,
+        "startChar": 2,
+        "endLine": 144,
+        "endChar": 77
+      },
+      "revId": "80dd8f51a045645940d6ebf25a41d69131b4d93d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
