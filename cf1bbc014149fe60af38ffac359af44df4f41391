@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "26ca6620_4000f031",
+        "filename": "chromium/scripts/robo_branch.py",
+        "patchSetId": 16
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-07-18T18:30:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "21f944fe_7602318a",
+      "range": {
+        "startLine": 20,
+        "startChar": 0,
+        "endLine": 20,
+        "endChar": 17
+      },
+      "revId": "cf1bbc014149fe60af38ffac359af44df4f41391",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c97844e2_eeacdbe1",
         "filename": "chromium/scripts/robo_branch.py",
         "patchSetId": 16
@@ -45,6 +69,30 @@
       "revId": "cf1bbc014149fe60af38ffac359af44df4f41391",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0d0f3967_d17ce31f",
+        "filename": "chromium/scripts/robo_branch.py",
+        "patchSetId": 16
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-07-18T18:30:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c97844e2_eeacdbe1",
+      "range": {
+        "startLine": 24,
+        "startChar": 13,
+        "endLine": 24,
+        "endChar": 36
+      },
+      "revId": "cf1bbc014149fe60af38ffac359af44df4f41391",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
