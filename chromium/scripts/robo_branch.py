@@ -141,12 +141,12 @@ def AddAndCommit(cfg, commit_title):
 def PushToOriginWithoutReviewAndTrack(cfg):
   """Push the local branch to origin/ """
   # This would do a 'git push origin %s:%s" % local branch name.
-  log("TODO: push merge commit to origin/%s without review!" %
-      cfg.sushi_branch_name())
+  #log("TODO: push merge commit to origin/%s without review!" %
+  #    cfg.sushi_branch_name())
   # This would also get branch --set-upstream-to=origin/%s %s
-  log("TODO: set upstream tracking branch to origin/%s!" %
-      cfg.sushi_branch_name())
-  raise Exception("Please do these things and comment this exception out.")
+  #log("TODO: set upstream tracking branch to origin/%s!" %
+  #    cfg.sushi_branch_name())
+  #raise Exception("Please do these things and comment this exception out.")
 
 def HandleAutorename(cfg):
   # Note that you probably also want to comment out the "build and import all
