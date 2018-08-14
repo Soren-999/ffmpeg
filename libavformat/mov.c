@@ -5856,7 +5856,7 @@ static int mov_read_frma(MOVContext *c, AVIOContext *pb, MOVAtom atom)
  * info for this fragment; otherwise this will return the global encryption
  * info for the current stream.
  */
-static int get_current_encryption_info(MOVContext *c, MOVEncryptionIndex **encryption_index, MOVStreamContext **sc)
+static int get_current_encryption_info(MOVContext *c, MOVEncryptionIndex **encryption_index, MOVStreamContext **sc, int create)
 {
     MOVFragmentStreamInfo *frag_stream_info;
     AVStream *st;
@@ -5875,9 +5875,13 @@ static int get_current_encryption_info(MOVContext *c, MOVEncryptionIndex **encry
         *sc = st->priv_data;
 
         if (!frag_stream_info->encryption_index) {
-            frag_stream_info->encryption_index = av_mallocz(sizeof(*frag_stream_info->encryption_index));
-            if (!frag_stream_info->encryption_index)
-                return AVERROR(ENOMEM);
+            if (create) {
+                frag_stream_info->encryption_index = av_mallocz(sizeof(*frag_stream_info->encryption_index));
+                if (!frag_stream_info->encryption_index)
+                    return AVERROR(ENOMEM);
+            } else {
+                return 0;
+            }
         }
         *encryption_index = frag_stream_info->encryption_index;
         return 1;
@@ -5890,9 +5894,13 @@ static int get_current_encryption_info(MOVContext *c, MOVEncryptionIndex **encry
         *sc = st->priv_data;
 
         if (!(*sc)->cenc.encryption_index) {
-            (*sc)->cenc.encryption_index = av_mallocz(sizeof(*frag_stream_info->encryption_index));
-            if (!(*sc)->cenc.encryption_index)
-                return AVERROR(ENOMEM);
+            if (create) {
+                (*sc)->cenc.encryption_index = av_mallocz(sizeof(*frag_stream_info->encryption_index));
+                if (!(*sc)->cenc.encryption_index)
+                    return AVERROR(ENOMEM);
+            } else {
+                return 0;
+            }
         }
 
         *encryption_index = (*sc)->cenc.encryption_index;
@@ -5954,7 +5962,7 @@ static int mov_read_senc(MOVContext *c, AVIOContext *pb, MOVAtom atom)
     int use_subsamples, ret;
     unsigned int sample_count, i, alloc_size = 0;
 
-    ret = get_current_encryption_info(c, &encryption_index, &sc);
+    ret = get_current_encryption_info(c, &encryption_index, &sc, /* create */ 1);
     if (ret != 1)
         return ret;
 
@@ -6101,7 +6109,7 @@ static int mov_read_saiz(MOVContext *c, AVIOContext *pb, MOVAtom atom)
     int ret;
     unsigned int sample_count, aux_info_type, aux_info_param;
 
-    ret = get_current_encryption_info(c, &encryption_index, &sc);
+    ret = get_current_encryption_info(c, &encryption_index, &sc, /* create */ 0);
     if (ret != 1)
         return ret;
 
@@ -6175,7 +6183,7 @@ static int mov_read_saio(MOVContext *c, AVIOContext *pb, MOVAtom atom)
     unsigned int version, entry_count, aux_info_type, aux_info_param;
     unsigned int alloc_size = 0;
 
-    ret = get_current_encryption_info(c, &encryption_index, &sc);
+    ret = get_current_encryption_info(c, &encryption_index, &sc, /* create */ 0);
     if (ret != 1)
         return ret;
 
