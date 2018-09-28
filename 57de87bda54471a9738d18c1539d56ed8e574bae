@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4f54e192_59e206c3",
+        "filename": "chromium/scripts/robo_setup.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-09-28T05:09:53Z",
+      "side": 1,
+      "message": "probably okay if it just throws here.  i think if it fails utf-8 decoding, then something\u0027s wrong.",
+      "revId": "57de87bda54471a9738d18c1539d56ed8e574bae",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b45f51cc_e3212a45",
+        "filename": "chromium/scripts/robo_setup.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-09-28T05:09:53Z",
+      "side": 1,
+      "message": "this seems a little scary.\n\none could also replace all of @109-@122 with a regex match or two.  something like \u0027target_os\\s*\u003d\\s*\\[[^\\]]*android\u0027 and another for \u0027win\u0027 would probably be close enough.",
+      "revId": "57de87bda54471a9738d18c1539d56ed8e574bae",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
