@@ -126,6 +126,13 @@ def WritePatchesReadme(cfg):
   with open(os.path.join("chromium", "patches", "README"), "w+") as f:
     find_patches.write_patches_file("HEAD", f)
 
+def WriteGnChangesFile(cfg):
+  """Write a file that summarizes the gn changes, to make reviewing easier."""
+  cfg.chdir_to_ffmpeg_home();
+  os.system("git diff origin/master --unified=0 -- chromium/config/* |"
+            "grep '^[+-].*[01]$' | sed -e 's/[%#]define//g' |sort |"
+            "uniq -s 1 >chromium/patches/config_flag_changes.txt")
+
 def AddAndCommit(cfg, commit_title):
   """Add everything, and commit locally with |commit_title|"""
   log("Creating local commit %s" % commit_title)
