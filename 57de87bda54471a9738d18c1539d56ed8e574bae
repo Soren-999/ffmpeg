@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "32ccead3_a28345e1",
+        "filename": "chromium/scripts/robo_setup.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1003189
+      },
+      "writtenOn": "2018-09-28T21:58:49Z",
+      "side": 1,
+      "message": "I just copied this from gclient_utils.py. But I changed it.",
+      "parentUuid": "15e15c66_c578b635",
+      "revId": "57de87bda54471a9738d18c1539d56ed8e574bae",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b45f51cc_e3212a45",
         "filename": "chromium/scripts/robo_setup.py",
         "patchSetId": 2
@@ -72,6 +90,24 @@
     },
     {
       "key": {
+        "uuid": "a8a84441_55ce5407",
+        "filename": "chromium/scripts/robo_setup.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1003189
+      },
+      "writtenOn": "2018-09-28T21:58:49Z",
+      "side": 1,
+      "message": "Again, copied from gclient_utils.py. But how would regex handle #target_os\u003d...?",
+      "parentUuid": "c428949e_2a8111dd",
+      "revId": "57de87bda54471a9738d18c1539d56ed8e574bae",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "d5b8f76c_d4262190",
         "filename": "chromium/scripts/robo_setup.py",
         "patchSetId": 2
@@ -95,6 +131,30 @@
     },
     {
       "key": {
+        "uuid": "695ae3e1_6dd32a65",
+        "filename": "chromium/scripts/robo_setup.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 148,
+      "author": {
+        "id": 1003189
+      },
+      "writtenOn": "2018-09-28T21:58:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d5b8f76c_d4262190",
+      "range": {
+        "startLine": 148,
+        "startChar": 10,
+        "endLine": 148,
+        "endChar": 11
+      },
+      "revId": "57de87bda54471a9738d18c1539d56ed8e574bae",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "35d24c46_8cab7762",
         "filename": "chromium/scripts/robo_setup.py",
         "patchSetId": 2
@@ -115,6 +175,30 @@
       "revId": "57de87bda54471a9738d18c1539d56ed8e574bae",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d79a00ae_46ea3eb7",
+        "filename": "chromium/scripts/robo_setup.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 150,
+      "author": {
+        "id": 1003189
+      },
+      "writtenOn": "2018-09-28T21:58:49Z",
+      "side": 1,
+      "message": "Tried it. Doesn\u0027t work. Got:\n  TypeError: makedirs() got an unexpected keyword argument \u0027exist_ok\u0027\nLooks like exist_ok only added in version 3.2.",
+      "parentUuid": "35d24c46_8cab7762",
+      "range": {
+        "startLine": 150,
+        "startChar": 7,
+        "endLine": 150,
+        "endChar": 12
+      },
+      "revId": "57de87bda54471a9738d18c1539d56ed8e574bae",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
