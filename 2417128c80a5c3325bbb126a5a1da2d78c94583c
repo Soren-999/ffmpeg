@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8ee19e96_e64b8cc0",
+        "filename": "chromium/scripts/robo_branch.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1115926
+      },
+      "writtenOn": "2018-09-28T23:15:46Z",
+      "side": 1,
+      "message": "since regexps not exactly user-friendly, I would recommend adding a comment that shows what the regexp is actually matching.",
+      "range": {
+        "startLine": 132,
+        "startChar": 13,
+        "endLine": 132,
+        "endChar": 16
+      },
+      "revId": "2417128c80a5c3325bbb126a5a1da2d78c94583c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
