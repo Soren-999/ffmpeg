@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "15e15c66_c578b635",
+        "filename": "chromium/scripts/robo_setup.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2018-09-28T19:09:42Z",
+      "side": 1,
+      "message": "You can also import io and do:\n\nwith io.open(filename, encoding\u003d\u0027utf-8\u0027) as f:\n  return f.read()\n\nThere are correct ways to handle decode errors, but I agree that just throwing the exception makes more sense.",
+      "parentUuid": "4f54e192_59e206c3",
+      "revId": "57de87bda54471a9738d18c1539d56ed8e574bae",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "b45f51cc_e3212a45",
         "filename": "chromium/scripts/robo_setup.py",
         "patchSetId": 2
@@ -30,6 +48,70 @@
       "writtenOn": "2018-09-28T05:09:53Z",
       "side": 1,
       "message": "this seems a little scary.\n\none could also replace all of @109-@122 with a regex match or two.  something like \u0027target_os\\s*\u003d\\s*\\[[^\\]]*android\u0027 and another for \u0027win\u0027 would probably be close enough.",
+      "revId": "57de87bda54471a9738d18c1539d56ed8e574bae",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c428949e_2a8111dd",
+        "filename": "chromium/scripts/robo_setup.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2018-09-28T19:09:42Z",
+      "side": 1,
+      "message": "Agreed, this is dangerous. One concern with regex is that the target_os array could span multiple lines, so it may need to be carefully designed and use the re.MULTILINE flag.",
+      "parentUuid": "b45f51cc_e3212a45",
+      "revId": "57de87bda54471a9738d18c1539d56ed8e574bae",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d5b8f76c_d4262190",
+        "filename": "chromium/scripts/robo_setup.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 148,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2018-09-28T19:09:42Z",
+      "side": 1,
+      "message": "Style: there should be spaces around this \u0027\u003d\u0027.",
+      "range": {
+        "startLine": 148,
+        "startChar": 10,
+        "endLine": 148,
+        "endChar": 11
+      },
+      "revId": "57de87bda54471a9738d18c1539d56ed8e574bae",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "35d24c46_8cab7762",
+        "filename": "chromium/scripts/robo_setup.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 150,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2018-09-28T19:09:42Z",
+      "side": 1,
+      "message": "This was probably supposed to be os.makedirs(), which does the same thing as the command \u0027mkdir -p\u0027. You can use \u0027os.makedirs(sdk_base, exist_ok\u003dTrue)\u0027 and skip the path test.",
+      "range": {
+        "startLine": 150,
+        "startChar": 7,
+        "endLine": 150,
+        "endChar": 12
+      },
       "revId": "57de87bda54471a9738d18c1539d56ed8e574bae",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
