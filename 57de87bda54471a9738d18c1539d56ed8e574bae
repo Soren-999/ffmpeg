@@ -126,6 +126,24 @@
     },
     {
       "key": {
+        "uuid": "ddf398cc_3a0b8564",
+        "filename": "chromium/scripts/robo_setup.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2018-09-29T00:06:43Z",
+      "side": 1,
+      "message": "Looks like you are right, gclient runs exec() to read the config file in all cases. Horrifying.",
+      "parentUuid": "edbab1db_e6d04e50",
+      "revId": "57de87bda54471a9738d18c1539d56ed8e574bae",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "d5b8f76c_d4262190",
         "filename": "chromium/scripts/robo_setup.py",
         "patchSetId": 2
