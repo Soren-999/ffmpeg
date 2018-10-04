@@ -800,3 +800,20 @@ Date:   Fri Sep 28 10:56:34 2018 -0700
  Affects: 
 libavcodec/utvideodec.c
 
+------------------------------------------------------------------
+Author: John Rummell <jrummell@chromium.org>
+Date:   Wed Oct 3 17:59:35 2018 -0700
+
+    Don't fail if media file contains both metadata and ID3v2 tags
+
+    Chrome sets AV_EF_EXPLODE so that additional parsing errors are caught.
+    However, this flag also catches the case where a file contains both metadata
+    and ID3v2 tags. Just like we skip ID3v1 tags in some places, having both
+    is not a problem. Removing the failure for Chrome.
+
+    BUG=891179
+    TEST=file in the bug plays
+
+ Affects:
+libavformat/utils.c
+

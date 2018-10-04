@@ -640,8 +640,9 @@ FF_ENABLE_DEPRECATION_WARNINGS
             level = AV_LOG_ERROR;
         av_log(s, level, "Discarding ID3 tags because more suitable tags were found.\n");
         av_dict_free(&s->internal->id3v2_meta);
-        if (s->error_recognition & AV_EF_EXPLODE)
-            return AVERROR_INVALIDDATA;
+// Removed for Chromium (http://crbug.com/891179).
+//      if (s->error_recognition & AV_EF_EXPLODE)
+//          return AVERROR_INVALIDDATA;
     }
 
     if (id3v2_extra_meta) {
