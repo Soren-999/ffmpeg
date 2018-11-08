@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4727a0ab_ff506af4",
+        "filename": "chromium/scripts/generate_gn.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 385,
+      "author": {
+        "id": 1117029
+      },
+      "writtenOn": "2018-11-08T18:18:16Z",
+      "side": 1,
+      "message": "nasm?",
+      "range": {
+        "startLine": 385,
+        "startChar": 4,
+        "endLine": 385,
+        "endChar": 16
+      },
+      "revId": "db936a442432ae185a15f1fce378c08342dff082",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
