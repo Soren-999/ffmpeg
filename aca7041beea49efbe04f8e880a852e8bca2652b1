@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "2b69d52f_07c32537",
+        "filename": "CREDITS.chromium",
+        "patchSetId": 3
+      },
+      "lineNbr": 279,
+      "author": {
+        "id": 1312654
+      },
+      "writtenOn": "2018-11-14T19:15:29Z",
+      "side": 1,
+      "message": "As I understand this diff, the CREDITS generator simply swapped the order of the two licenses rather than include something new.",
+      "parentUuid": "cbd444b1_33b74a78",
+      "revId": "aca7041beea49efbe04f8e880a852e8bca2652b1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "e448a348_0fc11f3e",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 3
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "84a29156_a67c741b",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1312654
+      },
+      "writtenOn": "2018-11-14T19:15:29Z",
+      "side": 1,
+      "message": "I haven\u0027t set up a pristine Win7 environment as described in win_cross.md, so it\u0027s possible an extra command line argument is needed during VS setup. Otherwise, everything else does work as-is.",
+      "parentUuid": "e448a348_0fc11f3e",
+      "revId": "aca7041beea49efbe04f8e880a852e8bca2652b1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "3fb61e41_5d30228c",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 3
@@ -47,6 +83,24 @@
       "writtenOn": "2018-11-14T18:52:14Z",
       "side": 1,
       "message": "? Probably you should update your clang :)",
+      "revId": "aca7041beea49efbe04f8e880a852e8bca2652b1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "476bb150_26c5bcef",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 333,
+      "author": {
+        "id": 1312654
+      },
+      "writtenOn": "2018-11-14T19:15:29Z",
+      "side": 1,
+      "message": "Ah yes, this one! I didn\u0027t have access to the Chromium internal XCode blob, so I checked a MacBook out from the hardware lab, found the last XCode version to support OSX 10.10 (XCode 6.4, unless Wikipedia successfully misinformed me :), installed it, and copied it to the path described in developer_dir. The clang version didn\u0027t match, so I \u0027up\u0027dated it to the one shipping in the latest MacOS 10.10 SDK.\n\nThis script is only for rolls, so if this doesn\u0027t match what is on dev machines (and I expect it doesn\u0027t) I will revert this line.",
+      "parentUuid": "3fb61e41_5d30228c",
       "revId": "aca7041beea49efbe04f8e880a852e8bca2652b1",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
