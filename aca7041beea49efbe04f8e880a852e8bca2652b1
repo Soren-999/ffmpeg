@@ -158,6 +158,24 @@
       "revId": "aca7041beea49efbe04f8e880a852e8bca2652b1",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2bb468b0_d40ad040",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 333,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2018-11-16T17:32:14Z",
+      "side": 1,
+      "message": "Chris should, or will soon, so he can probably verify this.",
+      "parentUuid": "95bf99cf_ed18f7f8",
+      "revId": "aca7041beea49efbe04f8e880a852e8bca2652b1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
