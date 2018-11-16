@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "e1c2ef28_5c9d2f41",
+        "filename": "CREDITS.chromium",
+        "patchSetId": 3
+      },
+      "lineNbr": 279,
+      "author": {
+        "id": 1312654
+      },
+      "writtenOn": "2018-11-16T00:11:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2b69d52f_07c32537",
+      "revId": "aca7041beea49efbe04f8e880a852e8bca2652b1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e448a348_0fc11f3e",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 3
@@ -72,6 +90,24 @@
     },
     {
       "key": {
+        "uuid": "5dd5b0ea_4526cc76",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1312654
+      },
+      "writtenOn": "2018-11-16T00:11:39Z",
+      "side": 1,
+      "message": "Bruce Dawson is working on making sure the Chromium snap of the VS environment supports this. Once that is done, ffmpeg will work with no more changes here.",
+      "parentUuid": "84a29156_a67c741b",
+      "revId": "aca7041beea49efbe04f8e880a852e8bca2652b1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3fb61e41_5d30228c",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 3
@@ -101,6 +137,24 @@
       "side": 1,
       "message": "Ah yes, this one! I didn\u0027t have access to the Chromium internal XCode blob, so I checked a MacBook out from the hardware lab, found the last XCode version to support OSX 10.10 (XCode 6.4, unless Wikipedia successfully misinformed me :), installed it, and copied it to the path described in developer_dir. The clang version didn\u0027t match, so I \u0027up\u0027dated it to the one shipping in the latest MacOS 10.10 SDK.\n\nThis script is only for rolls, so if this doesn\u0027t match what is on dev machines (and I expect it doesn\u0027t) I will revert this line.",
       "parentUuid": "3fb61e41_5d30228c",
+      "revId": "aca7041beea49efbe04f8e880a852e8bca2652b1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "95bf99cf_ed18f7f8",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 333,
+      "author": {
+        "id": 1312654
+      },
+      "writtenOn": "2018-11-16T00:11:39Z",
+      "side": 1,
+      "message": "Do you have an internal setup with the MacOS SDK pulled down? I\u0027d like to confirm what\u0027s there before I pull the change.",
+      "parentUuid": "476bb150_26c5bcef",
       "revId": "aca7041beea49efbe04f8e880a852e8bca2652b1",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
