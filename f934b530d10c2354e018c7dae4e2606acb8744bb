@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "45ed7456_f03cdb7c",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2018-11-19T23:09:16Z",
+      "side": 1,
+      "message": "i think it the formatter doesn\u0027t notice that the initial summary spans a line, here and below.",
+      "revId": "f934b530d10c2354e018c7dae4e2606acb8744bb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
