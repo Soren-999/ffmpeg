@@ -16,6 +16,24 @@
       "revId": "f934b530d10c2354e018c7dae4e2606acb8744bb",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8fce67f6_c25909df",
+        "filename": "chromium/scripts/find_patches.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2018-11-20T00:07:33Z",
+      "side": 1,
+      "message": "Ah yeah, g3 syntax is single-line description, then more detailed after line. Will fix.",
+      "parentUuid": "45ed7456_f03cdb7c",
+      "revId": "f934b530d10c2354e018c7dae4e2606acb8744bb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
