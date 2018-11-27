@@ -194,6 +194,24 @@
       "revId": "aca7041beea49efbe04f8e880a852e8bca2652b1",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a0375cdf_8d3f4f1a",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 333,
+      "author": {
+        "id": 1312654
+      },
+      "writtenOn": "2018-11-27T00:07:59Z",
+      "side": 1,
+      "message": "Thanks! I look forward to hearing what you find out.\n\nIn patch set 4 I summarily removed this because, even if necessary, it really, really doesn\u0027t fit in a Windows architecture addition CL.",
+      "parentUuid": "2bb468b0_d40ad040",
+      "revId": "aca7041beea49efbe04f8e880a852e8bca2652b1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
