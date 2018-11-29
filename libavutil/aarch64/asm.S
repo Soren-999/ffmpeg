@@ -42,6 +42,7 @@ FUNC    .endfunc
         .align          \align
     .if \export
         .global EXTERN_ASM\name
+ELF     .hidden EXTERN_ASM\name
 ELF     .type   EXTERN_ASM\name, %function
 FUNC    .func   EXTERN_ASM\name
 EXTERN_ASM\name:
