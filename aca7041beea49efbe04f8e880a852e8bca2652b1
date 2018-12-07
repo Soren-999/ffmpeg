@@ -108,6 +108,24 @@
     },
     {
       "key": {
+        "uuid": "78d55409_af8bd4fb",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2018-12-07T21:57:32Z",
+      "side": 1,
+      "message": "Can confirm, we do indeed need new arm64 tools not yet in the vs snapshot.\n\nBruce\u0027s CL to add them is here\nhttps://chromium-review.googlesource.com/c/chromium/src/+/1342814\n\nBuilding on top of that gets us further along, but the cross compile still fails because lld-link doesn\u0027t yet support arm64. Bruce is working on getting an ETA for that support.\n\nOf course, we can always give up on cross compiling for a while and go back to building on windows :(. I\u0027m looking into getting a win VM now...",
+      "parentUuid": "5dd5b0ea_4526cc76",
+      "revId": "aca7041beea49efbe04f8e880a852e8bca2652b1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "3fb61e41_5d30228c",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 3
@@ -209,6 +227,24 @@
       "side": 1,
       "message": "Thanks! I look forward to hearing what you find out.\n\nIn patch set 4 I summarily removed this because, even if necessary, it really, really doesn\u0027t fit in a Windows architecture addition CL.",
       "parentUuid": "2bb468b0_d40ad040",
+      "revId": "aca7041beea49efbe04f8e880a852e8bca2652b1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9fdb80ae_46edec0f",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 333,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2018-12-07T21:57:32Z",
+      "side": 1,
+      "message": "So no changes to mac in this CL now right?",
+      "parentUuid": "a0375cdf_8d3f4f1a",
       "revId": "aca7041beea49efbe04f8e880a852e8bca2652b1",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
