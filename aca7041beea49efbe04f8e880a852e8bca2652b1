@@ -126,6 +126,24 @@
     },
     {
       "key": {
+        "uuid": "d9c00427_aff29fd6",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1312654
+      },
+      "writtenOn": "2018-12-07T23:52:23Z",
+      "side": 1,
+      "message": "If llvm-lld is emitting \"relocation out of range\" errors, you\u0027ve gotten enough of the build out to complete cofiguration. You can run it again with --config-only and then the outputs are correct and generate_gn.py does the right thing. ffmpeg then builds fine as part of the normal Chromium build.\n\nThis is working around a real linker bug, though, so it is still a good idea to track that down.\n\nAs for adding more information here, I added a comment to Bruce\u0027s CL asking to update the Windows build instructions included here by reference in win_cross.md+windows_build_instructions.md.",
+      "parentUuid": "78d55409_af8bd4fb",
+      "revId": "aca7041beea49efbe04f8e880a852e8bca2652b1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "3fb61e41_5d30228c",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 3
@@ -248,6 +266,24 @@
       "revId": "aca7041beea49efbe04f8e880a852e8bca2652b1",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "513ae952_eb5fe0cc",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 333,
+      "author": {
+        "id": 1312654
+      },
+      "writtenOn": "2018-12-07T23:52:23Z",
+      "side": 1,
+      "message": "Yes, this line is not changed in Patchset 5.",
+      "parentUuid": "9fdb80ae_46edec0f",
+      "revId": "aca7041beea49efbe04f8e880a852e8bca2652b1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
