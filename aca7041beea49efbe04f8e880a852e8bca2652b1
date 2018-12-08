@@ -180,6 +180,24 @@
     },
     {
       "key": {
+        "uuid": "41a01754_36b11c69",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2018-12-08T19:26:14Z",
+      "side": 1,
+      "message": "Actually, looks like the windows specific files are all .h files now -- not even listed in the .gni file. So this may not be a current issue, but it\u0027s definitely been one in the past, so worth a note if we go the config only route.",
+      "parentUuid": "bb849a64_af35eaa4",
+      "revId": "aca7041beea49efbe04f8e880a852e8bca2652b1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "3fb61e41_5d30228c",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 3
