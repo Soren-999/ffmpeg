@@ -162,6 +162,24 @@
     },
     {
       "key": {
+        "uuid": "bb849a64_af35eaa4",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2018-12-08T19:19:23Z",
+      "side": 1,
+      "message": "Might just be luck that --config-only works. Windows builds normally require some windows specific files included and I\u0027d be surprised that they\u0027re included correctly for arm64 in the ffmpeg_generated.gni",
+      "parentUuid": "57ad484b_2f615518",
+      "revId": "aca7041beea49efbe04f8e880a852e8bca2652b1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "3fb61e41_5d30228c",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 3
