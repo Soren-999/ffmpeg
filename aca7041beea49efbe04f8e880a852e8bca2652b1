@@ -144,6 +144,24 @@
     },
     {
       "key": {
+        "uuid": "57ad484b_2f615518",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2018-12-08T01:22:51Z",
+      "side": 1,
+      "message": "Apologies! I see now that this is in your earlier comments.\n\nI am indeed seeing the \"relocation out of range\" errors. I don\u0027t think you want to re-run with --config-only though because the first action it takes is to wipe the existing directory, deleting all the object files you need for generate_gn later on. Also, FWICT the --config-only output is just a subset of the command without that flag, so we can just skip it entirely. \n\n\u003e fmpeg then builds fine as part of the normal Chromium build.\n\nI wasn\u0027t able to verify this using the cross compiler. Is that what you used? I\u0027m getting errors during the linking phase, though this time its all about undefined symbols. E.g.\n\nlld-link: error: \u003croot\u003e: undefined symbol: avcodec_alloc_context3\n\nThis is maybe more of the same lld-link Arm64 incompatibility issue we saw before. Perhaps this worked better when you first tried it - Bruce mentioned this cross compile hasn\u0027t always been busted. \n\nThe next step is to get my windows box back into shape to verify that this works OK when not cross compiling. Will report back Monday.",
+      "parentUuid": "d9c00427_aff29fd6",
+      "revId": "aca7041beea49efbe04f8e880a852e8bca2652b1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "3fb61e41_5d30228c",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 3
