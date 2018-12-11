@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d24477e5_8227650a",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 4734,
+      "author": {
+        "id": 1140225
+      },
+      "writtenOn": "2018-12-11T22:14:21Z",
+      "side": 1,
+      "message": "From looking at assignments to |index_entry|, this field is only assigned below, or to -1.  So on the first call, none of the fragments have an index_entry set; so the first gets set to the current nb_index_entries.  On future calls, it will be set to the first index_entry that is set, which would be less than nb_index_entries.  I don\u0027t see how the index_entry field can be larger.  Is it that elements are being removed from index_entries?  Or does index_entries get reset after the moof is parsed?",
+      "revId": "0dae3bd311f22dc7a9a70cb2545fde2395bed8d6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
