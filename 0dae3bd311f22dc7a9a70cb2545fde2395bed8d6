@@ -16,6 +16,24 @@
       "revId": "0dae3bd311f22dc7a9a70cb2545fde2395bed8d6",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d41d6bca_e1dd33b1",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 4734,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2018-12-11T22:57:47Z",
+      "side": 1,
+      "message": "See updates to CL desc. \n\n|index_entry_pos| is initially assigned to the back of the stream\u0027s index list (line 4724). then the loop looks for a place earlier in the stream\u0027s list where the entries might be inserted (l.4729)\n\nthe issues arises from having two notions of how big the list is: one in AVStream and another in the frag_stream_info from the movcontext frag index. usually the index_entry from frag_stream_info points to a valid position in the associated AVStream list. But the fuzzer produced a file that messed up the avstreams such that frag_stream_info.index_entry was out of bounds.",
+      "parentUuid": "d24477e5_8227650a",
+      "revId": "0dae3bd311f22dc7a9a70cb2545fde2395bed8d6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
