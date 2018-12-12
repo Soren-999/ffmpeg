@@ -198,6 +198,24 @@
     },
     {
       "key": {
+        "uuid": "a344b8bf_8f7aaa48",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1312654
+      },
+      "writtenOn": "2018-12-12T19:14:57Z",
+      "side": 1,
+      "message": "I might have been a bit off with the order. The problem I hit was that the failed build prevented the config file finishing steps from running, and I think --config-only doesn\u0027t wipe the OBJ folder, so full configure with build + --config-only got config files with the post-processing steps along with a full OBJ folder to build the GNI with.\n\nYes, this was cross-compiling from Ubuntu per the FFMPEG roll doc. When I ran it, though, I think the only missing symbols were the libopus symbols the doc said to expect. Note it\u0027s quite possible that I wasn\u0027t using the Chromium LLVM, but rather the nightly LLVM APT packages from apt.llvm.org to pick up some of the freshest fixes.\n\nAs Bruce mentioned on the other thread, LLVM still has a few bugs being worked out that need to be fixed before ARM64 Chromium can move forward. \u0027relocation out of range\u0027 is one of them.",
+      "parentUuid": "41a01754_36b11c69",
+      "revId": "aca7041beea49efbe04f8e880a852e8bca2652b1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "3fb61e41_5d30228c",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 3
