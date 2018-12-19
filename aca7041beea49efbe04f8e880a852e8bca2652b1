@@ -216,6 +216,24 @@
     },
     {
       "key": {
+        "uuid": "0565b428_251f553d",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2018-12-19T04:22:23Z",
+      "side": 1,
+      "message": "\u003e Actually, looks like the windows specific files are all .h files now \n\nSee my comment on the ffmpeg_generated.gni",
+      "parentUuid": "a344b8bf_8f7aaa48",
+      "revId": "aca7041beea49efbe04f8e880a852e8bca2652b1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "3fb61e41_5d30228c",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 3
@@ -356,6 +374,23 @@
       "revId": "aca7041beea49efbe04f8e880a852e8bca2652b1",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c32ec0f4_f785af6a",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 3
+      },
+      "lineNbr": 463,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2018-12-19T04:22:23Z",
+      "side": 1,
+      "message": "Note - these .c files are needed by windows arm64",
+      "revId": "aca7041beea49efbe04f8e880a852e8bca2652b1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
