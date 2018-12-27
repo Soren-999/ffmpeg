@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "da8a35eb_58e6069b",
+        "filename": "libavutil/aarch64/asm.S",
+        "patchSetId": 1
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2018-12-27T01:17:31Z",
+      "side": 0,
+      "message": "this code path is only executed when export\u003d1.  doesn\u0027t that imply the code wants to export the symbol so marking it hidden is incorrect ?",
+      "revId": "5340b1eb263ae3c59d438830ba4080cc10492201",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
