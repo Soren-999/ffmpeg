@@ -1,0 +1,498 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fec3e9c0_4acfef24",
+        "filename": "chromium/config/Chrome/android/arm-neon/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 1096,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-04T01:15:34Z",
+      "side": 1,
+      "message": "Added here:\nhttps://patchwork.ffmpeg.org/patch/10662/\n\nnever heard of it, seems likely we don\u0027t want it",
+      "range": {
+        "startLine": 1096,
+        "startChar": 8,
+        "endLine": 1096,
+        "endChar": 31
+      },
+      "revId": "a865be6749ed4150f22a2dd179c350eb3d226af8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0de8f2a6_d82419b1",
+        "filename": "chromium/config/Chrome/android/arm-neon/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 1184,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-04T01:15:34Z",
+      "side": 1,
+      "message": "not wanted at this time (still under consideration!)",
+      "range": {
+        "startLine": 1184,
+        "startChar": 8,
+        "endLine": 1184,
+        "endChar": 31
+      },
+      "revId": "a865be6749ed4150f22a2dd179c350eb3d226af8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9972f7c1_140415cb",
+        "filename": "chromium/config/Chrome/android/arm-neon/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 1489,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-04T01:15:34Z",
+      "side": 1,
+      "message": "not wanted it at this time.",
+      "revId": "a865be6749ed4150f22a2dd179c350eb3d226af8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "663ab5c0_74dc7fcb",
+        "filename": "chromium/config/Chrome/android/arm-neon/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 1766,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-04T01:15:34Z",
+      "side": 1,
+      "message": "Not wanted - for debugging ffmpeg filter graph\nhttps://ffmpeg.org/ffmpeg-filters.html#graphmonitor_002c-agraphmonitor",
+      "range": {
+        "startLine": 1766,
+        "startChar": 8,
+        "endLine": 1766,
+        "endChar": 34
+      },
+      "revId": "a865be6749ed4150f22a2dd179c350eb3d226af8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3b4d1bcf_6b4222bf",
+        "filename": "chromium/config/Chrome/android/arm-neon/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 1851,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-04T01:15:34Z",
+      "side": 1,
+      "message": "another filter we don\u0027t use\nhttps://ffmpeg.org/ffmpeg-filters.html#rgbashift",
+      "range": {
+        "startLine": 1851,
+        "startChar": 8,
+        "endLine": 1851,
+        "endChar": 31
+      },
+      "revId": "a865be6749ed4150f22a2dd179c350eb3d226af8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4aa02743_97a035d0",
+        "filename": "chromium/config/Chrome/android/arm-neon/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 1868,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-04T01:15:34Z",
+      "side": 1,
+      "message": "ditto \nhttps://ffmpeg.org/ffmpeg-filters.html#setparams-1",
+      "revId": "a865be6749ed4150f22a2dd179c350eb3d226af8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3ae58e37_794d6681",
+        "filename": "chromium/config/Chrome/android/arm-neon/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 1905,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-04T01:15:34Z",
+      "side": 1,
+      "message": "ditto \nhttps://ffmpeg.org/ffmpeg-filters.html#tpad",
+      "range": {
+        "startLine": 1905,
+        "startChar": 8,
+        "endLine": 1905,
+        "endChar": 26
+      },
+      "revId": "a865be6749ed4150f22a2dd179c350eb3d226af8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f72966f0_3c9164fd",
+        "filename": "chromium/config/Chrome/android/arm-neon/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 1917,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-04T01:15:34Z",
+      "side": 1,
+      "message": "ditto\nhttps://ffmpeg.org/ffmpeg-filters.html#vibrance",
+      "range": {
+        "startLine": 1917,
+        "startChar": 8,
+        "endLine": 1917,
+        "endChar": 30
+      },
+      "revId": "a865be6749ed4150f22a2dd179c350eb3d226af8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4df99c60_4271e9a3",
+        "filename": "chromium/config/Chrome/android/arm-neon/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 1928,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-04T01:15:34Z",
+      "side": 1,
+      "message": "ditto \nhttps://ffmpeg.org/ffmpeg-filters.html#xstack",
+      "range": {
+        "startLine": 1928,
+        "startChar": 8,
+        "endLine": 1928,
+        "endChar": 28
+      },
+      "revId": "a865be6749ed4150f22a2dd179c350eb3d226af8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ac7142f9_3db31fc9",
+        "filename": "chromium/config/Chrome/android/arm-neon/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 1930,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-04T01:15:34Z",
+      "side": 1,
+      "message": "ditto\nhttps://ffmpeg.org/ffmpeg-filters.html#yadif_005fcuda",
+      "range": {
+        "startLine": 1930,
+        "startChar": 8,
+        "endLine": 1930,
+        "endChar": 32
+      },
+      "revId": "a865be6749ed4150f22a2dd179c350eb3d226af8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "64eb42c1_134c4676",
+        "filename": "chromium/config/Chrome/android/arm-neon/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 2030,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-04T01:15:34Z",
+      "side": 1,
+      "message": "format we don\u0027t support \nhttps://www.google.com/search?q\u003ddhav+format\u0026oq\u003ddhav+format\u0026aqs\u003dchrome..69i57j0l5.1455j0j7\u0026sourceid\u003dchrome\u0026ie\u003dUTF-8",
+      "range": {
+        "startLine": 2030,
+        "startChar": 8,
+        "endLine": 2030,
+        "endChar": 27
+      },
+      "revId": "a865be6749ed4150f22a2dd179c350eb3d226af8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "dd0330d9_902cec25",
+        "filename": "chromium/config/Chrome/android/arm-neon/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 2183,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-04T01:15:34Z",
+      "side": 1,
+      "message": "ditto - unsupported format",
+      "range": {
+        "startLine": 2183,
+        "startChar": 8,
+        "endLine": 2183,
+        "endChar": 26
+      },
+      "revId": "a865be6749ed4150f22a2dd179c350eb3d226af8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5d0a1412_4699096a",
+        "filename": "chromium/config/Chrome/android/arm64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 661,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-04T01:15:34Z",
+      "side": 1,
+      "message": "Reading commit\nhttps://patchwork.ffmpeg.org/patch/10916/\n\nSeems related to framerate filter (not used by chrome)\nhttps://ffmpeg.org/ffmpeg-filters.html#framerate",
+      "range": {
+        "startLine": 661,
+        "startChar": 8,
+        "endLine": 661,
+        "endChar": 24
+      },
+      "revId": "a865be6749ed4150f22a2dd179c350eb3d226af8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b49b55ba_94d6fbc8",
+        "filename": "chromium/config/Chrome/android/arm64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 701,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-04T01:15:34Z",
+      "side": 1,
+      "message": "from https://patchwork.ffmpeg.org/patch/11095/\n\neither \"this can be useful for debugging low-level stream issues\"",
+      "range": {
+        "startLine": 701,
+        "startChar": 8,
+        "endLine": 701,
+        "endChar": 34
+      },
+      "revId": "a865be6749ed4150f22a2dd179c350eb3d226af8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "048059b9_7ef24866",
+        "filename": "chromium/config/Chrome/android/arm64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 705,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-04T01:15:34Z",
+      "side": 1,
+      "message": "same as above (from https://patchwork.ffmpeg.org/patch/11095/)",
+      "range": {
+        "startLine": 705,
+        "startChar": 8,
+        "endLine": 705,
+        "endChar": 30
+      },
+      "revId": "a865be6749ed4150f22a2dd179c350eb3d226af8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1cda6a7b_883d690d",
+        "filename": "chromium/config/Chrome/android/arm64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 1672,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-04T01:15:34Z",
+      "side": 1,
+      "message": "unwanted filter\nhttps://ffmpeg.org/ffmpeg-filters.html#sinc",
+      "range": {
+        "startLine": 1672,
+        "startChar": 8,
+        "endLine": 1672,
+        "endChar": 26
+      },
+      "revId": "a865be6749ed4150f22a2dd179c350eb3d226af8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "debf5bf1_d44af59b",
+        "filename": "chromium/config/Chrome/android/arm64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 1692,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-04T01:15:34Z",
+      "side": 1,
+      "message": "ditto",
+      "range": {
+        "startLine": 1692,
+        "startChar": 8,
+        "endLine": 1692,
+        "endChar": 32
+      },
+      "revId": "a865be6749ed4150f22a2dd179c350eb3d226af8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9a2331ce_3b5048ca",
+        "filename": "chromium/config/Chrome/android/arm64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 1694,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-04T01:15:34Z",
+      "side": 1,
+      "message": "ditto",
+      "range": {
+        "startLine": 1694,
+        "startChar": 8,
+        "endLine": 1694,
+        "endChar": 33
+      },
+      "revId": "a865be6749ed4150f22a2dd179c350eb3d226af8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "259285e1_b3da0da5",
+        "filename": "chromium/config/Chrome/android/arm64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 1719,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-04T01:15:34Z",
+      "side": 1,
+      "message": "ditto",
+      "range": {
+        "startLine": 1719,
+        "startChar": 8,
+        "endLine": 1719,
+        "endChar": 27
+      },
+      "revId": "a865be6749ed4150f22a2dd179c350eb3d226af8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "03d5cebc_3bcd3327",
+        "filename": "chromium/config/Chrome/android/arm64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 1760,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-04T01:15:34Z",
+      "side": 1,
+      "message": "ditto",
+      "range": {
+        "startLine": 1760,
+        "startChar": 8,
+        "endLine": 1760,
+        "endChar": 34
+      },
+      "revId": "a865be6749ed4150f22a2dd179c350eb3d226af8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "75db0acb_416a5b50",
+        "filename": "chromium/config/Chrome/android/arm64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 1766,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-04T01:15:34Z",
+      "side": 1,
+      "message": "ditto",
+      "range": {
+        "startLine": 1766,
+        "startChar": 8,
+        "endLine": 1766,
+        "endChar": 34
+      },
+      "revId": "a865be6749ed4150f22a2dd179c350eb3d226af8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2ffd6396_280a9131",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-04T01:15:34Z",
+      "side": 1,
+      "message": "happy new year!",
+      "range": {
+        "startLine": 1,
+        "startChar": 12,
+        "endLine": 1,
+        "endChar": 16
+      },
+      "revId": "a865be6749ed4150f22a2dd179c350eb3d226af8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
