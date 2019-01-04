@@ -594,6 +594,13 @@ def ParseOptions():
       action='store_true',
       help='Print all licenses to console.')
 
+  parser.add_option(
+      '-i',
+      '--git_file',
+      dest='git_file',
+      default=False,
+      help='Write git commands for renames to a file.')
+
   options, args = parser.parse_args()
 
   if not options.source_dir:
@@ -824,6 +831,9 @@ def FixObjectBasenameCollisions(disjoint_sets,
   known_basenames = set()
   all_renames = set()
 
+  # Set of files that have renames, but no longer collide.
+  old_renames_to_delete = set()
+
   for source_set in disjoint_sets:
     # Track needed adjustments to change when we're done with each SourceSet.
     renames = set()
@@ -871,8 +881,10 @@ def FixObjectBasenameCollisions(disjoint_sets,
   # collision is now resolved by some external/upstream change.
   for source_path in all_sources:
     if RENAME_PREFIX in source_path and source_path not in all_renames:
+      old_renames_to_delete.add(source_path)
       print 'WARNING: %s no longer collides. DELETE ME!' % source_path
 
+  return all_renames, old_renames_to_delete
 
 def UpdateCredits(sources_to_check, source_dir):
   print 'Updating ffmpeg credits...'
@@ -882,6 +894,15 @@ def UpdateCredits(sources_to_check, source_dir):
   updater.PrintStats()
   updater.WriteCredits()
 
+  all_renames, old_renames_to_delete = FixObjectBasenameCollisions(sets, source_files, FixBasenameCollision)
+def WriteGitCommands(git_filename, all_renames, old_renames_to_delete):
+  """Write a git command file that will add renames and delete old ones."""
+  with open(git_filename, 'w') as git_file:
+    git_file.write("# git commands to add all renames and delete old ones.\n")
+    for renamed_file in all_renames:
+      git_file.write("git add %s\n" % renamed_file)
+    for unrenamed_file in old_renames_to_delete:
+      git_file.write("git rm %s\n" % unrenamed_file)
 
 def main():
   options, _ = ParseOptions()
@@ -920,7 +941,9 @@ def main():
          'Are build_dir (%s) and/or source_dir (%s) options correct?' %
          (options.build_dir, options.source_dir))
 
-  FixObjectBasenameCollisions(sets, source_files, FixBasenameCollision)
+  all_renames, old_renames_to_delete = FixObjectBasenameCollisions(sets, source_files, FixBasenameCollision)
+  if options.git_file:
+    WriteGitCommands(options.git_file, all_renames, old_renames_to_delete)
 
   # Build up set of all sources and includes.
   sources_to_check = set()
