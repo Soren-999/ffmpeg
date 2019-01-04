@@ -72,7 +72,7 @@ def main(argv):
         # the gn config commit yet, we'll rebuild everything.  Consider making
         # this a separate commit after the gn configs, or (preferably) doing it
         # automatically here.
-        robo_branch.HandleAutorename(robo_configuration)
+        # robo_branch.HandleAutorename(robo_configuration)
         # Run sanity checks on the merge before we commit.
         robo_branch.CheckMerge(robo_configuration)
         # Write the config changes to help the reviewer.
