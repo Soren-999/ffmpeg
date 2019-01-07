@@ -1,0 +1,113 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e594442d_4e8743a8",
+        "filename": "chromium/config/Chrome/android/arm-neon/config.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1003189
+      },
+      "writtenOn": "2019-01-07T19:59:32Z",
+      "side": 1,
+      "message": "I assume the change from yasm to nasm is meaningful. Should this be mentioned in the commit message? Does it matter? I seem to recall the notes mention building yasm before doing the roll, so maybe that\u0027s not required anymore?",
+      "range": {
+        "startLine": 4,
+        "startChar": 908,
+        "endLine": 4,
+        "endChar": 912
+      },
+      "revId": "ab04cad4cd73b29b3a34918c42b4647b6d56e869",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0d05cd19_8cee2d91",
+        "filename": "chromium/config/Chrome/linux/ia32/config.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1003189
+      },
+      "writtenOn": "2019-01-07T19:59:32Z",
+      "side": 1,
+      "message": "Any idea what this is used for? Other than configs it\u0027s only used in x86inc.asm, but my assembler skills are rusty, and I\u0027m not sure what difference it makes.",
+      "range": {
+        "startLine": 72,
+        "startChar": 8,
+        "endLine": 72,
+        "endChar": 19
+      },
+      "revId": "ab04cad4cd73b29b3a34918c42b4647b6d56e869",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "34820400_5b2fea36",
+        "filename": "chromium/config/Chrome/linux/ia32/config.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1003189
+      },
+      "writtenOn": "2019-01-07T19:59:32Z",
+      "side": 1,
+      "message": "Does Chrome now require AVX512? Or does this simply use the extra instructions if available? Just curious why this is enabled now.",
+      "range": {
+        "startLine": 105,
+        "startChar": 8,
+        "endLine": 105,
+        "endChar": 28
+      },
+      "revId": "ab04cad4cd73b29b3a34918c42b4647b6d56e869",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a59066d0_09810f50",
+        "filename": "libavutil/avsscanf.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1003189
+      },
+      "writtenOn": "2019-01-07T19:59:32Z",
+      "side": 1,
+      "message": "nit: Look like there is a extra space at the end of this comment.",
+      "revId": "ab04cad4cd73b29b3a34918c42b4647b6d56e869",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "07c8f49b_562c8741",
+        "filename": "libavutil/avsscanf.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1003189
+      },
+      "writtenOn": "2019-01-07T19:59:32Z",
+      "side": 1,
+      "message": "Thanks for adding the Chromium reference to make it easier for the next person.",
+      "range": {
+        "startLine": 25,
+        "startChar": 3,
+        "endLine": 25,
+        "endChar": 11
+      },
+      "revId": "ab04cad4cd73b29b3a34918c42b4647b6d56e869",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
