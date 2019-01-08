@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "68cc5d8e_e428afd5",
+        "filename": "chromium/config/Chrome/android/arm-neon/config.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-08T01:47:44Z",
+      "side": 1,
+      "message": "+dale : He made the switch to nasm back in November\nhttps://chromium-review.googlesource.com/c/chromium/third_party/ffmpeg/+/1316287\n\nHis CL updates the config.asm files but doesn\u0027t change the config.h files - perhaps an oversight, but I\u0027m not sure if it would really matter? With that change we saw HAVE_CPUNOP disabled and enabling AVX512. CPUNOP appears to be a pretty meaningless thing: https://stackoverflow.com/questions/24359632/how-does-asmnop-works",
+      "parentUuid": "e594442d_4e8743a8",
+      "range": {
+        "startLine": 4,
+        "startChar": 908,
+        "endLine": 4,
+        "endChar": 912
+      },
+      "revId": "ab04cad4cd73b29b3a34918c42b4647b6d56e869",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "0d05cd19_8cee2d91",
         "filename": "chromium/config/Chrome/linux/ia32/config.h",
         "patchSetId": 3
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "ed09e676_d88b432b",
+        "filename": "chromium/config/Chrome/linux/ia32/config.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-08T01:47:44Z",
+      "side": 1,
+      "message": "See other comment",
+      "parentUuid": "0d05cd19_8cee2d91",
+      "range": {
+        "startLine": 72,
+        "startChar": 8,
+        "endLine": 72,
+        "endChar": 19
+      },
+      "revId": "ab04cad4cd73b29b3a34918c42b4647b6d56e869",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "34820400_5b2fea36",
         "filename": "chromium/config/Chrome/linux/ia32/config.h",
         "patchSetId": 3
@@ -68,6 +116,30 @@
       "revId": "ab04cad4cd73b29b3a34918c42b4647b6d56e869",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9a8cee3c_3ce301db",
+        "filename": "chromium/config/Chrome/linux/ia32/config.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-08T01:47:44Z",
+      "side": 1,
+      "message": "Not required, I believe enabled due to nasm. See earlier comment.",
+      "parentUuid": "34820400_5b2fea36",
+      "range": {
+        "startLine": 105,
+        "startChar": 8,
+        "endLine": 105,
+        "endChar": 28
+      },
+      "revId": "ab04cad4cd73b29b3a34918c42b4647b6d56e869",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -108,6 +180,48 @@
       "revId": "ab04cad4cd73b29b3a34918c42b4647b6d56e869",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "62824e71_a3be0bfa",
+        "filename": "libavutil/avsscanf.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-08T01:47:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a59066d0_09810f50",
+      "revId": "ab04cad4cd73b29b3a34918c42b4647b6d56e869",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "88bcd7f9_a518bd56",
+        "filename": "libavutil/avsscanf.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-08T01:47:44Z",
+      "side": 1,
+      "message": "Ack. You bet!",
+      "parentUuid": "07c8f49b_562c8741",
+      "range": {
+        "startLine": 25,
+        "startChar": 3,
+        "endLine": 25,
+        "endChar": 11
+      },
+      "revId": "ab04cad4cd73b29b3a34918c42b4647b6d56e869",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
