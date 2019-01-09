@@ -804,76 +804,6 @@ def FixBasenameCollision(old_path, new_path, content):
   with open(new_path, 'w') as new_file:
     new_file.write(content)
 
-
-def FixObjectBasenameCollisions(disjoint_sets,
-                                all_sources,
-                                do_rename_cb,
-                                log_renames=True):
-  """Mac libtool warns needlessly when it encounters two object files with
-  the same basename in a given static library. See more at
-  https://code.google.com/p/gyp/issues/detail?id=384#c7
-
-  Here we hack around the issue by making a new source file with a different
-  base name, and #including the original file.
-
-  If upstream changes the name such that the collision no longer exists, we
-  detect the presence of a renamed file in all_sources which is overridden and
-  warn that it should be removed."""
-
-  SourceRename = collections.namedtuple('SourceRename', 'old_path, new_path')
-  known_basenames = set()
-  all_renames = set()
-
-  for source_set in disjoint_sets:
-    # Track needed adjustments to change when we're done with each SourceSet.
-    renames = set()
-
-    for source_path in source_set.sources:
-      folder, filename = os.path.split(source_path)
-      basename, _ = os.path.splitext(filename)
-
-      # Sanity check: source set should not have any renames prior to this step.
-      if RENAME_PREFIX in basename:
-        exit('Found unexpected renamed file in SourceSet: %s' % source_path)
-
-      # Craft a new unique basename from the path of the colliding file
-      if basename in known_basenames:
-        name_parts = source_path.split(os.sep)
-        name_parts.insert(0, RENAME_PREFIX)
-        new_filename = '_'.join(name_parts)
-        new_source_path = (
-            new_filename
-            if folder == '' else os.sep.join([folder, new_filename]))
-
-        renames.add(SourceRename(source_path, new_source_path))
-      else:
-        known_basenames.add(basename)
-
-    for rename in renames:
-      if log_renames:
-        print 'Fixing basename collision: %s -> %s' % (rename.old_path,
-                                                       rename.new_path)
-      _, old_filename = os.path.split(rename.old_path)
-      _, file_extension = os.path.splitext(old_filename)
-      include_prefix = '%' if (file_extension == '.asm') else '#'
-      comment_prefix = ';' if (file_extension == '.asm') else '//'
-
-      do_rename_cb(
-          rename.old_path, rename.new_path,
-          RENAME_CONTENT.format(comment_prefix, include_prefix, old_filename))
-
-      source_set.sources.remove(rename.old_path)
-      source_set.sources.add(rename.new_path)
-      all_renames.add(rename.new_path)
-
-  # Now, with all collisions handled, walk the set of known sources and warn
-  # about any renames that were not replaced. This should indicate that an old
-  # collision is now resolved by some external/upstream change.
-  for source_path in all_sources:
-    if RENAME_PREFIX in source_path and source_path not in all_renames:
-      print 'WARNING: %s no longer collides. DELETE ME!' % source_path
-
-
 def UpdateCredits(sources_to_check, source_dir):
   print 'Updating ffmpeg credits...'
   updater = credits_updater.CreditsUpdater(source_dir)
@@ -919,8 +849,6 @@ def main():
     exit('ERROR: failed to find any source sets. ' +
          'Are build_dir (%s) and/or source_dir (%s) options correct?' %
          (options.build_dir, options.source_dir))
-
-  FixObjectBasenameCollisions(sets, source_files, FixBasenameCollision)
 
   # Build up set of all sources and includes.
   sources_to_check = set()
