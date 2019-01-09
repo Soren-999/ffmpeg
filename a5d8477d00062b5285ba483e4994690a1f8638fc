@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a9c11de5_5d2314a5",
+        "filename": "chromium/scripts/generate_gn.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 600,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-09T22:58:09Z",
+      "side": 1,
+      "message": "output_git_commands?",
+      "range": {
+        "startLine": 600,
+        "startChar": 12,
+        "endLine": 600,
+        "endChar": 20
+      },
+      "revId": "a5d8477d00062b5285ba483e4994690a1f8638fc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ce148c8d_8216b546",
+        "filename": "chromium/scripts/generate_gn.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 828,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-09T22:58:09Z",
+      "side": 1,
+      "message": "document return behavior",
+      "range": {
+        "startLine": 828,
+        "startChar": 0,
+        "endLine": 828,
+        "endChar": 36
+      },
+      "revId": "a5d8477d00062b5285ba483e4994690a1f8638fc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d47ed31c_2557f4fa",
+        "filename": "chromium/scripts/generate_gn.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 897,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-09T22:58:09Z",
+      "side": 1,
+      "message": "I think this is copy/paste error. You do this for real on line  944",
+      "range": {
+        "startLine": 897,
+        "startChar": 0,
+        "endLine": 897,
+        "endChar": 108
+      },
+      "revId": "a5d8477d00062b5285ba483e4994690a1f8638fc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8015b699_6f2b8154",
+        "filename": "chromium/scripts/generate_gn.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 901,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-09T22:58:09Z",
+      "side": 1,
+      "message": "before this line, add\ngit_file.write(\"#!/bin/sh\\n\")\n\notherwise you will get python errors running the \"call(...)\" for this script\n\n\nTraceback (most recent call last):\n  File \"./chromium/scripts/robosushi.py\", line 111, in \u003cmodule\u003e\n    main(sys.argv[1:])\n  File \"./chromium/scripts/robosushi.py\", line 77, in main\n    robo_branch.HandleAutorename(robo_configuration)\n  File \"/ssd/blink3/src/third_party/ffmpeg/chromium/scripts/robo_branch.py\", line 185, in HandleAutorename\n    if call([cfg.autorename_git_file()]):\n  File \"/usr/lib/python2.7/subprocess.py\", line 168, in call\n    return Popen(*popenargs, **kwargs).wait()\n  File \"/usr/lib/python2.7/subprocess.py\", line 390, in __init__\n    errread, errwrite)\n  File \"/usr/lib/python2.7/subprocess.py\", line 1024, in _execute_child\n    raise child_exception\nOSError: [Errno 8] Exec format error",
+      "range": {
+        "startLine": 901,
+        "startChar": 0,
+        "endLine": 901,
+        "endChar": 78
+      },
+      "revId": "a5d8477d00062b5285ba483e4994690a1f8638fc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f133c995_eb3991da",
+        "filename": "chromium/scripts/robo_build.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-09T22:58:09Z",
+      "side": 1,
+      "message": "Capital T",
+      "range": {
+        "startLine": 66,
+        "startChar": 54,
+        "endLine": 66,
+        "endChar": 58
+      },
+      "revId": "a5d8477d00062b5285ba483e4994690a1f8638fc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "88b438c2_49003d7a",
+        "filename": "chromium/scripts/robo_lib.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-09T22:58:09Z",
+      "side": 1,
+      "message": "Consider putting this in chromium/scripts and also adding it to a .gitignore file in that subdir",
+      "range": {
+        "startLine": 61,
+        "startChar": 0,
+        "endLine": 61,
+        "endChar": 53
+      },
+      "revId": "a5d8477d00062b5285ba483e4994690a1f8638fc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
