@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "78cadf90_ef8e73fb",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 7
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-11T02:33:22Z",
+      "side": 1,
+      "message": "Your GNI file appears to have generated with only the build.* artifacts for windows. This conditions typically has android, mac and windows among its || groups. I suspect you did \"bulid_ffmpeg win\", and then generate_gn.py -- which is mostly correct, but generate_gn only creates GNI entries based on the object files it finds\n\nhttps://cs.chromium.org/chromium/src/third_party/ffmpeg/chromium/scripts/generate_gn.py?rcl\u003d42bb040dde0a5e1bdb4b6d91f54297e0cc7f0977\u0026l\u003d906\n\nI generated the GNI file in PS8 by running the commands below (takes an hour or two to run on my hp z620).\n\nffmpeg/chromium/scripts/robosushi.py --setup\n\nand then\n\nffmpeg/chromium/scripts/robosushi.py --build\n\nwhich builds all plataforms. This script isn\u0027t documented publicly yet - we\u0027re incubating it - its nearly ready to replace the old manual roll steps.",
+      "range": {
+        "startLine": 17,
+        "startChar": 0,
+        "endLine": 17,
+        "endChar": 37
+      },
+      "revId": "14fef5d8f928b0a1f09f4d7c60efd28c4b430f94",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
