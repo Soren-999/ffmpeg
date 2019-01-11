@@ -22,6 +22,30 @@
       "revId": "14fef5d8f928b0a1f09f4d7c60efd28c4b430f94",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2148a281_f5ce2931",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 7
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-01-11T02:37:27Z",
+      "side": 1,
+      "message": "fixed!",
+      "parentUuid": "78cadf90_ef8e73fb",
+      "range": {
+        "startLine": 17,
+        "startChar": 0,
+        "endLine": 17,
+        "endChar": 37
+      },
+      "revId": "14fef5d8f928b0a1f09f4d7c60efd28c4b430f94",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
