@@ -144,7 +144,7 @@ def FetchMacSDK(robo_configuration):
   """Download the 10.10 MacOSX sdk."""
   log("Installing Mac OSX sdk")
   robo_configuration.chdir_to_chrome_src()
-  sdk_base = "build/win_files/Xcode.app"
+  sdk_base = "build/mac_files/Xcode.app"
   if not os.path.exists(sdk_base):
     os.makedirs(sdk_base)
   os.chdir(sdk_base)
