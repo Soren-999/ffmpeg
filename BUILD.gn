@@ -6,6 +6,7 @@ import("ffmpeg_options.gni")
 import("ffmpeg_generated.gni")
 
 import("//build/buildflag_header.gni")
+import("//build/config/compiler/compiler.gni")
 import("//build/config/sanitizers/sanitizers.gni")
 
 # Path to platform configuration files.
@@ -17,6 +18,15 @@ has_nasm_deps =
     (current_cpu == "x86" || current_cpu == "x64") && os_config != "linux-noasm"
 if (has_nasm_deps) {
   import("//third_party/nasm/nasm_assemble.gni")
+
+  # x86inc.asm just drops the PIC flag on the floor when compiling for x86 and
+  # unfortunately all of its assembly code assumes that, so there are cascading
+  # failures when forcing PIC on. Thus, disable the warning about text relocs
+  # when building in certain configurations.
+  config("fix_textrels") {
+    ldflags = [ "-Wl,-z,notext" ]
+  }
+
   nasm_assemble("ffmpeg_nasm") {
     sources = ffmpeg_asm_sources
 
@@ -52,6 +62,10 @@ if (has_nasm_deps) {
       # Necessary to ensure symbols end up with a _ prefix; added by
       # yasm_assemble.gni for Windows, but not Mac.
       defines += [ "PREFIX" ]
+    }
+
+    if (use_lld && target_cpu == "x86") {
+      all_dependent_configs = [ ":fix_textrels" ]
     }
   }
 }
@@ -246,10 +260,14 @@ target(link_target_type, "ffmpeg_internal") {
   # Windows builds can't compile without EBP because we can't omit frame
   # pointers like we do on posix.
   if (target_cpu == "x86") {
-    if (using_sanitizer || is_win) {
+    if (using_sanitizer || is_win || use_lld) {
       defines += [ "HAVE_EBP_AVAILABLE=0" ]
     } else {
       defines += [ "HAVE_EBP_AVAILABLE=1" ]
+    }
+
+    if (use_lld) {
+      defines += [ "BROKEN_RELOCATIONS=1" ]
     }
   }
 
