@@ -22,6 +22,30 @@
       "revId": "d70b360e4f94d1ee7be1d9520b93f746f203f35e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b91e7d71_9669e52d",
+        "filename": "README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2019-02-22T00:28:13Z",
+      "side": 0,
+      "message": "No I just manually did it after the PRESUBMIT reminded me :)",
+      "parentUuid": "7fe00466_d25f8457",
+      "range": {
+        "startLine": 6,
+        "startChar": 63,
+        "endLine": 6,
+        "endChar": 67
+      },
+      "revId": "d70b360e4f94d1ee7be1d9520b93f746f203f35e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
