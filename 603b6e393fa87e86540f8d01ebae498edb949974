@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "deee1a57_206026a1",
+        "filename": "CREDITS.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 456,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-04-01T21:56:07Z",
+      "side": 1,
+      "message": "can you file a bug to sort on file name before generating credits?",
+      "range": {
+        "startLine": 456,
+        "startChar": 0,
+        "endLine": 456,
+        "endChar": 41
+      },
+      "revId": "603b6e393fa87e86540f8d01ebae498edb949974",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "14072567_8048ffef",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-04-01T21:56:07Z",
+      "side": 1,
+      "message": "For posterity, we found libndi stuff has been removed.",
+      "revId": "603b6e393fa87e86540f8d01ebae498edb949974",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "83ef48b3_3e45616e",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-04-01T21:56:07Z",
+      "side": 1,
+      "message": "For posterity, we don\u0027t know how this was ever in the other place, but it seems more correct here given structure of build_ffmpeg.py (alongside the other common parsers like opus, vorbis, etc). Namely we want this file included on android and it seems not to have been prior to your CL.",
+      "range": {
+        "startLine": 93,
+        "startChar": 0,
+        "endLine": 93,
+        "endChar": 30
+      },
+      "revId": "603b6e393fa87e86540f8d01ebae498edb949974",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
