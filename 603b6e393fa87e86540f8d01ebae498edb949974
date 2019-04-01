@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "de88dc3a_def515f5",
+        "filename": "CREDITS.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 456,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2019-04-01T22:05:14Z",
+      "side": 1,
+      "message": "Filed issue 948355.",
+      "parentUuid": "deee1a57_206026a1",
+      "range": {
+        "startLine": 456,
+        "startChar": 0,
+        "endLine": 456,
+        "endChar": 41
+      },
+      "revId": "603b6e393fa87e86540f8d01ebae498edb949974",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "14072567_8048ffef",
         "filename": "chromium/patches/config_flag_changes.txt",
         "patchSetId": 1
