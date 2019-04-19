@@ -46,6 +46,30 @@
       "revId": "7c2e9774a67172ad99b2f049451750275789a811",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9d6839be_ad4089a4",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 7907,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-04-19T20:43:17Z",
+      "side": 1,
+      "message": "Understood. See what you can dig up, but genreally it fixes the issue and its what Michael proposed so its fine, at least incrementally (see what happens upstream).",
+      "parentUuid": "a3577e97_1348f366",
+      "range": {
+        "startLine": 7907,
+        "startChar": 0,
+        "endLine": 7907,
+        "endChar": 26
+      },
+      "revId": "7c2e9774a67172ad99b2f049451750275789a811",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
