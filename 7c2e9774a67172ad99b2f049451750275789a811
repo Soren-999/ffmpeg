@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "484c31b1_0ed75f0b",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 7907,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2019-04-19T20:19:23Z",
+      "side": 1,
+      "message": "I\u0027m fine with it, but you could go further by whiping out the stsc_count if chunk_count is zero. Even better, we could avoid setting stsc_count (and log a warning) if chunk_count is zero.",
+      "range": {
+        "startLine": 7907,
+        "startChar": 0,
+        "endLine": 7907,
+        "endChar": 26
+      },
+      "revId": "7c2e9774a67172ad99b2f049451750275789a811",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
