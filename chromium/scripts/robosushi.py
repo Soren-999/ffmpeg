@@ -6,14 +6,14 @@
 #
 # Set up everything for the roll.
 #
-# --prompt: require user input before taking any action.  Use in conjunction
-#           with (before) other options.
-# --setup:  set up the host to do a roll.  Idempotent, but probably doesn't need
-#           to be run more than once in a while.
-# --test:   configure ffmpeg for the host machine, and try running media unit
-#           tests and the ffmpeg regression tests.
-# --build:  build ffmpeg configs for all platforms, then generate gn config.
-# --all:    do everything.  Right now, this is the same as "--test --build".
+# --prompt:     require user input before taking any action.  Use in conjunction
+#               with (before) other options.
+# --setup:      set up the host to do a roll.  Idempotent, but probably doesn't
+#               need to be run more than once in a while.
+# --auto-merge: do the merge.  Requires --setup to be run first.
+# --test:       configure ffmpeg for the host machine, and try running media
+#               unit tests and the ffmpeg regression tests.
+# --build-gn:   build ffmpeg configs for all platforms, then generate gn config.
 
 import getopt
 import os
@@ -21,6 +21,7 @@ import sys
 
 import robo_branch
 from robo_lib import log
+from robo_lib import UserInstructions
 import robo_lib
 import robo_build
 import robo_setup
@@ -30,7 +31,7 @@ def main(argv):
   robo_configuration.chdir_to_ffmpeg_home();
 
   parsed, remaining = getopt.getopt(argv, "",
-          ["prompt", "setup", "test", "build", "auto-merge"])
+          ["prompt", "setup", "test", "build-gn", "patches", "auto-merge"])
 
   for opt, arg in parsed:
     if opt == "--prompt":
@@ -40,12 +41,21 @@ def main(argv):
       robo_setup.EnsureToolchains(robo_configuration)
       robo_setup.EnsureASANDirWorks(robo_configuration)
       robo_setup.EnsureChromiumNasm(robo_configuration)
+      robo_branch.EnsureUpstreamRemote(robo_configuration)
     elif opt == "--test":
       robo_build.BuildAndImportFFmpegConfigForHost(robo_configuration)
       robo_build.RunTests(robo_configuration)
-    elif opt == "--build":
+    elif opt == "--build-gn":
       # Unconditionally build all the configs and import them.
       robo_build.BuildAndImportAllFFmpegConfigs(robo_configuration)
+    elif opt == "--patches":
+      # To be run after committing a local change to fix the tests.
+      if not robo_branch.IsWorkingDirectoryClean():
+        raise UserInstructions(
+                    "Working directory must be clean to generate patches file")
+      robo_branch.WritePatchesReadme(robo_configuration)
+      robo_branch.AddAndCommit(robo_configuration,
+                               robo_configuration.patches_commit_title())
     elif opt == "--auto-merge":
       # Start a branch (if needed), merge (if needed), and try to verify it.
       # TODO: Verify that the working directory is clean.
@@ -96,6 +106,8 @@ def main(argv):
       # Run the tests.  Note that this will re-run ninja from chromium/src,
       # which will rebuild any changed ffmpeg sources as it normally would.
       robo_build.RunTests(robo_configuration)
+      # TODO: If the tests fail, and this is a manual roll, then the right thing
+      # to do is to upload the gn config / patches for review and land it.
 
       # TODO: Start a fake deps roll.  To do this, we would:
       # Create new remote branch from the current remote sushi branch.
