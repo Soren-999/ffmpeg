@@ -6,6 +6,7 @@ import("ffmpeg_options.gni")
 import("ffmpeg_generated.gni")
 
 import("//build/buildflag_header.gni")
++import("//build/config/android/config.gni")
 import("//build/config/sanitizers/sanitizers.gni")
 
 # Path to platform configuration files.
@@ -253,7 +254,7 @@ target(link_target_type, "ffmpeg_internal") {
     }
   }
 
-  if (is_posix || is_fuchsia) {
+  if (is_fuchsia || (is_posix && (!is_android || !use_call_graph))) {
     # Remove default stack frames config so we can force -fomit-frame-pointer.
     configs -= [ "//build/config/compiler:default_stack_frames" ]
 
