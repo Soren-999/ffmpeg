@@ -33,6 +33,24 @@
       "revId": "ca6a78b92a6cd4657641a69f425af033f08de63b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8dbe8d3f_81b7dd13",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 269,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2019-05-01T18:40:31Z",
+      "side": 1,
+      "message": "It\u0027s in the target_cpu\u003d\u003d\"x86\" block. Sure will add some clarifying comments.",
+      "parentUuid": "4324b6af_ae5bc91f",
+      "revId": "ca6a78b92a6cd4657641a69f425af033f08de63b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
