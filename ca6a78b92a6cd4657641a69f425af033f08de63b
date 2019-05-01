@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a1189122_cbfc59f6",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2019-05-01T18:38:11Z",
+      "side": 1,
+      "message": "As discussed on email, it\u0027d be nice to file a bug upstream that mentions that notext is needed to link ffmpeg (and that it happens to be on by default in gold, but isn\u0027t in lld).",
+      "revId": "ca6a78b92a6cd4657641a69f425af033f08de63b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4324b6af_ae5bc91f",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 269,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2019-05-01T18:38:11Z",
+      "side": 1,
+      "message": "Should all these down here be 32-bit only too?\n\nBROKEN_RELOCATIONS sounds like ffmpeg thinks the linker is doing something wrong, but it sounds like that\u0027s not actually the case. Maybe mention in the to-be-filed bug that this needs to be defined to (and why)",
+      "revId": "ca6a78b92a6cd4657641a69f425af033f08de63b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
