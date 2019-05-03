@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b00d11bf_e1cba7c4",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 281,
+      "author": {
+        "id": 1002182
+      },
+      "writtenOn": "2019-05-03T15:36:10Z",
+      "side": 1,
+      "message": "Where is this declared? I can\u0027t find it in code search.\n\nDo we care about the value of |use_call_graph| on fuchsia?\n\nThe current double negative is a bit hard to read, how about:\nif (is_fuchsia || (is_posix \u0026\u0026 !(is_android \u0026\u0026 use_call_graph)))",
+      "range": {
+        "startLine": 281,
+        "startChar": 50,
+        "endLine": 281,
+        "endChar": 64
+      },
+      "revId": "e6e3dbeec8fc04d07ea9b7d996399b4878c98fd7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
