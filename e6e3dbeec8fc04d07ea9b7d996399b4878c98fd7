@@ -22,6 +22,30 @@
       "revId": "e6e3dbeec8fc04d07ea9b7d996399b4878c98fd7",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b77a18a4_e69dd6a1",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 281,
+      "author": {
+        "id": 1318492
+      },
+      "writtenOn": "2019-05-06T15:35:39Z",
+      "side": 1,
+      "message": "It is declared in \nbuild/config/android/abi.gni\nuse_call_graph can only be enabled on Android, so we don\u0027t care for any other platform.\n\nI agree, It is more readable this way, will do it!\n\nI am not sure if I did this the right way, I created a separate checkout and used:\n git clone https://chromium.googlesource.com/chromium/third_party/ffmpeg\n\nI can\u0027t see submit to CQ though.\n\nThanks!",
+      "parentUuid": "b00d11bf_e1cba7c4",
+      "range": {
+        "startLine": 281,
+        "startChar": 50,
+        "endLine": 281,
+        "endChar": 64
+      },
+      "revId": "e6e3dbeec8fc04d07ea9b7d996399b4878c98fd7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
