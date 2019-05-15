@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ddabeca5_21f19b80",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 281,
+      "author": {
+        "id": 1002182
+      },
+      "writtenOn": "2019-05-15T13:21:19Z",
+      "side": 1,
+      "message": "So previously |use_call_graph| is conditioned on |is_android|. Now we don\u0027t care about Android?",
+      "revId": "dfb71bc2158591b938c50c478cc80163b989def3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cf0a7303_c822dd09",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 289,
+      "author": {
+        "id": 1002182
+      },
+      "writtenOn": "2019-05-15T13:21:19Z",
+      "side": 1,
+      "message": "nit: move this to line 297 so conditional flags are after general flags.",
+      "revId": "dfb71bc2158591b938c50c478cc80163b989def3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
