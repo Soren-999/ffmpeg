@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "e16cc3f4_3245a8c0",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 281,
+      "author": {
+        "id": 1002182
+      },
+      "writtenOn": "2019-05-15T15:41:42Z",
+      "side": 1,
+      "message": "I see, that makes sense.",
+      "parentUuid": "6b1b88c3_10c0c7ce",
+      "revId": "dfb71bc2158591b938c50c478cc80163b989def3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "cf0a7303_c822dd09",
         "filename": "BUILD.gn",
         "patchSetId": 1
