@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "6b1b88c3_10c0c7ce",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 281,
+      "author": {
+        "id": 1318492
+      },
+      "writtenOn": "2019-05-15T14:36:26Z",
+      "side": 1,
+      "message": "The reason for this change, we get a failure if chrome is branded as DHAVE_VFP_ARGS in line 307 would not be defined.\n\nI should add is_android because use_call_graph is defined in src/build/config/android/abi.gni which is only included in compiler.gni if |is_android|. It would cause errors if the target is not android, right ?",
+      "parentUuid": "ddabeca5_21f19b80",
+      "revId": "dfb71bc2158591b938c50c478cc80163b989def3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "cf0a7303_c822dd09",
         "filename": "BUILD.gn",
         "patchSetId": 1
@@ -33,6 +51,24 @@
       "revId": "dfb71bc2158591b938c50c478cc80163b989def3",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bffe9804_45c6b6e4",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 289,
+      "author": {
+        "id": 1318492
+      },
+      "writtenOn": "2019-05-15T14:36:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cf0a7303_c822dd09",
+      "revId": "dfb71bc2158591b938c50c478cc80163b989def3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
