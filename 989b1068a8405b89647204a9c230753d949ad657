@@ -1,0 +1,192 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2cb6a102_bfae691a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2019-05-22T17:05:44Z",
+      "side": 1,
+      "message": "please wrap the description to 70 characters.",
+      "revId": "989b1068a8405b89647204a9c230753d949ad657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bb10eb5a_8f35d82d",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 412,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2019-05-22T17:05:44Z",
+      "side": 1,
+      "message": "what happens without this?",
+      "revId": "989b1068a8405b89647204a9c230753d949ad657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bb2efd62_9fe51495",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2019-05-22T17:05:44Z",
+      "side": 1,
+      "message": "please add a short explanation for why it\u0027s not in the \u0027all\u0027 target.",
+      "range": {
+        "startLine": 46,
+        "startChar": 0,
+        "endLine": 46,
+        "endChar": 40
+      },
+      "revId": "989b1068a8405b89647204a9c230753d949ad657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2b3e256a_2457ad7a",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2019-05-22T17:05:44Z",
+      "side": 1,
+      "message": "nit: must",
+      "range": {
+        "startLine": 103,
+        "startChar": 15,
+        "endLine": 103,
+        "endChar": 18
+      },
+      "revId": "989b1068a8405b89647204a9c230753d949ad657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bbcacf9b_acb4945f",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 496,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2019-05-22T17:05:44Z",
+      "side": 1,
+      "message": "nit: please wrap to 80 columns, here and elsewhere.",
+      "revId": "989b1068a8405b89647204a9c230753d949ad657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6d9bcd59_c5eec420",
+        "filename": "chromium/scripts/copy_config.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2019-05-22T17:05:44Z",
+      "side": 1,
+      "message": "please add a comment about what win-msvc is, since it\u0027s handled specially elsewhere.",
+      "revId": "989b1068a8405b89647204a9c230753d949ad657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a7efd348_fd821757",
+        "filename": "chromium/scripts/generate_gn.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2019-05-22T17:05:44Z",
+      "side": 1,
+      "message": "is this \u0027s\u0027 intentional?",
+      "range": {
+        "startLine": 50,
+        "startChar": 25,
+        "endLine": 50,
+        "endChar": 26
+      },
+      "revId": "989b1068a8405b89647204a9c230753d949ad657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8c25351a_70b90264",
+        "filename": "chromium/scripts/generate_gn.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2019-05-22T17:05:44Z",
+      "side": 1,
+      "message": "please add a comment to describe how COMMUNITY_SUPPORT_MATRIX differs from SUPPORT_MATRIX.  it won\u0027t be clear outside of this cl.",
+      "revId": "989b1068a8405b89647204a9c230753d949ad657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "27dbd77e_ff2054ca",
+        "filename": "chromium/scripts/generate_gn.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 845,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2019-05-22T17:05:44Z",
+      "side": 1,
+      "message": "there are lots of changes here.  it\u0027ll take me a bit longer to review them.",
+      "revId": "989b1068a8405b89647204a9c230753d949ad657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "eeb31ab1_14df558f",
+        "filename": "configure",
+        "patchSetId": 1
+      },
+      "lineNbr": 5319,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2019-05-22T17:05:44Z",
+      "side": 1,
+      "message": "please add a comment that (a) notes that this is a local chromium change, and (b) explains what it does.  when we do the roll, somebody might need to resolve conflicts from upstream, and comments near our changes are very helpful.",
+      "revId": "989b1068a8405b89647204a9c230753d949ad657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
