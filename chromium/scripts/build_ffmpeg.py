@@ -40,7 +40,12 @@ ARCH_MAP = {
     ],
     'mac': ['x64'],
     'win': ['ia32', 'x64', 'arm64'],
+    'win-msvc': ['ia32', 'x64'],
 }
+
+# TARGET_OS entries which are not supported by default. They're maintained in
+# best-effort manner "by the community". These are not part of 'all' target.
+COMMUNITY_SUPPORTED_TARGET_OS = ['win-msvc']
 
 USAGE_BEGIN = """Usage: %prog TARGET_OS TARGET_ARCH [options] -- [configure_args]"""
 USAGE_END = """
@@ -48,6 +53,7 @@ Valid combinations are android     [%(android)s]
                        linux       [%(linux)s]
                        mac         [%(mac)s]
                        win         [%(win)s]
+                       win-msvc    [%(win-msvc)s]
 
 If no target architecture is specified all will be built.
 
@@ -91,8 +97,13 @@ Platform specific build notes:
 
     Building on Windows also requires some additional Cygwin packages plus a
     wrapper script for converting Cygwin paths to DOS paths.
-      - Add these packages at install time: diffutils, nasm, make, python.
+      - Add these packages at install time: diffutils, nasm, make, python2.
       - Copy chromium/scripts/cygwin-wrapper to /usr/local/bin
+
+  win-msvc:
+    The script must be run under Windows.
+    The script will use MSVC.
+    Follow instructions in section 'win'.
 
 Resulting binaries will be placed in:
   build.TARGET_ARCH.TARGET_OS/Chrome/out/
@@ -139,7 +150,7 @@ def GetDsoName(target_os, dso_name, dso_version):
     return 'lib%s.so.%s' % (dso_name, dso_version)
   elif target_os == 'mac':
     return 'lib%s.%s.dylib' % (dso_name, dso_version)
-  elif target_os == 'win':
+  elif target_os in ('win', 'win-msvc'):
     return '%s-%s.dll' % (dso_name, dso_version)
   else:
     raise ValueError('Unexpected target_os %s' % target_os)
@@ -375,7 +386,7 @@ def BuildFFmpeg(target_os, target_arch, host_os, host_arch, parallel_jobs,
 
   # Turn off bcrypt, since we don't have it on Windows builders, but it does
   # get detected when cross-compiling.
-  if target_os == 'win':
+  if target_os in ('win', 'win-msvc'):
     pre_make_rewrites += [
         (r'(#define HAVE_BCRYPT [01])',
          r'#define HAVE_BCRYPT 0')
@@ -396,7 +407,7 @@ def BuildFFmpeg(target_os, target_arch, host_os, host_arch, parallel_jobs,
   # This is especially useful here to avoid having to build a local libopus for
   # windows. We munge the output of configure here to avoid this LDFLAGS setting
   # triggering mis-detection during configure execution.
-  if target_os == 'win':
+  if target_os in ('win', 'win-msvc'):
     RewriteFile(
         os.path.join(config_dir, 'ffbuild/config.mak'), [(r'(LDFLAGS=.*)',
         r'\1 -FORCE:UNRESOLVED')])
@@ -418,7 +429,7 @@ def BuildFFmpeg(target_os, target_arch, host_os, host_arch, parallel_jobs,
         r'LD=' + os.path.join(SCRIPTS_DIR, 'fake_linker.py'))])
 
   if target_os in (host_os, host_os + '-noasm', 'android',
-                   'win', 'mac') and not config_only:
+                   'win', 'win-msvc', 'mac') and not config_only:
     libraries = [
         os.path.join('libavcodec', GetDsoName(target_os, 'avcodec', 58)),
         os.path.join('libavformat', GetDsoName(target_os, 'avformat', 58)),
@@ -483,7 +494,8 @@ def main(argv):
   configure_args = args[2:]
 
 
-  if target_os not in ('android', 'linux', 'linux-noasm', 'mac', 'win', 'all'):
+  if target_os not in ('android', 'linux', 'linux-noasm', 'mac', 'win',
+                       'win-msvc', 'all'):
     parser.print_help()
     return 1
 
@@ -501,7 +513,8 @@ def main(argv):
     return 1
 
   for os in ARCH_MAP.keys():
-    if os != target_os and target_os != 'all':
+    if os != target_os and (target_os != 'all' or
+                            os in COMMUNITY_SUPPORTED_TARGET_OS):
       continue
     for arch in ARCH_MAP[os]:
       if target_arch and arch != target_arch:
@@ -826,7 +839,7 @@ def ConfigureAndBuild(target_arch, target_os, host_os, host_arch, parallel_jobs,
           file=sys.stderr)
 
   # Should be run on Windows.
-  if target_os == 'win':
+  if target_os in ('win', 'win-msvc'):
     configure_flags['Common'].extend([
         '--toolchain=msvc',
         '--extra-cflags=-I' + os.path.join(FFMPEG_DIR, 'chromium/include/win'),

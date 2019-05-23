@@ -47,7 +47,7 @@ COPYRIGHT = """# Copyright %d The Chromium Authors. All rights reserved.
     datetime.datetime.now().year)
 
 GN_HEADER = """import("//build/config/arm.gni")
-import("ffmpeg_options.gni")
+import("%(options_prefix)sffmpeg_options.gni")
 
 # Declare empty versions of each variable for easier +=ing later.
 ffmpeg_c_sources = []
@@ -75,6 +75,13 @@ GN_SOURCE_END = """]
 
 # Controls conditional stanza generation.
 Attr = enum('ARCHITECTURE', 'TARGET', 'PLATFORM')
+
+# The support matrix defines the canonical upstream build variants that will be
+# used to generate the canonical ffmpeg gn build rules for various officially
+# supported gn build configurations. To generate a correct set of canonical gn
+# build rules, the current directory must contain upstream build result
+# directory for every expected upstream build variant. These upstream build
+# variant result directories are generated with build_ffmpeg.py.
 SUPPORT_MATRIX = {
     Attr.ARCHITECTURE:
         set(['ia32', 'x64', 'arm', 'arm64', 'arm-neon', 'mipsel', 'mips64el']),
@@ -82,6 +89,29 @@ SUPPORT_MATRIX = {
         set(['Chromium', 'Chrome', 'ChromeOS']),
     Attr.PLATFORM:
         set(['android', 'linux', 'win', 'mac'])
+}
+
+# The community support matrix defines supplementary upstream build variants
+# that are used to generate supplemental ffmpeg gn build rules for various
+# supplemental gn build configurations. These are supported "by the
+# community". These supplemental gn build rules do not affect the canonical gn
+# build rules in any way, and can be updated independent of the canonical gn
+# build rules. To update one or more of these, only the specific upstream build
+# variant directories are needed. These upstream build variant result
+# directories are generated with build_ffmpeg.py. When using these supplemental
+# gn build rules, the client is expected also to use the build-specific
+# CREDITS.chromium file. Note: When run without the official set of upstream
+# build variant directories, the suggestions done by the tool for deleting
+# renamed files are inaccurate. The tool cannot resolve all needed files for the
+# official gn build rules when a supplemental build rules are updated
+# individually.
+COMMUNITY_SUPPORT_MATRIX = {
+    Attr.ARCHITECTURE:
+        set(['ia32', 'x64']),
+    Attr.TARGET:
+        set(['Chromium', 'Chrome']),
+    Attr.PLATFORM:
+        set(['win-msvc'])
 }
 
 
@@ -336,6 +366,8 @@ class SourceSet(object):
         platform_condition = None
       elif condition.PLATFORM == 'linux':
         platform_condition = 'use_linux_config'
+      elif condition.PLATFORM == 'win-msvc':
+        platform_condition = '(is_win && !is_clang)'
       else:
         platform_condition = 'is_%s' % condition.PLATFORM
 
@@ -616,9 +648,9 @@ def ParseOptions():
   return options, args
 
 
-def WriteGn(fd, disjoint_sets):
+def WriteGn(fd, disjoint_sets, options_prefix=''):
   fd.write(COPYRIGHT)
-  fd.write(GN_HEADER)
+  fd.write(GN_HEADER % {'options_prefix': options_prefix})
 
   # Generate conditional stanza for each disjoint source set.
   for s in reversed(disjoint_sets):
@@ -777,7 +809,7 @@ def CheckLicensesForSources(sources, source_dir, print_licenses):
     exit('Could not find licensecheck.pl: ' + str(licensecheck_path))
 
   check_process = subprocess.Popen(
-      [licensecheck_path, '-m', '-l', '100'] +
+      ['python', licensecheck_path, '-m', '-l', '100'] +
       [os.path.abspath(s) for s in sources],
       stdout=subprocess.PIPE,
       stderr=subprocess.PIPE)
@@ -808,7 +840,7 @@ def CheckLicensesForStaticLinking(sources_to_check, source_dir, print_licenses):
 
 
 def FixBasenameCollision(old_path, new_path, content):
-  with open(new_path, 'w') as new_file:
+  with open(new_path, 'wb') as new_file:
     new_file.write(content)
 
 
@@ -826,59 +858,83 @@ def FixObjectBasenameCollisions(disjoint_sets,
   If upstream changes the name such that the collision no longer exists, we
   detect the presence of a renamed file in all_sources which is overridden and
   warn that it should be removed.
-  
+
   This will return a tuple of two sets.  The first is a list of all currently
   renamed files, in their renamed form.  The second is a list of renamed files
   that we have in the working directory, but no longer need."""
 
-  SourceRename = collections.namedtuple('SourceRename', 'old_path, new_path')
-  known_basenames = set()
-  all_renames = set()
+  def GetRenameSourcePath(source_path):
+    """Returns a new unique basename from the path of the colliding file.
+    """
+    folder, _ = os.path.split(source_path)
+    name_parts = source_path.split(os.sep)
+    name_parts.insert(0, RENAME_PREFIX)
+    new_filename = '_'.join(name_parts)
+    return new_filename if folder == '' else os.path.join(folder, new_filename)
+
+  ObjectFileSource = collections.namedtuple(
+    'ObjectFileSource',
+    'has_rename, source_path, rename_source_path, source_set')
+
+  def ObjectFileSourceConflictSortKey(object_file_source):
+    return (object_file_source.has_rename)
 
   # Set of files that have renames, but no longer collide.
   old_renames_to_delete = set()
+
+  all_renames = set()
+
+  # Track str(basename) -> list(ObjectFileSource).
+  known_basenames = {}
 
   for source_set in disjoint_sets:
     # Track needed adjustments to change when we're done with each SourceSet.
     renames = set()
 
     for source_path in source_set.sources:
-      folder, filename = os.path.split(source_path)
-      basename, _ = os.path.splitext(filename)
+      basename, _ = os.path.splitext(os.path.basename(source_path))
 
       # Sanity check: source set should not have any renames prior to this step.
       if RENAME_PREFIX in basename:
         exit('Found unexpected renamed file in SourceSet: %s' % source_path)
 
-      # Craft a new unique basename from the path of the colliding file
+      rename_source_path = GetRenameSourcePath(source_path)
+      entry = ObjectFileSource(os.path.exists(rename_source_path),
+                               source_path,
+                               rename_source_path,
+                               source_set)
       if basename in known_basenames:
-        name_parts = source_path.split(os.sep)
-        name_parts.insert(0, RENAME_PREFIX)
-        new_filename = '_'.join(name_parts)
-        new_source_path = (
-            new_filename
-            if folder == '' else os.sep.join([folder, new_filename]))
-
-        renames.add(SourceRename(source_path, new_source_path))
+        known_basenames[basename].append(entry)
       else:
-        known_basenames.add(basename)
+        known_basenames[basename] = [entry]
 
-    for rename in renames:
+  for basename, object_file_sources in known_basenames.iteritems():
+    if len(object_file_sources) == 1:
+      continue
+    # First element is not renamed, it produces an object file with the
+    # original basename.
+    # Other elements conflict with the first element and must use the
+    # renamed basename.
+    # Sort due to a) get non-renames first b) get a deterministic list
+    # The order is defined by order of |disjoint_sets|, so the key function
+    # is currently a bit terse.
+    for conflict in sorted(object_file_sources,
+                           key=ObjectFileSourceConflictSortKey)[1:]:
+      conflict.source_set.sources.remove(conflict.source_path)
+      conflict.source_set.sources.add(conflict.rename_source_path)
+      all_renames.add(conflict.rename_source_path)
+      if conflict.has_rename:
+        continue
       if log_renames:
-        print 'Fixing basename collision: %s -> %s' % (rename.old_path,
-                                                       rename.new_path)
-      _, old_filename = os.path.split(rename.old_path)
+        print 'Fixing basename collision: %s -> %s' % (
+          conflict.source_path, conflict.rename_source_path)
+      _, old_filename = os.path.split(conflict.source_path)
       _, file_extension = os.path.splitext(old_filename)
       include_prefix = '%' if (file_extension == '.asm') else '#'
       comment_prefix = ';' if (file_extension == '.asm') else '//'
-
       do_rename_cb(
-          rename.old_path, rename.new_path,
-          RENAME_CONTENT.format(comment_prefix, include_prefix, old_filename))
-
-      source_set.sources.remove(rename.old_path)
-      source_set.sources.add(rename.new_path)
-      all_renames.add(rename.new_path)
+        conflict.source_path, conflict.rename_source_path,
+        RENAME_CONTENT.format(comment_prefix, include_prefix, old_filename))
 
   # Now, with all collisions handled, walk the set of known sources and warn
   # about any renames that were not replaced. This should indicate that an old
@@ -890,9 +946,9 @@ def FixObjectBasenameCollisions(disjoint_sets,
 
   return all_renames, old_renames_to_delete
 
-def UpdateCredits(sources_to_check, source_dir):
+def UpdateCredits(sources_to_check, source_dir, credits_file=None):
   print 'Updating ffmpeg credits...'
-  updater = credits_updater.CreditsUpdater(source_dir)
+  updater = credits_updater.CreditsUpdater(source_dir, credits_file)
   for source_name in sources_to_check:
     updater.ProcessFile(source_name)
   updater.PrintStats()
@@ -900,7 +956,7 @@ def UpdateCredits(sources_to_check, source_dir):
 
 def WriteGitCommands(filename, all_renames, old_renames_to_delete):
   """Write a shell script that will add renames and delete old ones."""
-  with open(filename, 'w') as git_file:
+  with open(filename, 'wb') as git_file:
     git_file.write("#!/bin/sh\n")
     git_file.write("# Git commands to add all renames and delete old ones.\n")
     git_file.write("# This file is automatically generated by generate_gn.py\n")
@@ -941,7 +997,40 @@ def main():
   for source_set in sets:
     ReduceConditionalLogic(source_set)
 
-  if not sets:
+  # Resolve per-platform, per-target .gni file for "community supported"
+  # targets. Per-target division is just a historical artefact.
+  CommunityConfig = collections.namedtuple('CommunityConfig',
+                                           'platform, target, source_sets')
+  community_per_platform_source_sets = []
+  for platform in COMMUNITY_SUPPORT_MATRIX[Attr.PLATFORM]:
+    for target in COMMUNITY_SUPPORT_MATRIX[Attr.TARGET]:
+      platform_community_source_sets = []
+      for arch in COMMUNITY_SUPPORT_MATRIX[Attr.ARCHITECTURE]:
+        # Assume build directory is of the form build.$arch.$platform/$target.
+        name = ''.join(['build.', arch, '.', platform])
+        build_dir = os.path.join(options.build_dir, name, target)
+        if not os.path.exists(build_dir):
+          continue
+        print 'Processing community build directory: %s' % name
+
+        object_files = GetObjectFiles(build_dir)
+
+        # Generate the set of source files to build said target.
+        s = GetSourceFileSet(object_to_sources, object_files)
+        platform_community_source_sets.append(
+            SourceSet(s, set([SourceListCondition(arch, target, platform)])))
+      platform_community_source_sets = CreatePairwiseDisjointSets(
+        platform_community_source_sets)
+      for source_set in platform_community_source_sets:
+        ReduceConditionalLogic(source_set)
+      community_per_platform_source_sets.append(CommunityConfig(
+        platform, target, platform_community_source_sets))
+
+  # Each |community_per_platform_source_sets| entry cannot in general be
+  # updated in a lock-step with the |sets| or with each other. Thus we do not
+  # reduce the community source set conditions in any way.
+
+  if not sets and not community_per_platform_source_sets:
     exit('ERROR: failed to find any source sets. ' +
          'Are build_dir (%s) and/or source_dir (%s) options correct?' %
          (options.build_dir, options.source_dir))
@@ -950,34 +1039,69 @@ def main():
                                          sets,
                                          source_files,
                                          FixBasenameCollision)
+  if sets:
+    # Build up set of all sources and includes.
+    sources_to_check = set()
+    for source_set in sets:
+      for source in source_set.sources:
+        GetIncludedSources(source, source_dir, sources_to_check)
+
+    # Remove autorename_ files now that we've grabbed their underlying includes.
+    # We generated autorename_ files above and should not consider them for
+    # licensing or credits.
+    sources_to_check = filter(lambda s: not RENAME_REGEX.search(s),
+                              sources_to_check)
+
+    if not CheckLicensesForStaticLinking(sources_to_check, source_dir,
+                                         options.print_licenses):
+      exit('GENERATE FAILED: invalid licenses detected.')
+      print 'License checks passed.'
+      UpdateCredits(sources_to_check, source_dir)
+
+    gn_file_name = os.path.join(options.source_dir, 'ffmpeg_generated.gni')
+    print 'Writing:', gn_file_name
+    with open(gn_file_name, 'wb') as fd:
+      WriteGn(fd, sets)
+
+  if community_per_platform_source_sets:
+    for platform, target, source_sets in community_per_platform_source_sets:
+
+      platform_renames, platform_old_renames_to_delete = \
+        FixObjectBasenameCollisions(
+          source_sets,
+          source_files,
+          FixBasenameCollision)
+      all_renames |= platform_renames
+      old_renames_to_delete |= platform_old_renames_to_delete
+
+      sources_to_check = set()
+      for source_set in source_sets:
+        for source in source_set.sources:
+          GetIncludedSources(source, source_dir, sources_to_check)
+      sources_to_check = filter(lambda s: not RENAME_REGEX.search(s),
+                                sources_to_check)
+
+      if not CheckLicensesForStaticLinking(sources_to_check, source_dir,
+                                           options.print_licenses):
+        exit('GENERATE FAILED: invalid licenses detected for %s %s.' % \
+             (platform, target))
+      print 'License checks passed for %s %s.' % (platform, target)
+
+      UpdateCredits(sources_to_check, source_dir,
+                    os.path.join('chromium', 'config', target, platform,
+                                 'CREDITS.chromium'))
+
+      gn_file_name = os.path.join(source_dir, 'chromium', 'config', target,
+                                  platform, 'ffmpeg_generated.gni')
+      print 'Writing:', gn_file_name
+      with open(gn_file_name, 'wb') as fd:
+        WriteGn(fd, source_sets, options_prefix='../../../../')
+
   if options.output_git_commands:
     WriteGitCommands(
             options.output_git_commands,
             all_renames,
             old_renames_to_delete)
-
-  # Build up set of all sources and includes.
-  sources_to_check = set()
-  for source_set in sets:
-    for source in source_set.sources:
-      GetIncludedSources(source, source_dir, sources_to_check)
-
-  # Remove autorename_ files now that we've grabbed their underlying includes.
-  # We generated autorename_ files above and should not consider them for
-  # licensing or credits.
-  sources_to_check = filter(lambda s: not RENAME_REGEX.search(s),
-                            sources_to_check)
-
-  if not CheckLicensesForStaticLinking(sources_to_check, source_dir,
-                                       options.print_licenses):
-    exit('GENERATE FAILED: invalid licenses detected.')
-  print 'License checks passed.'
-  UpdateCredits(sources_to_check, source_dir)
-
-  gn_file_name = os.path.join(options.source_dir, 'ffmpeg_generated.gni')
-  print 'Writing:', gn_file_name
-  with open(gn_file_name, 'w') as fd:
-    WriteGn(fd, sets)
 
 
 if __name__ == '__main__':

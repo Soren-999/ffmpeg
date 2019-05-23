@@ -318,7 +318,7 @@ class CreditsUpdater(object):
 
     output_path = os.path.join(self.source_dir, self.output_file)
     licence_md_path = os.path.join(self.source_dir, UPSTREAM_LICENSEMD)
-    with open(output_path, 'w') as open_output:
+    with open(output_path, 'wb') as open_output:
       # Always write the FFmpeg overview (LICENSE.md) first.
       with open(licence_md_path) as open_license_md:
         open_output.writelines(open_license_md.readlines())
