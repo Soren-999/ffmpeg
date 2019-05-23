@@ -59,6 +59,30 @@
     },
     {
       "key": {
+        "uuid": "46861f83_025bb664",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1174485
+      },
+      "writtenOn": "2019-05-23T11:49:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bb2efd62_9fe51495",
+      "range": {
+        "startLine": 46,
+        "startChar": 0,
+        "endLine": 46,
+        "endChar": 40
+      },
+      "revId": "989b1068a8405b89647204a9c230753d949ad657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2b3e256a_2457ad7a",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 1
@@ -82,6 +106,30 @@
     },
     {
       "key": {
+        "uuid": "5db76d20_421b2764",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1174485
+      },
+      "writtenOn": "2019-05-23T11:49:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2b3e256a_2457ad7a",
+      "range": {
+        "startLine": 103,
+        "startChar": 15,
+        "endLine": 103,
+        "endChar": 18
+      },
+      "revId": "989b1068a8405b89647204a9c230753d949ad657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bbcacf9b_acb4945f",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 1
@@ -99,6 +147,24 @@
     },
     {
       "key": {
+        "uuid": "673d4c70_ed78bcf1",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 496,
+      "author": {
+        "id": 1174485
+      },
+      "writtenOn": "2019-05-23T11:49:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bbcacf9b_acb4945f",
+      "revId": "989b1068a8405b89647204a9c230753d949ad657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6d9bcd59_c5eec420",
         "filename": "chromium/scripts/copy_config.sh",
         "patchSetId": 1
@@ -113,6 +179,24 @@
       "revId": "989b1068a8405b89647204a9c230753d949ad657",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "16f25b3a_3483946d",
+        "filename": "chromium/scripts/copy_config.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1174485
+      },
+      "writtenOn": "2019-05-23T11:49:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6d9bcd59_c5eec420",
+      "revId": "989b1068a8405b89647204a9c230753d949ad657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -139,6 +223,30 @@
     },
     {
       "key": {
+        "uuid": "70a4e891_dd2c8100",
+        "filename": "chromium/scripts/generate_gn.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1174485
+      },
+      "writtenOn": "2019-05-23T11:49:33Z",
+      "side": 1,
+      "message": "Yes, I think named substitutions are of form:\n  \"%(prefix)sday party\" % {\"prefix\": \"birth\" if is_birthday() else \"every\"}",
+      "parentUuid": "a7efd348_fd821757",
+      "range": {
+        "startLine": 50,
+        "startChar": 25,
+        "endLine": 50,
+        "endChar": 26
+      },
+      "revId": "989b1068a8405b89647204a9c230753d949ad657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "8c25351a_70b90264",
         "filename": "chromium/scripts/generate_gn.py",
         "patchSetId": 1
@@ -153,6 +261,24 @@
       "revId": "989b1068a8405b89647204a9c230753d949ad657",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6064705a_a9cc66e4",
+        "filename": "chromium/scripts/generate_gn.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1174485
+      },
+      "writtenOn": "2019-05-23T11:49:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8c25351a_70b90264",
+      "revId": "989b1068a8405b89647204a9c230753d949ad657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -184,6 +310,24 @@
       "writtenOn": "2019-05-22T17:05:44Z",
       "side": 1,
       "message": "please add a comment that (a) notes that this is a local chromium change, and (b) explains what it does.  when we do the roll, somebody might need to resolve conflicts from upstream, and comments near our changes are very helpful.",
+      "revId": "989b1068a8405b89647204a9c230753d949ad657",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "75dc4009_959e5737",
+        "filename": "configure",
+        "patchSetId": 1
+      },
+      "lineNbr": 5319,
+      "author": {
+        "id": 1174485
+      },
+      "writtenOn": "2019-05-23T11:49:33Z",
+      "side": 1,
+      "message": "Done. Note: This change changes a chromium-specific change back to upstream logic. The existing chromium-specific change did not contain the helpful comment required here.",
+      "parentUuid": "eeb31ab1_14df558f",
       "revId": "989b1068a8405b89647204a9c230753d949ad657",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
