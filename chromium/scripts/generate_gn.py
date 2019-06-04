@@ -777,11 +777,12 @@ def CheckLicensesForSources(sources, source_dir, print_licenses):
     exit('Could not find licensecheck.pl: ' + str(licensecheck_path))
 
   check_process = subprocess.Popen(
-      [licensecheck_path, '-m', '-l', '100'] +
+      ['perl', licensecheck_path, '-m', '-l', '100'] +
       [os.path.abspath(s) for s in sources],
       stdout=subprocess.PIPE,
       stderr=subprocess.PIPE)
   stdout, _ = check_process.communicate()
+  assert check_process.returncode == 0
 
   # Get the filename and license out of the stdout. stdout is expected to be
   # "/abspath/to/file: *No copyright* SOME LICENSE".
