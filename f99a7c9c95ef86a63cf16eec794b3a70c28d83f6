@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "dccb6fe3_f4e41b06",
+        "filename": "BUILD.gn",
+        "patchSetId": 5
+      },
+      "lineNbr": 288,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2019-06-17T20:08:45Z",
+      "side": 1,
+      "message": "this doesn\u0027t seem the same anymore.  is_android would have gotten -fPIC before, but i\u0027m not sure that it will anymore.  i don\u0027t know if |use_call_graph| is true on android or not.",
+      "range": {
+        "startLine": 288,
+        "startChar": 20,
+        "endLine": 288,
+        "endChar": 66
+      },
+      "revId": "f99a7c9c95ef86a63cf16eec794b3a70c28d83f6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a3653d93_0b5ebe23",
+        "filename": "configure",
+        "patchSetId": 5
+      },
+      "lineNbr": 5325,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2019-06-17T20:08:45Z",
+      "side": 1,
+      "message": "would it be possible to keep the original @5319, and just remove the AR\u003d and NM\u003d parts (inside the if), if we\u0027re using the microsoft toolchain?\n\nthat way, upstream changes to SLIB_CREATE_DEF_CMD won\u0027t require changes to both branches of the if.  we\u0027ll just remove AR\u003d and NM\u003d from whatever command upstream uses.",
+      "revId": "f99a7c9c95ef86a63cf16eec794b3a70c28d83f6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
