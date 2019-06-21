@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f8fa0c52_eb43e58c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2019-06-21T00:06:44Z",
+      "side": 1,
+      "message": "when what do what? :)",
+      "range": {
+        "startLine": 10,
+        "startChar": 32,
+        "endLine": 10,
+        "endChar": 60
+      },
+      "revId": "008e3e38b757cba72164bf5a71a833ef1ce17ce5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
