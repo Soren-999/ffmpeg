@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "474fd98a_19f8a0c7",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1002182
+      },
+      "writtenOn": "2019-07-15T17:38:16Z",
+      "side": 1,
+      "message": "Add a short description on feature changes, e.g. av1 parser.",
+      "revId": "c1cb1c592aa6af82c89891234994767d664c404c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ed7c64c2_2e515e09",
+        "filename": "chromium/config/Chrome/linux-noasm/x64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1002182
+      },
+      "writtenOn": "2019-07-15T17:38:16Z",
+      "side": 1,
+      "message": "Is the original value 0 now? If so, shall we remove this comment?",
+      "revId": "c1cb1c592aa6af82c89891234994767d664c404c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
