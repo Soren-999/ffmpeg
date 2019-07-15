@@ -33,6 +33,24 @@
       "revId": "c1cb1c592aa6af82c89891234994767d664c404c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e5b26baa_51ac7257",
+        "filename": "chromium/config/Chrome/linux-noasm/x64/config.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2019-07-15T17:39:48Z",
+      "side": 1,
+      "message": "Pretty sure this varies by whoever did the roll and what they have installed on their system.",
+      "parentUuid": "ed7c64c2_2e515e09",
+      "revId": "c1cb1c592aa6af82c89891234994767d664c404c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
