@@ -70,6 +70,7 @@ if ((is_android && current_cpu == "arm" && arm_use_neon) || (is_android && curre
     "libavcodec/mpegaudiodsp_data.c",
     "libavcodec/mpegaudiodsp_fixed.c",
     "libavcodec/mpegaudiodsp_float.c",
+    "libavcodec/mpegh_passthrough.c",
     "libavcodec/null_bsf.c",
     "libavcodec/options.c",
     "libavcodec/opus.c",

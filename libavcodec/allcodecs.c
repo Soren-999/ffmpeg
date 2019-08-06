@@ -495,6 +495,7 @@ extern AVCodec ff_wmavoice_decoder;
 extern AVCodec ff_ws_snd1_decoder;
 extern AVCodec ff_xma1_decoder;
 extern AVCodec ff_xma2_decoder;
+extern AVCodec ff_mpegh_passthrough_decoder;
 
 /* PCM codecs */
 extern AVCodec ff_pcm_alaw_encoder;
