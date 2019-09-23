@@ -27,69 +27,71 @@ def InstallUbuntuPackage(robo_configuration, package):
     raise Exception("Could not install %s" % package)
 
 def InstallPrereqs(robo_configuration):
-    """Install prereqs needed to build ffmpeg.
+  """Install prereqs needed to build ffmpeg.
 
     Args:
       robo_configuration: current RoboConfiguration.
     """
-    robo_configuration.chdir_to_chrome_src();
+  robo_configuration.chdir_to_chrome_src()
 
-    # Check out data for ffmpeg regression tests.
-    media_directory = os.path.join("media", "test", "data", "internal")
-    if not os.path.exists(media_directory):
-      log("Checking out media internal test data")
-      if robo_configuration.Call(
-              ["git", "clone",
-              "https://chrome-internal.googlesource.com/chrome/data/media",
-              media_directory]):
-        raise Exception(
-                "Could not check out chrome media internal test data %s" %
-                media_directory)
+  # Check out data for ffmpeg regression tests.
+  media_directory = os.path.join("media", "test", "data", "internal")
+  if not os.path.exists(media_directory):
+    log("Checking out media internal test data")
+    if robo_configuration.Call([
+        "git", "clone",
+        "https://chrome-internal.googlesource.com/chrome/data/media",
+        media_directory
+    ]):
+      raise Exception("Could not check out chrome media internal test data %s" %
+                      media_directory)
 
-    if robo_configuration.host_operating_system() == "linux":
-      InstallUbuntuPackage(robo_configuration, "nasm")
-      InstallUbuntuPackage(robo_configuration, "gcc-aarch64-linux-gnu")
-    else:
-      raise Exception("I don't know how to install deps for host os %s" %
-          robo_configuration.host_operating_system())
+  if robo_configuration.host_operating_system() == "linux":
+    InstallUbuntuPackage(robo_configuration, "nasm")
+    InstallUbuntuPackage(robo_configuration, "gcc-aarch64-linux-gnu")
+  else:
+    raise Exception("I don't know how to install deps for host os %s" %
+                    robo_configuration.host_operating_system())
+
 
 def EnsureASANDirWorks(robo_configuration):
-    """Create the asan out dir and config for ninja builds.
+  """Create the asan out dir and config for ninja builds.
 
     Args:
       robo_configuration: current RoboConfiguration.
     """
 
-    directory_name = robo_configuration.absolute_asan_directory()
-    if os.path.exists(directory_name):
-      return
+  directory_name = robo_configuration.absolute_asan_directory()
+  if os.path.exists(directory_name):
+    return
 
-    # Dir doesn't exist, so make it and generate the gn files.  Note that we
-    # have no idea what state the ffmpeg config is, but that's okay.  gn will
-    # re-build it when we run ninja later (after importing the ffmpeg config)
-    # if it's changed.
+  # Dir doesn't exist, so make it and generate the gn files.  Note that we
+  # have no idea what state the ffmpeg config is, but that's okay.  gn will
+  # re-build it when we run ninja later (after importing the ffmpeg config)
+  # if it's changed.
 
-    log("Creating asan build dir %s" % directory_name)
-    os.mkdir(directory_name)
+  log("Creating asan build dir %s" % directory_name)
+  os.mkdir(directory_name)
 
-    # TODO(liberato): ffmpeg_branding Chrome vs ChromeOS.  also add arch
-    # flags, etc.  Step 28.iii, and elsewhere.
-    opts = ("is_debug=false", "is_clang=true", "proprietary_codecs=true",
-            "media_use_libvpx=true", "media_use_ffmpeg=true",
-            'ffmpeg_branding="Chrome"',
-            "use_goma=true", "is_asan=true", "dcheck_always_on=true")
-    print opts
-    with open(os.path.join(directory_name, "args.gn"), "w") as f:
-      for opt in opts:
-        print opt
-        f.write("%s\n" % opt)
+  # TODO(liberato): ffmpeg_branding Chrome vs ChromeOS.  also add arch
+  # flags, etc.  Step 28.iii, and elsewhere.
+  opts = ("is_debug=false", "is_clang=true", "proprietary_codecs=true",
+          "media_use_libvpx=true", "media_use_ffmpeg=true",
+          'ffmpeg_branding="Chrome"', "use_goma=true", "is_asan=true",
+          "dcheck_always_on=true")
+  print opts
+  with open(os.path.join(directory_name, "args.gn"), "w") as f:
+    for opt in opts:
+      print opt
+      f.write("%s\n" % opt)
 
-    # Ask gn to generate build files.
-    log("Running gn on %s" % directory_name)
-    if robo_configuration.Call(
-                 ["gn", "gen", robo_configuration.relative_asan_directory()]):
-      raise Exception("Unable to gn gen %s" %
-              robo_configuration.local_asan_directory())
+  # Ask gn to generate build files.
+  log("Running gn on %s" % directory_name)
+  if robo_configuration.Call(
+      ["gn", "gen", robo_configuration.relative_asan_directory()]):
+    raise Exception(
+        "Unable to gn gen %s" % robo_configuration.local_asan_directory())
+
 
 def FileRead(filename):
   with io.open(filename, encoding='utf-8') as f:
@@ -201,16 +203,17 @@ def EnsureChromiumNasm(robo_configuration):
     log("Building Chromium's nasm")
     if robo_configuration.Call(["ninja", "-j5000", "-C",
           robo_configuration.relative_asan_directory(), "third_party/nasm"]):
-        raise Exception("Failed to build nasm")
+      raise Exception("Failed to build nasm")
     # Verify that it exists now, for sanity.
     if not os.path.exists(chromium_nasm_path):
-        raise Exception("Failed to find nasm even after building it")
+      raise Exception("Failed to find nasm even after building it")
 
   # Copy it
   log("Copying Chromium's nasm to llvm bin directory")
   if shutil.copy(chromium_nasm_path, llvm_nasm_path):
-     raise Exception("Could not copy %s into %s" %
-                     (chromium_nasm_path, llvm_nasm_path))
+    raise Exception(
+        "Could not copy %s into %s" % (chromium_nasm_path, llvm_nasm_path))
+
 
 def EnsureToolchains(robo_configuration):
   """Make sure that we have all the toolchains for cross-compilation"""
