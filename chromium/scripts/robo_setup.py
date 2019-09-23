@@ -79,7 +79,7 @@ def EnsureASANDirWorks(robo_configuration):
             'ffmpeg_branding="Chrome"',
             "use_goma=true", "is_asan=true", "dcheck_always_on=true",
             "enable_mse_mpeg2ts_stream_parser=true",
-            "enable_hevc_demuxing=true")
+            "enable_platform_hevc=true")
     print opts
     with open(os.path.join(directory_name, "args.gn"), "w") as f:
       for opt in opts:
