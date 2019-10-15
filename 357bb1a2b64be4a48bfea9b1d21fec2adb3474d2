@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fd5ff6d9_16ad2651",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 221,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2019-10-15T19:03:05Z",
+      "side": 1,
+      "message": "new flags needed to make linking work",
+      "range": {
+        "startLine": 217,
+        "startChar": 2,
+        "endLine": 221,
+        "endChar": 72
+      },
+      "revId": "357bb1a2b64be4a48bfea9b1d21fec2adb3474d2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2f426203_94259ba9",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 799,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2019-10-15T19:03:05Z",
+      "side": 1,
+      "message": "android arm64 needed the fuse-ld flag to build",
+      "range": {
+        "startLine": 799,
+        "startChar": 26,
+        "endLine": 799,
+        "endChar": 34
+      },
+      "revId": "357bb1a2b64be4a48bfea9b1d21fec2adb3474d2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
