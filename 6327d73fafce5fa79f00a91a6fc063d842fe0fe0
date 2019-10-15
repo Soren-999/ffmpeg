@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d0141b80_7debc33b",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2019-10-15T20:03:55Z",
+      "side": 1,
+      "message": "this doesn\u0027t seem good.",
+      "range": {
+        "startLine": 6,
+        "startChar": 2,
+        "endLine": 6,
+        "endChar": 13
+      },
+      "revId": "6327d73fafce5fa79f00a91a6fc063d842fe0fe0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "30d5b0f2_2f26986f",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2019-10-15T20:03:55Z",
+      "side": 1,
+      "message": "what\u0027s this one that turned off?",
+      "range": {
+        "startLine": 44,
+        "startChar": 2,
+        "endLine": 44,
+        "endChar": 15
+      },
+      "revId": "6327d73fafce5fa79f00a91a6fc063d842fe0fe0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "34f1774d_aa42852c",
+        "filename": "chromium/scripts/generate_gn.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 658,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2019-10-15T20:03:55Z",
+      "side": 1,
+      "message": "yikes.  which files does this affect?",
+      "range": {
+        "startLine": 658,
+        "startChar": 2,
+        "endLine": 658,
+        "endChar": 25
+      },
+      "revId": "6327d73fafce5fa79f00a91a6fc063d842fe0fe0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3379c88e_7fcdef11",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 2
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2019-10-15T20:03:55Z",
+      "side": 1,
+      "message": "this seems wrong.  are you sure it rebuilt mipsel correctly?",
+      "range": {
+        "startLine": 17,
+        "startChar": 186,
+        "endLine": 17,
+        "endChar": 216
+      },
+      "revId": "6327d73fafce5fa79f00a91a6fc063d842fe0fe0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
