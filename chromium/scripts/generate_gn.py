@@ -661,6 +661,7 @@ LICENSE_WHITELIST = [
     'BSD (3 clause) LGPL (v2.1 or later)',
     'BSL (v1) LGPL (v2.1 or later)',
     'ISC GENERATED FILE',
+    'GENERATED FILE',
     'LGPL (v2.1 or later)',
     'LGPL (v2.1 or later) GENERATED FILE',
     'MIT/X11 (BSD like)',
@@ -754,6 +755,7 @@ def GetIncludedSources(file_path, source_dir, include_set):
       resolved_include_path = include_path_in_source_dir
     # Else, we couldn't find it :(.
     elif include_file_path in IGNORED_INCLUDE_FILES:
+      print 'Ignored file %s from IGNORED_INCLUDE_FILES' % include_file_path
       continue
     else:
       exit('Failed to find file ' + include_file_path)
@@ -798,6 +800,7 @@ def CheckLicensesForSources(sources, source_dir, print_licenses):
       continue
 
     print 'UNEXPECTED LICENSE: %s: %s' % (filename, licensename)
+    print rel_file_path, UNKNOWN_WHITELIST
     return False
 
   return True
