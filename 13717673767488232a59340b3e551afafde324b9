@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8e206ab8_180e76f8",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2019-10-19T00:53:52Z",
+      "side": 1,
+      "message": "this one is a little confusing.  seems like we wouldn\u0027t want alsa support in ffmpeg, but it makes me nervous that we used to have it.",
+      "range": {
+        "startLine": 2,
+        "startChar": 2,
+        "endLine": 2,
+        "endChar": 13
+      },
+      "revId": "13717673767488232a59340b3e551afafde324b9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f070662a_a8a9014a",
+        "filename": "libavfilter/vf_maskfun.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2019-10-19T00:53:52Z",
+      "side": 1,
+      "message": "i\u0027m not sure i follow where these came from.  i see this file mentioned in the commit, but did you have to make these changes manually?",
+      "revId": "13717673767488232a59340b3e551afafde324b9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
