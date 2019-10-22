@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "27186d80_b752e8db",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2019-10-22T20:14:43Z",
+      "side": 1,
+      "message": "please update the title to something more clear.\n\nmaybe the script should create a commit with a better title by default.",
+      "revId": "13717673767488232a59340b3e551afafde324b9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "8e206ab8_180e76f8",
         "filename": "chromium/patches/config_flag_changes.txt",
         "patchSetId": 1
@@ -18,6 +35,29 @@
         "startChar": 2,
         "endLine": 2,
         "endChar": 13
+      },
+      "revId": "13717673767488232a59340b3e551afafde324b9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "34039404_c569c77a",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 797,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2019-10-22T20:14:43Z",
+      "side": 1,
+      "message": "what happened to arm64?  either the code or the comment is wrong.  i think comment, since the new -L @221?",
+      "range": {
+        "startLine": 797,
+        "startChar": 29,
+        "endLine": 797,
+        "endChar": 34
       },
       "revId": "13717673767488232a59340b3e551afafde324b9",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
