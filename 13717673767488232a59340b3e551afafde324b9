@@ -145,6 +145,24 @@
       "revId": "13717673767488232a59340b3e551afafde324b9",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1f3df0ad_e523a9d3",
+        "filename": "libavfilter/vf_maskfun.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2019-10-23T01:01:43Z",
+      "side": 1,
+      "message": "i don\u0027t think that these should be showing up in this CL at all, then,  they should have been part of the merge commit.\n\nsomething\u0027s not right.  let\u0027s take a look at this wednesday.",
+      "parentUuid": "a7604356_ce929a40",
+      "revId": "13717673767488232a59340b3e551afafde324b9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
