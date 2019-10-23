@@ -3,7 +3,7 @@ URL: http://ffmpeg.org/
 License: LGPL 2.1
 License File: CREDITS.chromium
 Upstream Git: git://source.ffmpeg.org/ffmpeg.git
-Last Upstream Merge: f60b1211b2aa7b6e8902d64072b678b4ccd87e54, Aug 01 2019
+Last Upstream Merge: 3b580f9dfe710cb8832d2d982637cb0728b10bef, Oct 18 2019
 
 This file documents the layout of the Chromium copy of FFmpeg, some common
 tasks, and how to create the build files and related configurations.
