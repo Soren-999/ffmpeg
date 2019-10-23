@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "594f5ce2_854d5b2f",
+        "filename": "CREDITS.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2019-10-23T21:12:25Z",
+      "side": 1,
+      "message": "from what i could tell, we\u0027re not using any of these.",
+      "range": {
+        "startLine": 103,
+        "startChar": 0,
+        "endLine": 104,
+        "endChar": 5
+      },
+      "revId": "873217f6d813f86f963caf3ca7779b828c7bb89b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
