@@ -22,6 +22,30 @@
       "revId": "092c184e777d20b8e28fa92600d1b58eb3793fe6",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0ecc4cad_c05c61ae",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2019-10-23T00:59:07Z",
+      "side": 0,
+      "message": "yes, i talked to someone that Dale recommended i talk to about it, definitely dropped.",
+      "parentUuid": "b986dc43_e44b6724",
+      "range": {
+        "startLine": 36,
+        "startChar": 31,
+        "endLine": 36,
+        "endChar": 51
+      },
+      "revId": "092c184e777d20b8e28fa92600d1b58eb3793fe6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

@@ -42,6 +42,30 @@
     },
     {
       "key": {
+        "uuid": "e3832767_64892842",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2019-10-23T00:59:07Z",
+      "side": 1,
+      "message": "I blamed a few lines (like linux mips64) and those alsa defines were set to 1 back in 2017...\n\nwhich means its still a little confusing, but for opposite reasons.",
+      "parentUuid": "8e206ab8_180e76f8",
+      "range": {
+        "startLine": 2,
+        "startChar": 2,
+        "endLine": 2,
+        "endChar": 13
+      },
+      "revId": "13717673767488232a59340b3e551afafde324b9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "34039404_c569c77a",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 1
@@ -65,6 +89,30 @@
     },
     {
       "key": {
+        "uuid": "caa06565_6cf0c7c1",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 797,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2019-10-23T00:59:07Z",
+      "side": 1,
+      "message": "yeah the comment was wrong. I cleaned it up and fixed up the |not in []| thing",
+      "parentUuid": "34039404_c569c77a",
+      "range": {
+        "startLine": 797,
+        "startChar": 29,
+        "endLine": 797,
+        "endChar": 34
+      },
+      "revId": "13717673767488232a59340b3e551afafde324b9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f070662a_a8a9014a",
         "filename": "libavfilter/vf_maskfun.c",
         "patchSetId": 1
@@ -79,6 +127,24 @@
       "revId": "13717673767488232a59340b3e551afafde324b9",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a7604356_ce929a40",
+        "filename": "libavfilter/vf_maskfun.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2019-10-23T00:59:07Z",
+      "side": 1,
+      "message": "I did not do this manually.",
+      "parentUuid": "f070662a_a8a9014a",
+      "revId": "13717673767488232a59340b3e551afafde324b9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
