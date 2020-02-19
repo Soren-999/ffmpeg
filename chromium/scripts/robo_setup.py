@@ -237,6 +237,7 @@ def EnsureToolchains(robo_configuration):
 
 def EnsureUpstreamRemote(robo_configuration):
   """Make sure that the upstream remote is defined."""
+  robo_configuration.chdir_to_ffmpeg_home()
   remotes = subprocess.check_output(["git", "remote", "-v"]).split()
   if "upstream" in remotes:
     log("Upstream remote found")
