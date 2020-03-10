@@ -16,6 +16,24 @@
       "revId": "9a958fd15079c6935212f84805276c6b68985fe2",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d958ca4b_cabcf93b",
+        "filename": "BUILD.gn",
+        "patchSetId": 3
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 1158719
+      },
+      "writtenOn": "2020-03-10T19:51:30Z",
+      "side": 1,
+      "message": "I didn\u0027t think so when I first checked, but apparently my grep-fu failed me. Good catch. :)",
+      "parentUuid": "ee022cbb_9f03a573",
+      "revId": "9a958fd15079c6935212f84805276c6b68985fe2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
