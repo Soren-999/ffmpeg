@@ -42,7 +42,8 @@ def AreGnConfigsDone(cfg):
   return robo_branch.IsCommitOnThisBranch(cfg, cfg.gn_commit_title())
 
 def BuildGnConfigsUnconditionally(robo_configuration):
-  robo_build.BuildAndImportAllFFmpegConfigs(robo_configuration)
+#  robo_build.BuildAndImportAllFFmpegConfigs(robo_configuration)
+  robo_build.ImportFFmpegConfigsIntoChromium(robo_configuration, True)
   # Run sanity checks on the merge before we commit.
   robo_branch.CheckMerge(robo_configuration)
   # Write the config changes to help the reviewer.
@@ -109,6 +110,14 @@ steps = {
   "run_tests":
       { "desc": "Compile and run ffmpeg_regression_tests and media_unittests",
         "do_fn": robo_build.RunTests },
+  "upload_for_review":
+      { "desc": "Upload everything to Gerrit for review, if needed",
+        "skip_fn": robo_branch.IsUploadedForReview,
+        "do_fn": robo_branch.UploadForReview },
+# This is a WIP, present in case you're feeling particularly brave.  :)
+#  "start_fake_deps_roll":
+#      { "desc": "Try a test deps roll against the sushi (not master) branch",
+#        "do_fn": robo_branch.TryFakeDepsRoll },
 
   # Roll-up for --auto-merge
   "auto-merge":
@@ -121,6 +130,8 @@ steps = {
   # TODO: If the tests fail, and this is a manual roll, then the right thing
   # to do is to upload the gn config / patches for review and land it.
                                               "run_tests",
+                                              "upload_for_review",
+                                              "start_fake_deps_roll",
                                             ]) },
 }
 
@@ -150,6 +161,7 @@ def ListSteps():
 def main(argv):
   robo_configuration = robo_lib.RoboConfiguration()
   robo_configuration.chdir_to_ffmpeg_home();
+  log(robo_branch.IsUploadedForReviewAndLanded(robo_configuration))
 
   # TODO(liberato): Add a way to skip |skip_fn|.
   parsed, remaining = getopt.getopt(argv, "",
