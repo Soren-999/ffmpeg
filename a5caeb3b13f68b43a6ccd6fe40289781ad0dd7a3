@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ae562708_66f05118",
+        "filename": "chromium/scripts/robo_branch.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 291,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2020-03-17T01:48:10Z",
+      "side": 1,
+      "message": "ws",
+      "revId": "a5caeb3b13f68b43a6ccd6fe40289781ad0dd7a3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "03b29967_b2659088",
+        "filename": "chromium/scripts/robo_branch.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 308,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2020-03-17T01:48:10Z",
+      "side": 1,
+      "message": "typo",
+      "range": {
+        "startLine": 308,
+        "startChar": 70,
+        "endLine": 308,
+        "endChar": 73
+      },
+      "revId": "a5caeb3b13f68b43a6ccd6fe40289781ad0dd7a3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0e798ee8_2b223251",
+        "filename": "chromium/scripts/robo_branch.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 310,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2020-03-17T01:48:10Z",
+      "side": 1,
+      "message": "Should this condition be inverted",
+      "range": {
+        "startLine": 310,
+        "startChar": 5,
+        "endLine": 310,
+        "endChar": 33
+      },
+      "revId": "a5caeb3b13f68b43a6ccd6fe40289781ad0dd7a3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
