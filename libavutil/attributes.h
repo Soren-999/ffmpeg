@@ -164,4 +164,10 @@
 #    define av_noreturn
 #endif
 
+#if defined(__clang__)
+#    define av_has_builtin(x) __has_builtin(x)
+#else
+#    define av_has_builtin(x) 0
+#endif
+
 #endif /* AVUTIL_ATTRIBUTES_H */
