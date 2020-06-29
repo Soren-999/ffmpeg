@@ -38,7 +38,7 @@ ARCH_MAP = {
         'ia32', 'x64', 'mipsel', 'mips64el', 'noasm-x64', 'arm', 'arm-neon',
         'arm64'
     ],
-    'mac': ['x64'],
+    'mac': ['x64', 'arm64'],
     'win': ['ia32', 'x64', 'arm64'],
 }
 
@@ -67,9 +67,17 @@ Platform specific build notes:
       build/linux/sysroot_scripts/install-sysroot.py --arch=mips64el
 
   mac:
-    Script must be run on OSX.  Additionally, ensure the Chromium (not Apple)
+    Script must be run on macOS.  Additionally, ensure the Chromium (not Apple)
     version of clang is in the path; usually found under
     src/third_party/llvm-build/Release+Asserts/bin
+
+    The arm64 version has to be built with an SDK that can build mac/arm64
+    binaries -- currently Xcode 12 beta and its included 11.0 SDK. You must
+    pass --enable-cross-compile to be able to build ffmpeg for mac/arm64 on an
+    Intel Mac.  Run like so:
+        PATH=$PWD/../../third_party/llvm-build/Release+Asserts/bin:$PATH \
+        SDKROOT=/Applications/Xcode-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX11.0.sdk \
+        chromium/scripts/build_ffmpeg.py mac arm64 -- --enable-cross-compile
 
   win:
     Script may be run unders Linux or Windows; if cross-compiling you will need
@@ -828,12 +836,12 @@ def ConfigureAndBuild(target_arch, target_os, host_os, host_arch, parallel_jobs,
     if host_os != 'mac':
       configure_flags['Common'].extend(SetupMacCrossCompileToolchain())
     else:
-      # Mac dylib building resolves external symbols. We need to explicitly
-      # include -lopus to point to the system libopus so we can build
-      # libavcodec.XX.dylib.A
-      # For cross-compiling, this doesn't work, and doesn't seem to be needed.
+      # ffmpeg links against Chromium's libopus, which isn't built when this
+      # script runs. Suppress all undefined symbols (which matches the default
+      # on Linux), to get things to build. This also requires opting in to
+      # flat namespaces.
       configure_flags['Common'].extend([
-          '--extra-libs=-lopus',
+          '--extra-ldflags=-Wl,-flat_namespace -Wl,-undefined,warning',
       ])
 
     if target_arch == 'x64':
@@ -841,6 +849,12 @@ def ConfigureAndBuild(target_arch, target_os, host_os, host_arch, parallel_jobs,
           '--arch=x86_64',
           '--extra-cflags=-m64',
           '--extra-ldflags=-m64',
+      ])
+    elif target_arch == 'arm64':
+      configure_flags['Common'].extend([
+          '--arch=arm64',
+          '--extra-cflags=-arch arm64',
+          '--extra-ldflags=-arch arm64',
       ])
     else:
       print(
