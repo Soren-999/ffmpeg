@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "545143ba_98b31656",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2020-06-29T21:35:49Z",
+      "side": 1,
+      "message": "This is actually untrue now. We have SetupMacCrossCompileToolchain() now, so this should be \"Script may be run under Linux or macOS\" like the Windows one below (which has a typo that would be nice to fix :)",
+      "revId": "67a05bcc08fd1b235d0b1d4c4ca5e8ef7138c77a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f84ba378_20fe5c0f",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2020-06-29T21:35:49Z",
+      "side": 1,
+      "message": "Hmm, does the existing cross compile path work on Linux still?",
+      "revId": "67a05bcc08fd1b235d0b1d4c4ca5e8ef7138c77a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "38333d27_1e2093e6",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 839,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2020-06-29T21:35:49Z",
+      "side": 1,
+      "message": "ffmpeg",
+      "revId": "67a05bcc08fd1b235d0b1d4c4ca5e8ef7138c77a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "264e39a8_5d8d88d3",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 841,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2020-06-29T21:35:49Z",
+      "side": 1,
+      "message": "also",
+      "revId": "67a05bcc08fd1b235d0b1d4c4ca5e8ef7138c77a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
