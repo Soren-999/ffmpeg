@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "4764eb6e_91831d06",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2020-06-29T22:51:00Z",
+      "side": 1,
+      "message": "I saw the cross setup code and it looked obviously broken (\"win_toolchain\", i686 instead of x86_64, ...). It sounds like we use it though?",
+      "parentUuid": "545143ba_98b31656",
+      "revId": "67a05bcc08fd1b235d0b1d4c4ca5e8ef7138c77a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "f84ba378_20fe5c0f",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 7
@@ -30,6 +48,24 @@
       "writtenOn": "2020-06-29T21:35:49Z",
       "side": 1,
       "message": "Hmm, does the existing cross compile path work on Linux still?",
+      "revId": "67a05bcc08fd1b235d0b1d4c4ca5e8ef7138c77a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c119e44b_f9e986c0",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2020-06-29T22:51:00Z",
+      "side": 1,
+      "message": "It looks like it builds just one arch (32-bit intel), so I\u0027m guessing building that one arch still works. But what we\u0027d want is for it to build both 64-bit intel and arm and this patch doesn\u0027t make it do that. Want me to update the cross setup in this patch or in a follow-up?",
+      "parentUuid": "f84ba378_20fe5c0f",
       "revId": "67a05bcc08fd1b235d0b1d4c4ca5e8ef7138c77a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "cfa8b9fc_daf7a364",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 839,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2020-06-29T22:51:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "38333d27_1e2093e6",
+      "revId": "67a05bcc08fd1b235d0b1d4c4ca5e8ef7138c77a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "264e39a8_5d8d88d3",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 7
@@ -67,6 +121,24 @@
       "revId": "67a05bcc08fd1b235d0b1d4c4ca5e8ef7138c77a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "716538e4_4a8a8377",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 841,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2020-06-29T22:51:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "264e39a8_5d8d88d3",
+      "revId": "67a05bcc08fd1b235d0b1d4c4ca5e8ef7138c77a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
