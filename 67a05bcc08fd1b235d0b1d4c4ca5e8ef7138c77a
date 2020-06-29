@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "f48ed5d2_f1c7e037",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2020-06-29T23:14:02Z",
+      "side": 1,
+      "message": "Yes that path is weird. I\u0027m not sure where it comes from -- I thought gclient put it there, but I\u0027m not sure anymore. 😐 I just ran it now to confirm and everything worked fine % adding a symlink for ld64.lld\n\nOther folks on the team have used the instructions here:\nhttps://docs.google.com/document/d/14bqZ9NISsyEO3948wehhJ7wc9deTIz-yHUhF1MQp7Po/edit#heading\u003dh.ycp6f91nmyj\n\nBut maybe they\u0027ve bit-rotted since robosushi. And robosushi hard codes the win_files path.",
+      "parentUuid": "4764eb6e_91831d06",
+      "revId": "67a05bcc08fd1b235d0b1d4c4ca5e8ef7138c77a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "f84ba378_20fe5c0f",
         "filename": "chromium/scripts/build_ffmpeg.py",
         "patchSetId": 7
@@ -66,6 +84,24 @@
       "side": 1,
       "message": "It looks like it builds just one arch (32-bit intel), so I\u0027m guessing building that one arch still works. But what we\u0027d want is for it to build both 64-bit intel and arm and this patch doesn\u0027t make it do that. Want me to update the cross setup in this patch or in a follow-up?",
       "parentUuid": "f84ba378_20fe5c0f",
+      "revId": "67a05bcc08fd1b235d0b1d4c4ca5e8ef7138c77a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "151b2265_99e78e8b",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2020-06-29T23:14:02Z",
+      "side": 1,
+      "message": "Lets get them all going in one go. Most team members don\u0027t have macs or don\u0027t have access to them now, so wouldn\u0027t want to break the existing roll while this is in progress.",
+      "parentUuid": "c119e44b_f9e986c0",
       "revId": "67a05bcc08fd1b235d0b1d4c4ca5e8ef7138c77a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
