@@ -38,7 +38,7 @@ ARCH_MAP = {
         'ia32', 'x64', 'mipsel', 'mips64el', 'noasm-x64', 'arm', 'arm-neon',
         'arm64'
     ],
-    'mac': ['x64'],
+    'mac': ['x64', 'arm64'],
     'win': ['ia32', 'x64', 'arm64'],
 }
 
@@ -67,9 +67,17 @@ Platform specific build notes:
       build/linux/sysroot_scripts/install-sysroot.py --arch=mips64el
 
   mac:
-    Script must be run on OSX.  Additionally, ensure the Chromium (not Apple)
+    Script must be run on macOS.  Additionally, ensure the Chromium (not Apple)
     version of clang is in the path; usually found under
     src/third_party/llvm-build/Release+Asserts/bin
+
+    The arm64 version has to be built with an SDK that can build mac/arm64
+    binaries -- currently Xcode 12 beta and its included 11.0 SDK. You must
+    pass --enable-cross-compile to be able to build ffmpeg for mac/arm64 on an
+    Intel Mac.  Run like so:
+        PATH=$PWD/../../third_party/llvm-build/Release+Asserts/bin:$PATH \
+        SDKROOT=/Applications/Xcode-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX11.0.sdk \
+        chromium/scripts/build_ffmpeg.py mac arm64 -- --enable-cross-compile
 
   win:
     Script may be run unders Linux or Windows; if cross-compiling you will need
@@ -310,13 +318,24 @@ def SetupWindowsCrossCompileToolchain(target_arch):
       new_args += ['--extra-ldflags=-libpath:' + flags[k]]
   return new_args
 
-def SetupMacCrossCompileToolchain():
+def SetupMacCrossCompileToolchain(target_arch):
+  # XXX comment about sdk story etc
   # First compute the various SDK paths.
   mac_min_ver = '10.10'
-  developer_dir =  os.path.join(CHROMIUM_ROOT_DIR, 'build', 'win_files',
-          'Xcode.app', 'Contents', 'Developer')
-  sdk_dir = os.path.join(developer_dir, 'Platforms', 'MacOSX.platform',
-          'Developer', 'SDKs', 'MacOSX' + mac_min_ver + '.sdk')
+  if target_arch == 'x64':
+    developer_dir =  os.path.join(CHROMIUM_ROOT_DIR, 'build', 'win_files',
+            'Xcode.app', 'Contents', 'Developer')
+    sdk_dir = os.path.join(developer_dir, 'Platforms', 'MacOSX.platform',
+            'Developer', 'SDKs', 'MacOSX' + mac_min_ver + '.sdk')
+    target_triple = 'x86_64-apple-darwin'
+  elif target_arch == 'arm64':
+    developer_dir =  os.path.join(CHROMIUM_ROOT_DIR, 'build', 'mac_files',
+            'xcode_binaries', 'Contents', 'Developer')
+    sdk_dir = os.path.join(developer_dir, 'Platforms', 'MacOSX.platform',
+            'Developer', 'SDKs', 'MacOSX11.0.sdk')
+    target_triple = 'arm64-apple-darwin'
+  else:
+    raise Exception("unknown arch " + target_arch)
 
   # We're guessing about the right sdk path, so warn if we don't find it.
   if not os.path.exists(sdk_dir):
@@ -325,27 +344,23 @@ def SetupMacCrossCompileToolchain():
   frameworks_dir = os.path.join(sdk_dir, "System", "Library", "Frameworks")
   libs_dir = os.path.join(sdk_dir, "usr", "lib")
 
-  # ld64.lld is a symlink to clang's ld
   new_args = [
       '--enable-cross-compile',
       '--cc=clang',
-      '--ld=ld64.lld',
+      # There is no cross linker for mac.
+      '--ld=' + os.path.join(SCRIPTS_DIR, 'fake_linker.py'),
       '--nm=llvm-nm',
       '--ar=llvm-ar',
       '--target-os=darwin',
 
-      '--extra-cflags=--target=i686-apple-darwin-macho',
+      '--extra-cflags=--target=' + target_triple,
       '--extra-cflags=-F' + frameworks_dir,
       '--extra-cflags=-mmacosx-version-min=' + mac_min_ver
   ]
 
   new_args += [
       '--extra-cflags=-fblocks',
-      '--extra-cflags=-nostdinc',
-      '--extra-cflags=-isystem%s/usr/include' % sdk_dir,
-      '--extra-cflags=-isystem%s/usr/include/c++/4.2.1' % sdk_dir,
-      '--extra-cflags=-isystem%s/Toolchains/XcodeDefault.xctoolchain'
-      '/usr/lib/clang/8.1.0/include/' % developer_dir,
+      '--extra-cflags=-isysroot' + sdk_dir,
       '--extra-ldflags=-syslibroot', '--extra-ldflags=' + sdk_dir,
       '--extra-ldflags=' + '-L' + libs_dir,
       '--extra-ldflags=-lSystem',
@@ -826,14 +841,15 @@ def ConfigureAndBuild(target_arch, target_os, host_os, host_arch, parallel_jobs,
       return 1
 
     if host_os != 'mac':
-      configure_flags['Common'].extend(SetupMacCrossCompileToolchain())
+      configure_flags['Common'].extend(
+              SetupMacCrossCompileToolchain(target_arch))
     else:
-      # Mac dylib building resolves external symbols. We need to explicitly
-      # include -lopus to point to the system libopus so we can build
-      # libavcodec.XX.dylib.A
-      # For cross-compiling, this doesn't work, and doesn't seem to be needed.
+      # ffmpeg links against Chromium's libopus, which isn't built when this
+      # script runs. Suppress all undefined symbols (which matches the default
+      # on Linux), to get things to build. This also requires opting in to
+      # flat namespaces.
       configure_flags['Common'].extend([
-          '--extra-libs=-lopus',
+          '--extra-ldflags=-Wl,-flat_namespace -Wl,-undefined,warning',
       ])
 
     if target_arch == 'x64':
@@ -841,6 +857,12 @@ def ConfigureAndBuild(target_arch, target_os, host_os, host_arch, parallel_jobs,
           '--arch=x86_64',
           '--extra-cflags=-m64',
           '--extra-ldflags=-m64',
+      ])
+    elif target_arch == 'arm64':
+      configure_flags['Common'].extend([
+          '--arch=arm64',
+          '--extra-cflags=-arch arm64',
+          '--extra-ldflags=-arch arm64',
       ])
     else:
       print(
