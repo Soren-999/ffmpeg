@@ -149,7 +149,7 @@ def FetchAdditionalWindowsBinaries(robo_configuration):
     raise Exception("update.py --package=objdump failed")
 
 
-def FetchMacSDK(robo_configuration):
+def FetchMacSDKs(robo_configuration):
   """Download the 10.10 MacOSX sdk."""
   log("Installing Mac OSX sdk")
   robo_configuration.chdir_to_chrome_src()
@@ -161,6 +161,13 @@ def FetchMacSDK(robo_configuration):
       "gsutil.py cat gs://chrome-mac-sdk/toolchain-8E2002-3.tgz | tar xzvf -",
       shell=True):
     raise Exception("Cannot download and extract Mac SDK")
+
+  log("Installing Mac OSX 11.0 beta sdk for arm64")
+  robo_configuration.chdir_to_chrome_src()
+  if robo_configuration.Call(
+      "build/mac_toolchain.py --xcode-version xcode_12_beta",
+      shell=True):
+    raise Exception("Cannot download and extract Mac beta SDK")
 
 
 def EnsureLLVMSymlinks(robo_configuration):
@@ -181,6 +188,8 @@ def EnsureLLVMSymlinks(robo_configuration):
   EnsureSymlink("lld", "ld.lld")
   EnsureSymlink("lld", "lld-link")
   # For mac.
+  # This uses ld64.lld since there's no other way to cross-link, but this is
+  # considered a fairly broken linker. Cross-build semantics are 
   EnsureSymlink("lld", "ld64.lld")
 
 
@@ -196,7 +205,7 @@ def EnsureSysroots(robo_configuration):
 def EnsureChromiumNasm(robo_configuration):
   """Make sure that chromium's nasm is built, so we can use it.  apt-get's is
   too old."""
-  os.chdir(robo_configuration.chrome_src())
+  robo_configuration.chdir_to_chrome_src()
 
   # nasm in the LLVM bin directory that we already added to $PATH.  Note that we
   # put it there so that configure can find is as "nasm", rather than us having
@@ -232,7 +241,7 @@ def EnsureToolchains(robo_configuration):
   """Make sure that we have all the toolchains for cross-compilation"""
   EnsureGClientTargets(robo_configuration)
   FetchAdditionalWindowsBinaries(robo_configuration)
-  FetchMacSDK(robo_configuration)
+  FetchMacSDKs(robo_configuration)
   EnsureLLVMSymlinks(robo_configuration)
   EnsureSysroots(robo_configuration)
 
