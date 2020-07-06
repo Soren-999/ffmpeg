@@ -16,6 +16,24 @@
       "revId": "c8355846dedcc0ef777f910e82a61c6fb0a92123",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e3a29130_8460869a",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 4
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2020-07-06T17:22:41Z",
+      "side": 1,
+      "message": "(obsolete)",
+      "parentUuid": "b8b77ad1_7a90d7d2",
+      "revId": "c8355846dedcc0ef777f910e82a61c6fb0a92123",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
