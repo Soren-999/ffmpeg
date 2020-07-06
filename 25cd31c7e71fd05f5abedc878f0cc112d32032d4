@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9b501caa_c063cae6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2020-07-06T19:41:11Z",
+      "side": 1,
+      "message": "I should probably undo all the changes that aren\u0027t that rename. Not sure if that config_flag_changes.txt change is good or not, and the rest is noise.",
+      "revId": "25cd31c7e71fd05f5abedc878f0cc112d32032d4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
