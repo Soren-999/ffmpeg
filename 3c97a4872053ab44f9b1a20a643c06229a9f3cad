@@ -16,6 +16,23 @@
       "revId": "3c97a4872053ab44f9b1a20a643c06229a9f3cad",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cbfd40d9_d3064829",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 13
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2020-07-06T18:06:32Z",
+      "side": 1,
+      "message": "Great, thanks!\n\nsandersd: if you need to run robosushi before my linker change has rolled in: I\u0027ve prepared https://chromium-review.googlesource.com/c/chromium/src/+/2281312 which has that change. You can patch that in and either runhooks or run only tools/clang/scripts/update.py and you will have a linker that has the needed changes.",
+      "revId": "3c97a4872053ab44f9b1a20a643c06229a9f3cad",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
