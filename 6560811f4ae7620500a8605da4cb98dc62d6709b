@@ -51,6 +51,42 @@
       "revId": "6560811f4ae7620500a8605da4cb98dc62d6709b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c7e0858d_680ab692",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2020-07-10T17:43:48Z",
+      "side": 1,
+      "message": "```\n % ./chromium/scripts/find_patches.py \u003e chromium/patches/README\nfatal: \u0027upstream\u0027 does not appear to be a git repository\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.\nTraceback (most recent call last):\n  File \"./chromium/scripts/find_patches.py\", line 265, in \u003cmodule\u003e\n    main(sys.argv)\n  File \"./chromium/scripts/find_patches.py\", line 111, in main\n    raise Exception(\"Could not fetch from upstream\")\nException: Could not fetch from upstream\n```\n\nFor upstreaming, it also requires some research if other folks want this, if this is intentionally not there, etc. (Probably the same reason why we haven\u0027t upstreamed the x86 version yet.)",
+      "parentUuid": "ecf965e5_9b10ed65",
+      "revId": "6560811f4ae7620500a8605da4cb98dc62d6709b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dd99cf1d_8f59d2a1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2020-07-10T17:43:48Z",
+      "side": 1,
+      "message": "Thanks! Looks like I don\u0027t have permissions to run that.",
+      "parentUuid": "08415b99_21ba3c07",
+      "revId": "6560811f4ae7620500a8605da4cb98dc62d6709b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
