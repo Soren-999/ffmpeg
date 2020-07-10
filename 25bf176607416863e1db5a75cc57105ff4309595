@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "079f06f6_16da9e1b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2020-07-10T18:25:15Z",
+      "side": 1,
+      "message": "I tried the patches script again, and on linux box it gets much further! But it still prints a bunch of\n\n```\n[Checking for deleted lines in libavcodec/dnxhddec.c]\n[Looking up sha1 dates to sort them]\nfatal: ambiguous argument \u0027\u0027: unknown revision or path not in the working tree.\nUse \u0027--\u0027 to separate paths from revisions, like this:\n\u0027git \u003ccommand\u003e [\u003crevision\u003e...] -- [\u003cfile\u003e...]\u0027\n[Writing patch file]\nfatal: ambiguous argument \u0027\u0027: unknown revision or path not in the working tree.\nUse \u0027--\u0027 to separate paths from revisions, like this:\n\u0027git \u003ccommand\u003e [\u003crevision\u003e...] -- [\u003cfile\u003e...]\u0027\n[Done]\n```\n\nand makes quite a few changes to patches/README in addition to adding my 2 commits at the end. I wasn\u0027t sure if that\u0027s because people usually don\u0027t run the readme updating scripts, or because of the `fatal:`s I got, so I figured I\u0027d leave that out.",
+      "revId": "25bf176607416863e1db5a75cc57105ff4309595",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
