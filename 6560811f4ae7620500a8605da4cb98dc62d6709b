@@ -16,6 +16,41 @@
       "revId": "6560811f4ae7620500a8605da4cb98dc62d6709b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "08415b99_21ba3c07",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2020-07-10T17:21:30Z",
+      "side": 1,
+      "message": "lgtm % running the find_patches.py script.",
+      "revId": "6560811f4ae7620500a8605da4cb98dc62d6709b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ecf965e5_9b10ed65",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2020-07-10T17:21:30Z",
+      "side": 1,
+      "message": "For that part you just need to run ./chromium/scripts/find_patches.py \u003e chromium/patches/README\n\nSure we can handle submission upstream, it\u0027s basically just sending the patch file to ffmpeg-devel@ffmpeg.org though and ensuring you use -s to sign off the patch.",
+      "parentUuid": "f40e1536_bdd2e736",
+      "revId": "6560811f4ae7620500a8605da4cb98dc62d6709b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
