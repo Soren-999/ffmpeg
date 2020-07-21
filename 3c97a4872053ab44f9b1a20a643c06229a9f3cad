@@ -33,6 +33,24 @@
       "revId": "3c97a4872053ab44f9b1a20a643c06229a9f3cad",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b1dd4b7b_be82d9e2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 13
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2020-07-21T18:08:36Z",
+      "side": 1,
+      "message": "Forgot to follow up here: Chromium\u0027s clang updated 11 days ago [1] and now has my upstream change. So regular chromium clang can now be used again with robosushi as long as you\u0027ve synced in the last 1.5 weeks.\n\n1: https://chromium.googlesource.com/chromium/src/+/54d234ac48987230c084ab4742e98de878514890",
+      "parentUuid": "cbfd40d9_d3064829",
+      "revId": "3c97a4872053ab44f9b1a20a643c06229a9f3cad",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
