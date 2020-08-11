@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9a8992f2_6b0f4227",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2020-08-11T23:32:34Z",
+      "side": 1,
+      "message": "with this i was able to download the sdk and \u0027build_ffmpeg mac\u0027 successfully.  didn\u0027t try a merge.\n\n# skips everything except the sdk.\nrobosushi.py --step download_mac_sdk\n\nyou should be able to verify it works, also without doing a merge. it\u0027s possible that i\u0027ve got stale SDKs lying around that made it work here.\n\nthanks\n-fl\n",
+      "revId": "08261ebef49330f64dea80e9c3f340c07baf63f2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
