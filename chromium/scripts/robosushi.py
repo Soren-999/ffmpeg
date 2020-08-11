@@ -119,6 +119,9 @@ steps = {
       { "desc": "Try a test deps roll against the sushi (not master) branch",
         "do_fn": robo_branch.TryFakeDepsRoll },
 
+  "fetch_mac_sdk": { "desc": "Fetch just the mac sdk",
+                     "do_fn": robo_setup.FetchMacSDK },
+
   # Roll-up for --auto-merge
   "auto-merge":
       { "do_fn": lambda cfg : RunSteps(cfg, [ "create_sushi_branch",

@@ -153,15 +153,15 @@ def FetchMacSDK(robo_configuration):
   """Download the 10.10 MacOSX sdk."""
   log("Installing Mac OSX sdk")
   robo_configuration.chdir_to_chrome_src()
+  if robo_configuration.Call("FORCE_MAC_TOOLCHAIN=1 ./build/mac_toolchain.py",
+     shell=True):
+    raise Exception("Cannot install the Mac SDK")
+  # mac_toolchain.py can choose to do nothing succesfully, so check.  If it does
+  # this, then it's saying that it believes we don't need one.
+  # FORCE_MAC_TOOLCHAIN is supposed to tell it that we do, but this may change.
   sdk_base = "build/win_files/Xcode.app"
   if not os.path.exists(sdk_base):
-    os.makedirs(sdk_base)
-  os.chdir(sdk_base)
-  if robo_configuration.Call(
-      "gsutil.py cat gs://chrome-mac-sdk/toolchain-8E2002-3.tgz | tar xzvf -",
-      shell=True):
-    raise Exception("Cannot download and extract Mac SDK")
-
+    raise Exception("Mac SDK installation failed, but returned success.")
 
 def EnsureLLVMSymlinks(robo_configuration):
   """Create some symlinks to clang and friends, since that changes their
