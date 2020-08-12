@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a6bab134_44854a03",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2020-08-12T05:14:35Z",
+      "side": 1,
+      "message": "you mentioned having issues trying to do a merge with an altered robosushi.  i don\u0027t think this would be needed for changes to --setup, but might be useful.  it\u0027s more for changes to --auto-merge.\n\nthanks\n-fl\n",
+      "revId": "7d0a3ef0a53d72fee0a9b7e961f5e5fd0c3b34de",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
