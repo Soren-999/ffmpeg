@@ -16,6 +16,23 @@
       "revId": "08261ebef49330f64dea80e9c3f340c07baf63f2",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5c88668c_b66e3bdd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2020-08-12T00:00:01Z",
+      "side": 1,
+      "message": "A bit interesting to test given that it clobbers itself (by checking out origin) in some cases, but it does seem to work for me.",
+      "revId": "08261ebef49330f64dea80e9c3f340c07baf63f2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
