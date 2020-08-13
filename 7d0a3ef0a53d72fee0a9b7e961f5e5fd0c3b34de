@@ -16,6 +16,23 @@
       "revId": "7d0a3ef0a53d72fee0a9b7e961f5e5fd0c3b34de",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "08bb7357_7a09af73",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2020-08-13T20:55:00Z",
+      "side": 1,
+      "message": "I didn\u0027t get a chance to test this yet, but the code changes LGTM.",
+      "revId": "7d0a3ef0a53d72fee0a9b7e961f5e5fd0c3b34de",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
