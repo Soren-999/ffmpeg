@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9e1e7f7d_09c93e19",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2020-08-15T00:51:52Z",
+      "side": 1,
+      "message": "Hmm, these are a bit surprising, did we remove mips from the configuration? I still see it in the build_ffmpeg.py script.",
+      "revId": "d65293a7d1adc889e6c0a3ce2340dbd63462e1ef",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
