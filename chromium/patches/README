@@ -892,3 +892,13 @@ Date:   Fri Jul 10 14:23:02 2020 -0400
 Affects:
     libavutil/aarch64/asm.S
 
+------------------------------------------------------------------
+commit c64ec29268d4902028ed98c2552b1db4dc9b66a1
+Author: Dan Sanders <sandersd@chromium.org>
+Date:   Mon Aug 17 15:50:42 2020 -0700
+
+    Force realloc.
+
+Affects:
+    libavformat/oggdec.c
+
