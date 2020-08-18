@@ -111,6 +111,30 @@
       "revId": "c5deae150440666bf0f76b334f16103a12051887",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "eb900ace_5440dbb8",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 4
+      },
+      "lineNbr": 5121,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2020-08-18T20:44:09Z",
+      "side": 1,
+      "message": "That code handles reading an mfra given only a file, but you can do much better if you know where the mfra starts (which must be right after the sidx for the code in this change to apply).\n\nIn this specific case you don\u0027t need to read the tfras, so you can just look at the size of the mfra in its box header, check that that matches the remaining stream size, and you are done. You could also check that it ends with an mfro with the right size in it, but it\u0027s not necessary.",
+      "parentUuid": "142b8665_46d53beb",
+      "range": {
+        "startLine": 5121,
+        "startChar": 8,
+        "endLine": 5121,
+        "endChar": 34
+      },
+      "revId": "c5deae150440666bf0f76b334f16103a12051887",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
