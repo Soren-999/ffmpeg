@@ -63,6 +63,30 @@
       "revId": "c5deae150440666bf0f76b334f16103a12051887",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d81be75b_33e11221",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 4
+      },
+      "lineNbr": 5121,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2020-08-18T20:36:26Z",
+      "side": 1,
+      "message": "I think reading forward to check for an mfra would be both more robust and less code, but I did not realize this was a cherry-pick.",
+      "parentUuid": "dd978304_393dd85e",
+      "range": {
+        "startLine": 5121,
+        "startChar": 8,
+        "endLine": 5121,
+        "endChar": 34
+      },
+      "revId": "c5deae150440666bf0f76b334f16103a12051887",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
