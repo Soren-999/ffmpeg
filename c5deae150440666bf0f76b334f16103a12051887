@@ -16,6 +16,29 @@
       "revId": "c5deae150440666bf0f76b334f16103a12051887",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8d2a1b4b_560c3122",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 4
+      },
+      "lineNbr": 5121,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2020-08-18T20:23:01Z",
+      "side": 1,
+      "message": "This is only accurate if it is inside of an mfro contained within an mfra, and that should be checked. It probably makes more sense to read forward from |atom.size| to see if an mfra follows.\n\nThere are several boxes that normatively come after a sidx, but mfra isn\u0027t one of them. It may (eventually) be necessary to scan *all* remaining boxes and categorize them as index-affecting or not.",
+      "range": {
+        "startLine": 5121,
+        "startChar": 8,
+        "endLine": 5121,
+        "endChar": 34
+      },
+      "revId": "c5deae150440666bf0f76b334f16103a12051887",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
