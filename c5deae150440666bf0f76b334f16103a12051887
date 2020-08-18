@@ -39,6 +39,30 @@
       "revId": "c5deae150440666bf0f76b334f16103a12051887",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "dd978304_393dd85e",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 4
+      },
+      "lineNbr": 5121,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2020-08-18T20:28:03Z",
+      "side": 1,
+      "message": "There\u0027s a 1/2**32 chance that this lines up in a way that passes this check. I don\u0027t think any of those additional checks are necessary at this time. You\u0027re probably right we\u0027ll eventually need to scan for more to fix this more completely. It\u0027s not something I have time for though.\n\n(Note: This is a cherry-pick of the upstream patch).",
+      "parentUuid": "8d2a1b4b_560c3122",
+      "range": {
+        "startLine": 5121,
+        "startChar": 8,
+        "endLine": 5121,
+        "endChar": 34
+      },
+      "revId": "c5deae150440666bf0f76b334f16103a12051887",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
