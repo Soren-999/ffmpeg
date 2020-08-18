@@ -87,6 +87,30 @@
       "revId": "c5deae150440666bf0f76b334f16103a12051887",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "142b8665_46d53beb",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 4
+      },
+      "lineNbr": 5121,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2020-08-18T20:39:43Z",
+      "side": 1,
+      "message": "This is pretty much exactly what mov_read_mfra() is doing, but the mfra size isn\u0027t stored and ffmpeg seems to have some special logic to decide if it even wants to read the mfra, so this was the best compromise I could find: https://source.chromium.org/chromium/chromium/src/+/master:third_party/ffmpeg/libavformat/mov.c;l\u003d7532",
+      "parentUuid": "d81be75b_33e11221",
+      "range": {
+        "startLine": 5121,
+        "startChar": 8,
+        "endLine": 5121,
+        "endChar": 34
+      },
+      "revId": "c5deae150440666bf0f76b334f16103a12051887",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
