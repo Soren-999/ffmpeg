@@ -39,6 +39,30 @@
       "revId": "36317fd7b82509c7407ef50aa6d161b66b1b4980",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "33980380_28313581",
+        "filename": "chromium/patches/README",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2020-08-26T17:41:40Z",
+      "side": 1,
+      "message": "Possibly, it\u0027s no big deal though.",
+      "parentUuid": "17682386_fdfc7102",
+      "range": {
+        "startLine": 9,
+        "startChar": 26,
+        "endLine": 9,
+        "endChar": 31
+      },
+      "revId": "36317fd7b82509c7407ef50aa6d161b66b1b4980",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
