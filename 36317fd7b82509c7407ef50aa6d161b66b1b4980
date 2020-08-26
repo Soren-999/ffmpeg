@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c5851950_df986b52",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002182
+      },
+      "writtenOn": "2020-08-26T17:40:22Z",
+      "side": 1,
+      "message": "PTAL. I need to merge to M86, so I try to fix locally first before upstreaming.",
+      "revId": "36317fd7b82509c7407ef50aa6d161b66b1b4980",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "17682386_fdfc7102",
+        "filename": "chromium/patches/README",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1002182
+      },
+      "writtenOn": "2020-08-26T17:40:22Z",
+      "side": 1,
+      "message": "Sorry for the noise. Is this because of different local git settings?",
+      "range": {
+        "startLine": 9,
+        "startChar": 26,
+        "endLine": 9,
+        "endChar": 31
+      },
+      "revId": "36317fd7b82509c7407ef50aa6d161b66b1b4980",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
