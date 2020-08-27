@@ -36,6 +36,24 @@
     },
     {
       "key": {
+        "uuid": "e8a6f61f_4e05c5d5",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1002182
+      },
+      "writtenOn": "2020-08-27T18:02:13Z",
+      "side": 1,
+      "message": "It\u0027s 0 on Chromium and Android configs, and is 1 on non-Android Chrome configs. Is it not expected? (Sorry I am not familiar with this.)",
+      "parentUuid": "3a7a00b9_063f53a9",
+      "revId": "71882def6edda48653d5dc24e0e83a05b6ad20ea",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "b6a9f5b4_e6cd0ed4",
         "filename": "chromium/patches/config_flag_changes.txt",
         "patchSetId": 2
@@ -47,6 +65,24 @@
       "writtenOn": "2020-08-27T16:53:14Z",
       "side": 1,
       "message": "Seems unusual?",
+      "revId": "71882def6edda48653d5dc24e0e83a05b6ad20ea",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fb8d50bf_205aacda",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1002182
+      },
+      "writtenOn": "2020-08-27T18:02:13Z",
+      "side": 1,
+      "message": "RPZA (QuickTime Video) encoder was added recently:\n\nhttps://github.com/FFmpeg/FFmpeg/commit/6158029dfc6bb2ae9f55eb63e8573d27b55e2167#diff-ce079f6dc07f74f677c5a209660098d9",
+      "parentUuid": "b6a9f5b4_e6cd0ed4",
       "revId": "71882def6edda48653d5dc24e0e83a05b6ad20ea",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
