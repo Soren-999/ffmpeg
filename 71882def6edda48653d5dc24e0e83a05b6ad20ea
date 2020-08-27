@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5486a7dc_47449d2f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002182
+      },
+      "writtenOn": "2020-08-27T02:44:45Z",
+      "side": 1,
+      "message": "dalecurtis: PTAL\nsandersd/wolenetz: FYI\n\nNote: git diff origin/master configure | grep \u0027\\+.*\\[autodetect\\]\u0027 doesn\u0027t return anything",
+      "revId": "71882def6edda48653d5dc24e0e83a05b6ad20ea",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
