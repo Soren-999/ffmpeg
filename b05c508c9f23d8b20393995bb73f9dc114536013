@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e237624a_a7311392",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1115919
+      },
+      "writtenOn": "2020-09-08T16:08:21Z",
+      "side": 1,
+      "message": "Hello Dale,\n\nThank you for review in advance.\nI do not seem to have permission to run CQ. Could you help, too?\n\n- hidehiko",
+      "revId": "b05c508c9f23d8b20393995bb73f9dc114536013",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
