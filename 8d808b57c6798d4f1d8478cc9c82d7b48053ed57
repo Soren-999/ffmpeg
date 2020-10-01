@@ -16,6 +16,23 @@
       "revId": "8d808b57c6798d4f1d8478cc9c82d7b48053ed57",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "768d5a8b_d19ea0c1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2020-10-01T14:58:59Z",
+      "side": 1,
+      "message": "I\u0027m confused by this. The bug sounds like it\u0027s mostly about linux, but this is only about macOS.\n\nI thought is_component_ffmpeg is about some linux distribution stuff. I don\u0027t think it\u0027s something we want to support on macos.\n\nWhat are you trying to do? Why do you want this? Why don\u0027t you just do a normal component build?",
+      "revId": "8d808b57c6798d4f1d8478cc9c82d7b48053ed57",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
