@@ -33,6 +33,24 @@
       "revId": "8d808b57c6798d4f1d8478cc9c82d7b48053ed57",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b14795be_466d2e8e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2020-10-01T15:01:59Z",
+      "side": 1,
+      "message": "Yeah, we don\u0027t support unbundled components on macOS - only Linux. I don\u0027t think we want to carry support on macOS.",
+      "parentUuid": "768d5a8b_d19ea0c1",
+      "revId": "8d808b57c6798d4f1d8478cc9c82d7b48053ed57",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
