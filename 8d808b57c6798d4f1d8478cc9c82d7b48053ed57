@@ -51,6 +51,24 @@
       "revId": "8d808b57c6798d4f1d8478cc9c82d7b48053ed57",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fcecd965_6cb95a8b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1424823
+      },
+      "writtenOn": "2020-10-01T15:18:55Z",
+      "side": 1,
+      "message": "To reproduce the problem set following gn flags:\nis_component_build \u003d false\nis_component_ffmpeg \u003d true\nbuild - for example - cc_unittests and try to launch it. It will fail as test binary is dynamically linked with libffmpeg but rpath is not properly set. The problem is on both: linux and mac (this change is for mac only; additional change will be needed for linux).",
+      "parentUuid": "b14795be_466d2e8e",
+      "revId": "8d808b57c6798d4f1d8478cc9c82d7b48053ed57",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
