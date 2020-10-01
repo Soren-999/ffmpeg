@@ -69,6 +69,24 @@
       "revId": "8d808b57c6798d4f1d8478cc9c82d7b48053ed57",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "14501a3d_c39ad2c0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2020-10-01T18:29:37Z",
+      "side": 1,
+      "message": "Right, what we\u0027re saying is that this isn\u0027t something we want to support on macOS (we should probably add an assert to the gn files to make that explicit). Hence us wondering what you\u0027re trying to do -- why do you want to set that combination of flags?",
+      "parentUuid": "fcecd965_6cb95a8b",
+      "revId": "8d808b57c6798d4f1d8478cc9c82d7b48053ed57",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
