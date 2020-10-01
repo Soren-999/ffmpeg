@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1d9bb003_ea7ac790",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1424823
+      },
+      "writtenOn": "2020-10-01T12:20:29Z",
+      "side": 1,
+      "message": "Second part of the fix in chromium: https://chromium-review.googlesource.com/c/chromium/src/+/2440627",
+      "revId": "8d808b57c6798d4f1d8478cc9c82d7b48053ed57",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
