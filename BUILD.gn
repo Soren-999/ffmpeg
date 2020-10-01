@@ -415,6 +415,17 @@ target(link_target_type, "ffmpeg_internal") {
   }
 }
 
+config("ffmpeg_config") {
+  if (is_component_ffmpeg) {
+    if (is_mac) {
+      ldflags = [
+        "-Wl,-rpath,@loader_path/.",
+        "-Wl,-rpath,@loader_path/../../..",
+      ]
+    }
+  }
+}
+
 if (is_component_ffmpeg) {
   shared_library("ffmpeg") {
     if (is_android) {

@@ -949,3 +949,13 @@ Date:   Wed Aug 26 10:32:16 2020
 Affects:
     libavcodec/aacdec_template.c
 
+------------------------------------------------------------------
+commit c62998014c7f5ba35311de07390cce8759dd8491
+Author: Cezary Kulakowski <cezary.kulakowski@gmail.com>
+Date:   Thu Oct 1 11:13:10 2020 +0200
+
+    Properly set rpath when is_component_ffmpeg = true
+
+Affects:
+    BUILD.gn
+
