@@ -87,6 +87,24 @@
       "revId": "8d808b57c6798d4f1d8478cc9c82d7b48053ed57",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "500e9989_606632f2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1424823
+      },
+      "writtenOn": "2020-10-02T09:04:54Z",
+      "side": 1,
+      "message": "This is standard set of flags used by Electron and I work on a project which uses Electron as a base. It wasn\u0027t detected by them as it seems Electron doesn\u0027t build and/or start chromium unittests. Adding assert sounds good. When it lands in Electron with chromium intake they will have react to this.",
+      "parentUuid": "14501a3d_c39ad2c0",
+      "revId": "8d808b57c6798d4f1d8478cc9c82d7b48053ed57",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
