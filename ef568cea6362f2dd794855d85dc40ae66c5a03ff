@@ -16,6 +16,23 @@
       "message": "Hey Xiaohan,\n\nI uploaded this earlier this week but got distracted by other work. Please take a look when you have the time, thanks!",
       "revId": "ef568cea6362f2dd794855d85dc40ae66c5a03ff",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4f02bddc_447bdf0b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002182
+      },
+      "writtenOn": "2020-10-10T00:05:22Z",
+      "side": 1,
+      "message": "lgtm!",
+      "revId": "ef568cea6362f2dd794855d85dc40ae66c5a03ff",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
