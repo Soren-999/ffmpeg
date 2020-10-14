@@ -1,6 +1,7 @@
 {
   "comments": [
     {
+      "unresolved": false,
       "key": {
         "uuid": "1d9bb003_ea7ac790",
         "filename": "/PATCHSET_LEVEL",
@@ -14,10 +15,10 @@
       "side": 1,
       "message": "Second part of the fix in chromium: https://chromium-review.googlesource.com/c/chromium/src/+/2440627",
       "revId": "8d808b57c6798d4f1d8478cc9c82d7b48053ed57",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": false
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
       "key": {
         "uuid": "768d5a8b_d19ea0c1",
         "filename": "/PATCHSET_LEVEL",
@@ -31,10 +32,10 @@
       "side": 1,
       "message": "I\u0027m confused by this. The bug sounds like it\u0027s mostly about linux, but this is only about macOS.\n\nI thought is_component_ffmpeg is about some linux distribution stuff. I don\u0027t think it\u0027s something we want to support on macos.\n\nWhat are you trying to do? Why do you want this? Why don\u0027t you just do a normal component build?",
       "revId": "8d808b57c6798d4f1d8478cc9c82d7b48053ed57",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": false
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
       "key": {
         "uuid": "b14795be_466d2e8e",
         "filename": "/PATCHSET_LEVEL",
@@ -49,10 +50,10 @@
       "message": "Yeah, we don\u0027t support unbundled components on macOS - only Linux. I don\u0027t think we want to carry support on macOS.",
       "parentUuid": "768d5a8b_d19ea0c1",
       "revId": "8d808b57c6798d4f1d8478cc9c82d7b48053ed57",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": false
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "fcecd965_6cb95a8b",
         "filename": "/PATCHSET_LEVEL",
@@ -67,10 +68,10 @@
       "message": "To reproduce the problem set following gn flags:\nis_component_build \u003d false\nis_component_ffmpeg \u003d true\nbuild - for example - cc_unittests and try to launch it. It will fail as test binary is dynamically linked with libffmpeg but rpath is not properly set. The problem is on both: linux and mac (this change is for mac only; additional change will be needed for linux).",
       "parentUuid": "b14795be_466d2e8e",
       "revId": "8d808b57c6798d4f1d8478cc9c82d7b48053ed57",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": true
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "14501a3d_c39ad2c0",
         "filename": "/PATCHSET_LEVEL",
@@ -85,10 +86,10 @@
       "message": "Right, what we\u0027re saying is that this isn\u0027t something we want to support on macOS (we should probably add an assert to the gn files to make that explicit). Hence us wondering what you\u0027re trying to do -- why do you want to set that combination of flags?",
       "parentUuid": "fcecd965_6cb95a8b",
       "revId": "8d808b57c6798d4f1d8478cc9c82d7b48053ed57",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": true
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "500e9989_606632f2",
         "filename": "/PATCHSET_LEVEL",
@@ -103,8 +104,25 @@
       "message": "This is standard set of flags used by Electron and I work on a project which uses Electron as a base. It wasn\u0027t detected by them as it seems Electron doesn\u0027t build and/or start chromium unittests. Adding assert sounds good. When it lands in Electron with chromium intake they will have react to this.",
       "parentUuid": "14501a3d_c39ad2c0",
       "revId": "8d808b57c6798d4f1d8478cc9c82d7b48053ed57",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": true
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a5252071_9cd344d3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1424823
+      },
+      "writtenOn": "2020-10-14T13:13:10Z",
+      "side": 1,
+      "message": "@nico @dale: what about linux? Is this config:\nis_component_build \u003d false\nis_component_ffmpeg \u003d true\nvalid on linux? Test binaries don\u0027t start also on linux for this combination of gn flags.",
+      "parentUuid": "500e9989_606632f2",
+      "revId": "8d808b57c6798d4f1d8478cc9c82d7b48053ed57",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
