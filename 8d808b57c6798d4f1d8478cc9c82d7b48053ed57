@@ -123,6 +123,24 @@
       "parentUuid": "500e9989_606632f2",
       "revId": "8d808b57c6798d4f1d8478cc9c82d7b48053ed57",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fbdc974b_377b996e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2020-10-14T17:13:49Z",
+      "side": 1,
+      "message": "is_component_ffmpeg should only be used by distros, it\u0027s not a flag that an application like Electron should be setting. It should work on Linux when packaged correctly by a distro. It will not work when arbitrary ffmpeg modules.",
+      "parentUuid": "a5252071_9cd344d3",
+      "revId": "8d808b57c6798d4f1d8478cc9c82d7b48053ed57",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
