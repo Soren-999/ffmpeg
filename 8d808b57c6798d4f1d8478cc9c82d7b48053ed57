@@ -159,6 +159,24 @@
       "parentUuid": "fbdc974b_377b996e",
       "revId": "8d808b57c6798d4f1d8478cc9c82d7b48053ed57",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bce57585_2db2e07e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2020-11-10T18:43:56Z",
+      "side": 1,
+      "message": "I think Electron should carry this patch then, since we don\u0027t want it enabled for Chrome\u0027s normal component builds.",
+      "parentUuid": "09e0fd8c_8ccc00b9",
+      "revId": "8d808b57c6798d4f1d8478cc9c82d7b48053ed57",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
