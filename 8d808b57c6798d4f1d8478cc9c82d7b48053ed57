@@ -141,6 +141,24 @@
       "parentUuid": "a5252071_9cd344d3",
       "revId": "8d808b57c6798d4f1d8478cc9c82d7b48053ed57",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "09e0fd8c_8ccc00b9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1424823
+      },
+      "writtenOn": "2020-11-10T14:31:38Z",
+      "side": 1,
+      "message": "Electron justifies it this way:\n\nBy default, Electron builds ffmpeg with proprietary codecs enabled. In order to facilitate users who don\u0027t want to ship proprietary codecs in ffmpeg, or who have an LGPL requirement to ship ffmpeg as a dynamically linked library, we build ffmpeg as a shared library.",
+      "parentUuid": "fbdc974b_377b996e",
+      "revId": "8d808b57c6798d4f1d8478cc9c82d7b48053ed57",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
