@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d0c0d9b2_f2f2a4ae",
+        "filename": "chromium/scripts/generate_gn.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 661,
+      "author": {
+        "id": 1317711
+      },
+      "writtenOn": "2020-12-11T18:42:35Z",
+      "side": 1,
+      "message": "While we\u0027re at it, could we update the name for this as well? I propose `ALLOWED_LICENSES` and the list below as `ALLOWED_UNKNOWN_LICENSE`",
+      "range": {
+        "startLine": 661,
+        "startChar": 0,
+        "endLine": 661,
+        "endChar": 17
+      },
+      "revId": "305bde7b428f8ac9a23a4909ecd1c3da5a585f47",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
