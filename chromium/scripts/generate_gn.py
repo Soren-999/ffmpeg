@@ -96,7 +96,7 @@ def CleanObjectFiles(object_files):
   Args:
     object_files: List of object files that needs cleaning.
   """
-  blacklist = [
+  cleaning_list = [
       'libavcodec/inverse.o',  # Includes libavutil/inverse.c
       'libavcodec/file_open.o',  # Includes libavutil/file_open.c
       'libavcodec/log2_tab.o',  # Includes libavutil/log2_tab.c
@@ -137,7 +137,7 @@ def CleanObjectFiles(object_files):
       'libavutil/xtea.o',
       'libavutil/xga_font_data.o',
   ]
-  for name in blacklist:
+  for name in cleaning_list:
     name = name.replace('/', os.sep)
     if name in object_files:
       object_files.remove(name)
@@ -649,6 +649,7 @@ IGNORED_INCLUDE_FILES = [
     os.path.join('libavcodec', 'cbrt_tables.h'),
     os.path.join('libavcodec', 'cbrt_fixed_tables.h'),
     os.path.join('libavcodec', 'mpegaudio_tables.h'),
+    os.path.join('libavcodec', 'mpegaudiodec_common_tables.h'),
     os.path.join('libavcodec', 'pcm_tables.h'),
     os.path.join('libavcodec', 'sinewin_tables.h'),
     os.path.join('libavcodec', 'sinewin_fixed_tables.h'),
@@ -827,7 +828,7 @@ def FixObjectBasenameCollisions(disjoint_sets,
   If upstream changes the name such that the collision no longer exists, we
   detect the presence of a renamed file in all_sources which is overridden and
   warn that it should be removed.
-  
+
   This will return a tuple of two sets.  The first is a list of all currently
   renamed files, in their renamed form.  The second is a list of renamed files
   that we have in the working directory, but no longer need."""
