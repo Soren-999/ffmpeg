@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e090121a_e22f78ba",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1215804
+      },
+      "writtenOn": "2021-02-11T22:45:35Z",
+      "side": 1,
+      "message": "I\u0027ll preface this by saying I\u0027m not confident this is a good idea, but wanted to get some feedback.\n\nSome background on the status of the gn check bug:\n\nThere are no gn check errors, but the android_cronet bot complains about files not existing because it is using arm with `arm_use_neon \u003d false`, so `ffmpeg_arch \u003d \"arm\"`.  I\u0027m not sure that changing the android_cronet bot is appropriate (though it may be) so this patch is an attempt to just hide the target from gn check for architectures that aren\u0027t intended to be supported anyway.\n\nIt doesn\u0027t seem that there\u0027s an easy work-around for the `has_config` heuristic here, because exec_script() is heavily discouraged (though it would just run os.path.exists()).  So, ISTM there is either this change, this change but with exec_script, change the android_cronet bot to use neon or arm64 (current config is likely intentional), add config files for arm (non-trivial and extra maintenance?), or leave gn check disabled.\n\nPTAL, thanks!",
+      "revId": "21a3e12993334ed0aa1bbbe50be943ed1896a985",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
