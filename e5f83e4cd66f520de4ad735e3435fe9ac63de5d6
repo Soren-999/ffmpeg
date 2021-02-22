@@ -16,6 +16,24 @@
       "message": "Ted, please review. Further change may be required if the resulting configs don\u0027t enable successful Chrom* builds for the android targets, but at least this succeeds producing the default set of android ffmpeg configs locally on my linux dev box now.",
       "revId": "e5f83e4cd66f520de4ad735e3435fe9ac63de5d6",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3d07c36e_4c08aab5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-02-22T23:55:07Z",
+      "side": 1,
+      "message": "seems good to me - I\u0027ll probably replace the mips logic with exceptions when i do the 90 roll.",
+      "parentUuid": "501ad2a4_2d6a8c71",
+      "revId": "e5f83e4cd66f520de4ad735e3435fe9ac63de5d6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
