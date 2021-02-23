@@ -34,6 +34,23 @@
       "parentUuid": "501ad2a4_2d6a8c71",
       "revId": "e5f83e4cd66f520de4ad735e3435fe9ac63de5d6",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "763cade1_16bf704e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2021-02-23T00:28:28Z",
+      "side": 1,
+      "message": "SGTM. Thanks for the review.",
+      "revId": "e5f83e4cd66f520de4ad735e3435fe9ac63de5d6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
