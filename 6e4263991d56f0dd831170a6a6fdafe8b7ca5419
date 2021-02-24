@@ -33,6 +33,98 @@
       "message": "Note, this enabled ia32 and x64 win cross-compilation by build_ffmpeg to succeed, but I still need to fix arm64 win cross-compilation (later CL).",
       "revId": "6e4263991d56f0dd831170a6a6fdafe8b7ca5419",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f66e3816_9063f737",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 316,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-02-24T22:21:15Z",
+      "side": 1,
+      "message": "Id do something like\n```\nassert os.path.islink(temp_name) and os.path.exists(temp_name)\n```\nright after, just to make sure, rather than potentially start the compilation and have any problems start showing mysterious /tmp/...... filenames that would be harder to debug.\n\nThere also should probably be a way to clean these up afterwards.",
+      "range": {
+        "startLine": 316,
+        "startChar": 4,
+        "endLine": 316,
+        "endChar": 38
+      },
+      "revId": "6e4263991d56f0dd831170a6a6fdafe8b7ca5419",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f542a4a0_0feaf743",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 320,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-02-24T22:21:15Z",
+      "side": 1,
+      "message": "is this supposed to be -I? or is this the windows flag /I, or is this the start of an absolute path?",
+      "range": {
+        "startLine": 320,
+        "startChar": 5,
+        "endLine": 320,
+        "endChar": 9
+      },
+      "revId": "6e4263991d56f0dd831170a6a6fdafe8b7ca5419",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "01a00cac_6347f024",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 330,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-02-24T22:21:15Z",
+      "side": 1,
+      "message": "no need for bool - Is it possible for the string to contain other space characters besides the normal one? you might just want to say\n```\nif \u0027 \u0027 in include_path:\n  ...\n```",
+      "range": {
+        "startLine": 330,
+        "startChar": 7,
+        "endLine": 330,
+        "endChar": 11
+      },
+      "revId": "6e4263991d56f0dd831170a6a6fdafe8b7ca5419",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e19a56a4_d9b29b9e",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 342,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-02-24T22:21:15Z",
+      "side": 1,
+      "message": "no need to wrap it in bool, re.search returns None if it\u0027s not found.",
+      "range": {
+        "startLine": 342,
+        "startChar": 9,
+        "endLine": 342,
+        "endChar": 41
+      },
+      "revId": "6e4263991d56f0dd831170a6a6fdafe8b7ca5419",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
