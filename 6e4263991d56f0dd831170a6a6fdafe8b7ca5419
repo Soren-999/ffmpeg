@@ -58,6 +58,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c80a52ad_c7d92b61",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 316,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2021-02-24T22:43:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f66e3816_9063f737",
+      "range": {
+        "startLine": 316,
+        "startChar": 4,
+        "endLine": 316,
+        "endChar": 38
+      },
+      "revId": "6e4263991d56f0dd831170a6a6fdafe8b7ca5419",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f542a4a0_0feaf743",
@@ -71,6 +95,30 @@
       "writtenOn": "2021-02-24T22:21:15Z",
       "side": 1,
       "message": "is this supposed to be -I? or is this the windows flag /I, or is this the start of an absolute path?",
+      "range": {
+        "startLine": 320,
+        "startChar": 5,
+        "endLine": 320,
+        "endChar": 9
+      },
+      "revId": "6e4263991d56f0dd831170a6a6fdafe8b7ca5419",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c509965c_3232ec6a",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 320,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2021-02-24T22:43:44Z",
+      "side": 1,
+      "message": "This describes the setup_toolchain.py output format for these paths. Here, we convert them to be usable in cross-compilation.",
+      "parentUuid": "f542a4a0_0feaf743",
       "range": {
         "startLine": 320,
         "startChar": 5,
@@ -104,6 +152,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a437ac61_f818c9a7",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 330,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2021-02-24T22:43:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "01a00cac_6347f024",
+      "range": {
+        "startLine": 330,
+        "startChar": 7,
+        "endLine": 330,
+        "endChar": 11
+      },
+      "revId": "6e4263991d56f0dd831170a6a6fdafe8b7ca5419",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e19a56a4_d9b29b9e",
@@ -117,6 +189,30 @@
       "writtenOn": "2021-02-24T22:21:15Z",
       "side": 1,
       "message": "no need to wrap it in bool, re.search returns None if it\u0027s not found.",
+      "range": {
+        "startLine": 342,
+        "startChar": 9,
+        "endLine": 342,
+        "endChar": 41
+      },
+      "revId": "6e4263991d56f0dd831170a6a6fdafe8b7ca5419",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0bbdde06_2e58b30c",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 342,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2021-02-24T22:43:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e19a56a4_d9b29b9e",
       "range": {
         "startLine": 342,
         "startChar": 9,

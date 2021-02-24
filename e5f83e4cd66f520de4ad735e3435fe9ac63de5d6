@@ -22,6 +22,30 @@
       },
       "revId": "e5f83e4cd66f520de4ad735e3435fe9ac63de5d6",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eaea05bd_582ab700",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 306,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2021-02-24T22:43:44Z",
+      "side": 0,
+      "message": "The SDK was reformatted/updated. The output of the setup_toolchain.py script now has different format.",
+      "parentUuid": "d46b7fb3_667fc358",
+      "range": {
+        "startLine": 306,
+        "startChar": 4,
+        "endLine": 306,
+        "endChar": 34
+      },
+      "revId": "e5f83e4cd66f520de4ad735e3435fe9ac63de5d6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
