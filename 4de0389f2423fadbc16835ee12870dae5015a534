@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5ac2ddc4_41c24d03",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 254,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-03-04T22:13:20Z",
+      "side": 0,
+      "message": "nit: python style wants two newlines between file-level declarations",
+      "revId": "4de0389f2423fadbc16835ee12870dae5015a534",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
