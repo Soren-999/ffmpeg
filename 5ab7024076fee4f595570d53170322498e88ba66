@@ -34,6 +34,75 @@
       "parentUuid": "6d80d6ff_a6210455",
       "revId": "5ab7024076fee4f595570d53170322498e88ba66",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2e288a30_8f2aa2fd",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 183,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-03-05T21:06:21Z",
+      "side": 1,
+      "message": "Use functools.cache:\n```\nimport functools\n@functools.cache\ndef GetAndroidApiLevels():\n  ... function body without setting .api32 or .api64\n```\n\nSetting fields on function objects is definitely hacky, and while these names are probably fine, it might be risky to do it for non-cpython interpreters or other potentially interfering names. If functools isn\u0027t available in py2, you can just make it a class:\n\n```\nclass AndroidApiLevels():\n  __instance \u003d None\n  def SetUp(self, ...):\n    pass\n  def ApiLevels(self, ...):\n    pass\n  \n  @classmethod\n  def Get(cls):\n    if cls.__instance is None:\n      cls.__instance \u003d AndroidApiLevels()\n      cls.__instance.SetUp()\n    return cls.__instance.ApiLevels()\n```",
+      "range": {
+        "startLine": 182,
+        "startChar": 3,
+        "endLine": 183,
+        "endChar": 37
+      },
+      "revId": "5ab7024076fee4f595570d53170322498e88ba66",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1e0d0aab_4bcffa3b",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 189,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-03-05T21:06:21Z",
+      "side": 1,
+      "message": "remove per previous comment",
+      "range": {
+        "startLine": 187,
+        "startChar": 2,
+        "endLine": 189,
+        "endChar": 26
+      },
+      "revId": "5ab7024076fee4f595570d53170322498e88ba66",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f7dea2e3_cfe3cc52",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 217,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-03-05T21:06:21Z",
+      "side": 1,
+      "message": "put an r before the string, like r\u0027android64_ndk_api_level\\s*\u003d\\s*(\\d{2})\u0027",
+      "range": {
+        "startLine": 217,
+        "startChar": 26,
+        "endLine": 217,
+        "endChar": 65
+      },
+      "revId": "5ab7024076fee4f595570d53170322498e88ba66",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
