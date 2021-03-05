@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "006c8dd5_9216e5d9",
+        "filename": "chromium/scripts/robo_setup.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2021-03-05T20:54:41Z",
+      "side": 0,
+      "message": "note - it looks like this rotted since when it was added. It originally had an --xcode-version option to indicate to the script to download the xcode 12 beta. mac_toolchain.py no longer supports that option, and it appears the SDK downloaded above is 11.1 currently (so, AFAICT, should support both arm64 and x64 cross-compilation).",
+      "range": {
+        "startLine": 166,
+        "startChar": 48,
+        "endLine": 166,
+        "endChar": 49
+      },
+      "revId": "5ab7024076fee4f595570d53170322498e88ba66",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
