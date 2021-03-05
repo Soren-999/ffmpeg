@@ -16,6 +16,24 @@
       "message": "Ted, please review. Especially, do you have any advice for best style in python for a lazy cache of API levels? I consulted various sites and used one of the less egregious options: attributes added to the function object that is responsible for the cache population/retrieval: GetAndroidApiLevels. Is this frowned upon, or the best option?\n\nAlso, with this change applied to my early-Feb sushi branch, all configs generate *except* mac arm64, which has an SDK reference issue that I\u0027m looking into now.",
       "revId": "5ab7024076fee4f595570d53170322498e88ba66",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0d768337_5eec58c5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2021-03-05T20:28:07Z",
+      "side": 1,
+      "message": "The mac arm64 issue is due to a rev in the MacOSX11 SDK for xcode_12_beta (from .0 to .1). I\u0027ll have a quick fix hopefully working and uploaded separately for review for that soon, too.",
+      "parentUuid": "6d80d6ff_a6210455",
+      "revId": "5ab7024076fee4f595570d53170322498e88ba66",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
