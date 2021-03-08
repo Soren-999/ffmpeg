@@ -16,6 +16,23 @@
       "message": "thakis@: Please confirm that indeed there is just a single SDK downloaded by mac_toolchain.py now, and the updated build_ffmpeg.py reference to that SDK\u0027s path should work for both x64 and arm64 cross-compilation.\n\ntmathmeyer@: Please review all.",
       "revId": "3cca4742277198277e6e6f767a91f54dcf50dd4d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d145297d_057502e3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2021-03-08T20:37:59Z",
+      "side": 1,
+      "message": "Nico, friendly ping. mark@, if you could do the review of my assumptions around mac arm64 cross-compilation instead of thakis@, please do.",
+      "revId": "3cca4742277198277e6e6f767a91f54dcf50dd4d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
