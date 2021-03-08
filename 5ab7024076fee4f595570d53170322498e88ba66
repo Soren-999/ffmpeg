@@ -59,6 +59,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "091db50b_f77b3d43",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 183,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2021-03-08T21:17:52Z",
+      "side": 1,
+      "message": "Neat. Thanks for the primer on python style for this, especially since functools.cache isn\u0027t in python 2.7.18.",
+      "parentUuid": "2e288a30_8f2aa2fd",
+      "range": {
+        "startLine": 182,
+        "startChar": 3,
+        "endLine": 183,
+        "endChar": 37
+      },
+      "revId": "5ab7024076fee4f595570d53170322498e88ba66",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1e0d0aab_4bcffa3b",
@@ -82,6 +106,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0cd103ec_1e287c20",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 189,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2021-03-08T21:17:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1e0d0aab_4bcffa3b",
+      "range": {
+        "startLine": 187,
+        "startChar": 2,
+        "endLine": 189,
+        "endChar": 26
+      },
+      "revId": "5ab7024076fee4f595570d53170322498e88ba66",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f7dea2e3_cfe3cc52",
@@ -95,6 +143,30 @@
       "writtenOn": "2021-03-05T21:06:21Z",
       "side": 1,
       "message": "put an r before the string, like r\u0027android64_ndk_api_level\\s*\u003d\\s*(\\d{2})\u0027",
+      "range": {
+        "startLine": 217,
+        "startChar": 26,
+        "endLine": 217,
+        "endChar": 65
+      },
+      "revId": "5ab7024076fee4f595570d53170322498e88ba66",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "374ff857_df76ca96",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 217,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2021-03-08T21:17:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f7dea2e3_cfe3cc52",
       "range": {
         "startLine": 217,
         "startChar": 26,
