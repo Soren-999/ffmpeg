@@ -33,6 +33,23 @@
       "message": "Nico, friendly ping. mark@, if you could do the review of my assumptions around mac arm64 cross-compilation instead of thakis@, please do.",
       "revId": "3cca4742277198277e6e6f767a91f54dcf50dd4d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f32502f4_f4ca1b48",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2021-03-08T20:45:11Z",
+      "side": 1,
+      "message": "Looks correct to me. Thanks for updating this!",
+      "revId": "3cca4742277198277e6e6f767a91f54dcf50dd4d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
