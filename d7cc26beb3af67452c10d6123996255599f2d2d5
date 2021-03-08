@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "24ca980b_9b3d10bc",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 416,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2021-03-08T22:38:49Z",
+      "side": 1,
+      "message": "If you ask clang to -print-target-triple, you’ll find that darwin is canonical instead of macosx. But both seem to work equivalently.\n\nmark@sweet16 zsh% crclang -print-target-triple\nx86_64-apple-darwin19.6.0\n\nmark@sweet16 zsh% diff -u \u003c(crclang -dM -E - --target\u003dx86_64-apple-darwin \u003c /dev/null) \u003c(crclang -dM -E - --target\u003dx86_64-apple-macosx \u003c /dev/null) ; echo $?\n0\n\nJust sayin’, I guess, because macosx looked out of place, but it’s probably fine.",
+      "revId": "d7cc26beb3af67452c10d6123996255599f2d2d5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
