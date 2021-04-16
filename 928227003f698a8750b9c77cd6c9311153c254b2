@@ -16,6 +16,40 @@
       "message": "Skimmed mostly the non robo* portion of this. I don\u0027t have python readability, nor strong experience yet with python3, so I\u0027m more learning here than reviewing at the moment. I spotted a few things though.\n\nI defer to liberato@ for the full review.",
       "revId": "928227003f698a8750b9c77cd6c9311153c254b2",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "43f23fbe_6a4114e4",
+        "filename": "chromium/scripts/generate_gn_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 160,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2021-04-16T21:03:06Z",
+      "side": 1,
+      "message": "did this just entirely not work before?",
+      "revId": "928227003f698a8750b9c77cd6c9311153c254b2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a665cc83_3e931147",
+        "filename": "chromium/scripts/robosushi.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2021-04-16T21:03:06Z",
+      "side": 1,
+      "message": "this is good, but if one does this and then uploads for review, it\u0027ll (i think) spam the ffmpeg committer list since we didn\u0027t `push_merge_to_origin`.\n\ni\u0027m not sure why `upload_for_review` doesn\u0027t do exactly that, in fact.... yikes.",
+      "revId": "928227003f698a8750b9c77cd6c9311153c254b2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
