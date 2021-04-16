@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "224c5b05_6809d9c0",
+        "filename": "chromium/scripts/check_merge.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2021-04-16T20:49:04Z",
+      "side": 1,
+      "message": "Is sys.stdout.encoding the encoding being used in the context of the current script or the subprocess? If current script, if check_merge.py is run directly vs piping to less/more/etc., would this change behavior here?",
+      "revId": "0ba280858cb742ff74f201576d77592b80b15c7b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f331d6b1_459f9551",
+        "filename": "chromium/scripts/generate_gn.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 786,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2021-04-16T20:49:04Z",
+      "side": 1,
+      "message": "nit ditto",
+      "range": {
+        "startLine": 786,
+        "startChar": 29,
+        "endLine": 786,
+        "endChar": 35
+      },
+      "revId": "0ba280858cb742ff74f201576d77592b80b15c7b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d929878c_ed7c0b75",
+        "filename": "chromium/scripts/generate_gn_unittest_wrapper.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2021-04-16T20:49:04Z",
+      "side": 1,
+      "message": "Potentially non-inclusive word, in this context (negative connotation).",
+      "range": {
+        "startLine": 2,
+        "startChar": 54,
+        "endLine": 2,
+        "endChar": 58
+      },
+      "revId": "0ba280858cb742ff74f201576d77592b80b15c7b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
