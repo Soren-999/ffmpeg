@@ -18,20 +18,21 @@ For example, to generate the patches file for origin/merge-m68:
 find_patches.py origin/merge-m68 > patches.68
 """
 
-from __future__ import print_function
 import collections
 import os
 import re
 import sys
 import subprocess
 
+from robo_lib import shell
+
 # What directory will we look for patches in?
 # TODO(liberato): Should we find the root of the ffmpeg tree?
 PATH = "."
 
 
-def log(str):
-  print("[%s]" % str, file=sys.stderr)
+def log(msg):
+  print(f"[{msg}]", file=sys.stderr)
 
 
 def run(command):
@@ -246,7 +247,7 @@ def write_patches_file(origin_branch, output_file):
       file=output_file)
   print("\n", file=output_file)
   wd = os.getcwd()
-  for sha1, date in sorted(sha1_to_date.iteritems(), key=lambda (k, v): v):
+  for sha1, date in sorted(sha1_to_date.items(), key=lambda _,v: v):
     print(
         "------------------------------------------------------------------",
         file=output_file)
