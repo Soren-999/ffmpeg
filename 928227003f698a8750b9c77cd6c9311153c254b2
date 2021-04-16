@@ -35,6 +35,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9a984413_ea53ff8b",
+        "filename": "chromium/scripts/generate_gn_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 160,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-04-16T23:32:12Z",
+      "side": 1,
+      "message": "python2 has a \u0027string\u0027 module which contained lots of common operations on strings, which were _also_ present on the str class. python3 did away with the string module because it\u0027s got that \u0027only one way to do things\u0027 philosophy.",
+      "parentUuid": "43f23fbe_6a4114e4",
+      "revId": "928227003f698a8750b9c77cd6c9311153c254b2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a665cc83_3e931147",
@@ -48,6 +66,24 @@
       "writtenOn": "2021-04-16T21:03:06Z",
       "side": 1,
       "message": "this is good, but if one does this and then uploads for review, it\u0027ll (i think) spam the ffmpeg committer list since we didn\u0027t `push_merge_to_origin`.\n\ni\u0027m not sure why `upload_for_review` doesn\u0027t do exactly that, in fact.... yikes.",
+      "revId": "928227003f698a8750b9c77cd6c9311153c254b2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c927d10d_c62cad4c",
+        "filename": "chromium/scripts/robosushi.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-04-16T23:32:12Z",
+      "side": 1,
+      "message": "good point - i\u0027ve taken it out of dry-merge. I\u0027ll look into what\u0027s up with the behavior in auto-merge.",
+      "parentUuid": "a665cc83_3e931147",
       "revId": "928227003f698a8750b9c77cd6c9311153c254b2",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
