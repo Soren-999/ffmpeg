@@ -86,6 +86,47 @@
       "parentUuid": "a665cc83_3e931147",
       "revId": "928227003f698a8750b9c77cd6c9311153c254b2",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8a1cfc65_8ee82a2e",
+        "filename": "chromium/scripts/robosushi.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1148400
+      },
+      "writtenOn": "2021-04-17T00:48:04Z",
+      "side": 1,
+      "message": "when does it set the upstream?  it definitely should leave it unset for this option, else \u0027git cl upload\u0027 will have the same effect.  at least without an upstream, somebody will have to do add it manually.\n\nalso, please be sure to add this option to the documentation (including a warning), and maybe print a warning here.",
+      "parentUuid": "c927d10d_c62cad4c",
+      "revId": "928227003f698a8750b9c77cd6c9311153c254b2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "476fcbf8_7ef73428",
+        "filename": "chromium/scripts/robosushi.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1148400
+      },
+      "writtenOn": "2021-04-17T00:48:04Z",
+      "side": 1,
+      "message": "if i do a dry-merge, is there a way to upload for review if it works?\n\nseems like a useful thing to do, but \u0027git cl upload\u0027 isn\u0027t sufficient.\n\nif you can make the workflow wait until the end to change upstream, then that\u0027s a better workflow than we have now.",
+      "range": {
+        "startLine": 149,
+        "startChar": 13,
+        "endLine": 149,
+        "endChar": 33
+      },
+      "revId": "928227003f698a8750b9c77cd6c9311153c254b2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
