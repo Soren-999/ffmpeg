@@ -951,9 +951,9 @@ Affects:
     configure
 
 ------------------------------------------------------------------
-commit 7c13bac566ff75ef1821adcc4f08935d84c0c5dd
+commit 4fb42ae52e7327469281d612784dd9d0e066d5ed
 Author: Matt Wolenetz <wolenetz@chromium.org>
-Date:   Mon Mar 29 16:06:42 2021 -0700
+Date:   Mon Mar 29 16:26:05 2021 -0700
 
     Always use av_realloc_array() for nal->skipped_bytes_pos
 
@@ -962,6 +962,10 @@ Date:   Mon Mar 29 16:06:42 2021 -0700
 
     BUG=1193797,721872
     TEST=No repro of scenario in crbug with patch applied.
+
+    Change-Id: I6ecd8a34798a3c892409877b2c42d9cdeb3fdd81
+    Reviewed-on: https://chromium-review.googlesource.com/c/chromium/third_party/ffmpeg/+/2792764
+    Reviewed-by: John Rummell <jrummell@chromium.org>
 
 Affects:
     libavcodec/h2645_parse.c
