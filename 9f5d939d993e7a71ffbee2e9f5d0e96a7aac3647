@@ -133,6 +133,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "29cf8e2b_d3e27203",
+        "filename": "chromium/patches/README",
+        "patchSetId": 3
+      },
+      "lineNbr": 974,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2021-05-11T19:23:13Z",
+      "side": 1,
+      "message": "Yeah, I\u0027m used to things like @954. The future fix-up of the rotation re-add change noted here will lost CL description since this squash commit reduces that to just a bullet versus a paragraph. It\u0027s not breaking, just loses some CL description history which might be useful in the context of the patches readme.",
+      "parentUuid": "4645034b_a49749fd",
+      "revId": "9f5d939d993e7a71ffbee2e9f5d0e96a7aac3647",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "c6a06caa_73d6651b",
