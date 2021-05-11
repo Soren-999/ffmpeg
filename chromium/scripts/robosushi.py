@@ -42,6 +42,7 @@ def AreGnConfigsDone(cfg):
   # commit with a rebase for now.
   return robo_branch.IsCommitOnThisBranch(cfg, cfg.gn_commit_title())
 
+
 def BuildGnConfigsUnconditionally(robo_configuration):
   robo_build.BuildAndImportAllFFmpegConfigs(robo_configuration)
   # Run sanity checks on the merge before we commit.
