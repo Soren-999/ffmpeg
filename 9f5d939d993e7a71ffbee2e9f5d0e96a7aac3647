@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "8d52efa1_2a31a3c6",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2021-05-11T19:26:01Z",
+      "side": 1,
+      "message": "seems odd to me too.  if the chromium config dirs for mips are still around, then it might grab them and use them.  that might explain the weird credits-vs-gni thing too.",
+      "parentUuid": "36e649b6_d1936e77",
+      "range": {
+        "startLine": 11,
+        "startChar": 11,
+        "endLine": 11,
+        "endChar": 15
+      },
+      "revId": "9f5d939d993e7a71ffbee2e9f5d0e96a7aac3647",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "33f12f2f_f20faff8",
         "filename": "/COMMIT_MSG",
         "patchSetId": 3
@@ -37,6 +61,24 @@
       "writtenOn": "2021-05-11T19:14:41Z",
       "side": 1,
       "message": "It assists reviewers to put the following in the commit message (including the current output):\ngit diff origin/master configure | grep \u0027\\+.*\\[autodetect\\]\u0027\n(I ran this on cherry pick of this change to my local check-out, and the result is \u003cempty\u003e). Gist is, if configure scripts adds new \"autodetected\" features, those might be automatically enabled and require review to ensure the results match what Chrom* needs.",
+      "revId": "9f5d939d993e7a71ffbee2e9f5d0e96a7aac3647",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "05c14aed_c8767b7e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2021-05-11T19:26:01Z",
+      "side": 1,
+      "message": "i thought it did this already automatically.  oops, nope: [1].\n\n[1] https://source.chromium.org/chromium/chromium/src/+/main:third_party/ffmpeg/chromium/scripts/robosushi.py;drc\u003dd7cc26beb3af67452c10d6123996255599f2d2d5;l\u003d51",
+      "parentUuid": "33f12f2f_f20faff8",
       "revId": "9f5d939d993e7a71ffbee2e9f5d0e96a7aac3647",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
