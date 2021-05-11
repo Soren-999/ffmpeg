@@ -208,6 +208,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "f03c3f1e_c9d71abe",
+        "filename": "README.chromium",
+        "patchSetId": 3
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2021-05-11T23:00:31Z",
+      "side": 1,
+      "message": "The 89.. hash was the immediate upstream parent of the sushi branch merge that this CL in gerrit was claiming as its immediate parent when I reviewed patchset #3. (sushi-2021-05-09-22-15-18)",
+      "parentUuid": "e0823273_30b00d70",
+      "range": {
+        "startLine": 6,
+        "startChar": 21,
+        "endLine": 6,
+        "endChar": 61
+      },
+      "revId": "9f5d939d993e7a71ffbee2e9f5d0e96a7aac3647",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "0c86d35c_5b034888",
         "filename": "chromium/patches/README",
         "patchSetId": 3
