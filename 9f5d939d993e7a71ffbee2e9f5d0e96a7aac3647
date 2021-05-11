@@ -1,6 +1,46 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "36e649b6_d1936e77",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2021-05-11T19:14:41Z",
+      "side": 1,
+      "message": "There are mipsel configs for linux included in this CL. What does this mean in context?",
+      "range": {
+        "startLine": 11,
+        "startChar": 11,
+        "endLine": 11,
+        "endChar": 15
+      },
+      "revId": "9f5d939d993e7a71ffbee2e9f5d0e96a7aac3647",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "33f12f2f_f20faff8",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2021-05-11T19:14:41Z",
+      "side": 1,
+      "message": "It assists reviewers to put the following in the commit message (including the current output):\ngit diff origin/master configure | grep \u0027\\+.*\\[autodetect\\]\u0027\n(I ran this on cherry pick of this change to my local check-out, and the result is \u003cempty\u003e). Gist is, if configure scripts adds new \"autodetected\" features, those might be automatically enabled and require review to ensure the results match what Chrom* needs.",
+      "revId": "9f5d939d993e7a71ffbee2e9f5d0e96a7aac3647",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "6a2af547_267762d0",
@@ -14,6 +54,126 @@
       "writtenOn": "2021-05-11T05:41:41Z",
       "side": 1,
       "message": "Hey Matt, finally got the roll problems fixed :)",
+      "revId": "9f5d939d993e7a71ffbee2e9f5d0e96a7aac3647",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2a657afc_555f64f7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2021-05-11T19:14:41Z",
+      "side": 1,
+      "message": "+Frank to review the CREDITS.chromium portion of this change.",
+      "revId": "9f5d939d993e7a71ffbee2e9f5d0e96a7aac3647",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f829180f_2b5e2e98",
+        "filename": "README.chromium",
+        "patchSetId": 3
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2021-05-11T19:14:41Z",
+      "side": 1,
+      "message": "This is incorrect - this is a downstream hash (of current downstream ToT), when it should likely instead be 8649f5dca6688feb66f787dcf232d42ed20fdb28, May 07 2021.",
+      "range": {
+        "startLine": 6,
+        "startChar": 21,
+        "endLine": 6,
+        "endChar": 61
+      },
+      "revId": "9f5d939d993e7a71ffbee2e9f5d0e96a7aac3647",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0c86d35c_5b034888",
+        "filename": "chromium/patches/README",
+        "patchSetId": 3
+      },
+      "lineNbr": 974,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2021-05-11T19:14:41Z",
+      "side": 1,
+      "message": "This commit isn\u0027t in the history of this change. Was it squashed into this change instead?",
+      "revId": "9f5d939d993e7a71ffbee2e9f5d0e96a7aac3647",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c6a06caa_73d6651b",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2021-05-11T19:14:41Z",
+      "side": 1,
+      "message": "Seems ok to me: uninteresting to roll - only used in tests/",
+      "range": {
+        "startLine": 21,
+        "startChar": 2,
+        "endLine": 21,
+        "endChar": 23
+      },
+      "revId": "9f5d939d993e7a71ffbee2e9f5d0e96a7aac3647",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bbf6f53e_97562c92",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2021-05-11T19:14:41Z",
+      "side": 1,
+      "message": "Seems ok to me: looking into which configs this change is in, they are all linux, for which comment exists already in build_ffmpeg about this being safe to be 0 on linux.",
+      "revId": "9f5d939d993e7a71ffbee2e9f5d0e96a7aac3647",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cfc8dbb0_a54ac762",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 4594,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2021-05-11T19:14:41Z",
+      "side": 1,
+      "message": "Is there possibility of upstreaming this? Or reworking downstream to get this information differently?",
+      "range": {
+        "startLine": 4594,
+        "startChar": 11,
+        "endLine": 4594,
+        "endChar": 15
+      },
       "revId": "9f5d939d993e7a71ffbee2e9f5d0e96a7aac3647",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }

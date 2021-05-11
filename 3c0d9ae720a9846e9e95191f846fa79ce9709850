@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "47428dc6_21ae13da",
+        "filename": "CREDITS.chromium",
+        "patchSetId": 3
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2021-05-11T19:14:41Z",
+      "side": 0,
+      "message": "+liberato@ - It\u0027s unclear to me that removal of this is correct, since there is still a clause in ffmpeg_generated.gni in this change which refers to libavcodec/arm/jrevdct_arm.S\nConsidering this may be incorrect and I\u0027m less certain, please review these changes to the CREDITS.chromium in Ted\u0027s roll.",
+      "range": {
+        "startLine": 134,
+        "startChar": 0,
+        "endLine": 134,
+        "endChar": 10
+      },
+      "revId": "3c0d9ae720a9846e9e95191f846fa79ce9709850",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
