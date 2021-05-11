@@ -40,7 +40,8 @@ def AreGnConfigsDone(cfg):
   #
   # TODO: Add a way to override this.  I guess just edit out the config
   # commit with a rebase for now.
-  return robo_branch.IsCommitOnThisBranch(cfg, cfg.gn_commit_title())
+  #return robo_branch.IsCommitOnThisBranch(cfg, cfg.gn_commit_title())
+  return False
 
 def BuildGnConfigsUnconditionally(robo_configuration):
   robo_build.BuildAndImportAllFFmpegConfigs(robo_configuration)

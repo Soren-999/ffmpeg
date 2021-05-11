@@ -763,6 +763,7 @@ def GetIncludedSources(file_path, source_dir, include_set):
     if include_file_path in IGNORED_INCLUDE_FILES:
       print(f'Found {include_file_path} in IGNORED_INCLUDE_FILES. '
              'Consider updating the list to remove this file.')
+      continue
 
     GetIncludedSources(resolved_include_path, source_dir, include_set)
 
@@ -909,7 +910,7 @@ def WriteGitCommands(filename, all_renames, old_renames_to_delete):
     for renamed_file in all_renames:
       git_file.write("git add %s\n" % renamed_file)
     for unrenamed_file in old_renames_to_delete:
-      git_file.write("git rm %s\n" % unrenamed_file)
+      git_file.write("git rm %s -f\n" % unrenamed_file)
 
 def main():
   options, _ = ParseOptions()
