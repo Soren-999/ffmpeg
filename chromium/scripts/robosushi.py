@@ -37,9 +37,8 @@ def AreGnConfigsDone(cfg):
   #
   # So, if you're just editing ffmpeg sources to get tests to pass, then you
   # probably don't need to do this step again.
-  #
-  # TODO: Add a way to override this.  I guess just edit out the config
-  # commit with a rebase for now.
+  if cfg.force_gn_rebuild():
+    return False
   return robo_branch.IsCommitOnThisBranch(cfg, cfg.gn_commit_title())
 
 def BuildGnConfigsUnconditionally(robo_configuration):
@@ -179,6 +178,7 @@ def main(argv):
            "test",
            "build-gn",
            "patches",
+           "force-gn-rebuild",
            "auto-merge",
            "step=",
            "list",
@@ -216,6 +216,8 @@ def main(argv):
       new_merge_base = shell.output_or_error(["git", "log", "--format=%H", "-1"])
       shell.log(f"Using {new_merge_base} as new origin merge base for testing")
       robo_configuration.override_origin_merge_base(new_merge_base)
+    elif opt == "--force-gn-rebuild":
+      robo_configuration.set_force_gn_rebuild()
     else:
       raise Exception("Unknown option '%s'" % opt);
 
