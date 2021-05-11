@@ -22,6 +22,30 @@
       },
       "revId": "3c0d9ae720a9846e9e95191f846fa79ce9709850",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "328807e9_899fea37",
+        "filename": "CREDITS.chromium",
+        "patchSetId": 3
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-05-11T22:39:27Z",
+      "side": 0,
+      "message": "Yeah, this does seem wrong - these files are still here and still copyright the same authors. I\u0027ll update soon with more info.",
+      "parentUuid": "47428dc6_21ae13da",
+      "range": {
+        "startLine": 134,
+        "startChar": 0,
+        "endLine": 134,
+        "endChar": 10
+      },
+      "revId": "3c0d9ae720a9846e9e95191f846fa79ce9709850",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

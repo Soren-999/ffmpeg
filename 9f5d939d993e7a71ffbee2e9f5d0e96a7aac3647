@@ -48,6 +48,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1976da3d_b6190e6c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-05-11T22:39:27Z",
+      "side": 1,
+      "message": "I think they were generated before the compile step and committed. Regardless, they\u0027re gone now.",
+      "parentUuid": "8d52efa1_2a31a3c6",
+      "range": {
+        "startLine": 11,
+        "startChar": 11,
+        "endLine": 11,
+        "endChar": 15
+      },
+      "revId": "9f5d939d993e7a71ffbee2e9f5d0e96a7aac3647",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "33f12f2f_f20faff8",
@@ -79,6 +103,24 @@
       "side": 1,
       "message": "i thought it did this already automatically.  oops, nope: [1].\n\n[1] https://source.chromium.org/chromium/chromium/src/+/main:third_party/ffmpeg/chromium/scripts/robosushi.py;drc\u003dd7cc26beb3af67452c10d6123996255599f2d2d5;l\u003d51",
       "parentUuid": "33f12f2f_f20faff8",
+      "revId": "9f5d939d993e7a71ffbee2e9f5d0e96a7aac3647",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "02a6ce0a_34843c81",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-05-11T22:39:27Z",
+      "side": 1,
+      "message": "yeap, doesn\u0027t print anything, I\u0027ll add a note tho.",
+      "parentUuid": "05c14aed_c8767b7e",
       "revId": "9f5d939d993e7a71ffbee2e9f5d0e96a7aac3647",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
@@ -130,6 +172,30 @@
       "writtenOn": "2021-05-11T19:14:41Z",
       "side": 1,
       "message": "This is incorrect - this is a downstream hash (of current downstream ToT), when it should likely instead be 8649f5dca6688feb66f787dcf232d42ed20fdb28, May 07 2021.",
+      "range": {
+        "startLine": 6,
+        "startChar": 21,
+        "endLine": 6,
+        "endChar": 61
+      },
+      "revId": "9f5d939d993e7a71ffbee2e9f5d0e96a7aac3647",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e0823273_30b00d70",
+        "filename": "README.chromium",
+        "patchSetId": 3
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-05-11T22:39:27Z",
+      "side": 1,
+      "message": "This is being generated incorrectly by the tool then, how did you come to the conclusion that 8649f5dca6688feb66f787dcf232d42ed20fdb28 was the right hash? my upstream/master points to 7fac6efa970aace3f2f874a7cdf9551c3f969638.",
+      "parentUuid": "f829180f_2b5e2e98",
       "range": {
         "startLine": 6,
         "startChar": 21,
@@ -195,6 +261,24 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "596e851d_574d66eb",
+        "filename": "chromium/patches/README",
+        "patchSetId": 3
+      },
+      "lineNbr": 974,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-05-11T22:39:27Z",
+      "side": 1,
+      "message": "yes, it is squashed. I\u0027ll update the commit message with more detail.",
+      "parentUuid": "29cf8e2b_d3e27203",
+      "revId": "9f5d939d993e7a71ffbee2e9f5d0e96a7aac3647",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "c6a06caa_73d6651b",
         "filename": "chromium/patches/config_flag_changes.txt",
         "patchSetId": 3
@@ -246,6 +330,30 @@
       "writtenOn": "2021-05-11T19:14:41Z",
       "side": 1,
       "message": "Is there possibility of upstreaming this? Or reworking downstream to get this information differently?",
+      "range": {
+        "startLine": 4594,
+        "startChar": 11,
+        "endLine": 4594,
+        "endChar": 15
+      },
+      "revId": "9f5d939d993e7a71ffbee2e9f5d0e96a7aac3647",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4d2b1814_a69b938b",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 4594,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-05-11T22:39:27Z",
+      "side": 1,
+      "message": "very unlikely that upstream would take it, since it was literally just removed by upstream.\n\nIt might be possible to rework the ffmpeg demuxer - i vaguely remember trying that like 3 years ago when I added rotation metadata extraction to the MSE mp4 box parsed, but i can\u0027t find the CL and don\u0027t remember exactly what wasn\u0027t working.",
+      "parentUuid": "cfc8dbb0_a54ac762",
       "range": {
         "startLine": 4594,
         "startChar": 11,
