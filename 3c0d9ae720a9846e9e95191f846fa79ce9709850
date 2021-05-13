@@ -70,6 +70,30 @@
       },
       "revId": "3c0d9ae720a9846e9e95191f846fa79ce9709850",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3d78a37f_a08a3094",
+        "filename": "CREDITS.chromium",
+        "patchSetId": 3
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2021-05-13T21:28:02Z",
+      "side": 0,
+      "message": "Inspecting just \"libavcodec/arm/jrevdct_arm.S\":\nBefore this roll (e.g. current Chromium ffmpeg deps hash 280d5fd0df8b4284ad040bd29deb3241bd6dfc4a):\nThis file is included in ffmpeg_generated.gni\nThe compilation of this file was gated in libavcodec/arm/Makefile by CONFIG_IDCTDSP.\nThat CONFIG was 1 in ChromeOS linux and linux-noasm.\nSo it makes sense this was previously included in the CREDITS.\nI\u0027ll look at the context of patchset 8 next and see if I can understand better what the delta has been that makes this be removed from CREDITS in the current roll.",
+      "parentUuid": "d639943e_3abad5eb",
+      "range": {
+        "startLine": 134,
+        "startChar": 0,
+        "endLine": 134,
+        "endChar": 10
+      },
+      "revId": "3c0d9ae720a9846e9e95191f846fa79ce9709850",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
