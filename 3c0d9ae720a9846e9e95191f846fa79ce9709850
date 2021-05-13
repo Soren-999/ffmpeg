@@ -46,6 +46,30 @@
       },
       "revId": "3c0d9ae720a9846e9e95191f846fa79ce9709850",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d639943e_3abad5eb",
+        "filename": "CREDITS.chromium",
+        "patchSetId": 3
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-05-13T01:30:24Z",
+      "side": 0,
+      "message": "I found out what the deal is with these files - these come from the credits_updater_unittest.py file:\n```\n  def testGeneratedLicencesOrder(self):\n    # Process files that do not fall into a known bucket and assert that their\n    # licenses are listed in alphabetical order of the file names.\n    files \u003d [\n      \u0027libswresample/swresample.h\u0027,\n      \u0027libavcodec/arm/jrevdct_arm.S\u0027,\n      \u0027libavcodec/mips/celp_math_mips.c\u0027,\n      \u0027libavcodec/mips/acelp_vectors_mips.c\u0027,\n      \u0027libavformat/oggparsetheora.c\u0027,\n      \u0027libavcodec/x86/xvididct.asm\u0027,\n    ]\n```\n\nThe files themselves aren\u0027t actually included from anywhere at all in the rest of FFMpeg - generate_gn.py runs ```UpdateCredits(sources_to_check, source_dir)``` with |sources_to_check| coming from it\u0027s recursive include finder, which never picks up any of these 6 files.\n\nIn fact, I don\u0027t know how they ever got added at all.",
+      "parentUuid": "328807e9_899fea37",
+      "range": {
+        "startLine": 134,
+        "startChar": 0,
+        "endLine": 134,
+        "endChar": 10
+      },
+      "revId": "3c0d9ae720a9846e9e95191f846fa79ce9709850",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

@@ -230,6 +230,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d51541b0_362dc0b1",
+        "filename": "README.chromium",
+        "patchSetId": 3
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-05-13T01:30:24Z",
+      "side": 1,
+      "message": "I found the issue, it was a bad return-code check on the git merge-base --is-ancestor command.",
+      "parentUuid": "f03c3f1e_c9d71abe",
+      "range": {
+        "startLine": 6,
+        "startChar": 21,
+        "endLine": 6,
+        "endChar": 61
+      },
+      "revId": "9f5d939d993e7a71ffbee2e9f5d0e96a7aac3647",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0c86d35c_5b034888",

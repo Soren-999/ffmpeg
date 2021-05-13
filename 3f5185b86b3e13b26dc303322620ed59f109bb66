@@ -18,6 +18,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fc4348a5_96c53576",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-05-13T01:30:24Z",
+      "side": 1,
+      "message": "yes. no more mips. chrome doesnt support a mips build, and there were some mips assembly changes that just outright don\u0027t compile.",
+      "parentUuid": "b80fb06f_1eec0b1b",
+      "revId": "3f5185b86b3e13b26dc303322620ed59f109bb66",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "afbcf76e_ba4c1d54",
