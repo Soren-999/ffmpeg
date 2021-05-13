@@ -118,6 +118,30 @@
       },
       "revId": "3c0d9ae720a9846e9e95191f846fa79ce9709850",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f0e8c212_1bbd34f5",
+        "filename": "CREDITS.chromium",
+        "patchSetId": 3
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-05-13T21:33:39Z",
+      "side": 0,
+      "message": "yep! most of its back, its just mips that isn\u0027t credited anymore, since we don\u0027t build it in.",
+      "parentUuid": "1ed1f612_ddabc42d",
+      "range": {
+        "startLine": 134,
+        "startChar": 0,
+        "endLine": 134,
+        "endChar": 10
+      },
+      "revId": "3c0d9ae720a9846e9e95191f846fa79ce9709850",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
