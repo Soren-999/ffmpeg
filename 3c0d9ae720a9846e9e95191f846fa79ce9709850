@@ -94,6 +94,30 @@
       },
       "revId": "3c0d9ae720a9846e9e95191f846fa79ce9709850",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1ed1f612_ddabc42d",
+        "filename": "CREDITS.chromium",
+        "patchSetId": 3
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2021-05-13T21:31:36Z",
+      "side": 0,
+      "message": "Ted just found the bug, so I\u0027ll await further patchset(s) on this.",
+      "parentUuid": "3d78a37f_a08a3094",
+      "range": {
+        "startLine": 134,
+        "startChar": 0,
+        "endLine": 134,
+        "endChar": 10
+      },
+      "revId": "3c0d9ae720a9846e9e95191f846fa79ce9709850",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
