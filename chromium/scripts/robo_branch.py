@@ -112,7 +112,7 @@ def FindUpstreamMergeParent(cfg):
   for sha1 in sha1s:
     # 'not' is correct -- it returns zero if it is an ancestor => upstream.
     cmd = ["git", "merge-base", "--is-ancestor", sha1, "upstream/master"]
-    if not shell.stdout_fail_ok(cmd):
+    if not shell.run(cmd).returncode:
       return sha1
   raise Exception("No upstream merge parent found.  Is the merge committed?")
 
@@ -247,7 +247,7 @@ def UpdateChromiumReadmeWithUpstream(robo_configuration):
   merge_date = shell.output_or_error(["git", "log", "-1","--date=format:%b %d %Y",
                             "--format=%cd", merge_sha1])
   readme = re.sub(r"(Last Upstream Merge:).*\n",
-                  r"\1 %s, %s" % (merge_sha1, merge_date),
+                  r"\1 %s, %s\n" % (merge_sha1, merge_date),
                   readme)
   with open("README.chromium", "w") as f:
     f.write(readme)
