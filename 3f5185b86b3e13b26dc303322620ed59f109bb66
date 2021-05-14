@@ -51,6 +51,24 @@
       "message": "this doesn\u0027t seem right.  if mips* is supposed to be gone, then i think the generator needs to be updated:\n\nhttps://source.chromium.org/chromium/chromium/src/+/main:third_party/ffmpeg/chromium/scripts/generate_gn.py;drc\u003da54c8b6b9e30877a61e316adea5d02cf90f52d64;l\u003d80",
       "revId": "3f5185b86b3e13b26dc303322620ed59f109bb66",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2eefeca4_3acb6e44",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 6
+      },
+      "lineNbr": 268,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-05-14T01:14:41Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "afbcf76e_ba4c1d54",
+      "revId": "3f5185b86b3e13b26dc303322620ed59f109bb66",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

@@ -159,6 +159,24 @@
       "message": "Are the various now-obsolete autorenames not deleted intentionally in this change? (I suspect there are also some mips-related autorenames that should also be removed in addition to things like this libavformat/autorename_ set and possibly others.)",
       "revId": "3c0d9ae720a9846e9e95191f846fa79ce9709850",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a345600e_d5f22dae",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 9
+      },
+      "lineNbr": 94,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-05-14T01:14:41Z",
+      "side": 0,
+      "message": "find | grep autorename | xargs rm\nand\nrobosushi --auto-merge\n\nshould fix this :)",
+      "parentUuid": "178f3bf1_2e9abc5b",
+      "revId": "3c0d9ae720a9846e9e95191f846fa79ce9709850",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

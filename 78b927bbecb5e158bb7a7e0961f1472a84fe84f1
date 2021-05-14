@@ -39,6 +39,30 @@
       },
       "revId": "78b927bbecb5e158bb7a7e0961f1472a84fe84f1",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cd44d6af_3dbd49aa",
+        "filename": "chromium/scripts/generate_gn.py",
+        "patchSetId": 9
+      },
+      "lineNbr": 976,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-05-14T01:14:41Z",
+      "side": 1,
+      "message": "looks like there was one more - i did a quick pass the first time and missed it. turns out it was adding the empty arrays to the generated gni file. it wasn\u0027t actually \"breaking\" anything though.",
+      "parentUuid": "c8a78478_bf88595f",
+      "range": {
+        "startLine": 976,
+        "startChar": 26,
+        "endLine": 976,
+        "endChar": 32
+      },
+      "revId": "78b927bbecb5e158bb7a7e0961f1472a84fe84f1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
