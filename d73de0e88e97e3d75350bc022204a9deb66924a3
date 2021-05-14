@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "dce970cf_13389f17",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 11
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2021-05-14T17:54:36Z",
+      "side": 1,
+      "message": "LGTM - thank you for fixing all of this py3 fallout.",
+      "revId": "d73de0e88e97e3d75350bc022204a9deb66924a3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5893f565_af4f7d3d",
@@ -14,6 +31,24 @@
       "writtenOn": "2021-05-14T17:46:33Z",
       "side": 1,
       "message": "this diff seems broken, or at least very unexpected.",
+      "revId": "d73de0e88e97e3d75350bc022204a9deb66924a3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "08a87ce9_f9553d0f",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 11
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2021-05-14T17:54:36Z",
+      "side": 1,
+      "message": "This large set of flag changes is mostly due to the mips removal (those lines in the removed files are part of the \"changes\"). Or do I misunderstand?",
+      "parentUuid": "5893f565_af4f7d3d",
       "revId": "d73de0e88e97e3d75350bc022204a9deb66924a3",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
