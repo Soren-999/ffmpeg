@@ -35,6 +35,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "60b62aca_f18993ba",
+        "filename": "chromium/scripts/config_flag_changes.py",
+        "patchSetId": 12
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-05-15T15:14:32Z",
+      "side": 1,
+      "message": "what a coincidence! thats you!",
+      "parentUuid": "ddda4178_37eb2eec",
+      "revId": "82e56667c09842195f0315f3e3005f46aafb0f72",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8f158a55_2a61fc1d",
@@ -48,6 +66,24 @@
       "writtenOn": "2021-05-15T06:02:46Z",
       "side": 1,
       "message": "i think we delineate these patches from the original code with comments / #if / etc. that have a comment \u0027chromium\u0027 or similar.  we make a block out of it, so that when merge conflicts arise, we have a rough idea what the original chromium patch\u0027s extent was.\n\nso i\u0027d put another \u0027// chromium\u0027 at the end of @4603",
+      "revId": "82e56667c09842195f0315f3e3005f46aafb0f72",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d6fc1555_029d36eb",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 12
+      },
+      "lineNbr": 4594,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-05-15T15:14:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8f158a55_2a61fc1d",
       "revId": "82e56667c09842195f0315f3e3005f46aafb0f72",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
