@@ -69,6 +69,24 @@
       "parentUuid": "08a87ce9_f9553d0f",
       "revId": "d73de0e88e97e3d75350bc022204a9deb66924a3",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "66cb7607_070396ad",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 11
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-05-15T05:36:35Z",
+      "side": 1,
+      "message": "yep. I changed the way it\u0027s generated to be computed in python instead of bash pipes, and added a filter for the mipsel and mips64el configs.",
+      "parentUuid": "25cbfdf0_3ec023d3",
+      "revId": "d73de0e88e97e3d75350bc022204a9deb66924a3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
