@@ -54,6 +54,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "115d6009_ba3d1f3e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2021-05-19T23:43:07Z",
+      "side": 1,
+      "message": "This comment thread also impacts the FFmpeg roll CL; I\u0027ve commented on one other case there (ScopedAVPacket) which still uses unref, and uses a different way than alloc to make the packet (new, not alloc) in FFmpegDemuxer. There are likely more places, too, where deprecated unref is still used in Chromium.",
+      "parentUuid": "515e413f_6b9a2054",
+      "revId": "229a43f918e576873c6f4ca3f7f682798121fc4b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "4896ff4a_a8770d77",
         "filename": "chromium/ffmpeg.sigs",
         "patchSetId": 1
