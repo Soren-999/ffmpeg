@@ -35,6 +35,23 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "515e413f_6b9a2054",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002455
+      },
+      "writtenOn": "2021-05-19T23:30:55Z",
+      "side": 1,
+      "message": "I see there is quite a bit of av_packet_unref usage also in Chromium.\nCheck out https://source.chromium.org/chromium/chromium/src/+/main:media/gpu/mac/vp9_super_frame_bitstream_filter_unittest.cc;l\u003d43?q\u003dav_packet_unref%20-third_party\u0026ss\u003dchromium -- shouldn\u0027t that one also be fixed to use alloc and free, not AVPacket packet \u003d {0} and unref?\nWould probably be worthwhile to remove av_packet_unref from sigs and grep the codebase for both init and unref to help ensure it\u0027s not being used in non-Windows ffmpeg places.",
+      "revId": "229a43f918e576873c6f4ca3f7f682798121fc4b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4896ff4a_a8770d77",
