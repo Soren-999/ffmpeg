@@ -87,6 +87,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8b75315d_28ca8cb9",
+        "filename": "chromium/ffmpeg.sigs",
+        "patchSetId": 1
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-05-20T00:45:47Z",
+      "side": 1,
+      "message": "eventually yes - but if i remove it now, I won\u0027t be able to roll the ffmpeg DEPS hash forward without also changing chromium code, so I\u0027ll take it out when I rebase the roll on top of this commit.",
+      "parentUuid": "4896ff4a_a8770d77",
+      "revId": "229a43f918e576873c6f4ca3f7f682798121fc4b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f7f2de1b_fcc63244",
