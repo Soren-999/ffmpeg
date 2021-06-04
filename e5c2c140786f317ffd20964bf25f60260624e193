@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2f1f7dfa_85e59838",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-06-04T19:08:38Z",
+      "side": 1,
+      "message": "+1\nbut please wait for me to finish that other roll, probably today",
+      "revId": "e5c2c140786f317ffd20964bf25f60260624e193",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
