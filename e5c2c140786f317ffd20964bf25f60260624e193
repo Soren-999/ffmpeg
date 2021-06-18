@@ -16,6 +16,23 @@
       "message": "+1\nbut please wait for me to finish that other roll, probably today",
       "revId": "e5c2c140786f317ffd20964bf25f60260624e193",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5c6767ae_be59ced5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-06-18T05:25:34Z",
+      "side": 1,
+      "message": "should be good to go after a rebase.",
+      "revId": "e5c2c140786f317ffd20964bf25f60260624e193",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
