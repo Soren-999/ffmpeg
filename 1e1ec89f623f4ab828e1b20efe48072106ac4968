@@ -104,6 +104,24 @@
       "parentUuid": "8e628ad3_9823ec68",
       "revId": "1e1ec89f623f4ab828e1b20efe48072106ac4968",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e929fc23_5f163f20",
+        "filename": "chromium/scripts/robo_build.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-07-09T04:14:10Z",
+      "side": 1,
+      "message": "shell.check_run(\u0027rm -rf build.*.*\u0027)\n\nno need for the if/raise",
+      "parentUuid": "89b171f1_c3c82186",
+      "revId": "1e1ec89f623f4ab828e1b20efe48072106ac4968",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
