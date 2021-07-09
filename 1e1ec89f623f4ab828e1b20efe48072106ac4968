@@ -18,6 +18,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8b554db9_e83012d0",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 476,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2021-07-09T03:54:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8f2468a8_789eea1c",
+      "revId": "1e1ec89f623f4ab828e1b20efe48072106ac4968",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4bc0360e_59c67bcd",
@@ -35,6 +53,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "214a8d39_e6f483b7",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 603,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2021-07-09T03:54:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4bc0360e_59c67bcd",
+      "revId": "1e1ec89f623f4ab828e1b20efe48072106ac4968",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8e628ad3_9823ec68",
@@ -48,6 +84,24 @@
       "writtenOn": "2021-07-09T03:36:06Z",
       "side": 1,
       "message": "there should be a check call that raises if the command fails",
+      "revId": "1e1ec89f623f4ab828e1b20efe48072106ac4968",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "89b171f1_c3c82186",
+        "filename": "chromium/scripts/robo_build.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2021-07-09T03:54:07Z",
+      "side": 1,
+      "message": "not sure i understand what you mean.",
+      "parentUuid": "8e628ad3_9823ec68",
       "revId": "1e1ec89f623f4ab828e1b20efe48072106ac4968",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }

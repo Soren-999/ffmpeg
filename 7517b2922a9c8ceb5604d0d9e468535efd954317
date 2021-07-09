@@ -34,6 +34,24 @@
       "parentUuid": "c4cdd34d_2f6d2402",
       "revId": "7517b2922a9c8ceb5604d0d9e468535efd954317",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f478cafa_01fb07d8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2021-07-09T03:54:07Z",
+      "side": 1,
+      "message": "i\u0027m also not sure what we\u0027d checksum.  it\u0027s probably something like \"all the ffmpeg source code\", which is going to be expensive to compute anyway.\n\ni think it\u0027s fine without a checksum, since the default behavior for manual runs of build_ffmpeg will build unconditionally.  the robosushi ones should be fast, but also cleaned up correctly at the start of a roll.\n\n--flush: the default behavior ignores the token file, so i don\u0027t think this would change anything.  note that the default behavior will still create the token file if it succeeds, so robosushi will use the output from manual runs of build_ffmpeg.",
+      "parentUuid": "c141d098_89e28b21",
+      "revId": "7517b2922a9c8ceb5604d0d9e468535efd954317",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
