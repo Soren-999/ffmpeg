@@ -16,6 +16,24 @@
       "message": "now, re-running robosushi due to failed build_ffmpeg steps will try to pick up where it left off, rather than rebuilding all the ones that it succeeded at before.  my roll ran into this since my ia32 compiler wasn\u0027t working right.\n\ni tested it locally as best i could, and seems to work.\n\nthanks\n-fl",
       "revId": "7517b2922a9c8ceb5604d0d9e468535efd954317",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c141d098_89e28b21",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-07-09T03:36:06Z",
+      "side": 1,
+      "message": "I can\u0027t think of any way to get a checksum for this, but that\u0027d probably be better.\n\nalternatively, maybe add a build_ffmpeg.py --flush or something to get rid of the THIS_BUILD_WORKED files",
+      "parentUuid": "c4cdd34d_2f6d2402",
+      "revId": "7517b2922a9c8ceb5604d0d9e468535efd954317",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
