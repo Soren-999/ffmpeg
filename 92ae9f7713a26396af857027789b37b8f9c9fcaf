@@ -16,6 +16,23 @@
       "message": "still WIP, but tests pass.  FYI right now.\n\nmost of the gni file changes are just re-ordered.  however, i\u0027m still sorting through them.\n\nbiggest change so far is that AVStream::first_dts is now (and, it seems, always has been) an internal field.  i didn\u0027t see a way to modify chromium\u0027s use of it off-hand, so i just wrote an accessor fn for it.  will poke at it more, but i think that it really is an internal field.\n\nthe roll also contains a few robosushi changes to use py3 even if the default is py2 on the host.  i decided just to roll them with the rest of it, since they\u0027re quite small.\n\nthanks\n-fl\n",
       "revId": "92ae9f7713a26396af857027789b37b8f9c9fcaf",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4824f3aa_b659e6fe",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2021-07-23T19:23:32Z",
+      "side": 1,
+      "message": "I went through the issues with the implicit conversion value changes -- they all look pretty harmless.  arg max / min values, that sort of thing.  didn\u0027t see any checks for equality, which i wouldn\u0027t expect anyway since we\u0027re dealing with floating point.\n\nso, i think this is good for review.\n\n-fl",
+      "revId": "92ae9f7713a26396af857027789b37b8f9c9fcaf",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
