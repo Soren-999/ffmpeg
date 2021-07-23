@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "24da3196_2a061505",
+        "filename": "chromium/config/Chrome/android/arm-neon/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-07-23T23:44:49Z",
+      "side": 0,
+      "message": "I do wonder when looking at these, why we bother to include the line commented here? it\u0027s specific to where each of us keeps the checkout anyway, so it\u0027s not like it\u0027s just copy-pasteable or anything. looks like the part that gets replaced can be generated with $(gclient root), so maybe we should put that in instead? then we won\u0027t have to keep looking at this diff every time",
+      "range": {
+        "startLine": 4,
+        "startChar": 1,
+        "endLine": 4,
+        "endChar": 4
+      },
+      "revId": "5ca4b1b280e2b740a1ae039670c38483937a39b6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
