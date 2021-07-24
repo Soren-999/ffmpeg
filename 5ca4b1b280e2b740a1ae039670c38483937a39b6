@@ -22,6 +22,30 @@
       },
       "revId": "5ca4b1b280e2b740a1ae039670c38483937a39b6",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "89ab90b6_6d55d1bd",
+        "filename": "chromium/config/Chrome/android/arm-neon/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2021-07-24T02:17:01Z",
+      "side": 0,
+      "message": "yeah, that\u0027s a good idea.  other changes in this line would be interesting, so replacing $(gclient_root) with \\$\\(gclient_root\\) would be better than removing the line entirely.\n\ni\u0027ll do that after the roll is complete, if i remember.",
+      "parentUuid": "24da3196_2a061505",
+      "range": {
+        "startLine": 4,
+        "startChar": 1,
+        "endLine": 4,
+        "endChar": 4
+      },
+      "revId": "5ca4b1b280e2b740a1ae039670c38483937a39b6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
