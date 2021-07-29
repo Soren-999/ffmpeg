@@ -39,6 +39,30 @@
       },
       "revId": "d289246560c648f55ba976575e47034a06c13e20",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9cf2e17c_03b05a2b",
+        "filename": "chromium/scripts/generate_gn.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 920,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2021-07-29T23:33:05Z",
+      "side": 1,
+      "message": "it won\u0027t exit zero as written -- the \u0027exit 0\u0027 is the last \u0026\u0026 clause.  it\u0027ll exit with the first nonzero code that \u0026\u0026 finds.\n\nhowever, i like your suggestion better anyway.  i won\u0027t bother with the \u0027echo\u0027, since either stderr will be visible and git\u0027s output will name the file, or it won\u0027t and the stdout echo probably won\u0027t be visible either.\n\ni\u0027ll keep the explicit exit 0, since it seems like good form.  plus it\u0027s clear that the script was generated to completion.",
+      "parentUuid": "8adfa667_3336c726",
+      "range": {
+        "startLine": 916,
+        "startChar": 0,
+        "endLine": 920,
+        "endChar": 30
+      },
+      "revId": "d289246560c648f55ba976575e47034a06c13e20",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
