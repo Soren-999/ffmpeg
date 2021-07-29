@@ -16,6 +16,29 @@
       "message": "not sure why it had autorenames lying around locally, but we\u0027ll see.\n\n-fl",
       "revId": "d289246560c648f55ba976575e47034a06c13e20",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8adfa667_3336c726",
+        "filename": "chromium/scripts/generate_gn.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 920,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-07-29T21:33:31Z",
+      "side": 1,
+      "message": "i think each written line should say:\n\nf\u0027git add {renamed_file} || { echo \"Failed to add {renamed_file}\"; exit 1}\u0027\nor\nf\u0027git rm {renamed_file} -f || { echo \"Failed to remove {renamed_file}\"; exit 1}\u0027\n\nso that we know which one exactly is failing. in its current state, the generated shell script will _always_ \"exit 0\" even if the git commands fail, which might mess things up if there\u0027s ever a time when the status of this script is used programatically",
+      "range": {
+        "startLine": 916,
+        "startChar": 0,
+        "endLine": 920,
+        "endChar": 30
+      },
+      "revId": "d289246560c648f55ba976575e47034a06c13e20",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
