@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3e077abd_ed2e7931",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2021-09-13T22:36:48Z",
+      "side": 1,
+      "message": "PTAL!\n\nNext step will be to create a test roll CL after these configs land.\nThen, an actual merge of this branch, and an actual roll.",
+      "revId": "08bbb378a930b19f1621444676989c83457f86d9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
