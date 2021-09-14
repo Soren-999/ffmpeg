@@ -37,6 +37,23 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "c3a8fac2_ba77451c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2021-09-14T23:42:44Z",
+      "side": 1,
+      "message": "Thanks for the review!",
+      "revId": "08bbb378a930b19f1621444676989c83457f86d9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "fcf9d537_13eb5755",
         "filename": "chromium/patches/config_flag_changes.txt",
         "patchSetId": 3
