@@ -16,6 +16,23 @@
       "message": "PTAL!\n\nI tried building by explicitly setting \"CHROMIUM_NO_LOGGING\" and didn\u0027t have any issues, but the failing bot was the Android Binary Size \"official build\" bot",
       "revId": "94ea42647d937253236f0cb41d419bbec7f8bfdc",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "90b11dd7_ee670b9d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003189
+      },
+      "writtenOn": "2021-09-15T23:10:26Z",
+      "side": 1,
+      "message": "lgtm",
+      "revId": "94ea42647d937253236f0cb41d419bbec7f8bfdc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
