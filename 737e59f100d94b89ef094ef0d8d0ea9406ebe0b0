@@ -16,6 +16,86 @@
       "message": "PTAL, thanks!",
       "revId": "737e59f100d94b89ef094ef0d8d0ea9406ebe0b0",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "102c3d7d_70dcacb0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2021-09-17T00:21:53Z",
+      "side": 1,
+      "message": "thanks for testing and fixing this!  just a few ideas.  lgtm either way.\n\n-fl",
+      "revId": "737e59f100d94b89ef094ef0d8d0ea9406ebe0b0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dd773405_299fe94d",
+        "filename": "chromium/scripts/robo_branch.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 289,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2021-09-17T00:21:53Z",
+      "side": 1,
+      "message": "if this is non-empty, could you log a message to that effect, along with the particular \u0027git diff\u0027 command that would show the user what the differences are?",
+      "range": {
+        "startLine": 289,
+        "startChar": 2,
+        "endLine": 289,
+        "endChar": 6
+      },
+      "revId": "737e59f100d94b89ef094ef0d8d0ea9406ebe0b0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d008337e_79e5bf03",
+        "filename": "chromium/scripts/robo_branch.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 310,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2021-09-17T00:21:53Z",
+      "side": 1,
+      "message": "this will be the message that folks see when the \"UploadForReview\" step completes successfully the first time.  maybe it should be less error-sounding, since it\u0027s likely just a \"go stop and do this\" thing.\n\nmaybe something like \"The CL must be reviewed and landed before proceeding.\"",
+      "revId": "737e59f100d94b89ef094ef0d8d0ea9406ebe0b0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4d50b434_0b994b81",
+        "filename": "chromium/scripts/robo_branch.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 315,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2021-09-17T00:21:53Z",
+      "side": 1,
+      "message": "\"I\u0027m not smart enough to merge back to master yet.  please see go/robosushi for what to do next.\"",
+      "range": {
+        "startLine": 315,
+        "startChar": 19,
+        "endLine": 315,
+        "endChar": 60
+      },
+      "revId": "737e59f100d94b89ef094ef0d8d0ea9406ebe0b0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
