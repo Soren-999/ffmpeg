@@ -58,6 +58,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "aaeb32fe_3d3923e6",
+        "filename": "chromium/scripts/robo_branch.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 289,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2021-09-17T22:22:51Z",
+      "side": 1,
+      "message": "As mentioned offline, I think printing the diff is too verbose. I printed out the diff command however.",
+      "parentUuid": "dd773405_299fe94d",
+      "range": {
+        "startLine": 289,
+        "startChar": 2,
+        "endLine": 289,
+        "endChar": 6
+      },
+      "revId": "737e59f100d94b89ef094ef0d8d0ea9406ebe0b0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d008337e_79e5bf03",
@@ -75,6 +99,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "49360faf_2256e743",
+        "filename": "chromium/scripts/robo_branch.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 310,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2021-09-17T22:22:51Z",
+      "side": 1,
+      "message": "Done. We could also call `git cl web` here, but I didn\u0027t add it.",
+      "parentUuid": "d008337e_79e5bf03",
+      "revId": "737e59f100d94b89ef094ef0d8d0ea9406ebe0b0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4d50b434_0b994b81",
@@ -88,6 +130,30 @@
       "writtenOn": "2021-09-17T00:21:53Z",
       "side": 1,
       "message": "\"I\u0027m not smart enough to merge back to master yet.  please see go/robosushi for what to do next.\"",
+      "range": {
+        "startLine": 315,
+        "startChar": 19,
+        "endLine": 315,
+        "endChar": 60
+      },
+      "revId": "737e59f100d94b89ef094ef0d8d0ea9406ebe0b0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dd9eb0b7_369c3c06",
+        "filename": "chromium/scripts/robo_branch.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 315,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2021-09-17T22:22:51Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4d50b434_0b994b81",
       "range": {
         "startLine": 315,
         "startChar": 19,
