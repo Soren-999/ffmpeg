@@ -307,24 +307,116 @@ def UploadForReview(robo_configuration):
   os.system("git cl upload")
 
 @RequiresCleanWorkingDirectory
+def IsSushiMergedBackToOriginMasterAndPushed(robo_configuration):
+  """Return true if and only if the most common ancestor of the sushi branch and
+  origin/master is the remote sushi branch itself.  Note that this sneakily also
+  checks that it's been pushed back to origin, since we do the merge on the
+  local sushi branch, then push to origin/master, then push to origin/sushi."""
+  robo_configuration.chdir_to_ffmpeg_home();
+
+  if cfg.Call(["git", "fetch", "origin"]):
+    raise Exception("Could not fetch from origin")
+
+  # Get the most common ancestor of origin/master and remote sushi.  Do not
+  # check local sushi; that would only guarantee that the merge completed
+  # locally.  We must also have completed pushing it to origin/sushi and
+  # fetching it back.  The ordering is also important; we push to origin/sushi
+  # after pushing to origin/master.  If we pushed to remote/sushi first, then to
+  # origin/master, then we'd not notice if the origin/master push failed.  We'd
+  # see the same origin/master either way, and our local sushi is merged to it.
+  # We depend on the fact that the push to origin/sushi happens after, since it
+  # means that if our idea of origin/sushi is merged to our idea of
+  # origin/master, then the push to origin/sushi must have succeeded (and,
+  # therefore, we didn't get mad about a failed push to origin/master earlier!).
+  branch_name = "origin/%s" % robo_configuration.sushi_branch_name()
+  mca_sha1 = shell.output_or_error(["git", "merge-base", branch_name,
+               "origin/master"])
+  if mca_sha1 == "":
+    raise Exception("Cannot get sha1 of most common ancestor")
+
+  # See if it's the same as remote/sushi.
+  sushi_sha1 = shell.output_or_error("git", "show", "-1", "--format=%P",
+                                     branch_name)
+  return mca_sha1 == sushi_sha1
+
+@RequiresCleanWorkingDirectory
 def MergeBackToOriginMaster(robo_configuration):
   """Once the sushi branch has landed in origin after review, merge it back
      to origin/master locally and push it."""
+  shell.log("Considering merge back of sushi to origin/master")
   robo_configuration.chdir_to_ffmpeg_home();
+
+  # Make sure that the CL has landed on the remote sushi branch, so that we can
+  # print a more detailed error.  Note that the check for merge-back next would
+  # fail if this were not the case, but this way we can say something a little
+  # more helpful about what should be done next.
+  shell.log("Checking if CL is landed yet...")
   if not IsUploadedForReviewAndLanded(robo_configuration):
     raise Exception("The CL must be reviewed and landed before proceeding.")
-  # TODO: check if the merge has already been done, and fail.  Also, add a
-  # skip_fn to the step in robosushi, so we skip this step cleanly.
 
-  # TODO: actually do stuff.
-  raise Exception("Robosushi can't automativally merge back to master yet. " \
-                  "Please see go/robosushi for what to do next.")
-  # create local_merge_branch tracking origin/master
-  # check out local_merge_branch  # does this make us forget our sushi branch?
-  # git merge sushsi_branch
-  # git push origin local_branch_name
-  # git checkout origin/master (or sushi?)
-  # git branch -R local_merge_branch
+  # See if the merge is already complete, and do nothing (successfully) if so.
+  shell.log("Checking if sushi branch is already merged back locally")
+  if IsSushiMergedBackToOriginMasterAndPushed(robo_configuration):
+    shell.log("Sushi branch has already been merged and pushed, skipping")
+
+  # Merge from origin/master into the local sushi branch.  Remember that merges
+  # are more or less symmetric.  The instructions describe this in the other
+  # direction, but there's no real reason why it has to be that way.
+  shell.log("Performing local merge of origin/master into local sushi branch")
+  if robo_configuration.Call(["git", "merge", "origin/master"]):
+    raise Exception("Could not merge from origin/master")
+
+  # Push the result of the merge (local sushi branch) back to origin/master.
+  shell.log("Pushing local merge back to origin/master")
+  refspec = "%s:master" % robo_configuration.sushi_branch_name();
+  if robo_configuration.Call(["git", "push", "origin", refspec]):
+    raise Exception("Could not push to 'origin %s'" % refspec)
+
+  # Also push back to remote sushi, both so it it stays in sync with local
+  # sushi, and so that we can check to see if the merge completed by comparing
+  # origin/sushi to origin/master .  remote/sushi will still be before the
+  # merge otherwise.  Be sure to do this after the push to origin/master, since
+  # this is the only step we can actually tell later that it failed.  As in, if
+  # we don't do this step, then our idea of origin/sushi will be pre-merge, and
+  # the merge check with origin/master will fail.  If, however, we do this first
+  # but the push to origin/master fails later, then after a fetch, our idea of
+  # origin/sushi will match local sushi, which is merged to origin/master.  By
+  # doing this second, we ensure that it only happens if we're reasonably
+  # certain that we pushed local sushi to origin/master already.
+  shell.log("Pushing local merge back to origin/[sushi]")
+  refspec = robo_configuration.sushi_branch_name();
+  if robo_configuration.Call(["git", "push", "origin", refspec]):
+    raise Exception("Could not push to 'origin %s'" % refspec)
+
+  # TODO: should we move the local master branch to origin/master too?
+
+@RequiresCleanWorkingDirectory
+def TryRealDepsRoll(robo_configuration):
+  """Once the roll is merged back to origin/master, we can start a deps roll"""
+  shell.log("Trying to start DEPS roll")
+  # TODO: check if there's already a DEPS roll in progress, somehow.
+
+  if not IsSushiMergedBackToOriginAndPushed(robo_configuration):
+      raise Exception("Must merge sushi branch back to origin/master")
+
+  robo_configuration.chdir_to_ffmpeg_home();
+  sha1 = shell.output_or_error("git", "show", "-1", "--format=%P")
+  if not sha1:
+    raise Exception("Cannot get sha1 of HEAD for DEPS roll")
+
+  robo_configuration.chdir_to_chrome_src()
+  shell.output_or_error(["roll-deps.py", "third_party/ffmpeg", sha1])
+  shell.log("Started DEPS roll!")
+  shell.log("Please add all the *san bots manually!")
+
+def PrintHappyMessage(robo_configuration):
+  # Success!
+  shell.log("==================")
+  shell.log("If you have not already done so, add *san bots to the DEPS roll.")
+  shell.log("Wait until the DEPS roll completes, land it, and then you will")
+  shell.log("have completed your quest to roll the most recent FFmpeg into")
+  shell.log("chromium.  Congratulations, Adventurer!")
+  shell.log("==================")
 
 @RequiresCleanWorkingDirectory
 def TryFakeDepsRoll(robo_configuration):
@@ -348,3 +440,4 @@ def TryFakeDepsRoll(robo_configuration):
   # TODO: get mad otherwise.
   shell.output_or_error(["roll-deps.py", "third_party/ffmpeg", sha1])
   # TODO: -1 it.
+
