@@ -399,27 +399,6 @@ Affects:
     libavformat/mp3dec.c
 
 ------------------------------------------------------------------
-commit 23a7be520d523e37fc1eb31ff23ac0e59e737e09
-Author: Thomas Guilbert <tguilbert@chromium.org>
-Date:   Tue Apr 11 16:26:39 2017 -0700
-
-    Fix dictionary leak in mp3dec
-
-    Upstream changes in mp3dec.c introduced a leak. s->metadata is
-    (correctly) assumed to be NULL when entering mp3_read_header,
-    but Chromium uses a custom dictionary entry to skip id3v1 tag
-    parsing, which requires an additional call to av_dict_free.
-
-    Bug:703965
-
-    Change-Id: I5fbe4a7bd71d7097cf074f60f9ff3700d153930d
-    Reviewed-on: https://chromium-review.googlesource.com/475026
-    Reviewed-by: Matthew Wolenetz <wolenetz@chromium.org>
-
-Affects:
-    libavformat/mp3dec.c
-
-------------------------------------------------------------------
 commit d4512b74a80eca1a4ea5c682300171efe0f721ff
 Merge: bb7fe72a56 8ef2c791c9
 Author: John Rummell <jrummell@chromium.org>
@@ -531,20 +510,6 @@ Date:   Fri Nov 17 15:44:24 2017 -0800
 
 Affects:
     libavformat/oggdec.c
-
-------------------------------------------------------------------
-commit 54813536efea1f447067a2af02fd89e25b65b920
-Author: Dale Curtis <dalecurtis@chromium.org>
-Date:   Tue Nov 21 15:15:20 2017 -0800
-
-    Update wrap_bits fix to work with wrap_bits == 63,64.
-
-    BUG=783459
-
-    Signed-off-by: Dale Curtis <dalecurtis@chromium.org>
-
-Affects:
-    libavformat/utils.c
 
 ------------------------------------------------------------------
 commit e881e753b0d47f3dd82484695dc24a321a948002
@@ -913,20 +878,6 @@ Affects:
     libavcodec/smacker.c
 
 ------------------------------------------------------------------
-commit 2e5e8668e9e636c5bebbb2bb68b751133830af7f
-Merge: a54c8b6b9e adf72718a4
-Author: Eugene Zemtsov <eugene@chromium.org>
-Date:   Fri Dec 11 14:28:26 2020 -0800
-
-    Merge remote-tracking branch 'upstream/master' into sushi-2020-12-11-14-24-46
-
-    Conflicts:
-       libavformat/mp3dec.c - change in the code that was commented out
-
-Affects:
-    libavformat/mp3dec.c
-
-------------------------------------------------------------------
 commit afa2b4327ab4beb4cd47f6cf4e59df620b5d6e4f
 Author: Matt Wolenetz <wolenetz@chromium.org>
 Date:   Wed Mar 10 16:57:29 2021 -0800
@@ -1088,4 +1039,20 @@ Date:   Wed Sep 15 15:44:40 2021 -0700
 
 Affects:
     libavutil/internal.h
+
+------------------------------------------------------------------
+commit 9409b6addd2b56a2094e172573732f27fce7c3d6
+Merge: 731bf2abeb 45dc668aea
+Author: liberato@chromium.org <liberato@chromium.org>
+Date:   Mon Nov 8 14:37:37 2021 -0800
+
+    Merge remote-tracking branch 'upstream/master' into sushi-2021-11-08-14-36-34
+
+     Conflicts:
+            libavformat/mp3dec.c
+            libavformat/utils.c
+
+Affects:
+    libavformat/mp3dec.c
+    libavformat/utils.c
 
