@@ -39,7 +39,9 @@
 #include "libavutil/dict.h"
 #include "libavutil/intfloat.h"
 #include "libavutil/intreadwrite.h"
+#if CONFIG_LZO
 #include "libavutil/lzo.h"
+#endif
 #include "libavutil/mastering_display_metadata.h"
 #include "libavutil/mathematics.h"
 #include "libavutil/opt.h"
@@ -59,7 +61,9 @@
 #include "oggdec.h"
 /* For ff_codec_get_id(). */
 #include "riff.h"
+#if CONFIG_SIPR_DECODER
 #include "rmsipr.h"
+#endif
 
 #if CONFIG_BZLIB
 #include <bzlib.h>
@@ -2669,6 +2673,7 @@ static int matroska_parse_tracks(AVFormatContext *s)
                     codec_id == AV_CODEC_ID_ATRAC3 ||
                     codec_id == AV_CODEC_ID_SIPR)
                       && track->codec_priv.data) {
+#if CONFIG_RA_288_DECODER || CONFIG_COOK_DECODER || CONFIG_ATRAC3_DECODER || CONFIG_SIPR_DECODER
             const uint8_t *ptr = track->codec_priv.data;
             int flavor;
 
@@ -2709,6 +2714,9 @@ static int matroska_parse_tracks(AVFormatContext *s)
                                                track->audio.frame_size);
             if (!track->audio.buf)
                 return AVERROR(ENOMEM);
+#else
+            return AVERROR_INVALIDDATA;
+#endif
         } else if (codec_id == AV_CODEC_ID_FLAC && track->codec_priv.size) {
             ret = matroska_parse_flac(s, track, &extradata_offset);
             if (ret < 0)
@@ -3228,8 +3236,13 @@ static int matroska_parse_rm_audio(MatroskaDemuxContext *matroska,
         }
 
         if (++track->audio.sub_packet_cnt >= h) {
-            if (st->codecpar->codec_id == AV_CODEC_ID_SIPR)
+            if (st->codecpar->codec_id == AV_CODEC_ID_SIPR) {
+#if CONFIG_SIPR_DECODER
                 ff_rm_reorder_sipr_data(track->audio.buf, h, w);
+#else
+                return AVERROR_INVALIDDATA;
+#endif
+            }
             track->audio.sub_packet_cnt = 0;
             track->audio.pkt_cnt        = h * w / a;
         }
@@ -3745,7 +3758,8 @@ static int matroska_parse_cluster(MatroskaDemuxContext *matroska)
     MatroskaBlock     *block = &cluster->block;
     int res;
 
-    av_assert0(matroska->num_levels <= 2);
+    if (matroska->num_levels > 2)
+      return AVERROR_INVALIDDATA;
 
     if (matroska->num_levels == 1) {
         res = ebml_parse(matroska, matroska_segment, NULL);

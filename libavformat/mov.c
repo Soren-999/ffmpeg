@@ -1890,10 +1890,19 @@ static int mov_read_wave(MOVContext *c, AVIOContext *pb, MOVAtom atom)
                 atom.size += 8;
             } else if (!st->codecpar->extradata_size) {
 #define ALAC_EXTRADATA_SIZE 36
+#if 0  // Chromium: Always use av_realloc() for |extradata|. https://crbug.com/721872
                 st->codecpar->extradata = av_mallocz(ALAC_EXTRADATA_SIZE + AV_INPUT_BUFFER_PADDING_SIZE);
                 if (!st->codecpar->extradata)
                     return AVERROR(ENOMEM);
                 st->codecpar->extradata_size = ALAC_EXTRADATA_SIZE;
+#else
+                st->codecpar->extradata_size = ALAC_EXTRADATA_SIZE;
+                if ((ret = av_reallocp(&st->codecpar->extradata, st->codecpar->extradata_size + AV_INPUT_BUFFER_PADDING_SIZE)) < 0) {
+                    st->codecpar->extradata_size = 0;
+                    return ret;
+                }
+                memset(st->codecpar->extradata, 0, st->codecpar->extradata_size + AV_INPUT_BUFFER_PADDING_SIZE);
+#endif
                 AV_WB32(st->codecpar->extradata    , ALAC_EXTRADATA_SIZE);
                 AV_WB32(st->codecpar->extradata + 4, MKTAG('a','l','a','c'));
                 AV_WB64(st->codecpar->extradata + 12, buffer);
@@ -2621,9 +2630,17 @@ static int mov_read_stsd(MOVContext *c, AVIOContext *pb, MOVAtom atom)
     av_freep(&st->codecpar->extradata);
     st->codecpar->extradata_size = sc->extradata_size[0];
     if (sc->extradata_size[0]) {
+#if 0  // Chromium: Always use av_realloc() for |extradata|. https://crbug.com/721872
         st->codecpar->extradata = av_mallocz(sc->extradata_size[0] + AV_INPUT_BUFFER_PADDING_SIZE);
         if (!st->codecpar->extradata)
             return AVERROR(ENOMEM);
+#else
+        // No need to zero the buffer since we are copying into it.
+        if ((ret = av_reallocp(&st->codecpar->extradata, st->codecpar->extradata_size + AV_INPUT_BUFFER_PADDING_SIZE)) < 0) {
+            st->codecpar->extradata_size = 0;
+            return ret;
+        }
+#endif
         memcpy(st->codecpar->extradata, sc->extradata[0], sc->extradata_size[0]);
     }
 
@@ -4596,6 +4613,20 @@ static int mov_read_tkhd(MOVContext *c, AVIOContext *pb, MOVAtom atom)
         for (i = 0; i < 3; i++)
             for (j = 0; j < 3; j++)
                 sc->display_matrix[i * 3 + j] = res_display_matrix[i][j];
+
+        /* <chromium> */
+        // This is a legacy snippit that was removed in ffmpeg 59.
+        // We make use of it in chromium, we want to keep it around.
+        double rotate = av_display_rotation_get(sc->display_matrix);
+        if (!isnan(rotate)) {
+            char rotate_buf[64];
+            rotate = -rotate;
+            if (rotate < 0) // for backward compatibility
+                rotate += 360;
+            snprintf(rotate_buf, sizeof(rotate_buf), "%g", rotate);
+            av_dict_set(&st->metadata, "rotate", rotate_buf, 0);
+        }
+        /* </chromium> */
     }
 
     // transform the display width/height according to the matrix
@@ -5105,6 +5136,10 @@ static int mov_read_sidx(MOVContext *c, AVIOContext *pb, MOVAtom atom)
     avio_rb16(pb); // reserved
 
     item_count = avio_rb16(pb);
+    if (item_count == 0) {
+        av_log(c->fc, AV_LOG_WARNING, "sidx contains no segments\n");
+        return 0;
+    }
 
     for (i = 0; i < item_count; i++) {
         int index;
@@ -6594,7 +6629,9 @@ static int mov_read_dfla(MOVContext *c, AVIOContext *pb, MOVAtom atom)
 
     avio_rb24(pb); /* Flags */
 
-    avio_read(pb, buf, sizeof(buf));
+    if (avio_read(pb, buf, sizeof(buf)) != sizeof(buf))
+      return AVERROR_INVALIDDATA;
+
     flac_parse_block_header(buf, &last, &type, &size);
 
     if (type != FLAC_METADATA_TYPE_STREAMINFO || size != FLAC_STREAMINFO_SIZE) {
@@ -8375,7 +8412,7 @@ static int mov_seek_fragment(AVFormatContext *s, AVStream *st, int64_t timestamp
     MOVContext *mov = s->priv_data;
     int index;
 
-    if (!mov->frag_index.complete)
+    if (!mov->frag_index.complete || mov->frag_index.nb_items == 0)
         return 0;
 
     index = search_frag_timestamp(&mov->frag_index, st, timestamp);

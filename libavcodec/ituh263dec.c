@@ -27,7 +27,6 @@
  * H.263 decoder.
  */
 
-#define UNCHECKED_BITSTREAM_READER 1
 #include <limits.h>
 
 #include "libavutil/attributes.h"

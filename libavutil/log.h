@@ -235,7 +235,11 @@ typedef struct AVClass {
  * @param fmt The format string (printf-compatible) that specifies how
  *        subsequent arguments are converted to output.
  */
+#if defined(CHROMIUM_NO_LOGGING)
+#define av_log(...)
+#else
 void av_log(void *avcl, int level, const char *fmt, ...) av_printf_format(3, 4);
+#endif
 
 /**
  * Send the specified message to the log once with the initial_level and then with
@@ -256,8 +260,11 @@ void av_log(void *avcl, int level, const char *fmt, ...) av_printf_format(3, 4);
  *        this must be initialized to 0 before the first use. The same state
  *        must not be accessed by 2 Threads simultaneously.
  */
+#if defined(CHROMIUM_NO_LOGGING)
+#define av_log_once(...)
+#else
 void av_log_once(void* avcl, int initial_level, int subsequent_level, int *state, const char *fmt, ...) av_printf_format(5, 6);
-
+#endif
 
 /**
  * Send the specified message to the log if the level is less than or equal
@@ -274,7 +281,11 @@ void av_log_once(void* avcl, int initial_level, int subsequent_level, int *state
  *        subsequent arguments are converted to output.
  * @param vl The arguments referenced by the format string.
  */
+#if defined(CHROMIUM_NO_LOGGING)
+#define av_vlog(...)
+#else
 void av_vlog(void *avcl, int level, const char *fmt, va_list vl);
+#endif
 
 /**
  * Get the current log level

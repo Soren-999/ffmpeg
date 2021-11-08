@@ -25,8 +25,6 @@
  * MPEG-1/2 decoder
  */
 
-#define UNCHECKED_BITSTREAM_READER 1
-
 #include "libavutil/attributes.h"
 #include "libavutil/avassert.h"
 #include "libavutil/timecode.h"

@@ -26,7 +26,6 @@
  */
 
 #define CABAC(h) 0
-#define UNCHECKED_BITSTREAM_READER 1
 
 #include "internal.h"
 #include "h264dec.h"
