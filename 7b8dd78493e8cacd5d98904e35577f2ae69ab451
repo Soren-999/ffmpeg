@@ -16,6 +16,46 @@
       "message": "Thomas ... PTAL. Document says previous roller, so that\u0027s you.",
       "revId": "7b8dd78493e8cacd5d98904e35577f2ae69ab451",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "de571028_a00d4049",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2021-11-09T00:29:57Z",
+      "side": 1,
+      "message": "LGTM. I had a question about CONFIG_PIC, but looked it up myself and SGTM.",
+      "revId": "7b8dd78493e8cacd5d98904e35577f2ae69ab451",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a7177d8f_c3b638f0",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2021-11-09T00:29:57Z",
+      "side": 1,
+      "message": "FYI, I couldn\u0027t find which config file has this change, but most of them have it enabled anyways, so this is probably fine.",
+      "range": {
+        "startLine": 15,
+        "startChar": 2,
+        "endLine": 15,
+        "endChar": 14
+      },
+      "revId": "7b8dd78493e8cacd5d98904e35577f2ae69ab451",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
