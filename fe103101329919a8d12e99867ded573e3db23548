@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "968c791d_2b300154",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2021-11-16T01:08:59Z",
+      "side": 1,
+      "message": "LGTM % comments.",
+      "revId": "fe103101329919a8d12e99867ded573e3db23548",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "27a6b348_0d8107ce",
+        "filename": "chromium/scripts/robo_branch.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 397,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2021-11-16T01:08:59Z",
+      "side": 1,
+      "message": "I see roll_dep.py in depot tools, but no roll-deps.py\n\nIs this a file you are adding that isn\u0027t in this CL?",
+      "range": {
+        "startLine": 397,
+        "startChar": 26,
+        "endLine": 397,
+        "endChar": 38
+      },
+      "revId": "fe103101329919a8d12e99867ded573e3db23548",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0ec31450_39afc053",
+        "filename": "chromium/scripts/robo_branch.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 398,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2021-11-16T01:08:59Z",
+      "side": 1,
+      "message": "Should this call `git cl upload` and `git cl try`?",
+      "range": {
+        "startLine": 398,
+        "startChar": 2,
+        "endLine": 398,
+        "endChar": 33
+      },
+      "revId": "fe103101329919a8d12e99867ded573e3db23548",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
