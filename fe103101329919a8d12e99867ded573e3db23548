@@ -41,6 +41,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9f1f86fa_2320bd5a",
+        "filename": "chromium/scripts/robo_branch.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 397,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2021-11-16T07:52:02Z",
+      "side": 1,
+      "message": "Done, and also i forgot --roll-to.",
+      "parentUuid": "27a6b348_0d8107ce",
+      "range": {
+        "startLine": 397,
+        "startChar": 26,
+        "endLine": 397,
+        "endChar": 38
+      },
+      "revId": "fe103101329919a8d12e99867ded573e3db23548",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0ec31450_39afc053",
@@ -54,6 +78,30 @@
       "writtenOn": "2021-11-16T01:08:59Z",
       "side": 1,
       "message": "Should this call `git cl upload` and `git cl try`?",
+      "range": {
+        "startLine": 398,
+        "startChar": 2,
+        "endLine": 398,
+        "endChar": 33
+      },
+      "revId": "fe103101329919a8d12e99867ded573e3db23548",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f6e656e4_877c6b79",
+        "filename": "chromium/scripts/robo_branch.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 398,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2021-11-16T07:52:02Z",
+      "side": 1,
+      "message": "good idea.  done.",
+      "parentUuid": "0ec31450_39afc053",
       "range": {
         "startLine": 398,
         "startChar": 2,
