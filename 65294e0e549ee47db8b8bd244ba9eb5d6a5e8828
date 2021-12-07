@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "57b7a2b1_97c95893",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1247893
+      },
+      "writtenOn": "2021-12-07T23:16:21Z",
+      "side": 1,
+      "message": "A clean cherry-pick from upstream - the precursor to adding Armv8.5-A BTI support in the next patch.",
+      "revId": "65294e0e549ee47db8b8bd244ba9eb5d6a5e8828",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
