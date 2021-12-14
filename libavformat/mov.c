@@ -4626,6 +4626,16 @@ static int mov_read_tkhd(MOVContext *c, AVIOContext *pb, MOVAtom atom)
             snprintf(rotate_buf, sizeof(rotate_buf), "%g", rotate);
             av_dict_set(&st->metadata, "rotate", rotate_buf, 0);
         }
+
+        // Chromium has used VideoTransformation instead of VideoRotate
+        // now because it may be mirrored.
+        char rotate_matrix[64];
+        snprintf(rotate_matrix, sizeof(rotate_matrix), "%d,%d,%d,%d",
+                res_display_matrix[0][0],
+                res_display_matrix[0][1],
+                res_display_matrix[1][0],
+                res_display_matrix[1][1]);
+        av_dict_set(&st->metadata, "rotation_matrix", rotate_matrix, 0);
         /* </chromium> */
     }
 
