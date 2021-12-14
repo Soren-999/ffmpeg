@@ -1077,3 +1077,17 @@ Affects:
     libavformat/mp3dec.c
     libavformat/utils.c
 
+------------------------------------------------------------------
+Author: Roy Le <royle0502@gmail.com>
+Date:   Tue Dec 14 22:15:03 2021 +0800
+
+    avformat/mov: add rotate_matrix for chromium
+
+    Chromium has used VideoTransformation instead of VideoRotate now. We need 
+	transmit matrix[4] to calculate the rotate and whether it is mirrored in 
+	Chromium.
+	
+    Bug: 951146
+
+Affects:
+    libavformat/mov.c
