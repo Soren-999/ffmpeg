@@ -50,6 +50,24 @@
       "message": "Ted, Can you take a first pass here and confirm this is how you expect integration w/ your earlier work?\n\nhttps://bugs.chromium.org/p/chromium/issues/detail?id\u003d951146#c6\n\nRoy, 2 questions:\n1.  IIUC your change doesn\u0027t require the sc-\u003edisplay_matrix fork we\u0027ve maintained for ages. Have you tried to upstream your patch?\n2. Do we still need the older method of rotation computation? Can we just rely on this new path?\n\nFYI, I\u0027m about to head OOO for holidays.",
       "revId": "7b0cd00e4f95b962ec250c6fd7848fcf75291f09",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e7264d1e_73e7f5e8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1528457
+      },
+      "writtenOn": "2021-12-22T14:39:24Z",
+      "side": 1,
+      "message": "Chcunningham, thank you very much for your reply, I haven\u0027t seen tmathmeyer online for a few days, I wonder if he has head OOO for holidays.\n\n1. I can\u0027t quite understand whether it is necessary about sc-\u003edisplay_matrix elsewhere, I just found that Issue 951146 still have display flipping problems and tried to solve the issue. The original calculation only has rotate information without mirrored information. The calculation I\u0027m using here refers to the original addition of VideoTransformation\u0027s method：\nhttps://source.chromium.org/chromium/chromium/src/+/maincc;l\u003d41;drc\u003d5add3c3f90d578d55ca28dd06bd296654d96c3b8;bpv\u003d1;bpt\u003d1, \n\nwhich was previously used in here:\nhttps://source.chromium.org/chromium/chromium/src/+/main:media/formats/mp4/mp4_stream_parser.cc;l\u003d278;drc\u003d5add3c3f90d578d55ca28dd06bd296654d96c3b8;bpv\u003d1;bpt\u003d1\n\nand I also submitted a review in chromium:\nhttps://chromium-review.googlesource.com/c/chromium/src/+/3338049\n\n2. Because there are two places where chromium uses rotate in the code, this rotate is not easy for me to remove. My purpose is mainly to determine on the display if the video is mirrored.\n(1) https://source.chromium.org/chromium/chromium/src/+/main:media/ffmpeg/ffmpeg_common.cc;l\u003d589\nHere is used to pass the rotation to VideoTransformation for display.\n\n(2) https://source.chromium.org/chromium/chromium/src/+/main:media/filters/audio_video_metadata_extractor.cc;bpv\u003d1;bpt\u003d1;l\u003d252 \nWhich I\u0027m not familiar with. It looks like AudioVideoMetadataExtractor is using chrome/services/media_gallery_util/media_metadata_parser.cc",
+      "parentUuid": "ebfd39fa_3888310b",
+      "revId": "7b0cd00e4f95b962ec250c6fd7848fcf75291f09",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
