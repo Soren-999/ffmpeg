@@ -33,6 +33,23 @@
       "message": "I think chcunningham@ might actually be the current ffmpeg roller.",
       "revId": "7b0cd00e4f95b962ec250c6fd7848fcf75291f09",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ebfd39fa_3888310b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2021-12-22T00:08:51Z",
+      "side": 1,
+      "message": "Ted, Can you take a first pass here and confirm this is how you expect integration w/ your earlier work?\n\nhttps://bugs.chromium.org/p/chromium/issues/detail?id\u003d951146#c6\n\nRoy, 2 questions:\n1.  IIUC your change doesn\u0027t require the sc-\u003edisplay_matrix fork we\u0027ve maintained for ages. Have you tried to upstream your patch?\n2. Do we still need the older method of rotation computation? Can we just rely on this new path?\n\nFYI, I\u0027m about to head OOO for holidays.",
+      "revId": "7b0cd00e4f95b962ec250c6fd7848fcf75291f09",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
