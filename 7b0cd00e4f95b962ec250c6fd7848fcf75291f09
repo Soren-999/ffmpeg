@@ -68,6 +68,87 @@
       "parentUuid": "ebfd39fa_3888310b",
       "revId": "7b0cd00e4f95b962ec250c6fd7848fcf75291f09",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6efd449f_1fba4854",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-12-29T22:23:42Z",
+      "side": 1,
+      "message": "This side of things seems fine to me, and ideally what I\u0027d like is to submit the change to add rotation_matrix, adjust the code in https://chromium-review.googlesource.com/c/chromium/src/+/3338049 (see my comments \u0026 patch there)\nand then remove the \"rotation\" AVDictionaryEntry after.",
+      "parentUuid": "e7264d1e_73e7f5e8",
+      "revId": "7b0cd00e4f95b962ec250c6fd7848fcf75291f09",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f19b34fe_e9a31bf5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-12-29T22:23:42Z",
+      "side": 1,
+      "message": "You can use `git cl format` to fix up the whitespace issues in code. you\u0027ll have to do the README one manually, I think.",
+      "revId": "7b0cd00e4f95b962ec250c6fd7848fcf75291f09",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c5d03b51_189de1b8",
+        "filename": "chromium/patches/README",
+        "patchSetId": 1
+      },
+      "lineNbr": 1086,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-12-29T22:23:42Z",
+      "side": 1,
+      "message": "cleanup the trailing whitespace.",
+      "range": {
+        "startLine": 1086,
+        "startChar": 77,
+        "endLine": 1086,
+        "endChar": 78
+      },
+      "revId": "7b0cd00e4f95b962ec250c6fd7848fcf75291f09",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "430e583b_56d5ad6a",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 4632,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2021-12-29T22:23:42Z",
+      "side": 1,
+      "message": "trailing whitespace.",
+      "range": {
+        "startLine": 4632,
+        "startChar": 69,
+        "endLine": 4632,
+        "endChar": 70
+      },
+      "revId": "7b0cd00e4f95b962ec250c6fd7848fcf75291f09",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
