@@ -105,6 +105,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "883181b8_7e1ac5eb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1528457
+      },
+      "writtenOn": "2021-12-30T12:25:29Z",
+      "side": 1,
+      "message": "Thank you very much for your reply, I remember I used git cl format, maybe some git setting is not quite right. But I\u0027ve manually changed it to remove the spaces.",
+      "parentUuid": "f19b34fe_e9a31bf5",
+      "revId": "7b0cd00e4f95b962ec250c6fd7848fcf75291f09",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c5d03b51_189de1b8",
