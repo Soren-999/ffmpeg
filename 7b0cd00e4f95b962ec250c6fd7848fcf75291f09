@@ -125,6 +125,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "25003024_265b68ef",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2022-01-07T03:38:13Z",
+      "side": 1,
+      "message": "I\u0027m worried about increasing divergence from upstream. The old rotation API was deprecated as described here: https://github.com/FFmpeg/FFmpeg/commit/ddef3d902f0e4cbd6be6b3e5df7ec158ce51488b\n\nThat commit describes the replacement: \nav_frame_get_side_data(frame, AV_FRAME_DATA_DISPLAYMATRIX);\n\nI think this returns exactly the same matrix you\u0027re looking for. Will this work for you?",
+      "parentUuid": "6efd449f_1fba4854",
+      "revId": "7b0cd00e4f95b962ec250c6fd7848fcf75291f09",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c5d03b51_189de1b8",
         "filename": "chromium/patches/README",
         "patchSetId": 1
