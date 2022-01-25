@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b53bfc1f_5e99a29b",
+        "filename": "chromium/config/Chrome/mac/arm64/config.h",
+        "patchSetId": 7
+      },
+      "lineNbr": 239,
+      "author": {
+        "id": 1003189
+      },
+      "writtenOn": "2022-01-25T20:19:13Z",
+      "side": 1,
+      "message": "Any idea on why this changed? It appears the M1 chip is ARMv8.5-A, which supports NEON (at least that\u0027s how I read pages on wikipedia).",
+      "range": {
+        "startLine": 239,
+        "startChar": 8,
+        "endLine": 239,
+        "endChar": 30
+      },
+      "revId": "a3e59ab9b703355d9ee806aad5f706e1c0b00af3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
