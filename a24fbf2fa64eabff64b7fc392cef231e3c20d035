@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "294e93bb_a3d6a8a4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1383098
+      },
+      "writtenOn": "2022-01-25T12:20:23Z",
+      "side": 1,
+      "message": "I added \n  * overrideIf \u003d label:Bot-Commit\u003d+1\n  \nand added a justification for why it\u0027s needed in the commit message.\n\nI rechecked the config. +2 from my side.",
+      "revId": "a24fbf2fa64eabff64b7fc392cef231e3c20d035",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
