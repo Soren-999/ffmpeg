@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "71f58e60_fa93d195",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2022-01-25T07:31:48Z",
+      "side": 1,
+      "message": "Hey John,\n\nNo real change to the build here. This just shuffles some file names / rules around. CREDITS changed since I fixed a minor bug in generate_gn to properly grab asm includes.\n\nThanks,\nChris",
+      "revId": "c998d1ba6d466971609fdde637613a5d3f56bde1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
