@@ -22,6 +22,30 @@
       },
       "revId": "a3e59ab9b703355d9ee806aad5f706e1c0b00af3",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aac80123_36f37db9",
+        "filename": "chromium/config/Chrome/mac/arm64/config.h",
+        "patchSetId": 7
+      },
+      "lineNbr": 239,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2022-01-26T00:28:08Z",
+      "side": 1,
+      "message": "Fixed. I just used the wrong clang because the chrome version (src/third_party/llvm-build/Release+Asserts/bin/clang) was later in my PATH",
+      "parentUuid": "b53bfc1f_5e99a29b",
+      "range": {
+        "startLine": 239,
+        "startChar": 8,
+        "endLine": 239,
+        "endChar": 30
+      },
+      "revId": "a3e59ab9b703355d9ee806aad5f706e1c0b00af3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
