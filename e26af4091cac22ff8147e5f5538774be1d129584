@@ -1,0 +1,101 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1b93f3fa_7598d8ea",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2022-01-26T18:37:53Z",
+      "side": 1,
+      "message": "This is now part of enabling mov demuxing (which we do everywhere)\nhttps://chromium.googlesource.com/chromium/third_party/ffmpeg/+/refs/heads/sushi-2022-01-22-21-03-45/configure#2724\nhttps://chromium.googlesource.com/chromium/third_party/ffmpeg/+/refs/heads/sushi-2022-01-22-21-03-45/configure#2738\n\nI double checked the impact on generated gni.. you can see in my comments below its just a refactoring that reorganized a few files.",
+      "revId": "e26af4091cac22ff8147e5f5538774be1d129584",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7c3216fc_9c090840",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2022-01-26T18:37:53Z",
+      "side": 1,
+      "message": "This is only enabled in ChromeOS builds, where we already support mpegvideo. Again, just a refactoring (details in gni file)",
+      "range": {
+        "startLine": 24,
+        "startChar": 2,
+        "endLine": 24,
+        "endChar": 21
+      },
+      "revId": "e26af4091cac22ff8147e5f5538774be1d129584",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "75050e3b_b2153c8b",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 2
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2022-01-26T18:37:53Z",
+      "side": 1,
+      "message": "just a refactor. Used to be part of mpeg4audio.c which we already include\nhttps://github.com/FFmpeg/FFmpeg/commit/49bf94536f059340eacd5430592e4216b29d0d20",
+      "revId": "e26af4091cac22ff8147e5f5538774be1d129584",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9e59a121_179d0cde",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 2
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2022-01-26T18:37:53Z",
+      "side": 1,
+      "message": "Just a refactor. Used to be part of mpegaudiodata.c which we already include\nhttps://github.com/FFmpeg/FFmpeg/commit/33e6d57f01dd4742a2e25ac5fa072b487d9d02ce",
+      "range": {
+        "startLine": 71,
+        "startChar": 0,
+        "endLine": 71,
+        "endChar": 33
+      },
+      "revId": "e26af4091cac22ff8147e5f5538774be1d129584",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "64172333_cf234a00",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 2
+      },
+      "lineNbr": 243,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2022-01-26T18:37:53Z",
+      "side": 1,
+      "message": "Originally part of mpegvideo.c which we already include (as autorename_libavcodec_mpegvideo.c)",
+      "revId": "e26af4091cac22ff8147e5f5538774be1d129584",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
