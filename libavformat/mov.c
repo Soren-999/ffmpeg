@@ -8269,6 +8269,7 @@ static int mov_read_packet(AVFormatContext *s, AVPacket *pkt)
     AVStream *st = NULL;
     int64_t current_index;
     int ret;
+    int jj;
     mov->fc = s;
  retry:
     sample = mov_find_next_sample(s, &st);
@@ -8280,6 +8281,11 @@ static int mov_read_packet(AVFormatContext *s, AVPacket *pkt)
         goto retry;
     }
     sc = st->priv_data;
+    fprintf(stderr,"MDW mov_read_packet sti->nb_index_entries is %d\n", ffstream(st)->nb_index_entries);
+    for (jj = 0; jj < ffstream(st)->nb_index_entries; jj++) {
+      fprintf(stderr, "MDW mov_read_packet index_entries[%d].timestamp is %ld\n", jj, ffstream(st)->index_entries[jj].timestamp);
+    }
+
     /* must be done just before reading, to avoid infinite loop on sample */
     current_index = sc->current_index;
     mov_current_sample_inc(sc);
@@ -8433,6 +8439,13 @@ static int mov_seek_stream(AVFormatContext *s, AVStream *st, int64_t timestamp, 
     int sample, time_sample, ret;
     unsigned int i;
 
+    int jj;
+
+    fprintf(stderr,"MDW mov_seek_stream sti->nb_index_entries is %d\n", sti->nb_index_entries);
+    for (jj = 0; jj < sti->nb_index_entries; jj++) {
+      fprintf(stderr, "MDW mov_seek_stream index_entries[%d].timestamp is %ld\n", jj, sti->index_entries[jj].timestamp);
+    }
+
     // Here we consider timestamp to be PTS, hence try to offset it so that we
     // can search over the DTS timeline.
     timestamp -= (sc->min_corrected_pts + sc->dts_shift);
@@ -8495,6 +8508,9 @@ static int64_t mov_get_skip_samples(AVStream *st, int sample)
     /* compute skip samples according to stream start_pad, seek ts and first ts */
     off = av_rescale_q(ts - first_ts, st->time_base,
                        (AVRational){1, st->codecpar->sample_rate});
+    fprintf(stderr," MDW: |off| is %ld\n", off);
+    // MDW BIG TODO: if no overflow here on use of the retval, then the repro
+    // would have huge skip_samples. What would that mean during a read?
     return FFMAX(sc->start_pad - off, 0);
 }
 
@@ -8515,10 +8531,21 @@ static int mov_read_seek(AVFormatContext *s, int stream_index, int64_t sample_ti
     if (sample < 0)
         return sample;
 
+    fprintf(stderr, "MDW: sample_time is %ld, mc->seek_individually is %d\n", sample_time, mc->seek_individually);
+    fprintf(stderr, "MDW: sample is %d\n", sample);
+
     if (mc->seek_individually) {
         /* adjust seek timestamp to found sample timestamp */
         int64_t seek_timestamp = sti->index_entries[sample].timestamp;
         sti->skip_samples = mov_get_skip_samples(st, sample);
+
+        fprintf(stderr, "MDW: seek_timestamp is %ld, before adjustment, sti->skip_samples is %d\n", seek_timestamp, sti->skip_samples);
+        fprintf(stderr, "MDW: raw mov_get_skip_samples is %ld\n", mov_get_skip_samples(st, sample));
+        /*if (mov_get_skip_samples(st,sample) == 50614272000) {
+          fprintf(stderr, "MDW: forcing  sti->skip_samples to be 0\n");
+          sti->skip_samples = 0;
+        }*/
+
 
         for (i = 0; i < s->nb_streams; i++) {
             AVStream *const st  = s->streams[i];
@@ -8530,6 +8557,7 @@ static int mov_read_seek(AVFormatContext *s, int stream_index, int64_t sample_ti
 
             timestamp = av_rescale_q(seek_timestamp, s->streams[stream_index]->time_base, st->time_base);
             sample = mov_seek_stream(s, st, timestamp, flags);
+            fprintf(stderr, "MDW: ---> sample is %d\n", sample);
             if (sample >= 0)
                 sti->skip_samples = mov_get_skip_samples(st, sample);
         }
