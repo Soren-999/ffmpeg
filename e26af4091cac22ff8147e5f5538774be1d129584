@@ -69,6 +69,23 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2281b6bb_346a0b7a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2022-01-31T19:59:23Z",
+      "side": 1,
+      "message": "Resolving comments",
+      "revId": "e26af4091cac22ff8147e5f5538774be1d129584",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1b93f3fa_7598d8ea",
@@ -82,6 +99,24 @@
       "writtenOn": "2022-01-26T18:37:53Z",
       "side": 1,
       "message": "This is now part of enabling mov demuxing (which we do everywhere)\nhttps://chromium.googlesource.com/chromium/third_party/ffmpeg/+/refs/heads/sushi-2022-01-22-21-03-45/configure#2724\nhttps://chromium.googlesource.com/chromium/third_party/ffmpeg/+/refs/heads/sushi-2022-01-22-21-03-45/configure#2738\n\nI double checked the impact on generated gni.. you can see in my comments below its just a refactoring that reorganized a few files.",
+      "revId": "e26af4091cac22ff8147e5f5538774be1d129584",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "23f76855_b04387ab",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2022-01-31T19:59:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1b93f3fa_7598d8ea",
       "revId": "e26af4091cac22ff8147e5f5538774be1d129584",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
@@ -109,6 +144,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5f5aff28_77fd1d97",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2022-01-31T19:59:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7c3216fc_9c090840",
+      "range": {
+        "startLine": 24,
+        "startChar": 2,
+        "endLine": 24,
+        "endChar": 21
+      },
+      "revId": "e26af4091cac22ff8147e5f5538774be1d129584",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "75050e3b_b2153c8b",
@@ -122,6 +181,24 @@
       "writtenOn": "2022-01-26T18:37:53Z",
       "side": 1,
       "message": "just a refactor. Used to be part of mpeg4audio.c which we already include\nhttps://github.com/FFmpeg/FFmpeg/commit/49bf94536f059340eacd5430592e4216b29d0d20",
+      "revId": "e26af4091cac22ff8147e5f5538774be1d129584",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "84ce0f28_d47fed6e",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 2
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2022-01-31T19:59:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "75050e3b_b2153c8b",
       "revId": "e26af4091cac22ff8147e5f5538774be1d129584",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
@@ -149,6 +226,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a84db9f4_70250dd4",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 2
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2022-01-31T19:59:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9e59a121_179d0cde",
+      "range": {
+        "startLine": 71,
+        "startChar": 0,
+        "endLine": 71,
+        "endChar": 33
+      },
+      "revId": "e26af4091cac22ff8147e5f5538774be1d129584",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "64172333_cf234a00",
@@ -162,6 +263,24 @@
       "writtenOn": "2022-01-26T18:37:53Z",
       "side": 1,
       "message": "Originally part of mpegvideo.c which we already include (as autorename_libavcodec_mpegvideo.c)",
+      "revId": "e26af4091cac22ff8147e5f5538774be1d129584",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b0539afa_f313971b",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 2
+      },
+      "lineNbr": 243,
+      "author": {
+        "id": 1129179
+      },
+      "writtenOn": "2022-01-31T19:59:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "64172333_cf234a00",
       "revId": "e26af4091cac22ff8147e5f5538774be1d129584",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
