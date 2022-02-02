@@ -84,7 +84,10 @@ if ((is_android && current_cpu == "arm" && arm_use_neon) || (is_android && curre
     "libavcodec/qsv_api.c",
     "libavcodec/raw.c",
     "libavcodec/rdft.c",
+<<<<<<< HEAD   (793497 README.chromium file)
     "libavcodec/to_upper4.c",
+=======
+>>>>>>> BRANCH (e5d30d Regenerate ffmpeg configs after buliding w/out DSO)
     "libavcodec/utils.c",
     "libavcodec/vorbis.c",
     "libavcodec/vorbis_data.c",
