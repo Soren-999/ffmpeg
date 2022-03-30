@@ -21,6 +21,7 @@
  * SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
  */
 
+<<<<<<< HEAD   (574c39 Merge remote-tracking branch 'origin/master' into sushi-2022)
 
 // CHROMIUM: re-mapped to sscanf to work around a clang bug that breaks
 // compilation on android x64
@@ -30,16 +31,20 @@
 
 #if 0
 
+=======
+#include <errno.h>
+#include <limits.h>
+#include <math.h>
+>>>>>>> BRANCH (55e509 avfilter/af_join: do not dereference possible null pointer)
 #include <stdarg.h>
+#include <stddef.h>
 #include <stdint.h>
 #include <stdio.h>
 #include <string.h>
 #include <float.h>
 
-#include "config.h"
-#include "common.h"
 #include "avstring.h"
-#include "bprint.h"
+#include "libm.h"
 
 typedef struct FFFILE {
     size_t buf_size;
