@@ -22,6 +22,30 @@
       },
       "revId": "0f09d22f364371dfe7409192343a4722eda228d2",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "17b4c18d_49799374",
+        "filename": "chromium/config/Chromium/win/x64/config_components.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 289,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2022-03-31T21:41:15Z",
+      "side": 1,
+      "message": "Hmm, I\u0027m not sure. VP3 and Theora are sometimes used interchangeably, we don\u0027t explicitly enable vp3, only theora.",
+      "parentUuid": "a8de99db_b3993792",
+      "range": {
+        "startLine": 289,
+        "startChar": 8,
+        "endLine": 289,
+        "endChar": 26
+      },
+      "revId": "0f09d22f364371dfe7409192343a4722eda228d2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
