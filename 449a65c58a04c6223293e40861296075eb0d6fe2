@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "250c79f5_58850751",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 205,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2022-03-31T21:18:17Z",
+      "side": 1,
+      "message": "This approach is probably fine, but I do want to point out that it depends on the current locale since GN might not be outputting UTF-8. Hopefully it\u0027s always ASCII which would paper over most of the variability.\n\nThe other options are to operate in the system locale, or make sure the locale is explicitly set to something compatible before running GN.\n\nNot technically a solution, but it\u0027s also possible to avoid string processing entirely. In this case here, switching the regex patters from r to rb would work, although everything that consumes self.api* would also need to be changed to binary strings.",
+      "range": {
+        "startLine": 205,
+        "startChar": 30,
+        "endLine": 205,
+        "endChar": 46
+      },
+      "revId": "449a65c58a04c6223293e40861296075eb0d6fe2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5a7683f5_9dba5700",
+        "filename": "chromium/scripts/generate_gn.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 637,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2022-03-31T21:18:17Z",
+      "side": 1,
+      "message": "Also unrelated to python3?",
+      "range": {
+        "startLine": 637,
+        "startChar": 0,
+        "endLine": 637,
+        "endChar": 26
+      },
+      "revId": "449a65c58a04c6223293e40861296075eb0d6fe2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

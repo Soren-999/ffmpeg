@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2fe1c0c9_9279ba80",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 702,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2022-03-31T21:18:17Z",
+      "side": 0,
+      "message": "I\u0027m guessing this isn\u0027t related to the python3 changes?",
+      "range": {
+        "startLine": 702,
+        "startChar": 0,
+        "endLine": 702,
+        "endChar": 22
+      },
+      "revId": "f6449ff8e613192665f8131d76b64646a8eb3b6f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
