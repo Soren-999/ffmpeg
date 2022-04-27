@@ -256,7 +256,11 @@ if (use_linux_config && ffmpeg_branding == "ChromeOS") {
 if ((is_mac && ffmpeg_branding == "Chrome") || (is_win && ffmpeg_branding == "Chrome") || (use_linux_config && ffmpeg_branding == "Chrome") || (use_linux_config && ffmpeg_branding == "ChromeOS")) {
   ffmpeg_c_sources += [
     "libavcodec/atsc_a53.c",
+    "libavcodec/autorename_libavcodec_bswapdsp.c",
     "libavcodec/cabac.c",
+    "libavcodec/dovi_rpu.c",
+    "libavcodec/dynamic_hdr10_plus.c",
+    "libavcodec/dynamic_hdr_vivid.c",
     "libavcodec/h2645_parse.c",
     "libavcodec/h264_cabac.c",
     "libavcodec/h264_cavlc.c",
@@ -277,6 +281,18 @@ if ((is_mac && ffmpeg_branding == "Chrome") || (is_win && ffmpeg_branding == "Ch
     "libavcodec/h264idct.c",
     "libavcodec/h264qpel.c",
     "libavcodec/h274.c",
+    "libavcodec/hevc_cabac.c",
+    "libavcodec/hevc_data.c",
+    "libavcodec/hevc_filter.c",
+    "libavcodec/hevc_mvs.c",
+    "libavcodec/hevc_parse.c",
+    "libavcodec/hevc_parser.c",
+    "libavcodec/hevc_ps.c",
+    "libavcodec/hevc_refs.c",
+    "libavcodec/hevc_sei.c",
+    "libavcodec/hevcdec.c",
+    "libavcodec/hevcdsp.c",
+    "libavcodec/hevcpred.c",
     "libavcodec/startcode.c",
   ]
 }
@@ -378,11 +394,14 @@ if ((is_mac && current_cpu == "x64") || (is_win && current_cpu == "x64") || (is_
 
 if ((is_mac && current_cpu == "x64" && ffmpeg_branding == "Chrome") || (is_win && current_cpu == "x64" && ffmpeg_branding == "Chrome") || (is_win && current_cpu == "x86" && ffmpeg_branding == "Chrome") || (use_linux_config && current_cpu == "x64" && ffmpeg_branding == "Chrome") || (use_linux_config && current_cpu == "x64" && ffmpeg_branding == "ChromeOS") || (use_linux_config && current_cpu == "x86" && ffmpeg_branding == "Chrome") || (use_linux_config && current_cpu == "x86" && ffmpeg_branding == "ChromeOS")) {
   ffmpeg_c_sources += [
+    "libavcodec/x86/bswapdsp_init.c",
     "libavcodec/x86/h264_qpel.c",
     "libavcodec/x86/h264chroma_init.c",
     "libavcodec/x86/h264dsp_init.c",
+    "libavcodec/x86/hevcdsp_init.c",
   ]
   ffmpeg_asm_sources += [
+    "libavcodec/x86/bswapdsp.asm",
     "libavcodec/x86/h264_chromamc.asm",
     "libavcodec/x86/h264_chromamc_10bit.asm",
     "libavcodec/x86/h264_deblock.asm",
@@ -393,6 +412,12 @@ if ((is_mac && current_cpu == "x64" && ffmpeg_branding == "Chrome") || (is_win &
     "libavcodec/x86/h264_qpel_8bit.asm",
     "libavcodec/x86/h264_weight.asm",
     "libavcodec/x86/h264_weight_10bit.asm",
+    "libavcodec/x86/hevc_add_res.asm",
+    "libavcodec/x86/hevc_deblock.asm",
+    "libavcodec/x86/hevc_idct.asm",
+    "libavcodec/x86/hevc_mc.asm",
+    "libavcodec/x86/hevc_sao.asm",
+    "libavcodec/x86/hevc_sao_10bit.asm",
     "libavcodec/x86/qpel.asm",
   ]
 }
@@ -524,12 +549,15 @@ if ((is_mac && current_cpu == "arm64" && ffmpeg_branding == "Chrome") || (is_win
     "libavcodec/aarch64/h264chroma_init_aarch64.c",
     "libavcodec/aarch64/h264dsp_init_aarch64.c",
     "libavcodec/aarch64/h264qpel_init_aarch64.c",
+    "libavcodec/aarch64/hevcdsp_init_aarch64.c",
   ]
   ffmpeg_gas_sources += [
     "libavcodec/aarch64/autorename_libavcodec_aarch64_h264cmc_neon.S",
     "libavcodec/aarch64/autorename_libavcodec_aarch64_h264dsp_neon.S",
     "libavcodec/aarch64/autorename_libavcodec_aarch64_h264idct_neon.S",
     "libavcodec/aarch64/autorename_libavcodec_aarch64_h264qpel_neon.S",
+    "libavcodec/aarch64/autorename_libavcodec_aarch64_hevcdsp_idct_neon.S",
+    "libavcodec/aarch64/autorename_libavcodec_aarch64_hevcdsp_sao_neon.S",
   ]
 }
 
@@ -578,6 +606,7 @@ if ((use_linux_config && current_cpu == "arm" && arm_use_neon && ffmpeg_branding
     "libavcodec/arm/h264chroma_init_arm.c",
     "libavcodec/arm/h264dsp_init_arm.c",
     "libavcodec/arm/h264qpel_init_arm.c",
+    "libavcodec/arm/hevcdsp_init_arm.c",
   ]
   ffmpeg_gas_sources += [
     "libavcodec/arm/startcode_armv6.S",
@@ -585,11 +614,18 @@ if ((use_linux_config && current_cpu == "arm" && arm_use_neon && ffmpeg_branding
 }
 
 if ((use_linux_config && current_cpu == "arm" && arm_use_neon && ffmpeg_branding == "Chrome") || (use_linux_config && current_cpu == "arm" && arm_use_neon && ffmpeg_branding == "ChromeOS")) {
+  ffmpeg_c_sources += [
+    "libavcodec/arm/hevcdsp_init_neon.c",
+  ]
   ffmpeg_gas_sources += [
     "libavcodec/arm/h264cmc_neon.S",
     "libavcodec/arm/h264dsp_neon.S",
     "libavcodec/arm/h264idct_neon.S",
     "libavcodec/arm/h264qpel_neon.S",
+    "libavcodec/arm/hevcdsp_deblock_neon.S",
+    "libavcodec/arm/hevcdsp_idct_neon.S",
+    "libavcodec/arm/hevcdsp_qpel_neon.S",
+    "libavcodec/arm/hevcdsp_sao_neon.S",
   ]
 }
 
