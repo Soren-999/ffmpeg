@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6f8e2f4e_e14dc069",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2022-04-27T04:32:13Z",
+      "side": 1,
+      "message": "Sorry this can\u0027t be enabled in Chromium. Only support through OS codecs can be added. ",
+      "revId": "03422c37dccf0024abd8bad32e35fb0be9b3f5b9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
