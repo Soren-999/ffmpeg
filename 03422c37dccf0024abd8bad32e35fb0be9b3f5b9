@@ -88,6 +88,24 @@
       "parentUuid": "2445956b_ecef210e",
       "revId": "03422c37dccf0024abd8bad32e35fb0be9b3f5b9",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "92de1507_659f72d3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2022-04-27T16:44:04Z",
+      "side": 1,
+      "message": "I don\u0027t think we\u0027d want to modify ffmpeg, we\u0027d just see if the information we need is in the existing HEVCDecoderConfigurationRecord.\n\nIf it\u0027s not then the file in question has an incorrect colr box and we don\u0027t need to worry about that case.\n\nAlso did you actually try just enabling the parser? When we did that for H264 in the past it didn\u0027t parse any additional information  without the codec also enabled.",
+      "parentUuid": "6e7415f3_026ae92e",
+      "revId": "03422c37dccf0024abd8bad32e35fb0be9b3f5b9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
