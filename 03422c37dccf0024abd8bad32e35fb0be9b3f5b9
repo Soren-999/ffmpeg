@@ -52,6 +52,24 @@
       "parentUuid": "8af37d41_460d1ecb",
       "revId": "03422c37dccf0024abd8bad32e35fb0be9b3f5b9",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2445956b_ecef210e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1536182
+      },
+      "writtenOn": "2022-04-27T16:35:19Z",
+      "side": 1,
+      "message": "I did debug this file for a while, and it seems the codec_context-\u003ecolorspace and codec_context-\u003ecolor_primaries gives the wrong result in https://source.chromium.org/chromium/chromium/src/+/main:media/ffmpeg/ffmpeg_common.cc;l\u003d652;drc\u003d7ac6abdbb50131c816ba63b35e09eee37ee14c40",
+      "parentUuid": "3f5eb936_1efadcbd",
+      "revId": "03422c37dccf0024abd8bad32e35fb0be9b3f5b9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
