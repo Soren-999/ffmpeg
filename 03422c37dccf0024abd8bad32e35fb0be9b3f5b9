@@ -106,6 +106,24 @@
       "parentUuid": "6e7415f3_026ae92e",
       "revId": "03422c37dccf0024abd8bad32e35fb0be9b3f5b9",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "60ef830e_e33b7c39",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1536182
+      },
+      "writtenOn": "2022-05-05T12:43:55Z",
+      "side": 1,
+      "message": "Sorry for the late response. I tried to parse the color space from `HEVCDecoderConfigurationRecord ` in this CL `https://bytedance.feishu.cn/docx/doxcnnUMEtY8CN19ofk24C7Zyye` and it works! thanks for that.\n\nAs for the second question, like you said, if we want to add parser then we need to add decoder firstly or the `ffmepg_generate.py` script will throw an Error.",
+      "parentUuid": "92de1507_659f72d3",
+      "revId": "03422c37dccf0024abd8bad32e35fb0be9b3f5b9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
