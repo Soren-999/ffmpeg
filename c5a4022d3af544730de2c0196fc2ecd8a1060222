@@ -35,6 +35,23 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "d56edb42_d88ddde1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2022-05-10T20:42:44Z",
+      "side": 1,
+      "message": "Sorry this isn\u0027t a patch we\u0027ll accept upstream. The ffmpeg maintanence process is already immensely complicated, so we won\u0027t commit to updating the ppc64el versions as part of our 6-week update cadence.\n\nSince we won\u0027t commit to such updates, we won\u0027t accept an in tree patch for this either.",
+      "revId": "c5a4022d3af544730de2c0196fc2ecd8a1060222",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "49c5d40d_6c3561f3",
