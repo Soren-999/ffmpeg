@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "49c5d40d_6c3561f3",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 901,
+      "author": {
+        "id": 1305638
+      },
+      "writtenOn": "2022-05-10T19:30:23Z",
+      "side": 1,
+      "message": "In case anyone wonders about this, there are no POWER8 or below desktop systems, and Chromium is really targeted at desktop use.  In Raptor\u0027s opinion, we\u0027re safe setting the minimum CPU level at POWER9, and this also gets us vector accelerations not present on POWER8.",
+      "range": {
+        "startLine": 901,
+        "startChar": 30,
+        "endLine": 901,
+        "endChar": 36
+      },
+      "revId": "c5a4022d3af544730de2c0196fc2ecd8a1060222",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
