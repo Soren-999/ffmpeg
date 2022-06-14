@@ -47,6 +47,54 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a4376f75_71f4e91e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1330244
+      },
+      "writtenOn": "2022-06-14T15:34:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ec37e252_168dd69d",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 15
+      },
+      "revId": "d0d5519e60051f862a17a7ad3128d49dd45cf845",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6a7adaee_99921e54",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1330244
+      },
+      "writtenOn": "2022-06-14T15:34:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8287ad8b_921db9a5",
+      "range": {
+        "startLine": 9,
+        "startChar": 16,
+        "endLine": 9,
+        "endChar": 40
+      },
+      "revId": "d0d5519e60051f862a17a7ad3128d49dd45cf845",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ac586295_2fd82444",
@@ -60,6 +108,30 @@
       "writtenOn": "2022-06-11T01:02:28Z",
       "side": 1,
       "message": "This one is not used. See the suggestion above.",
+      "range": {
+        "startLine": 11,
+        "startChar": 1,
+        "endLine": 11,
+        "endChar": 21
+      },
+      "revId": "d0d5519e60051f862a17a7ad3128d49dd45cf845",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4e196004_3eda1ec8",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1330244
+      },
+      "writtenOn": "2022-06-14T15:34:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ac586295_2fd82444",
       "range": {
         "startLine": 11,
         "startChar": 1,
