@@ -16,6 +16,23 @@
       "message": "+ wolenetz for further review",
       "revId": "722dddf55be7851df2665d1db9f820850eba07cf",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a33f8956_167a7d46",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001982
+      },
+      "writtenOn": "2022-06-15T18:28:25Z",
+      "side": 1,
+      "message": "I don\u0027t have any votes on this patch.",
+      "revId": "722dddf55be7851df2665d1db9f820850eba07cf",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
