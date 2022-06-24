@@ -177,13 +177,14 @@ class RoboConfiguration:
 
     We don't want folks to accidentally use the wrong clang.
     """
+    return
 
-    llvm_path = os.path.join(self.chrome_src(), "third_party",
-            "llvm-build", "Release+Asserts", "bin")
-    if self.llvm_path() not in os.environ["PATH"]:
-      raise errors.UserInstructions(
-                          "Please add:\n%s\nto the beginning of $PATH" %
-                          self.llvm_path())
+    # llvm_path = os.path.join(self.chrome_src(), "third_party",
+    #         "llvm-build", "Release+Asserts", "bin")
+    # if self.llvm_path() not in os.environ["PATH"]:
+    #   raise errors.UserInstructions(
+    #                       "Please add:\n%s\nto the beginning of $PATH" %
+    #                       self.llvm_path())
   def llvm_path(self):
     return self._llvm_path
 
