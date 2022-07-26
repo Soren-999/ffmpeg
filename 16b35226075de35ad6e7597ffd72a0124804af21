@@ -39,6 +39,30 @@
       },
       "revId": "16b35226075de35ad6e7597ffd72a0124804af21",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "35a8c92f_141debd3",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1390636
+      },
+      "writtenOn": "2022-07-26T20:44:40Z",
+      "side": 1,
+      "message": "It\u0027s a new flag and it has different values on different platforms. That\u0027s why `git diff` shows it twice.",
+      "parentUuid": "b85c0e11_346d387f",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 14,
+        "endChar": 30
+      },
+      "revId": "16b35226075de35ad6e7597ffd72a0124804af21",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
