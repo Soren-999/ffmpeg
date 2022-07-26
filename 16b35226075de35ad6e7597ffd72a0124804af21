@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2e26e079_59d7ac29",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1317711
+      },
+      "writtenOn": "2022-07-26T17:40:49Z",
+      "side": 1,
+      "message": "LGTM! Noticed an oddity in one of the files you might want to check",
+      "revId": "16b35226075de35ad6e7597ffd72a0124804af21",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b85c0e11_346d387f",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1317711
+      },
+      "writtenOn": "2022-07-26T17:40:49Z",
+      "side": 1,
+      "message": "Is this supposed to be here twice?",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 14,
+        "endChar": 30
+      },
+      "revId": "16b35226075de35ad6e7597ffd72a0124804af21",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
