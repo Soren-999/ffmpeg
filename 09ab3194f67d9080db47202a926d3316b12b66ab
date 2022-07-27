@@ -53,6 +53,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1e13127d_a20c1252",
+        "filename": "OWNERS",
+        "patchSetId": 3
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2022-07-27T19:45:44Z",
+      "side": 1,
+      "message": "I think it would still work, but fine to keep this -- please remove hubbe@ though.",
+      "parentUuid": "de7aa8ab_b2e62a38",
+      "revId": "09ab3194f67d9080db47202a926d3316b12b66ab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3bb4866a_0fa2f044",
