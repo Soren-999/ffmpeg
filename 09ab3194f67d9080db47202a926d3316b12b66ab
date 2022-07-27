@@ -16,6 +16,57 @@
       "message": "Dale, can you please give an owner\u0027s +1 for this roll?",
       "revId": "09ab3194f67d9080db47202a926d3316b12b66ab",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "31e2f9ab_3b45a7ad",
+        "filename": "OWNERS",
+        "patchSetId": 3
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2022-07-27T19:34:03Z",
+      "side": 1,
+      "message": "OWNERS supports file:// syntax now, so I think you can just replace this with file://media/OWNERS",
+      "revId": "09ab3194f67d9080db47202a926d3316b12b66ab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3bb4866a_0fa2f044",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2022-07-27T19:34:03Z",
+      "side": 1,
+      "message": "Do you know what this one is about?",
+      "revId": "09ab3194f67d9080db47202a926d3316b12b66ab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4d9fba68_e207b722",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2022-07-27T19:34:03Z",
+      "side": 1,
+      "message": "Should figure out what\u0027s flipping these and add an explicit disable to build_ffmpeg for the next roller.",
+      "revId": "09ab3194f67d9080db47202a926d3316b12b66ab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
