@@ -126,6 +126,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "05a22fec_54bc97d3",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1390636
+      },
+      "writtenOn": "2022-07-27T20:10:00Z",
+      "side": 1,
+      "message": "It only affects screen capture capabilities on Windows. We don\u0027t use it in Chrome.\nDo we usually make effort to disable all unused components? \nI don\u0027t think we can disable it without disabling libavfilter altogether, but I\u0027m not sure.",
+      "parentUuid": "ebe1c96e_fa3a736f",
+      "revId": "09ab3194f67d9080db47202a926d3316b12b66ab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "4d9fba68_e207b722",
         "filename": "chromium/patches/config_flag_changes.txt",
         "patchSetId": 3
@@ -173,6 +191,24 @@
       "side": 1,
       "message": "MAKEINFO ones are oscillating relative to who ran build_ffmpeg last; so likely we are missing some --disable-xxx flag in build_ffmpeg.py",
       "parentUuid": "c7104470_e96766df",
+      "revId": "09ab3194f67d9080db47202a926d3316b12b66ab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4bd8e77b_b42d6cab",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1390636
+      },
+      "writtenOn": "2022-07-27T20:10:00Z",
+      "side": 1,
+      "message": "We already have\n      \u0027--disable-htmlpages\u0027,\n      \u0027--disable-manpages\u0027,\n      \u0027--disable-podpages\u0027,\n      \u0027--disable-txtpages\u0027,\nand I don\u0027t see any other related flags in ./configure\u0027s help.\nI think it\u0027s just a acknowledgment that my system has makeinfo tool with html support of something. \n\nMy configure\u0027s skills are non-existing :(",
+      "parentUuid": "bf4c1078_e4714376",
       "revId": "09ab3194f67d9080db47202a926d3316b12b66ab",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
