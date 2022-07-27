@@ -35,6 +35,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "de7aa8ab_b2e62a38",
+        "filename": "OWNERS",
+        "patchSetId": 3
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1390636
+      },
+      "writtenOn": "2022-07-27T19:42:57Z",
+      "side": 1,
+      "message": "I would be surprised if it works across repros. This is ffmpeg, not chromium repo",
+      "parentUuid": "31e2f9ab_3b45a7ad",
+      "revId": "09ab3194f67d9080db47202a926d3316b12b66ab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3bb4866a_0fa2f044",
@@ -52,6 +70,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e99c48db_ca577ffc",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1390636
+      },
+      "writtenOn": "2022-07-27T19:42:57Z",
+      "side": 1,
+      "message": "It controls whether  ffmpeg should use SetThreadDpiAwarenessContext()[1]\n\n\n[1]https://docs.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-setthreaddpiawarenesscontext",
+      "parentUuid": "3bb4866a_0fa2f044",
+      "revId": "09ab3194f67d9080db47202a926d3316b12b66ab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4d9fba68_e207b722",
@@ -65,6 +101,24 @@
       "writtenOn": "2022-07-27T19:34:03Z",
       "side": 1,
       "message": "Should figure out what\u0027s flipping these and add an explicit disable to build_ffmpeg for the next roller.",
+      "revId": "09ab3194f67d9080db47202a926d3316b12b66ab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c7104470_e96766df",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1390636
+      },
+      "writtenOn": "2022-07-27T19:42:57Z",
+      "side": 1,
+      "message": "I don\u0027t think I follow what you mean here...",
+      "parentUuid": "4d9fba68_e207b722",
       "revId": "09ab3194f67d9080db47202a926d3316b12b66ab",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
