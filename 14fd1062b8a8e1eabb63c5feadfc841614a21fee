@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a1477684_1b5c6beb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2022-08-02T17:21:33Z",
+      "side": 1,
+      "message": "Seems fine, but +mac expert. We seem to set both in many places:\nhttps://source.chromium.org/search?q\u003dloader_path%20file:.gn$\u0026ss\u003dchromium\n",
+      "revId": "14fd1062b8a8e1eabb63c5feadfc841614a21fee",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
