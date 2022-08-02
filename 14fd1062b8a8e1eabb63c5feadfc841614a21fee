@@ -16,6 +16,23 @@
       "message": "Seems fine, but +mac expert. We seem to set both in many places:\nhttps://source.chromium.org/search?q\u003dloader_path%20file:.gn$\u0026ss\u003dchromium\n",
       "revId": "14fd1062b8a8e1eabb63c5feadfc841614a21fee",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "88822f71_a0ca5c50",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2022-08-02T19:22:29Z",
+      "side": 1,
+      "message": "bumping to rsesek, lord commander of chromium\u0027s rpaths",
+      "revId": "14fd1062b8a8e1eabb63c5feadfc841614a21fee",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
