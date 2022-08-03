@@ -33,6 +33,24 @@
       "message": "bumping to rsesek, lord commander of chromium\u0027s rpaths",
       "revId": "14fd1062b8a8e1eabb63c5feadfc841614a21fee",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f2471aab_fa82aa86",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1255853
+      },
+      "writtenOn": "2022-08-03T00:44:31Z",
+      "side": 1,
+      "message": "Yeah linking with ffmepg can also be fixed with adding @loader_path to @rpath, as many targets do:\n\n```\nldflags +\u003d [\n  \"-Wl,-install_name,@rpath/libffmpeg.dylib\",\n  \"-Wl,-rpath,@loader_path/.\",\n]\n```\n\nBut I do prefer linking with `@rpath/libffmpeg.dylib` directly so we don\u0027t have to modify @rpath.",
+      "parentUuid": "a1477684_1b5c6beb",
+      "revId": "14fd1062b8a8e1eabb63c5feadfc841614a21fee",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
