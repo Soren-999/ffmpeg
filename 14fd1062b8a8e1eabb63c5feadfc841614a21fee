@@ -51,6 +51,24 @@
       "parentUuid": "a1477684_1b5c6beb",
       "revId": "14fd1062b8a8e1eabb63c5feadfc841614a21fee",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2b6b9045_02724884",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1255853
+      },
+      "writtenOn": "2022-08-03T00:46:47Z",
+      "side": 1,
+      "message": "s/linking with `@rpath/libffmpeg.dylib`/linking with `@loader_path/libffmpeg.dylib`",
+      "parentUuid": "f2471aab_fa82aa86",
+      "revId": "14fd1062b8a8e1eabb63c5feadfc841614a21fee",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
