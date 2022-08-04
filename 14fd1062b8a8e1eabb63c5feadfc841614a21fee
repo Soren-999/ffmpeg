@@ -86,6 +86,24 @@
       "message": "The `is_component_ffmpeg` flag seems to exist solely for Linux packaging (https://source.chromium.org/chromium/chromium/src/+/main:third_party/ffmpeg/ffmpeg_options.gni;l\u003d36;drc\u003db86aef09f324c87e324365980422e56f6533454f), so I do not think this is a supported build configuration (with `is_component_build\u003dfalse`) on Mac.\n\nThis does get tests to pass, but bundled binaries (e.g. Chromium.app) will fail to launch because they won’t be able to resolve libffmpeg.dylib either. They currently do not work either, though, so it’s not like this would be a regression.\n\n\n",
       "revId": "14fd1062b8a8e1eabb63c5feadfc841614a21fee",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3004f9de_84c0f9f0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1255853
+      },
+      "writtenOn": "2022-08-04T10:10:26Z",
+      "side": 1,
+      "message": "The `is_component_ffmpeg` flag is used in Electron on Mac and Windows, and downstream forks of Chromium often use this flag to build dll version of ffmpeg for legal reasons. So while this is an unsupported configuration in Chromium, having some basic support will still benefit lots of users.\n\nThe problem with linking with `@rpath/libffmpeg.dylib` is, it does not link at all, because `libffmpeg.dylib` is not in @rpath. Linking with `@loader_path/libffmpeg.dylib`  can make most executables link and run, the linked bug (https://bugs.chromium.org/p/chromium/issues/detail?id\u003d1131061) is actually only about building unittests.\n\nFor app bundles, while linking with `@loader_path/libffmpeg.dylib` will result in runtime crash, it can be fixed in app bundle\u0027s config like this:\n\n```\n    if (is_component_ffmpeg \u0026\u0026 !is_component_build) {\n      ldflags +\u003d [ \"-Wcrl,installnametool,-change,@loader_path/libffmpeg.dylib,@rpath/libffmpeg.dylib\" ]\n    }\n```\n\nwhich is what we do in Electron.\n\nTo conclude, before this change build simply fail with linking error, after this change most targets will work fine and we only need to add special configs for app bundles.",
+      "parentUuid": "ba1bbfc4_d347f59a",
+      "revId": "14fd1062b8a8e1eabb63c5feadfc841614a21fee",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
