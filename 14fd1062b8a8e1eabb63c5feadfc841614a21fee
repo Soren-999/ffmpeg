@@ -104,6 +104,41 @@
       "parentUuid": "ba1bbfc4_d347f59a",
       "revId": "14fd1062b8a8e1eabb63c5feadfc841614a21fee",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "650fc10f_581d1d39",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1144624
+      },
+      "writtenOn": "2022-08-05T19:44:51Z",
+      "side": 1,
+      "message": "OK. This CL LGTM, but I don’t think we should add more support downstream in Chromium for this config.",
+      "parentUuid": "3004f9de_84c0f9f0",
+      "revId": "14fd1062b8a8e1eabb63c5feadfc841614a21fee",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d83711cd_26179eb0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1144624
+      },
+      "writtenOn": "2022-08-05T19:44:51Z",
+      "side": 1,
+      "message": "LGTM but I can’t +1 in this repo",
+      "revId": "14fd1062b8a8e1eabb63c5feadfc841614a21fee",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
