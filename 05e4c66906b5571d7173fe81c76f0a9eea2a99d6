@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0fb1c763_93bdd0b2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2022-09-12T17:02:50Z",
+      "side": 1,
+      "message": "Seems reasonable, but I\u0027ll defer to Dale about changes here that we won\u0027t necessarily be maintaining.\n\nIt would be convenient to eventually be able to run this on mac M1, that might actually get maintained.",
+      "revId": "05e4c66906b5571d7173fe81c76f0a9eea2a99d6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
