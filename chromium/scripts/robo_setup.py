@@ -43,8 +43,10 @@ def InstallPrereqs(robo_configuration):
                     robo_configuration.host_operating_system())
 
 
-def EnsureASANDirWorks(robo_configuration):
+def EnsureNewASANDirWorks(robo_configuration):
   """Create the asan out dir and config for ninja builds.
+     Fails if the asan out dir already existed, to prevent potential reuse
+     of stale Chromium build artifacts.
 
     Args:
       robo_configuration: current RoboConfiguration.
@@ -54,7 +56,8 @@ def EnsureASANDirWorks(robo_configuration):
 
   directory_name = robo_configuration.absolute_asan_directory()
   if os.path.exists(directory_name):
-    return
+    raise Exception("asan dir %s already exists and may contain stale files" %
+                    directory_name);
 
   # Dir doesn't exist, so make it and generate the gn files.  Note that we
   # have no idea what state the ffmpeg config is, but that's okay.  gn will
