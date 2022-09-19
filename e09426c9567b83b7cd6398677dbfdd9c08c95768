@@ -16,6 +16,29 @@
       "message": "PTAL\nI can\u0027t trigger any bot here.",
       "revId": "e09426c9567b83b7cd6398677dbfdd9c08c95768",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "46b0ca22_1193621b",
+        "filename": "PRESUBMIT.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2022-09-19T15:44:38Z",
+      "side": 1,
+      "message": "Nit: Incorrect indenting.",
+      "range": {
+        "startLine": 54,
+        "startChar": 0,
+        "endLine": 55,
+        "endChar": 43
+      },
+      "revId": "e09426c9567b83b7cd6398677dbfdd9c08c95768",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
