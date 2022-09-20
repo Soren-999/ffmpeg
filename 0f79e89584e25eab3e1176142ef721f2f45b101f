@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cd0ed499_0931603c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1380654
+      },
+      "writtenOn": "2022-09-20T15:49:07Z",
+      "side": 1,
+      "message": "LTGM,\n\nBut no power here, need owner\u0027s +1.",
+      "revId": "0f79e89584e25eab3e1176142ef721f2f45b101f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
