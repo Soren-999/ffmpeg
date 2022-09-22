@@ -16,6 +16,23 @@
       "message": "Sushi Roll!",
       "revId": "45cfc2c9c05f142ef83daa5431c440e410459f3f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cbb269dd_b999083e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2022-09-22T21:44:44Z",
+      "side": 1,
+      "message": "the shell cmd:\ngit diff origin/master configure | grep \u0027\\+.*\\[autodetect\\]\u0027\n\nalso produces nothing :)",
+      "revId": "45cfc2c9c05f142ef83daa5431c440e410459f3f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
