@@ -1,4 +1,4 @@
-#!/usr/bin/python
+#!/usr/bin/python3
 # Generates MSVC import libraries from .def files.  Assumes MSVC environment
 # has been loaded.
 

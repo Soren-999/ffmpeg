@@ -39,6 +39,7 @@ def InstallPrereqs(robo_configuration):
     packages.Nasm.Install(robo_configuration)
     packages.GccAarch64LinuxGNU.Install(robo_configuration)
     packages.GccMultilib.Install(robo_configuration)
+    packages.Libc32Bit.Install(robo_configuration)
   else:
     raise Exception("I don't know how to install deps for host os %s" %
                     robo_configuration.host_operating_system())

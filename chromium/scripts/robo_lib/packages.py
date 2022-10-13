@@ -32,3 +32,8 @@ GccMultilib = Library('gcc-multilib', {
   OsFlavor.Debian: 'gcc-multilib',
   OsFlavor.Arch: 'gcc',
 })
+
+Libc32Bit = Library('libc-32bit', {
+  OsFlavor.Debian: 'linux-libc-dev:i386',
+  OsFlavor.Arch: 'linux-libc-dev:i386',
+})
