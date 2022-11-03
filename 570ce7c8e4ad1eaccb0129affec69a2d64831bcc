@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fcdf1567_064b6b6d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2022-11-03T17:50:05Z",
+      "side": 1,
+      "message": "turning off prctl everywhere to see what happens, since fuchsia didn\u0027t build on non-intel platforms.  there\u0027s only one reference to HAVE_PRCTL anyway -- not even sure why it\u0027s there.\n\nthis change makes build_ffmpeg.py clear HAVE_PRCTL everywhere, plus the resulting config files.  tests pass locally.\n\nthanks\n-fl",
+      "revId": "570ce7c8e4ad1eaccb0129affec69a2d64831bcc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
