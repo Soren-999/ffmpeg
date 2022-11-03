@@ -39,6 +39,30 @@
       },
       "revId": "570ce7c8e4ad1eaccb0129affec69a2d64831bcc",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ead1e3ca_444d3673",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 504,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2022-11-03T20:56:01Z",
+      "side": 1,
+      "message": "it still fails only on fucsia.  it\u0027s just that linux, linux-noasm didn\u0027t seem to catch all the cases.\n\nthough now that i look at it, it definitely should have caught all the cases.  i think i need to double check what actually broke.",
+      "parentUuid": "7f416afe_c9b45aa9",
+      "range": {
+        "startLine": 504,
+        "startChar": 39,
+        "endLine": 504,
+        "endChar": 63
+      },
+      "revId": "570ce7c8e4ad1eaccb0129affec69a2d64831bcc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
