@@ -327,7 +327,7 @@
 #define HAVE_NANOSLEEP 0
 #define HAVE_PEEKNAMEDPIPE 1
 #define HAVE_POSIX_MEMALIGN 0
-#define HAVE_PRCTL 0
+#define HAVE_PRCTL 0 /* #define HAVE_PRCTL 0 -- forced to 0 for Fuchsia */
 #define HAVE_PTHREAD_CANCEL 0
 #define HAVE_SCHED_GETAFFINITY 0
 #define HAVE_SECITEMIMPORT 0
