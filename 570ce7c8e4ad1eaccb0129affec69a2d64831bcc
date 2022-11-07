@@ -63,6 +63,30 @@
       },
       "revId": "570ce7c8e4ad1eaccb0129affec69a2d64831bcc",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8946c802_98f37000",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 504,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2022-11-07T21:23:53Z",
+      "side": 1,
+      "message": "I just meant update the comment to say \"for all platforms\" since it\u0027s not just being applied to fuchsia anymore",
+      "parentUuid": "ead1e3ca_444d3673",
+      "range": {
+        "startLine": 504,
+        "startChar": 39,
+        "endLine": 504,
+        "endChar": 63
+      },
+      "revId": "570ce7c8e4ad1eaccb0129affec69a2d64831bcc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
