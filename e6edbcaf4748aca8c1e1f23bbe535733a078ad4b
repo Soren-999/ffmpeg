@@ -16,6 +16,29 @@
       "message": "PTAL!\n\nFYI, there was no output for this command:\n\n\n```\ngit diff origin/master configure | grep \u0027\\+.*\\[autodetect\\]\u0027\n```",
       "revId": "e6edbcaf4748aca8c1e1f23bbe535733a078ad4b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f1ec64a4_37f4bf49",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2022-11-19T00:08:20Z",
+      "side": 1,
+      "message": "i had something similar added in my roll -- HAVE_PRCTL i think.  ended up being an include that was on my local machine but didn\u0027t build on the fuchsia bots.  didn\u0027t find it out until i tried to land the deps changes.",
+      "range": {
+        "startLine": 10,
+        "startChar": 2,
+        "endLine": 11,
+        "endChar": 21
+      },
+      "revId": "e6edbcaf4748aca8c1e1f23bbe535733a078ad4b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
