@@ -39,6 +39,30 @@
       },
       "revId": "e6edbcaf4748aca8c1e1f23bbe535733a078ad4b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e6922182_d77da8ad",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2022-11-21T23:19:00Z",
+      "side": 1,
+      "message": "Thanks for the heads up. I re-rolled here, without those changes:\nhttps://mail.google.com/mail/u/0/#inbox/FMfcgzGqRZknFTSbfxTTbdtZjlBqtCXs",
+      "parentUuid": "f1ec64a4_37f4bf49",
+      "range": {
+        "startLine": 10,
+        "startChar": 2,
+        "endLine": 11,
+        "endChar": 21
+      },
+      "revId": "e6edbcaf4748aca8c1e1f23bbe535733a078ad4b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
