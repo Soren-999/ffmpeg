@@ -16,6 +16,52 @@
       "message": "PTAL. For some reason the merge dropped your change in tx.c, so I had to manually add it back. There was 1 merge conflict (in tx.c as well, but different from commenting out the 2 codelet lists), and I had to update a script to use python3.",
       "revId": "b4fea533e899e683c1d62526648a5da6abbcc3d5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4bc718b4_27bfe91d",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2023-01-25T21:40:28Z",
+      "side": 1,
+      "message": "I think these are local to you machine, and should be removed for the bots (or they\u0027ll generate unused documentation). I think I ended up uninstalling some utility and re-running the scripts and it was fine.",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 14,
+        "endChar": 22
+      },
+      "revId": "b4fea533e899e683c1d62526648a5da6abbcc3d5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d3aa354a_ffbaff0e",
+        "filename": "libavutil/tx.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 342,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2023-01-25T21:40:28Z",
+      "side": 1,
+      "message": "This loses the context of the patch I had submitted for this change. Any way to preserve it?",
+      "range": {
+        "startLine": 341,
+        "startChar": 4,
+        "endLine": 342,
+        "endChar": 68
+      },
+      "revId": "b4fea533e899e683c1d62526648a5da6abbcc3d5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
