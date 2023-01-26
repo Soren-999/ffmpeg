@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "992efab9_8b3dfe39",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003189
+      },
+      "writtenOn": "2023-01-26T00:45:56Z",
+      "side": 1,
+      "message": "PTAL. Reran the script and it created a new sushi branch.",
+      "revId": "ce37f3f816ca5ca0e484fcb9beaf44d0263cba41",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1dd5a34d_835346f7",
+        "filename": "libavutil/tx.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 343,
+      "author": {
+        "id": 1003189
+      },
+      "writtenOn": "2023-01-26T00:45:56Z",
+      "side": 1,
+      "message": "Added this comment to reference the previous CL that touched this. This table was originally in ff_tx_init_subtx(), and that\u0027s the merge failure as noted in the README.\n\nLooks like I did the previous 2 lines when fixing the merge (as I knew it was required).",
+      "range": {
+        "startLine": 343,
+        "startChar": 7,
+        "endLine": 343,
+        "endChar": 14
+      },
+      "revId": "ce37f3f816ca5ca0e484fcb9beaf44d0263cba41",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
