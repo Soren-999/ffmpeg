@@ -18,6 +18,23 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8a93cff9_5f060078",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003189
+      },
+      "writtenOn": "2023-01-26T00:41:00Z",
+      "side": 1,
+      "message": "Comments only. I reran the script from the start again, so it created a new CR.",
+      "revId": "b4fea533e899e683c1d62526648a5da6abbcc3d5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4bc718b4_27bfe91d",
@@ -41,6 +58,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "40bc4ebe_305263c3",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1003189
+      },
+      "writtenOn": "2023-01-26T00:41:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4bc718b4_27bfe91d",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 14,
+        "endChar": 22
+      },
+      "revId": "b4fea533e899e683c1d62526648a5da6abbcc3d5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d3aa354a_ffbaff0e",
@@ -54,6 +95,30 @@
       "writtenOn": "2023-01-25T21:40:28Z",
       "side": 1,
       "message": "This loses the context of the patch I had submitted for this change. Any way to preserve it?",
+      "range": {
+        "startLine": 341,
+        "startChar": 4,
+        "endLine": 342,
+        "endChar": 68
+      },
+      "revId": "b4fea533e899e683c1d62526648a5da6abbcc3d5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "69f58eed_6bfa893a",
+        "filename": "libavutil/tx.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 342,
+      "author": {
+        "id": 1003189
+      },
+      "writtenOn": "2023-01-26T00:41:00Z",
+      "side": 1,
+      "message": "The previous change had this list as part of ff_tx_init_subtx(), and now it moved (to global scope). The merge actually failed in ff_tx_init_subtx() as it noted that changed code had gone away. (that was the only merge error)\n\nThe other part of your previous change is that it updated the Chromium scripts so that tx_double.c and tx_int32.c are no longer included in the build. So that part is there permanently.\n\nBut added the content as a comment.",
+      "parentUuid": "d3aa354a_ffbaff0e",
       "range": {
         "startLine": 341,
         "startChar": 4,
