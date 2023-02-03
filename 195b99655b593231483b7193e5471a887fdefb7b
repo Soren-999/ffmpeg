@@ -121,6 +121,24 @@
       "parentUuid": "2c87bfd5_8b9d96da",
       "revId": "195b99655b593231483b7193e5471a887fdefb7b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "61a5cd20_97387af9",
+        "filename": "chromium/scripts/copy_config.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1123071
+      },
+      "writtenOn": "2023-02-03T21:35:37Z",
+      "side": 1,
+      "message": "Yes arm64 only.",
+      "parentUuid": "51b72876_388f1fb0",
+      "revId": "195b99655b593231483b7193e5471a887fdefb7b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
