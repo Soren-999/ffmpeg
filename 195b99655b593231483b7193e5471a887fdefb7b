@@ -35,6 +35,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e4da62f8_90ab8df0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2023-02-03T21:34:43Z",
+      "side": 1,
+      "message": "Done.  seems like it\u0027s been executable for a while.",
+      "parentUuid": "21c12d2b_387614e2",
+      "revId": "195b99655b593231483b7193e5471a887fdefb7b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3d995bc1_4ac80741",
@@ -83,6 +101,24 @@
       "writtenOn": "2023-02-03T21:25:11Z",
       "side": 1,
       "message": "Only need to copy arm64 I think?",
+      "revId": "195b99655b593231483b7193e5471a887fdefb7b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "51b72876_388f1fb0",
+        "filename": "chromium/scripts/copy_config.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2023-02-03T21:34:43Z",
+      "side": 1,
+      "message": "@vollick@chromium.org @dtapuska@chromium.org\n\ni don\u0027t know -- i\u0027m just the messenger :)",
+      "parentUuid": "2c87bfd5_8b9d96da",
       "revId": "195b99655b593231483b7193e5471a887fdefb7b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
