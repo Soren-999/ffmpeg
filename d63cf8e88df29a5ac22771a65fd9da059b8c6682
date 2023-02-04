@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e6fffa67_25ad3b13",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003189
+      },
+      "writtenOn": "2023-02-04T01:30:46Z",
+      "side": 1,
+      "message": "LGTM, although I wonder if the arm64/arm64 directories are needed.",
+      "revId": "d63cf8e88df29a5ac22771a65fd9da059b8c6682",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "91c1ef30_5a30f622",
+        "filename": "chromium/config/Chrome/ios/arm64/arm64/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1003189
+      },
+      "writtenOn": "2023-02-04T01:30:46Z",
+      "side": 1,
+      "message": "Is this directory wrong? I see that there is also chromium/config/Chrome/ios/arm64/config.h, so maybe the script acted up?",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 59
+      },
+      "revId": "d63cf8e88df29a5ac22771a65fd9da059b8c6682",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7659e3e5_55a42534",
+        "filename": "chromium/config/Chromium/ios/arm64/arm64/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1003189
+      },
+      "writtenOn": "2023-02-04T01:30:46Z",
+      "side": 1,
+      "message": "Another arm64/arm64 directory.",
+      "range": {
+        "startLine": 1,
+        "startChar": 4,
+        "endLine": 1,
+        "endChar": 59
+      },
+      "revId": "d63cf8e88df29a5ac22771a65fd9da059b8c6682",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
