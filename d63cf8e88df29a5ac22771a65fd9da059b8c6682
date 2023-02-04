@@ -41,6 +41,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "03aaeedf_5a52538a",
+        "filename": "chromium/config/Chrome/ios/arm64/arm64/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2023-02-04T23:21:54Z",
+      "side": 1,
+      "message": "good catch!  i forgot to clean the old directory, and somehow ended up with these.  no idea exactly how.\n\ncleaning these, and re-running copy_config.sh did the right thing.",
+      "parentUuid": "91c1ef30_5a30f622",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 59
+      },
+      "revId": "d63cf8e88df29a5ac22771a65fd9da059b8c6682",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7659e3e5_55a42534",
