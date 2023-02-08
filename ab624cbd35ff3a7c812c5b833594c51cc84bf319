@@ -33,6 +33,40 @@
       "message": "i\u0027ll give it a try locally.\n\n-fl",
       "revId": "ab624cbd35ff3a7c812c5b833594c51cc84bf319",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "52deb05f_5bcf9970",
+        "filename": "chromium/scripts/copy_config.sh",
+        "patchSetId": 4
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2023-02-08T17:42:25Z",
+      "side": 1,
+      "message": "when i run this locally twice in a row, i get directories called\n\n`chromium/config/Chrome/ios/mac/{arm64, x64}` in addition to \u0027ios/{arm64, x64}`.\n\ncombining with the comment below, i think you want something like:\n\n```\n  if [ ! -d $TO ]; then mkdir -p $TO; fi\n  cp -v -r $FROM/* $TO\n```",
+      "revId": "ab624cbd35ff3a7c812c5b833594c51cc84bf319",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0d87d40a_80d4f09f",
+        "filename": "chromium/scripts/copy_config.sh",
+        "patchSetId": 4
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2023-02-08T17:42:25Z",
+      "side": 1,
+      "message": "i don\u0027t think that this is intended -- `dirname $TO` is `chromium/config/$target`, which already exists since (at least) mac is there.",
+      "revId": "ab624cbd35ff3a7c812c5b833594c51cc84bf319",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
