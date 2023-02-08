@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b67917ce_ef02b57b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1322187
+      },
+      "writtenOn": "2023-02-08T15:24:13Z",
+      "side": 1,
+      "message": "For emulator build add a support for a x64 architecture.\n\nIn future CL, we need to add FFmpeg roll similar to CL[1] to update a configuration in chromium/config/Chrome/ios/x64\n\nThis CL can land standalone.\n\n[1] https://chromium-review.googlesource.com/c/chromium/third_party/ffmpeg/+/4222251",
+      "revId": "4ae74151d9fe5dbeb93b48d1546a5fe9943dc87c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
