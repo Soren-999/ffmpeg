@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5d2fd581_3f5df7ee",
+        "filename": "chromium/scripts/copy_config.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1123071
+      },
+      "writtenOn": "2023-02-08T16:03:58Z",
+      "side": 1,
+      "message": "I totally forgot about x64. We might want to roll this back to the earlier version we made that didn\u0027t have the arm64 at all. and just copy the mac directory blindly without the arch. WDYT?",
+      "revId": "aebaeeaab9a33d8abb2956a7fe9ad3d9c0f8cad7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
