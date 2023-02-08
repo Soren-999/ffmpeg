@@ -52,6 +52,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1157a0ed_f7e2810e",
+        "filename": "chromium/scripts/copy_config.sh",
+        "patchSetId": 4
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1322187
+      },
+      "writtenOn": "2023-02-08T18:48:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "52deb05f_5bcf9970",
+      "revId": "ab624cbd35ff3a7c812c5b833594c51cc84bf319",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0d87d40a_80d4f09f",
@@ -65,6 +83,24 @@
       "writtenOn": "2023-02-08T17:42:25Z",
       "side": 1,
       "message": "i don\u0027t think that this is intended -- `dirname $TO` is `chromium/config/$target`, which already exists since (at least) mac is there.",
+      "revId": "ab624cbd35ff3a7c812c5b833594c51cc84bf319",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7165a664_5266d20e",
+        "filename": "chromium/scripts/copy_config.sh",
+        "patchSetId": 4
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1322187
+      },
+      "writtenOn": "2023-02-08T18:48:21Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "0d87d40a_80d4f09f",
       "revId": "ab624cbd35ff3a7c812c5b833594c51cc84bf319",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
