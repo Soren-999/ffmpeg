@@ -16,6 +16,24 @@
       "message": "I totally forgot about x64. We might want to roll this back to the earlier version we made that didn\u0027t have the arm64 at all. and just copy the mac directory blindly without the arch. WDYT?",
       "revId": "aebaeeaab9a33d8abb2956a7fe9ad3d9c0f8cad7",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ea191d96_fac79ccb",
+        "filename": "chromium/scripts/copy_config.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1322187
+      },
+      "writtenOn": "2023-02-08T16:34:54Z",
+      "side": 1,
+      "message": "It make sesnse to copy Mac configurations directly.\n\nCurrenly mac supports `arm64` and `x64`. This CL is already copying both the directories from mac to iOS. Maybe we can just write this part of code in simple way.",
+      "parentUuid": "5d2fd581_3f5df7ee",
+      "revId": "aebaeeaab9a33d8abb2956a7fe9ad3d9c0f8cad7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
