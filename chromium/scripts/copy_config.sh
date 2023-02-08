@@ -23,12 +23,14 @@ for os in android linux linux-noasm mac win; do
     # Since we cannot cross-compile for ios, we just duplicate the mac config
     # for this platform.
     if [ "$os" = "mac" ]; then
-       FROM="chromium/config/$target/$os/arm64"
-       if [ -d $FROM ]; then
-         TO="chromium/config/$target/ios/arm64"
-         if [ ! -d "$(dirname $TO)" ]; then mkdir -p $(dirname $TO); fi
-         cp -v -r $FROM $TO
-       fi
+      for arch in arm64 x64; do
+        FROM="chromium/config/$target/$os/$arch"
+        if [ -d $FROM ]; then
+          TO="chromium/config/$target/ios/$arch"
+          if [ ! -d "$(dirname $TO)" ]; then mkdir -p $(dirname $TO); fi
+          cp -v -r $FROM $TO
+        fi
+      done
     fi
   done
 done
