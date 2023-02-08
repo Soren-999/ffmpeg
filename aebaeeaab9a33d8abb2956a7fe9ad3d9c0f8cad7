@@ -34,6 +34,24 @@
       "parentUuid": "5d2fd581_3f5df7ee",
       "revId": "aebaeeaab9a33d8abb2956a7fe9ad3d9c0f8cad7",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "00b81937_51b1b841",
+        "filename": "chromium/scripts/copy_config.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1123071
+      },
+      "writtenOn": "2023-02-08T16:36:36Z",
+      "side": 1,
+      "message": "Yes see https://chromium-review.googlesource.com/c/chromium/third_party/ffmpeg/+/4221643/3/chromium/scripts/copy_config.sh This was adjusted on patch set 4 to restrict it to arm64. So we just need to undo that part.",
+      "parentUuid": "ea191d96_fac79ccb",
+      "revId": "aebaeeaab9a33d8abb2956a7fe9ad3d9c0f8cad7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
