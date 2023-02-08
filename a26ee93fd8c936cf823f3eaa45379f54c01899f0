@@ -33,6 +33,24 @@
       "message": "Change to Apple...",
       "revId": "a26ee93fd8c936cf823f3eaa45379f54c01899f0",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1e4e93e9_c9316484",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1322187
+      },
+      "writtenOn": "2023-02-08T20:02:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1c7816df_8f997002",
+      "revId": "a26ee93fd8c936cf823f3eaa45379f54c01899f0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
