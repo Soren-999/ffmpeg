@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9705ff4f_40e2a144",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1123071
+      },
+      "writtenOn": "2023-02-08T16:58:55Z",
+      "side": 1,
+      "message": "LGTM from my perspective.",
+      "revId": "ab624cbd35ff3a7c812c5b833594c51cc84bf319",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
