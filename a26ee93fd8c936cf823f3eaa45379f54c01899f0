@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ad873e0c_4771a4d1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1322187
+      },
+      "writtenOn": "2023-02-08T19:54:35Z",
+      "side": 1,
+      "message": "Fixed the below error by changing `is_mac` to `is_apple`\n```\nld64.lld: error: undefined symbol: ff_tx_fft2_float_sse3\n\u003e\u003e\u003e referenced by ./../../third_party/ffmpeg/libavutil/x86/autorename_libavutil_x86_tx_float_init.c\n\u003e\u003e\u003e               obj/third_party/ffmpeg/libffmpeg_internal.a(autorename_libavutil_x86_tx_float_init.o):(symbol .compoundliteral+0x8)\n\u003e\u003e\u003e referenced by ./../../third_party/ffmpeg/libavutil/x86/autorename_libavutil_x86_tx_float_init.c\n\u003e\u003e\u003e               obj/third_party/ffmpeg/libffmpeg_internal.a(autorename_libavutil_x86_tx_float_init.o):(symbol .compoundliteral.3+0x8)\n\u003e\u003e\u003e did you mean: ff_tx_fft2_float_sse3\n\u003e\u003e\u003e defined in: obj/third_party/ffmpeg/libffmpeg_nasm.a\n```",
+      "revId": "a26ee93fd8c936cf823f3eaa45379f54c01899f0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
