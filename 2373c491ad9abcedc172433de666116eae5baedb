@@ -50,6 +50,24 @@
       "message": "We shouldn\u0027t be compiling this code, so I don\u0027t think you need these patches.",
       "revId": "2373c491ad9abcedc172433de666116eae5baedb",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "57d33e21_f8a02bd0",
+        "filename": "libavcodec/libx264.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 465,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2023-02-14T01:16:07Z",
+      "side": 1,
+      "message": "the goal is only to watch for changes, so that we can do the same thing in chromium.",
+      "parentUuid": "871da72d_51404abb",
+      "revId": "2373c491ad9abcedc172433de666116eae5baedb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
