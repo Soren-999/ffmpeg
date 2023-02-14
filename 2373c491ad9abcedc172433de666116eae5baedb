@@ -16,6 +16,40 @@
       "message": "not sure why config_components.h changed -- i guess this is an upstream thing.\n\n-fl",
       "revId": "2373c491ad9abcedc172433de666116eae5baedb",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "415e2457_e5f2536f",
+        "filename": "libavcodec/avcodec.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 1390,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2023-02-14T00:39:54Z",
+      "side": 1,
+      "message": "lgtm, but maybe add a note somewhere (in bug or elsewhere) on why this isn\u0027t sufficient?",
+      "revId": "2373c491ad9abcedc172433de666116eae5baedb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "871da72d_51404abb",
+        "filename": "libavcodec/libx264.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 465,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2023-02-14T00:39:54Z",
+      "side": 1,
+      "message": "We shouldn\u0027t be compiling this code, so I don\u0027t think you need these patches.",
+      "revId": "2373c491ad9abcedc172433de666116eae5baedb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
