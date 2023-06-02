@@ -20,12 +20,16 @@ import signal
 import subprocess
 import sys
 import tempfile
+from robo_lib import config
 
-SCRIPTS_DIR = os.path.abspath(os.path.dirname(__file__))
-FFMPEG_DIR = os.path.abspath(os.path.join(SCRIPTS_DIR, '..', '..'))
-CHROMIUM_ROOT_DIR = os.path.abspath(os.path.join(FFMPEG_DIR, '..', '..'))
+robo_configuration = config.RoboConfiguration()
+SCRIPTS_DIR = robo_configuration.script_directory()
+FFMPEG_DIR = robo_configuration.ffmpeg_home()
+CHROMIUM_ROOT_DIR = robo_configuration.chrome_src()
 NDK_ROOT_DIR = os.path.abspath(
     os.path.join(CHROMIUM_ROOT_DIR, 'third_party', 'android_ndk'))
+# Token to indicate that a build has completed successfully, so that we can
+# skip it with `--fast`.
 SUCCESS_TOKEN = 'THIS_BUILD_WORKED'
 
 sys.path.append(os.path.join(CHROMIUM_ROOT_DIR, 'build'))
