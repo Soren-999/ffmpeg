@@ -58,6 +58,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "518f6a25_5157a488",
+        "filename": "chromium/scripts/build_ffmpeg.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2023-06-03T22:01:09Z",
+      "side": 1,
+      "message": "didn\u0027t realize that globals were shouty.  done.",
+      "parentUuid": "ba4bc592_bcfb66fd",
+      "range": {
+        "startLine": 25,
+        "startChar": 0,
+        "endLine": 25,
+        "endChar": 18
+      },
+      "revId": "01e9fae83486b3aba27b642f1bbc9c5898f62846",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "04ffcd39_2866fbeb",
@@ -71,6 +95,30 @@
       "writtenOn": "2023-06-02T21:48:38Z",
       "side": 1,
       "message": "```\nbuild_script \u003d robo_configuration.get_script_path(\"build_ffmpeg.py\")\n```\n\nseems cleaner to keep all file path manipulation out encapsulated inside robo conf.",
+      "range": {
+        "startLine": 49,
+        "startChar": 17,
+        "endLine": 50,
+        "endChar": 48
+      },
+      "revId": "01e9fae83486b3aba27b642f1bbc9c5898f62846",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e09347d9_2e44a5d5",
+        "filename": "chromium/scripts/robo_build.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2023-06-03T22:01:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "04ffcd39_2866fbeb",
       "range": {
         "startLine": 49,
         "startChar": 17,
@@ -104,6 +152,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "46f30a24_95f909ee",
+        "filename": "chromium/scripts/robo_build.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2023-06-03T22:01:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0264023d_192b65d4",
+      "range": {
+        "startLine": 68,
+        "startChar": 2,
+        "endLine": 69,
+        "endChar": 47
+      },
+      "revId": "01e9fae83486b3aba27b642f1bbc9c5898f62846",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "400f59a5_aa0850dc",
@@ -117,6 +189,30 @@
       "writtenOn": "2023-06-02T21:48:38Z",
       "side": 1,
       "message": "ditto",
+      "range": {
+        "startLine": 76,
+        "startChar": 17,
+        "endLine": 77,
+        "endChar": 47
+      },
+      "revId": "01e9fae83486b3aba27b642f1bbc9c5898f62846",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7f873282_09a33c32",
+        "filename": "chromium/scripts/robo_build.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2023-06-03T22:01:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "400f59a5_aa0850dc",
       "range": {
         "startLine": 76,
         "startChar": 17,
@@ -150,6 +246,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ee11f75a_c0d906bb",
+        "filename": "chromium/scripts/robo_lib/config.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2023-06-03T22:01:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "36855b22_a5a4a04b",
+      "range": {
+        "startLine": 56,
+        "startChar": 6,
+        "endLine": 61,
+        "endChar": 67
+      },
+      "revId": "01e9fae83486b3aba27b642f1bbc9c5898f62846",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ab7283fd_4de786c2",
@@ -163,6 +283,30 @@
       "writtenOn": "2023-06-02T21:48:38Z",
       "side": 1,
       "message": "remove \"something.py\" from the directory name",
+      "range": {
+        "startLine": 176,
+        "startChar": 27,
+        "endLine": 176,
+        "endChar": 60
+      },
+      "revId": "01e9fae83486b3aba27b642f1bbc9c5898f62846",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5995dc23_d83936ea",
+        "filename": "chromium/scripts/robo_lib/config.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 176,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2023-06-03T22:01:09Z",
+      "side": 1,
+      "message": "yeah it\u0027s confusing as written -- i did something similar.",
+      "parentUuid": "ab7283fd_4de786c2",
       "range": {
         "startLine": 176,
         "startChar": 27,
