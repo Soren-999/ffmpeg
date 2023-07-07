@@ -16,6 +16,24 @@
       "message": "Hi Frank, sorry but I\u0027m a bit confused on how to submit this change. I\u0027ve seen that past CLs in this repo cherry-pick the patchset, and the cherry-picking is sometimes done by the reviewer, and sometimes done by the uploader. Would you be able to explain the next steps to get this merged in?",
       "revId": "97f5e098589a94e92e59f120cab52a057aa350c4",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "68aa59e4_5f1e4253",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2023-07-07T16:41:31Z",
+      "side": 1,
+      "message": "the ffmpeg repo doesn\u0027t do that.  i\u0027ll +2 it, since i don\u0027t know if you have access to the repo.\n\nafter that it\u0027ll get merged to master but there\u0027s no automatic deps roll so you\u0027d have to do one manually if you want it to show up in a chrome ToT checkout.  or, alternatively, wait for the next time our team does a manual roll.  these happen once per milestone.",
+      "parentUuid": "71e3bb68_2a63b437",
+      "revId": "97f5e098589a94e92e59f120cab52a057aa350c4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
