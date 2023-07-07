@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "71e3bb68_2a63b437",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1544922
+      },
+      "writtenOn": "2023-07-07T09:30:04Z",
+      "side": 1,
+      "message": "Hi Frank, sorry but I\u0027m a bit confused on how to submit this change. I\u0027ve seen that past CLs in this repo cherry-pick the patchset, and the cherry-picking is sometimes done by the reviewer, and sometimes done by the uploader. Would you be able to explain the next steps to get this merged in?",
+      "revId": "97f5e098589a94e92e59f120cab52a057aa350c4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
