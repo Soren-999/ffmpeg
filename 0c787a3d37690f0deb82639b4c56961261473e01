@@ -33,6 +33,24 @@
       "message": "git cl format? maybe with --python?",
       "revId": "0c787a3d37690f0deb82639b4c56961261473e01",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "74babf01_88e9c0b3",
+        "filename": "chromium/scripts/robo_build.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2023-07-21T19:15:02Z",
+      "side": 1,
+      "message": "Will be done in a follow-up, as this udpates the whole file.",
+      "parentUuid": "5d5d1fc2_e6cf361c",
+      "revId": "0c787a3d37690f0deb82639b4c56961261473e01",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
