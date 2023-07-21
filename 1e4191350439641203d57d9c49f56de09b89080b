@@ -120,6 +120,24 @@
       "message": "Hmm, I\u0027m surprised these got turned off. We do control the overall flag (I think) via https://source.chromium.org/chromium/chromium/src/+/main:third_party/ffmpeg/chromium/scripts/build_ffmpeg.py;l\u003d573;drc\u003dcbc47d6b462ccd4f431dacad782ac14faba67ab0\n\nDo we need to control these values as well?",
       "revId": "1e4191350439641203d57d9c49f56de09b89080b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a33a2b6a_99e7b9d0",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2023-07-21T21:35:10Z",
+      "side": 1,
+      "message": "I updated the scripts to set those flags to 1, as opposed to not setting the flags at all (the same was HAVE_VFP_ARGS is done)\n\nThis results in no VFP flag changes in this latest roll:\nhttps://chromium-review.googlesource.com/c/chromium/third_party/ffmpeg/+/4706602",
+      "parentUuid": "dfe7369b_411f19d7",
+      "revId": "1e4191350439641203d57d9c49f56de09b89080b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ],
   "submitRequirementResults": [
