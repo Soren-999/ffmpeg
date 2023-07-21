@@ -33,6 +33,57 @@
       "message": "PTAL, thanks!",
       "revId": "1e4191350439641203d57d9c49f56de09b89080b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b7bd38dc_94a27e89",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2023-07-21T19:19:59Z",
+      "side": 1,
+      "message": "Surprising, https://source.chromium.org/chromium/chromium/src/+/main:third_party/ffmpeg/chromium/scripts/build_ffmpeg.py;l\u003d503;drc\u003dcbc47d6b462ccd4f431dacad782ac14faba67ab0 indicates it should be disabled?",
+      "revId": "1e4191350439641203d57d9c49f56de09b89080b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "af395f54_096eef67",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2023-07-21T19:19:59Z",
+      "side": 1,
+      "message": "Surprising, but seems only used in ffmpeg.c",
+      "revId": "1e4191350439641203d57d9c49f56de09b89080b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dfe7369b_411f19d7",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2023-07-21T19:19:59Z",
+      "side": 1,
+      "message": "Hmm, I\u0027m surprised these got turned off. We do control the overall flag (I think) via https://source.chromium.org/chromium/chromium/src/+/main:third_party/ffmpeg/chromium/scripts/build_ffmpeg.py;l\u003d573;drc\u003dcbc47d6b462ccd4f431dacad782ac14faba67ab0\n\nDo we need to control these values as well?",
+      "revId": "1e4191350439641203d57d9c49f56de09b89080b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
