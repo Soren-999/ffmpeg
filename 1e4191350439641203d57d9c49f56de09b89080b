@@ -52,6 +52,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "707c41c0_85fa9975",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2023-07-21T19:25:53Z",
+      "side": 1,
+      "message": "It seems like this is set in the .asm file.\n\nThe regex looks for `#define` but the .asm has `%define`",
+      "parentUuid": "b7bd38dc_94a27e89",
+      "revId": "1e4191350439641203d57d9c49f56de09b89080b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "af395f54_096eef67",
