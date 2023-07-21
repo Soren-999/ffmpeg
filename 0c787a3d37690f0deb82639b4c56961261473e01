@@ -51,6 +51,24 @@
       "parentUuid": "5d5d1fc2_e6cf361c",
       "revId": "0c787a3d37690f0deb82639b4c56961261473e01",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "744603ba_1a144a5c",
+        "filename": "chromium/scripts/robo_build.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2023-07-21T19:18:08Z",
+      "side": 1,
+      "message": "Manually fixed for now.",
+      "parentUuid": "74babf01_88e9c0b3",
+      "revId": "0c787a3d37690f0deb82639b4c56961261473e01",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
