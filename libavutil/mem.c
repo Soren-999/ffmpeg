@@ -71,6 +71,7 @@ void  free(void *ptr);
 
 static atomic_size_t max_alloc_size = ATOMIC_VAR_INIT(INT_MAX);
 
+/* Set to 0 to remove the maximum allocation size. */
 void av_max_alloc(size_t max){
     atomic_store_explicit(&max_alloc_size, max, memory_order_relaxed);
 }

@@ -14,6 +14,7 @@
 *.lib
 *.pc
 *.pdb
+*.pyc
 *.so
 *.so.*
 *.swp
@@ -41,3 +42,13 @@
 /src
 /mapfile
 /tools/python/__pycache__/
+
+# Chromium stuff.
+/build.*
+/chromium/binaries/Chrome
+/*.props
+/*.sln
+*.target.mk
+/*.targets
+/*.vcxproj*
+/*.xml
