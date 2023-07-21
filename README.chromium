@@ -4,7 +4,7 @@ License: LGPL 2.1
 License File: CREDITS.chromium
 Shipped: yes
 Upstream Git: git://source.ffmpeg.org/ffmpeg.git
-Last Upstream Merge: d815584755c8c75ac6bc3fb8a7465836b4dbcd42, May 23 2023
+Last Upstream Merge: 74474a551b63f778776e94d094c5ea55c3639b9b, Jul 21 2023
 This file documents the layout of the Chromium copy of FFmpeg, some common
 tasks, and how to create the build files and related configurations.
 
