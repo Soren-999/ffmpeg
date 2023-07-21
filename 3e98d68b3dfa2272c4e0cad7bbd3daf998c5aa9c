@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "715b62d5_3dd51866",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2023-07-21T21:35:39Z",
+      "side": 1,
+      "message": "PTAL! (New roll)",
+      "revId": "3e98d68b3dfa2272c4e0cad7bbd3daf998c5aa9c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
