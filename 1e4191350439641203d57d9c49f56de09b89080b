@@ -72,6 +72,24 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "388d0416_e1522586",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2023-07-21T19:29:34Z",
+      "side": 1,
+      "message": "Probably fine then since I don\u0027t think it matters in the .asm.",
+      "parentUuid": "707c41c0_85fa9975",
+      "revId": "1e4191350439641203d57d9c49f56de09b89080b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "af395f54_096eef67",
         "filename": "chromium/patches/config_flag_changes.txt",
         "patchSetId": 2
