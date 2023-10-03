@@ -440,6 +440,76 @@ static int commit_bitstream_and_slice_buffer(AVCodecContext *avctx,
 }
 
 
+void dump_dxva_pic_params_h264(const DXVA_PicParams_H264* pp) {
+  static int g_frame_counter=0;
+  if (g_frame_counter > 100)
+    return;
+  printf("DXVA_PicParams_H264 [%d]:\n", g_frame_counter++);
+  printf("  wFrameWidthInMbsMinus1              : %d\n", pp->wFrameWidthInMbsMinus1);
+  printf("  wFrameHeightInMbsMinus1             : %d\n", pp->wFrameHeightInMbsMinus1);
+  printf("  CurrPic                             : %d\n", pp->CurrPic.bPicEntry);
+  printf("  num_ref_frames                      : %d\n", pp->num_ref_frames);
+  printf("  wBitFields:\n");
+  printf("    field_pic_flag                    : %d\n", (pp->wBitFields >> 0) & 0x1);
+  printf("    MbaffFrameFlag                    : %d\n", (pp->wBitFields >> 1) & 0x1);
+  printf("    residual_colour_transform_flag    : %d\n", (pp->wBitFields >> 2) & 0x1);
+  printf("    sp_for_switch_flag                : %d\n", (pp->wBitFields >> 3) & 0x1);
+  printf("    chroma_format_idc                 : %d\n", (pp->wBitFields >> 4) & 0x3);
+  printf("    RefPicFlag                        : %d\n", (pp->wBitFields >> 6) & 0x1);
+  printf("    constrained_intra_pred_flag       : %d\n", (pp->wBitFields >> 7) & 0x1);
+  printf("    weighted_pred_flag                : %d\n", (pp->wBitFields >> 8) & 0x1);
+  printf("    weighted_bipred_idc               : %d\n", (pp->wBitFields >> 9) & 0x3);
+  printf("    MbsConsecutiveFlag                : %d\n", (pp->wBitFields >> 11) & 0x1);
+  printf("    frame_mbs_only_flag               : %d\n", (pp->wBitFields >> 12) & 0x1);
+  printf("    transform_8x8_mode_flag           : %d\n", (pp->wBitFields >> 13) & 0x1);
+  printf("    MinLumaBipredSize8x8Flag          : %d\n", (pp->wBitFields >> 14) & 0x1);
+  printf("    IntraPicFlag                      : %d\n", (pp->wBitFields >> 15) & 0x1);
+  printf("  bit_depth_luma_minus8               : %d\n", pp->bit_depth_luma_minus8);
+  printf("  bit_depth_chroma_minus8             : %d\n", pp->bit_depth_chroma_minus8);
+  printf("  Reserved16Bits                      : %x\n", pp->Reserved16Bits);
+  printf("  StatusReportFeedbackNumber          : %u\n", pp->StatusReportFeedbackNumber);
+  printf("  RefFrameList                        : ");
+  for (int i = 0; i < 16; i++) {
+    printf("%d, ", pp->RefFrameList[i].bPicEntry);
+  }
+  printf("\n");
+  printf("  CurrFieldOrderCnt                   : %d %d\n", pp->CurrFieldOrderCnt[0], pp->CurrFieldOrderCnt[1]);
+  printf("  FieldOrderCntList                   : ");
+  for (int i = 0; i < 16; i++) {
+    printf("(%d, %d), ", pp->FieldOrderCntList[i][0], pp->FieldOrderCntList[i][1]);
+  }
+  printf("\n");
+  printf("  pic_init_qs_minus26                 : %d\n", pp->pic_init_qs_minus26);
+  printf("  chroma_qp_index_offset              : %d\n", pp->chroma_qp_index_offset);
+  printf("  second_chroma_qp_index_offset       : %d\n", pp->second_chroma_qp_index_offset);
+  printf("  ContinuationFlag                    : %d\n", pp->ContinuationFlag);
+  printf("  pic_init_qp_minus26                 : %d\n", pp->pic_init_qp_minus26);
+  printf("  num_ref_idx_l0_active_minus1        : %d\n", pp->num_ref_idx_l0_active_minus1);
+  printf("  num_ref_idx_l1_active_minus1        : %d\n", pp->num_ref_idx_l1_active_minus1);
+  printf("  Reserved8BitsA                      : %d\n", pp->Reserved8BitsA);
+  printf("  FrameNumList                        : ");
+  for (int i = 0; i < 16; i++) {
+    printf("%d, ", pp->FrameNumList[i]);
+  }
+  printf("\n");
+  printf("  UsedForReferenceFlags               : %x\n", pp->UsedForReferenceFlags);
+  printf("  NonExistingFrameFlags               : %x\n", pp->NonExistingFrameFlags);
+  printf("  frame_num                           : %d\n", pp->frame_num);
+  printf("  log2_max_frame_num_minus4           : %d\n", pp->log2_max_frame_num_minus4);
+  printf("  pic_order_cnt_type                  : %d\n", pp->pic_order_cnt_type);
+  printf("  log2_max_pic_order_cnt_lsb_minus4   : %d\n", pp->log2_max_pic_order_cnt_lsb_minus4);
+  printf("  delta_pic_order_always_zero_flag    : %d\n", pp->delta_pic_order_always_zero_flag);
+  printf("  direct_8x8_inference_flag           : %d\n", pp->direct_8x8_inference_flag);
+  printf("  entropy_coding_mode_flag            : %d\n", pp->entropy_coding_mode_flag);
+  printf("  pic_order_present_flag              : %d\n", pp->pic_order_present_flag);
+  printf("  num_slice_groups_minus1             : %d\n", pp->num_slice_groups_minus1);
+  printf("  slice_group_map_type                : %d\n", pp->slice_group_map_type);
+  printf("  deblock_filter_control_present_flag : %d\n", pp->deblocking_filter_control_present_flag);
+  printf("  redundant_pic_cnt_present_flag      : %d\n", pp->redundant_pic_cnt_present_flag);
+  printf("  Reserved8BitsB                      : %d\n", pp->Reserved8BitsB);
+  printf("  slice_group_change_rate_minus1      : %d\n", pp->slice_group_change_rate_minus1);
+}
+
 static int dxva2_h264_start_frame(AVCodecContext *avctx,
                                   av_unused const uint8_t *buffer,
                                   av_unused uint32_t size)
@@ -454,6 +524,8 @@ static int dxva2_h264_start_frame(AVCodecContext *avctx,
 
     /* Fill up DXVA_PicParams_H264 */
     fill_picture_parameters(avctx, ctx, h, &ctx_pic->pp);
+
+    dump_dxva_pic_params_h264(&ctx_pic->pp);
 
     /* Fill up DXVA_Qmatrix_H264 */
     fill_scaling_lists(avctx, ctx, h, &ctx_pic->qm);

@@ -8,6 +8,7 @@
 AVCodecContext *avcodec_alloc_context3(const AVCodec *codec);
 void avcodec_free_context(AVCodecContext **avctx);
 AVCodec *avcodec_find_decoder(enum AVCodecID id);
+AVCodec *avcodec_find_decoder_by_name(const char *name);
 int av_new_packet(AVPacket *pkt, int size);
 int avcodec_open2(AVCodecContext *avctx, const AVCodec *codec, AVDictionary **options);
 const char *avcodec_get_name(enum AVCodecID id);
@@ -24,6 +25,7 @@ int avcodec_send_packet(AVCodecContext *avctx, const AVPacket *avpkt);
 int avcodec_receive_frame(AVCodecContext *avctx, AVFrame *frame);
 AVPacket *av_packet_alloc(void);
 void av_packet_free(AVPacket **pkt);
+int av_hwdevice_ctx_create(AVBufferRef **device_ctx, enum AVHWDeviceType type, const char *device, AVDictionary *opts, int flags);
 
 // RDFT functions.
 RDFTContext *av_rdft_init(int nbits, enum RDFTransformType trans);
