@@ -1,6 +1,29 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "fcbae951_285b0dd4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2023-10-04T23:25:17Z",
+      "side": 1,
+      "message": "NIT: Remove these from the CL description?",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 16,
+        "endChar": 46
+      },
+      "revId": "f8afbcc26cc0200ca183b646ddd2f397193b29fb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "30316473_dec9a23d",
@@ -14,6 +37,46 @@
       "writtenOn": "2023-10-04T18:41:48Z",
       "side": 1,
       "message": "I think you were the last FFmpeg person, so please review.",
+      "revId": "f8afbcc26cc0200ca183b646ddd2f397193b29fb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e4323a22_92ad5f65",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2023-10-04T23:25:17Z",
+      "side": 1,
+      "message": "LGTM % NIT",
+      "revId": "f8afbcc26cc0200ca183b646ddd2f397193b29fb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cdb473a8_899a8762",
+        "filename": "chromium/patches/README",
+        "patchSetId": 1
+      },
+      "lineNbr": 793,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2023-10-04T23:25:17Z",
+      "side": 1,
+      "message": "I gather that this is the reason why older patches are now removed?",
+      "range": {
+        "startLine": 793,
+        "startChar": 25,
+        "endLine": 793,
+        "endChar": 50
+      },
       "revId": "f8afbcc26cc0200ca183b646ddd2f397193b29fb",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
