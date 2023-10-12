@@ -4,6 +4,31 @@
 
 
 ------------------------------------------------------------------
+
+Affects:
+    libavformat/matroskadec.c
+
+------------------------------------------------------------------
+
+Affects:
+    libavformat/matroskadec.c
+
+------------------------------------------------------------------
+
+Affects:
+    libavformat/matroskadec.c
+
+------------------------------------------------------------------
+
+Affects:
+    libavformat/matroskadec.c
+
+------------------------------------------------------------------
+
+Affects:
+    libavformat/matroskadec.c
+
+------------------------------------------------------------------
 commit 35a9efdd9ee40dff4a5e45f0039328cd893c1264
 Author: Dale Curtis <dalecurtis@chromium.org>
 Date:   Fri Feb 3 16:12:21 2012 -0800
@@ -432,19 +457,6 @@ Affects:
     libavutil/internal.h
     libavutil/log.c
     libavutil/log.h
-
-------------------------------------------------------------------
-commit 4a74bbe9c6a37e7cadd7fa3b4e9fb943b57e3f00
-Merge: bb424af97f 6a50a8f340
-Author: Dale Curtis <dalecurtis@chromium.org>
-Date:   Fri Nov 3 12:06:55 2017 -0700
-
-    Merge remote-tracking branch 'upstream/master' into merge-m64
-
-    Synced from upstream/6a50a8f340161a0b65feb3537591b0381a6a6b38
-
-Affects:
-    configure
 
 ------------------------------------------------------------------
 commit 76b57e9f808de42f6f1bb7df97531aa4b5cb7bb0
@@ -954,17 +966,19 @@ Affects:
     libavutil/frame.h
 
 ------------------------------------------------------------------
-commit 881c5c3f6412020c37e97e178e0f5da9ddd2ae90
-Author: Frank Liberato <liberato@chromium.org>
-Date:   Thu Jun 1 18:20:23 2023 +0000
+commit 055b6f2d36b0468ca57f68eb8725e33478f5b774
+Merge: acb78dc0f4 ab95338a20
+Author: John Rummell <jrummell@chromium.org>
+Date:   Thu Oct 12 10:22:56 2023 -0700
 
-    FFMpeg roll for M116
+    Merge remote-tracking branch 'upstream/master' into sushi-2023-10-12-09-37-00
 
-    Bug: 1449369
-    Change-Id: Icb1bf9347dcf6ec71e61f552ab060cd8ba7504d2
-    Reviewed-on: https://chromium-review.googlesource.com/c/chromium/third_party/ffmpeg/+/4581055
-    Reviewed-by: Thomas Guilbert <tguilbert@chromium.org>
+    Conflicts:
+        configure
+        libavformat/matroskadec.c
+        libavutil/macos_kperf.c
 
 Affects:
-    libavcodec/vp8data.c
+    configure
+    libavformat/matroskadec.c
 
