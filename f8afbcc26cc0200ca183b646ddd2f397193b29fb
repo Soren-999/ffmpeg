@@ -26,6 +26,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "66ca6cd0_c119d995",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1003189
+      },
+      "writtenOn": "2023-10-13T21:27:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fcbae951_285b0dd4",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 16,
+        "endChar": 46
+      },
+      "revId": "f8afbcc26cc0200ca183b646ddd2f397193b29fb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "30316473_dec9a23d",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
@@ -71,6 +95,30 @@
       "writtenOn": "2023-10-04T23:25:17Z",
       "side": 1,
       "message": "I gather that this is the reason why older patches are now removed?",
+      "range": {
+        "startLine": 793,
+        "startChar": 25,
+        "endLine": 793,
+        "endChar": 50
+      },
+      "revId": "f8afbcc26cc0200ca183b646ddd2f397193b29fb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "556510a6_fa3ccc5a",
+        "filename": "chromium/patches/README",
+        "patchSetId": 1
+      },
+      "lineNbr": 793,
+      "author": {
+        "id": 1003189
+      },
+      "writtenOn": "2023-10-13T21:27:41Z",
+      "side": 1,
+      "message": "Looks like there was some stuff conditionally compiled out (plus the assert becomes an error), so added it back in.",
+      "parentUuid": "cdb473a8_899a8762",
       "range": {
         "startLine": 793,
         "startChar": 25,
