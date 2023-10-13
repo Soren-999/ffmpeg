@@ -16,6 +16,23 @@
       "message": "Changes to matroskadec.c reapplied (after upstream refactoring). Didn\u0027t update the readme as I\u0027m not sure how it\u0027s generated.",
       "revId": "543baeca13c43c759cd76138650a267465249140",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0dbe2734_60ab775d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003189
+      },
+      "writtenOn": "2023-10-13T21:29:00Z",
+      "side": 1,
+      "message": "Adding @dalecurtis to cc in case they\u0027re interested in the matroskadec.c changes.",
+      "revId": "543baeca13c43c759cd76138650a267465249140",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
