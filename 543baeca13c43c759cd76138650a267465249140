@@ -20,6 +20,24 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "c15f293f_fe054ae2",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1003189
+      },
+      "writtenOn": "2023-10-16T16:46:37Z",
+      "side": 1,
+      "message": "The option is gone (https://github.com/FFmpeg/FFmpeg/commit/6f7bf64dbca408b700582fb9678f300b14267585#diff-90d08e583c4c9c6f391b2ae90f819f600a6326928ea9512c9e0c6d98e9f29ac2). The comment for that CL says \"They were replaced by TX from libavutil\", and Thomas had a CL a year ago to remove the INT32 and DOUBLE versions of tx from being included. So the new stuff has been used for a while.\n\nI also searched the existing code (Chromium). I only see `CONFIG_FFT` used in libavcodec/arm/fft_init_arm.c (other than defined in all the config files). That file was removed when the option was removed, so it appears that the option is gone.",
+      "parentUuid": "84d78608_bd0caa40",
+      "revId": "543baeca13c43c759cd76138650a267465249140",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "2a984f5a_cb9c5db3",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 3
@@ -65,6 +83,24 @@
       "writtenOn": "2023-10-13T23:06:44Z",
       "side": 1,
       "message": "This one is a bit surprising. The rest just seem like deletions. Which file gained this one?",
+      "revId": "543baeca13c43c759cd76138650a267465249140",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d8574890_1e678278",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1003189
+      },
+      "writtenOn": "2023-10-16T16:46:37Z",
+      "side": 1,
+      "message": "All x64 configs and most ia32 configs (the .h file has it, some .asm configs don\u0027t). Files that use it are libavcodec/dirac_arith.h, libavcodec/x86/cabac.h, and libavcodec/x86/vpx_arith.h, so it looks like its limited to Intel CPUs.\n\nLooking at the diffs, most ia32 builds now set it as do no-asm x64 builds. The other x64 builds haven\u0027t changed (flag was set before).",
+      "parentUuid": "c254f39a_e7468cd9",
       "revId": "543baeca13c43c759cd76138650a267465249140",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
