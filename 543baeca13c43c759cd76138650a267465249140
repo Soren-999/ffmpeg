@@ -38,6 +38,24 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "5451245b_510d559f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2023-10-16T18:32:09Z",
+      "side": 1,
+      "message": "I guess if Chrome compiles and blink tests still pass that\u0027s fine.",
+      "parentUuid": "c15f293f_fe054ae2",
+      "revId": "543baeca13c43c759cd76138650a267465249140",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "2a984f5a_cb9c5db3",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 3
@@ -101,6 +119,24 @@
       "side": 1,
       "message": "All x64 configs and most ia32 configs (the .h file has it, some .asm configs don\u0027t). Files that use it are libavcodec/dirac_arith.h, libavcodec/x86/cabac.h, and libavcodec/x86/vpx_arith.h, so it looks like its limited to Intel CPUs.\n\nLooking at the diffs, most ia32 builds now set it as do no-asm x64 builds. The other x64 builds haven\u0027t changed (flag was set before).",
       "parentUuid": "c254f39a_e7468cd9",
+      "revId": "543baeca13c43c759cd76138650a267465249140",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0878eb80_dd6eb75e",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2023-10-16T18:32:09Z",
+      "side": 1,
+      "message": "Should be okay I think. It\u0027s still cpu feature detection gated IIUC.",
+      "parentUuid": "d8574890_1e678278",
       "revId": "543baeca13c43c759cd76138650a267465249140",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
