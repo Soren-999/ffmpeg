@@ -261,10 +261,14 @@ static void mp3_parse_info_tag(AVFormatContext *s, AVStream *st,
             sti->first_discard_sample = -mp3->end_pad + 528 + 1 + mp3->frames * (int64_t)spf;
             sti->last_discard_sample = mp3->frames * (int64_t)spf;
         }
-        if (!st->start_time)
-            st->start_time = av_rescale_q(sti->start_skip_samples,
-                                            (AVRational){1, c->sample_rate},
-                                            st->time_base);
+        // TODO(dalecurtis): Chrome expects to handle this start time change
+        // itself, instead of ffmpeg magically moving the start time into
+        // the future.
+        //
+        // if (!st->start_time)
+        //     st->start_time = av_rescale_q(sti->start_skip_samples,
+        //                                     (AVRational){1, c->sample_rate},
+        //                                     st->time_base);
         av_log(s, AV_LOG_DEBUG, "pad %d %d\n", mp3->start_pad, mp3->  end_pad);
     }
 
@@ -368,6 +372,12 @@ static int mp3_read_header(AVFormatContext *s)
     int ret;
     int i;
 
+    // Chromium: Disable ID3v1 tag reading to avoid costly seeks to end of file
+    // for data we don't use.
+    int skip_id3v1 = !!av_dict_get(s->metadata, "skip_id3v1_tags", NULL,
+                                   AV_DICT_IGNORE_SUFFIX);
+    av_dict_free(&s->metadata);
+
     s->metadata = si->id3v2_meta;
     si->id3v2_meta = NULL;
 
@@ -387,7 +397,7 @@ static int mp3_read_header(AVFormatContext *s)
     ffiocontext(s->pb)->maxsize = -1;
     off = avio_tell(s->pb);
 
-    if (!av_dict_count(s->metadata))
+    if (!skip_id3v1 && !av_dict_count(s->metadata))
         ff_id3v1_read(s);
 
     if (s->pb->seekable & AVIO_SEEKABLE_NORMAL)

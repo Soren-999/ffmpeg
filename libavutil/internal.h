@@ -113,8 +113,12 @@
  *                field is a pointer to an AVClass struct
  * @param[in] msg string containing the name of the missing feature
  */
+#if defined(CHROMIUM_NO_LOGGING)
+#define avpriv_report_missing_feature(...)
+#else
 void avpriv_report_missing_feature(void *avc,
                                    const char *msg, ...) av_printf_format(2, 3);
+#endif
 
 /**
  * Log a generic warning message about a missing feature.
@@ -124,8 +128,12 @@ void avpriv_report_missing_feature(void *avc,
  *                a pointer to an AVClass struct
  * @param[in] msg string containing the name of the missing feature
  */
+#if defined(CHROMIUM_NO_LOGGING)
+#define avpriv_request_sample(...)
+#else
 void avpriv_request_sample(void *avc,
                            const char *msg, ...) av_printf_format(2, 3);
+#endif
 
 #if HAVE_LIBC_MSVCRT
 #include <crtversion.h>
@@ -143,6 +151,8 @@ void avpriv_request_sample(void *avc,
 
 #ifdef DEBUG
 #   define ff_dlog(ctx, ...) av_log(ctx, AV_LOG_DEBUG, __VA_ARGS__)
+#elif defined(CHROMIUM_NO_LOGGING)
+#   define ff_dlog(ctx, ...) do { } while(0) // Prevent a [-Wempty-body] error.
 #else
 #   define ff_dlog(ctx, ...) do { if (0) av_log(ctx, AV_LOG_DEBUG, __VA_ARGS__); } while (0)
 #endif
