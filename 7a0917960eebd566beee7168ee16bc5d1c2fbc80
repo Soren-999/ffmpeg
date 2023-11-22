@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "96533fdf_fcf95d44",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003189
+      },
+      "writtenOn": "2023-11-22T20:40:06Z",
+      "side": 1,
+      "message": "Pretty clean. LGTM",
+      "revId": "7a0917960eebd566beee7168ee16bc5d1c2fbc80",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
