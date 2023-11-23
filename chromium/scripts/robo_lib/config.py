@@ -153,7 +153,7 @@ class RoboConfiguration:
     self._host_operating_system = "linux"
     self._host_architecture = "x64"
 
-    if "rodete" in os:
+    if "rodete" in os or "#80-Ubuntu" in rest:
       self._os_flavor = packages.OsFlavor.Debian
     elif "arch" in os:
       self._os_flavor = packages.OsFlavor.Arch
