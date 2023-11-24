@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b2422624_ccc3a03f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 6
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1146978
+      },
+      "writtenOn": "2023-11-24T14:13:15Z",
+      "side": 1,
+      "message": "Please add `Bug: 1505003`",
+      "revId": "afa3a5eb93087f6580c52ea992152fbf93f811d8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
