@@ -16,6 +16,23 @@
       "message": "Adding current FFmpeg rotation owners.",
       "revId": "5198467e211ceb39253aa2d41f12a50b6a1d48ec",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "72ecb31a_56bf277d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2023-11-27T20:16:23Z",
+      "side": 1,
+      "message": "I\u0027m discussing this with Chrome ATLs since this is a new architecture per this guidance:\nhttps://source.chromium.org/chromium/chromium/src/+/main:docs/contributing.md;l\u003d398-401?q\u003df:md%20architecture%20-f:website\u0026ss\u003dchromium%2Fchromium%2Fsrc:docs%2F\u0026start\u003d21",
+      "revId": "5198467e211ceb39253aa2d41f12a50b6a1d48ec",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
