@@ -16,6 +16,24 @@
       "message": "Please add `Bug: 1505003`",
       "revId": "afa3a5eb93087f6580c52ea992152fbf93f811d8",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e04ae02a_a199bbef",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 6
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1464828
+      },
+      "writtenOn": "2023-11-27T02:52:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b2422624_ccc3a03f",
+      "revId": "afa3a5eb93087f6580c52ea992152fbf93f811d8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
