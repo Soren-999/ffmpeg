@@ -33,6 +33,24 @@
       "message": "I\u0027m discussing this with Chrome ATLs since this is a new architecture per this guidance:\nhttps://source.chromium.org/chromium/chromium/src/+/main:docs/contributing.md;l\u003d398-401?q\u003df:md%20architecture%20-f:website\u0026ss\u003dchromium%2Fchromium%2Fsrc:docs%2F\u0026start\u003d21",
       "revId": "5198467e211ceb39253aa2d41f12a50b6a1d48ec",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "85e3501b_382cca0f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2023-12-11T23:14:17Z",
+      "side": 1,
+      "message": "Unfortunately, we don\u0027t yet have the requisite Chromium infrastructure to support accepting this change at this time.\n\nWe won\u0027t be able to accept this until Buildbots and toolchain support is added to Chromium infrastructure since new ffmpeg architectures represents non-trivial complexity to our per-milestone update flow.\n\nI don\u0027t have a timeline for when such things will be added since Chromium as a whole hasn\u0027t yet approved RISC-V support. Discussions are ongoing and I\u0027d expect to see progress in 2024 though. We\u0027re happy to re-evaluate this change at that time.\n\nThanks for your time.",
+      "parentUuid": "72ecb31a_56bf277d",
+      "revId": "5198467e211ceb39253aa2d41f12a50b6a1d48ec",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ],
   "submitRequirementResults": [
