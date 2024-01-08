@@ -2,6 +2,8 @@
 """
 
 import os
+import platform
+import sys
 from . import shell
 from . import packages
 from . import errors
@@ -147,18 +149,33 @@ class RoboConfiguration:
 
   def EnsureHostInfo(self):
     """Ensure that the host architecture and platform are set."""
-    kernel, host, os, *rest = shell.output_or_error(["uname", "-a"]).split()
-    assert kernel in ("Linux", "linux")
-    assert "x86_64" in rest
-    self._host_operating_system = "linux"
-    self._host_architecture = "x64"
-
-    if "rodete" in os:
-      self._os_flavor = packages.OsFlavor.Debian
-    elif "arch" in os:
-      self._os_flavor = packages.OsFlavor.Arch
+    arch = platform.machine()
+    if arch in ["AMD64", "x86_64", "x64"]:
+      self._host_architecture = "x64"
+    elif arch == "ARM64":
+      self._host_architecture = "arm64"
+    elif arch.startswith("ARM"):
+      self._host_architecture = "arm"
     else:
-      raise Exception("Couldn't determine OS flavor (needed to install packages)")
+      raise ValueError(f"Unrecognized CPU architecture: {arch}")
+
+    if sys.platform.startswith("linux"):
+      self._host_operating_system = "linux"
+
+      kernel, host, os = shell.output_or_error(["uname", "-a"]).split()
+      assert kernel in ("Linux", "linux")
+      if "rodete" in os:
+        self._os_flavor = packages.OsFlavor.Debian
+      elif "arch" in os:
+        self._os_flavor = packages.OsFlavor.Arch
+      else:
+        raise Exception("Couldn't determine OS flavor (needed to install packages)")
+    elif sys.platform.startswith("win"):
+      self._host_operating_system = "win"
+    elif sys.platform == "darwin":
+      self._host_operating_system = "mac"
+    else:
+      raise ValueError(f"Unsupported platform: {sys.platform}")
 
   def EnsureChromeSrc(self):
     """Find the /absolute/path/to/my_chrome_dir/src"""
