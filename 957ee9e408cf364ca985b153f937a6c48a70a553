@@ -16,6 +16,23 @@
       "message": "Sorry for missing this. Letting Frank review this as he\u0027s more familiar with the script and whether this would work or not.",
       "revId": "957ee9e408cf364ca985b153f937a6c48a70a553",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5a836e70_30c27258",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2024-01-11T20:41:29Z",
+      "side": 1,
+      "message": "seems okay to me but \u003d\u003e tmathmeyer@ for python readability (and, in general, knows-how-python-works-ability).\n\nthanks\n-fl",
+      "revId": "957ee9e408cf364ca985b153f937a6c48a70a553",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
