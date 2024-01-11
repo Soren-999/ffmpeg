@@ -33,6 +33,46 @@
       "message": "seems okay to me but \u003d\u003e tmathmeyer@ for python readability (and, in general, knows-how-python-works-ability).\n\nthanks\n-fl",
       "revId": "957ee9e408cf364ca985b153f937a6c48a70a553",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "15d7ee0f_0ebb8341",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2024-01-11T21:00:36Z",
+      "side": 1,
+      "message": "I think Dan is in the middle of doing the FFmpeg roll right now, and I worry this might cause some screwy conflicts if this gets merged in the middle. I\u0027ll let him be the one to +1 when it\u0027s a good time.\n\nWe also do need these patches to continue to work on linux, so please make sure to test it there before we submit anything.",
+      "revId": "957ee9e408cf364ca985b153f937a6c48a70a553",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2f54d73d_61c61775",
+        "filename": "chromium/scripts/robo_lib/config.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 165,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2024-01-11T21:00:36Z",
+      "side": 1,
+      "message": "this requires a glob argument at the end, or it won\u0027t be able to unpack the output and will terminate with a ValueError. \nuname -a prints the following:\n - kernel-name\n - nodename\n - kernel-release\n - kernel-version\n - machine\n - processor\n - hardware-platform\n - operating-system\n \nYou either need to capture them all, or, I actually recommend changing this line\n```\nkernel, os \u003d shell.output_or_error([\"uname\", \"-sr\"]).split()\n```\n\nsince `host` isn\u0027t used anywhere",
+      "range": {
+        "startLine": 165,
+        "startChar": 6,
+        "endLine": 165,
+        "endChar": 71
+      },
+      "revId": "957ee9e408cf364ca985b153f937a6c48a70a553",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
