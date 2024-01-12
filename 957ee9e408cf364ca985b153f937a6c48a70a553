@@ -73,6 +73,30 @@
       },
       "revId": "957ee9e408cf364ca985b153f937a6c48a70a553",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8feea51a_46854b7e",
+        "filename": "chromium/scripts/robo_lib/config.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 165,
+      "author": {
+        "id": 1255853
+      },
+      "writtenOn": "2024-01-12T08:19:22Z",
+      "side": 1,
+      "message": "Thanks for looking into this. I just realized that the `build_ffmpeg.py` script already has code detecting host os and arch so I moved them into `config.py`.\n\nAlso when testing the scripts on Linux, I found that it is impossible to detect Ubuntu using the uname command, which is unfortunately the only Linux distribution I have by the hand, so I changed the code to read `/etc/lsb-release` instead, which should work reliably for Debian and Arch.\n\nI only tested the `build_ffmpeg.py` script on Ubuntu and macOS, I don\u0027t know the usage of the robot_ scripts.",
+      "parentUuid": "2f54d73d_61c61775",
+      "range": {
+        "startLine": 165,
+        "startChar": 6,
+        "endLine": 165,
+        "endChar": 71
+      },
+      "revId": "957ee9e408cf364ca985b153f937a6c48a70a553",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
