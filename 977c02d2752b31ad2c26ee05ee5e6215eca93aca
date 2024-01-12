@@ -16,6 +16,29 @@
       "message": "This won\u0027t interfere with me any more (code also LGTM but I\u0027ll let Ted be the final word there).",
       "revId": "977c02d2752b31ad2c26ee05ee5e6215eca93aca",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aa5bbb1d_ae49b5fd",
+        "filename": "chromium/scripts/robo_lib/config.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 178,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2024-01-12T19:32:42Z",
+      "side": 1,
+      "message": "Can you wrap the open context in a try/catch? lsb-release is not installed by default on all systems.",
+      "range": {
+        "startLine": 171,
+        "startChar": 6,
+        "endLine": 178,
+        "endChar": 86
+      },
+      "revId": "977c02d2752b31ad2c26ee05ee5e6215eca93aca",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
