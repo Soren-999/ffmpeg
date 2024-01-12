@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "64661eb3_18d445ad",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2024-01-12T19:12:37Z",
+      "side": 1,
+      "message": "This won\u0027t interfere with me any more (code also LGTM but I\u0027ll let Ted be the final word there).",
+      "revId": "977c02d2752b31ad2c26ee05ee5e6215eca93aca",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
