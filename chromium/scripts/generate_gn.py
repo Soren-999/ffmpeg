@@ -50,7 +50,7 @@ COPYRIGHT = """# Copyright %d The Chromium Authors. All rights reserved.
 """ % (datetime.datetime.now().year)
 
 GN_HEADER = """import("//build/config/arm.gni")
-import("ffmpeg_options.gni")
+import("//third_party/ffmpeg/ffmpeg_options.gni")
 
 # Declare empty versions of each variable for easier +=ing later.
 ffmpeg_c_sources = []
