@@ -48,10 +48,17 @@ declare_args() {
   # directives as used in chromium's clang stdatomic.h.
   # Some background: https://bugs.llvm.org/show_bug.cgi?id=26828
   ffmpeg_use_unsafe_atomics = false
+
+  # The root dir of ffmpeg, by default it is the dir containing this file.
+  # This is mainly used by embedders that build their own brandings of ffmpeg,
+  # for example VS Code uses a config that disables most codecs.
+  ffmpeg_root = "."
 }
 
-assert(ffmpeg_branding == "Chromium" || ffmpeg_branding == "Chrome" ||
-       ffmpeg_branding == "ChromeOS")
+if (ffmpeg_root == "." ) {
+  assert(ffmpeg_branding == "Chromium" || ffmpeg_branding == "Chrome" ||
+         ffmpeg_branding == "ChromeOS")
+}
 
 if (current_cpu == "x86") {
   ffmpeg_arch = "ia32"
