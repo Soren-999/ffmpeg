@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1d141127_68fe997f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1255853
+      },
+      "writtenOn": "2024-02-13T06:56:07Z",
+      "side": 1,
+      "message": "Can you submit this change? I don\u0027t have permission to do so.",
+      "revId": "59b8460802a753cb85cfe9424d3da7afa370a1f8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
