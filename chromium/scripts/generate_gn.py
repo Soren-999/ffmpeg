@@ -1033,6 +1033,7 @@ def main():
     with open(gn_file_name, 'w') as fd:
         WriteGn(fd, sets)
 
+    subprocess.run(['gn', 'format', gn_file_name])
 
 if __name__ == '__main__':
     main()
