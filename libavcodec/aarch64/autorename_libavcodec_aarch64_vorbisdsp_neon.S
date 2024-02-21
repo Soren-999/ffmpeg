@@ -1,3 +1,2 @@
-// File automatically generated. See crbug.com/495833.
-// Last modified 2024-01-25.
+// Automatically generated on Wed Feb 21 22:44:53 2024. See crbug.com/495833.
 #include "vorbisdsp_neon.S"
