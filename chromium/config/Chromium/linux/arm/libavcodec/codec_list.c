@@ -1,6 +1,4 @@
 static const FFCodec * const codec_list[] = {
-    &ff_theora_decoder,
-    &ff_vp3_decoder,
     &ff_vp8_decoder,
     &ff_flac_decoder,
     &ff_mp3_decoder,
