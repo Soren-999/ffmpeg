@@ -22,6 +22,30 @@
       },
       "revId": "8e509d31b0b4b0d4cd81f42224d548c8b8a1d8cd",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aa26407a_ba3476b7",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1390636
+      },
+      "writtenOn": "2024-02-24T02:09:08Z",
+      "side": 1,
+      "message": "I don\u0027t think so. This parameter has just been recently introduced [1].\n\nI thought that all decoders should be disabled by default. \nDo you know how to disable it?\n\n\n[1] https://github.com/FFmpeg/FFmpeg/commit/c7266ad60f3dc43e8f2fc22620f20ae9764586db",
+      "parentUuid": "34f4fdf1_6ebf5377",
+      "range": {
+        "startLine": 2,
+        "startChar": 2,
+        "endLine": 2,
+        "endChar": 16
+      },
+      "revId": "8e509d31b0b4b0d4cd81f42224d548c8b8a1d8cd",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
