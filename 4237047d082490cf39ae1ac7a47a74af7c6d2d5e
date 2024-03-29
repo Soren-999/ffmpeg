@@ -33,6 +33,23 @@
       "message": "Tests with this patch are here: https://chromium-review.googlesource.com/c/chromium/src/+/5389551?tab\u003dchecks",
       "revId": "4237047d082490cf39ae1ac7a47a74af7c6d2d5e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "40bf3fcd_3d696ffe",
+        "filename": "libavcodec/aacdec_template.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 1020,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2024-03-29T16:03:47Z",
+      "side": 1,
+      "message": "there is an audio type (`AOT_USAC_NOSBR`, if i counted correctly) that is numerically 42 [1].  that sounds like it might be the same thing, based on a maybe-too-quick read of xHE.\n\n[1] https://source.chromium.org/chromium/chromium/src/+/main:third_party/ffmpeg/libavcodec/mpeg4audio.h;l\u003d73?q\u003dAOT_AAC_MAIN\u0026ss\u003dchromium%2Fchromium%2Fsrc#:~:text\u003d110-,111,-112",
+      "revId": "4237047d082490cf39ae1ac7a47a74af7c6d2d5e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
