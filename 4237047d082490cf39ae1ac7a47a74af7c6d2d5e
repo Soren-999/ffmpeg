@@ -86,6 +86,24 @@
       "parentUuid": "8baeb60c_758bb8c4",
       "revId": "4237047d082490cf39ae1ac7a47a74af7c6d2d5e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cfe59660_69763117",
+        "filename": "libavcodec/aacdec_template.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 1020,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2024-04-02T21:24:37Z",
+      "side": 1,
+      "message": "git cl upload will not let me upload new patches here, due to trying to amend too many commits on my part (to get the hash right for the patches file, which turns out doesn\u0027t even matter). So anyway, here is a new CL: https://chromium-review.googlesource.com/c/chromium/third_party/ffmpeg/+/5415895",
+      "parentUuid": "b3992f2e_1b909df4",
+      "revId": "4237047d082490cf39ae1ac7a47a74af7c6d2d5e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
