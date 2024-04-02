@@ -822,7 +822,7 @@ Affects:
     configure
 
 ------------------------------------------------------------------
-commit ea00604a81b906f974d986e120442eb58bc6c3ca
+commit ca97121deac77f40ec59b239476eef4880c89d38
 Author: Ted Meyer <tmathmeyer@chromium.org>
 Date:   Thu Mar 28 19:32:59 2024 -0700
 
@@ -831,8 +831,5 @@ Date:   Thu Mar 28 19:32:59 2024 -0700
     The parser needs to be able to be created when demuxing, otherwise the
     channel count and layout can't be successfully generated.
 
-    Bug: 330573128
-
 Affects:
     libavcodec/aacdec_template.c
-
