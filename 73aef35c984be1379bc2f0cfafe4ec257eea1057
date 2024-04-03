@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d3686e5b_f1a97577",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2024-04-03T01:50:28Z",
+      "side": 1,
+      "message": "This reverts the main change in: https://github.com/FFmpeg/FFmpeg/commit/3a09c2122d1f77c3e14c43855b21ef1da9f7fa27#diff-68772b346d8da60c5b405b5b665809f862f11610ac440f826d1f4f8bde8e642eL76",
+      "revId": "73aef35c984be1379bc2f0cfafe4ec257eea1057",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
