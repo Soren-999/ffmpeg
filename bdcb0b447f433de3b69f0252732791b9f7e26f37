@@ -33,6 +33,24 @@
       "message": "Instead of changing this you should just set it in ffmpeg_glue on the format context.",
       "revId": "bdcb0b447f433de3b69f0252732791b9f7e26f37",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0b29d1be_a357f5a4",
+        "filename": "libavformat/wavdec.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1267885
+      },
+      "writtenOn": "2024-04-04T23:38:47Z",
+      "side": 1,
+      "message": "the max size field is defined in the WAVDemuxContext struct, which is `format_context_-\u003epriv_data` in ffmpeg_glue.cc. But this struct is defined only in the wavdec.c file, so I\u0027d have to recreate the struct exactly to get the proper offset for re-writing that variable. Is that really better than keeping this patch? I have a working copy but it\u0027s super ugly:\n\nffmpeg_glue.cc:234:\n```\n  if (container_ \u003d\u003d container_names::MediaContainerName::kContainerWAV) {\n    struct WAVDemuxContext {\n      raw_ptr\u003cvoid\u003e cls;\n      int64_t data_end;\n      int w64;\n      raw_ptr\u003cvoid\u003e vst;\n      int64_t offset;\n      int padding[7];\n      int max_size;\n    };\n    // We should set the max container size on the format context.\n    WAVDemuxContext *wav \u003d static_cast\u003cWAVDemuxContext*\u003e(format_context_-\u003epriv_data);\n    wav-\u003emax_size \u003d 4096;\n  }\n```",
+      "parentUuid": "6e3ffacc_269119bb",
+      "revId": "bdcb0b447f433de3b69f0252732791b9f7e26f37",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
