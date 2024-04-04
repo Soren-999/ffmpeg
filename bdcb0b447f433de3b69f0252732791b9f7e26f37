@@ -69,6 +69,24 @@
       "parentUuid": "0b29d1be_a357f5a4",
       "revId": "bdcb0b447f433de3b69f0252732791b9f7e26f37",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3aa59938_e51101d4",
+        "filename": "libavformat/wavdec.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1267885
+      },
+      "writtenOn": "2024-04-04T23:56:52Z",
+      "side": 1,
+      "message": "That does work, but it also seems like a really easy way to end up with unintended behavior with other codecs, is there a way to set those options after avformat_open_input?",
+      "parentUuid": "dcc4faac_cf0890c0",
+      "revId": "bdcb0b447f433de3b69f0252732791b9f7e26f37",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
