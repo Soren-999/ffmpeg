@@ -51,6 +51,24 @@
       "parentUuid": "6e3ffacc_269119bb",
       "revId": "bdcb0b447f433de3b69f0252732791b9f7e26f37",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dcc4faac_cf0890c0",
+        "filename": "libavformat/wavdec.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2024-04-04T23:44:29Z",
+      "side": 1,
+      "message": "These parameters are normally forwarded from the options dict. Here\u0027s an old CL showing how that\u0027s done: https://codereview.chromium.org/1352573003/diff/60001/media/filters/ffmpeg_glue.cc\n\nDoes that not work here?",
+      "parentUuid": "0b29d1be_a357f5a4",
+      "revId": "bdcb0b447f433de3b69f0252732791b9f7e26f37",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
