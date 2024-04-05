@@ -105,6 +105,24 @@
       "parentUuid": "3aa59938_e51101d4",
       "revId": "bdcb0b447f433de3b69f0252732791b9f7e26f37",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e66262d2_4d695d17",
+        "filename": "libavformat/wavdec.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1267885
+      },
+      "writtenOn": "2024-04-05T01:05:44Z",
+      "side": 1,
+      "message": "looks like there are 4 - libsrt.c, wavdec.c, libgme.c, and libmodplug.c. I don\u0027t think we use any of those others, but there doesn\u0027t seem to be any constraint on uniqueness of parameter names, and any other codec could just add it. it\u0027s not exactly a very unique concept to name. I uploaded a CL with the option added and maybe continue the discussion there.\n\nhttps://chromium-review.googlesource.com/c/chromium/src/+/5427710",
+      "parentUuid": "0f11ee4d_660943c2",
+      "revId": "bdcb0b447f433de3b69f0252732791b9f7e26f37",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
