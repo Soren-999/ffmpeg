@@ -24,6 +24,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ebb162c4_5e909c6b",
+        "filename": "chromium/patches/README",
+        "patchSetId": 1
+      },
+      "lineNbr": 434,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2024-04-15T18:10:06Z",
+      "side": 0,
+      "message": "Acknowledged",
+      "parentUuid": "6b3dbc36_6121bd69",
+      "range": {
+        "startLine": 434,
+        "startChar": 7,
+        "endLine": 434,
+        "endChar": 47
+      },
+      "revId": "fecf1c679ad49ca33f9fb8f951f2a1f30481e5f3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e38e1ffa_5b1c02bc",
@@ -37,6 +61,24 @@
       "writtenOn": "2024-04-15T17:48:41Z",
       "side": 0,
       "message": "this was merged upstream.",
+      "revId": "fecf1c679ad49ca33f9fb8f951f2a1f30481e5f3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6123da1a_ba2719bb",
+        "filename": "chromium/patches/README",
+        "patchSetId": 1
+      },
+      "lineNbr": 805,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2024-04-15T18:10:06Z",
+      "side": 0,
+      "message": "Acknowledged",
+      "parentUuid": "e38e1ffa_5b1c02bc",
       "revId": "fecf1c679ad49ca33f9fb8f951f2a1f30481e5f3",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
@@ -77,6 +119,30 @@
       "writtenOn": "2024-04-15T17:48:41Z",
       "side": 0,
       "message": "this got a new sha1, and is still present as `a21071589971c54596dbbccbccdbac7bdd9d4e4c` (see right hand side).",
+      "range": {
+        "startLine": 861,
+        "startChar": 7,
+        "endLine": 861,
+        "endChar": 47
+      },
+      "revId": "fecf1c679ad49ca33f9fb8f951f2a1f30481e5f3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0ccf4f8c_0a5e2a2e",
+        "filename": "chromium/patches/README",
+        "patchSetId": 1
+      },
+      "lineNbr": 861,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2024-04-15T18:10:06Z",
+      "side": 0,
+      "message": "Acknowledged",
+      "parentUuid": "9ee92709_6c32e7cf",
       "range": {
         "startLine": 861,
         "startChar": 7,
