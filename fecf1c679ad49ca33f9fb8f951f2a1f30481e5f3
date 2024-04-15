@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6b3dbc36_6121bd69",
+        "filename": "chromium/patches/README",
+        "patchSetId": 1
+      },
+      "lineNbr": 434,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2024-04-15T17:48:41Z",
+      "side": 0,
+      "message": "this looks like there were similar chagnes in x86inc.asm on the upstream side.",
+      "range": {
+        "startLine": 434,
+        "startChar": 7,
+        "endLine": 434,
+        "endChar": 47
+      },
+      "revId": "fecf1c679ad49ca33f9fb8f951f2a1f30481e5f3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e38e1ffa_5b1c02bc",
+        "filename": "chromium/patches/README",
+        "patchSetId": 1
+      },
+      "lineNbr": 805,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2024-04-15T17:48:41Z",
+      "side": 0,
+      "message": "this was merged upstream.",
+      "revId": "fecf1c679ad49ca33f9fb8f951f2a1f30481e5f3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "de24b961_a057105f",
+        "filename": "chromium/patches/README",
+        "patchSetId": 1
+      },
+      "lineNbr": 815,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2024-04-15T17:48:41Z",
+      "side": 0,
+      "message": "this had merge conflicts, but i made similar (i think) changes as part of the merge.",
+      "range": {
+        "startLine": 815,
+        "startChar": 7,
+        "endLine": 815,
+        "endChar": 47
+      },
+      "revId": "fecf1c679ad49ca33f9fb8f951f2a1f30481e5f3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9ee92709_6c32e7cf",
+        "filename": "chromium/patches/README",
+        "patchSetId": 1
+      },
+      "lineNbr": 861,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2024-04-15T17:48:41Z",
+      "side": 0,
+      "message": "this got a new sha1, and is still present as `a21071589971c54596dbbccbccdbac7bdd9d4e4c` (see right hand side).",
+      "range": {
+        "startLine": 861,
+        "startChar": 7,
+        "endLine": 861,
+        "endChar": 47
+      },
+      "revId": "fecf1c679ad49ca33f9fb8f951f2a1f30481e5f3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
