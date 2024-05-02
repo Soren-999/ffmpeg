@@ -1,4 +1,4 @@
-/*
+*
  * Register all the grabbing devices.
  *
  * This file is part of FFmpeg.
@@ -16,12 +16,12 @@
  * You should have received a copy of the GNU Lesser General Public
  * License along with FFmpeg; if not, write to the Free Software
  * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA
- */
+ *
 
 #include "libavformat/internal.h"
 #include "avdevice.h"
 
-/* devices */
+* devices *
 extern const AVInputFormat  ff_alsa_demuxer;
 extern const AVOutputFormat ff_alsa_muxer;
 extern const AVInputFormat  ff_android_camera_demuxer;
@@ -54,7 +54,7 @@ extern const AVInputFormat  ff_vfwcap_demuxer;
 extern const AVInputFormat  ff_xcbgrab_demuxer;
 extern const AVOutputFormat ff_xv_muxer;
 
-/* external libraries */
+* external libraries *
 extern const AVInputFormat  ff_libcdio_demuxer;
 extern const AVInputFormat  ff_libdc1394_demuxer;
 
