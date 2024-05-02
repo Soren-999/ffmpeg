@@ -1,4 +1,4 @@
-/*
+*
  * Register all the grabbing devices.
  *
  * This file is part of FFmpeg.
@@ -16,7 +16,7 @@
  * You should have received a copy of the GNU Lesser General Public
  * License along with FFmpeg; if not, write to the Free Software
  * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA
- */
+ *
 
 #include "libavutil/attributes.h"
 #include "libavutil/attributes_internal.h"
@@ -26,7 +26,7 @@
 #include "avdevice.h"
 
 FF_VISIBILITY_PUSH_HIDDEN
-/* devices */
+* devices *
 extern const FFInputFormat  ff_alsa_demuxer;
 extern const FFOutputFormat ff_alsa_muxer;
 extern const FFInputFormat  ff_android_camera_demuxer;
@@ -59,7 +59,7 @@ extern const FFInputFormat  ff_vfwcap_demuxer;
 extern const FFInputFormat  ff_xcbgrab_demuxer;
 extern const FFOutputFormat ff_xv_muxer;
 
-/* external libraries */
+* external libraries *
 extern const FFInputFormat  ff_libcdio_demuxer;
 extern const FFInputFormat  ff_libdc1394_demuxer;
 FF_VISIBILITY_POP_HIDDEN
