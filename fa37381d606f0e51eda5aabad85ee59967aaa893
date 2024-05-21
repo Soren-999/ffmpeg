@@ -34,6 +34,24 @@
       "parentUuid": "bcedefc5_82e13952",
       "revId": "fa37381d606f0e51eda5aabad85ee59967aaa893",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8bcaad58_56a44cc1",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2024-05-21T23:41:31Z",
+      "side": 1,
+      "message": "oh right -- it\u0027s the union of all changes across all configs.",
+      "parentUuid": "b5bb0ec4_56f66abd",
+      "revId": "fa37381d606f0e51eda5aabad85ee59967aaa893",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
