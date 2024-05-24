@@ -13,16 +13,8 @@ if (is_chrome_branded || is_chrome_for_testing_branded) {
   _default_ffmpeg_branding = "Chromium"
 }
 
-if (is_chromeos && is_chrome_branded) {
-  _default_ffmpeg_branding = "ChromeOS"
-}
-
-if (is_cast_android) {
+if (is_cast_android || is_castos) {
   _default_ffmpeg_branding = "Chrome"
-} else if (is_castos) {
-  # TODO(crbug.com/570754): What audio codecs does Chromecast want here?  Sort
-  # out and add configs if necessary.
-  _default_ffmpeg_branding = "ChromeOS"
 }
 
 declare_args() {
@@ -50,8 +42,16 @@ declare_args() {
   ffmpeg_use_unsafe_atomics = false
 }
 
-assert(ffmpeg_branding == "Chromium" || ffmpeg_branding == "Chrome" ||
-       ffmpeg_branding == "ChromeOS")
+# We no longer have a separate ChromeOS configuration, but don't break existing
+# workflows which explicitly specified ChromeOS.
+if (ffmpeg_branding == "ChromeOS") {
+  ffmpeg_branding_internal = "Chrome"
+} else {
+  ffmpeg_branding_internal = ffmpeg_branding
+}
+
+assert(ffmpeg_branding_internal == "Chromium" ||
+       ffmpeg_branding_internal == "Chrome")
 
 if (current_cpu == "x86") {
   ffmpeg_arch = "ia32"
