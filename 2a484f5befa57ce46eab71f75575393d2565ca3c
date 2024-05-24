@@ -16,6 +16,24 @@
       "message": "I\u0027m pretty sure I left these in so that we would still get presubmit checks on misconfigured things when trying to git cl upload from this repo. Are you sure we want to get rid of this?",
       "revId": "2a484f5befa57ce46eab71f75575393d2565ca3c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6fb913eb_17437696",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2024-05-24T22:43:15Z",
+      "side": 1,
+      "message": "Yes, since right now there are two copies of the scripts. If we want to keep the presubmit we should add it in the media/ffmpeg/scripts directory.",
+      "parentUuid": "c498d49f_02b86376",
+      "revId": "2a484f5befa57ce46eab71f75575393d2565ca3c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
