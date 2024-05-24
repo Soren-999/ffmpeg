@@ -34,6 +34,24 @@
       "parentUuid": "c498d49f_02b86376",
       "revId": "2a484f5befa57ce46eab71f75575393d2565ca3c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "eff6ce94_52b93ce9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2024-05-24T23:18:37Z",
+      "side": 1,
+      "message": "I mean, I\u0027m fine getting rid of it, just making sure it was really intentional to just throw that presubmit away. I recall not having removed them here: https://chromium-review.googlesource.com/c/chromium/third_party/ffmpeg/+/5436037 because of my concern about the presubmits.",
+      "parentUuid": "6fb913eb_17437696",
+      "revId": "2a484f5befa57ce46eab71f75575393d2565ca3c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
