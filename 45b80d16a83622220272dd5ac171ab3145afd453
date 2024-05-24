@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2fdb8188_7bfbecae",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2024-05-24T21:58:45Z",
+      "side": 1,
+      "message": "LGTM, with the assumption that the use of \"_internal\" here is due to some disallowing of variable re-assignment in gn, which sounds like it could be a very logical build-rule-language thing.",
+      "revId": "45b80d16a83622220272dd5ac171ab3145afd453",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
