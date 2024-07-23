@@ -22,6 +22,30 @@
       },
       "revId": "c354866b9e01f5ca792627b7ff7b524f7065a558",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fdcb1f09_f15700de",
+        "filename": "chromium/scripts/copy_config.sh",
+        "patchSetId": 3
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2024-07-23T17:56:17Z",
+      "side": 1,
+      "message": "It\u0027s built in to robosushi now, but that doesn\u0027t help for rebuilds like this. Ted said he wasn\u0027t able to get the bash version past the presubmit with this script. I\u0027ve restored it temporarily until we can make a python version.",
+      "parentUuid": "3f0b76cb_9ff11d3f",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 14
+      },
+      "revId": "c354866b9e01f5ca792627b7ff7b524f7065a558",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
