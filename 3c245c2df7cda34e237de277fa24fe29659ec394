@@ -1,0 +1,45 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "45d548d2_819bd223",
+        "filename": "libavcodec/h264dec.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 339,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2024-08-13T21:48:15Z",
+      "side": 1,
+      "message": "Typo",
+      "range": {
+        "startLine": 339,
+        "startChar": 39,
+        "endLine": 339,
+        "endChar": 46
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "28d21dc3_34450c4f",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "libavcodec/h264dec.h",
+              "range": {
+                "startLine": 338,
+                "startChar": 0,
+                "endLine": 340,
+                "endChar": 0
+              },
+              "replacement": "    H264QpelContext h264qpel;  // Dynamic allocation due to large size.\n    H274FilmGrainDatabase* h274db;\n"
+            }
+          ]
+        }
+      ],
+      "revId": "3c245c2df7cda34e237de277fa24fe29659ec394",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
