@@ -16,6 +16,24 @@
       "message": "Hi @hocheung@chromium.org, Thanks for fixing the compile issue, however this patch doesn\u0027t check `nullptr` before using it, so it will cause the actual decoding crashs, here is some suggested fix that could resolve the crash, do you mind submit another patch to fix this? Thanks!\n\n```\n         avctx-\u003ecolor_trc \u003d s-\u003esei.common.alternative_transfer.preferred_transfer_characteristics;\n     }\n \n-    if (s-\u003esei.common.film_grain_characteristics-\u003epresent ||\n-        s-\u003esei.common.aom_film_grain-\u003eenable)\n-        avctx-\u003eproperties |\u003d FF_CODEC_PROPERTY_FILM_GRAIN;\n+    if ((s-\u003esei.common.film_grain_characteristics \u0026\u0026\n+         s-\u003esei.common.film_grain_characteristics-\u003epresent) ||\n+        (s-\u003esei.common.aom_film_grain \u0026\u0026\n+         s-\u003esei.common.aom_film_grain-\u003eenable)) {\n+      avctx-\u003eproperties |\u003d FF_CODEC_PROPERTY_FILM_GRAIN;\n+    }\n \n     return 0;\n }\n```\n\n```\n     else\n         s-\u003eref-\u003eframe-\u003eflags \u0026\u003d ~AV_FRAME_FLAG_KEY;\n \n-    s-\u003eref-\u003eneeds_fg \u003d (s-\u003esei.common.film_grain_characteristics-\u003epresent ||\n-                        s-\u003esei.common.aom_film_grain-\u003eenable) \u0026\u0026\n+    s-\u003eref-\u003eneeds_fg \u003d\n+        ((s-\u003esei.common.film_grain_characteristics \u0026\u0026\n+          s-\u003esei.common.film_grain_characteristics-\u003epresent) ||\n+         (s-\u003esei.common.aom_film_grain \u0026\u0026\n+          s-\u003esei.common.aom_film_grain-\u003eenable)) \u0026\u0026\n         !(s-\u003eavctx-\u003eexport_side_data \u0026 AV_CODEC_EXPORT_DATA_FILM_GRAIN) \u0026\u0026\n         !s-\u003eavctx-\u003ehwaccel;\n```\n\n```\n         goto fail;\n \n     if (s-\u003eref-\u003eneeds_fg \u0026\u0026\n-        (s-\u003esei.common.film_grain_characteristics-\u003epresent \u0026\u0026\n-         !ff_h274_film_grain_params_supported(s-\u003esei.common.film_grain_characteristics-\u003emodel_id,\n-                                              s-\u003eref-\u003eframe-\u003eformat)\n-         || !av_film_grain_params_select(s-\u003eref-\u003eframe))) {\n-        av_log_once(s-\u003eavctx, AV_LOG_WARNING, AV_LOG_DEBUG, \u0026s-\u003efilm_grain_warning_shown,\n-                    \"Unsupported film grain parameters. Ignoring film grain.\\n\");\n-        s-\u003eref-\u003eneeds_fg \u003d 0;\n+        (s-\u003esei.common.film_grain_characteristics \u0026\u0026\n+             s-\u003esei.common.film_grain_characteristics-\u003epresent \u0026\u0026\n+             !ff_h274_film_grain_params_supported(\n+                 s-\u003esei.common.film_grain_characteristics-\u003emodel_id,\n+                 s-\u003eref-\u003eframe-\u003eformat) ||\n+         !av_film_grain_params_select(s-\u003eref-\u003eframe))) {\n+      av_log_once(s-\u003eavctx, AV_LOG_WARNING, AV_LOG_DEBUG,\n+                  \u0026s-\u003efilm_grain_warning_shown,\n+                  \"Unsupported film grain parameters. Ignoring film grain.\\n\");\n+      s-\u003eref-\u003eneeds_fg \u003d 0;\n     }\n \n     if (s-\u003eref-\u003eneeds_fg) {\n```",
       "revId": "14d16cd143ad1993900c276e37592956702443a9",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a6da1e0e_61e8a81f",
+        "filename": "libavcodec/hevcdec.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 393,
+      "author": {
+        "id": 3395304
+      },
+      "writtenOn": "2024-09-01T00:45:21Z",
+      "side": 0,
+      "message": "Thanks for pointing out the issue in this CL, I have made a new CL to fix the crash.\n\nhttps://chromium-review.googlesource.com/c/chromium/third_party/ffmpeg/+/5825845",
+      "parentUuid": "c2dfa5dd_61ec23ec",
+      "revId": "14d16cd143ad1993900c276e37592956702443a9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
