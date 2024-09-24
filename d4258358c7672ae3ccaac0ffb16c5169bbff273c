@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "31ac6480_68ed7538",
+        "filename": "libavcodec/aac/aacdec.c",
+        "patchSetId": 4
+      },
+      "lineNbr": 1040,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2024-09-24T19:03:41Z",
+      "side": 0,
+      "message": "We added this case in https://chromium-review.googlesource.com/c/chromium/third_party/ffmpeg/+/5406620 but it has been removed by https://patchwork.ffmpeg.org/project/ffmpeg/patch/20240605030843.2807174-1-dev@lynne.ee/.",
+      "parentUuid": "7c71a5f4_7b2c8dc1",
+      "revId": "d4258358c7672ae3ccaac0ffb16c5169bbff273c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "3dc74636_aa91efb2",
         "filename": "libavcodec/opus/parse.c",
         "patchSetId": 4
@@ -31,6 +49,24 @@
       "writtenOn": "2024-09-24T18:55:53Z",
       "side": 0,
       "message": "This shouldn\u0027t be needed?",
+      "revId": "d4258358c7672ae3ccaac0ffb16c5169bbff273c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9240b1ed_28bb4b83",
+        "filename": "libavcodec/opus/parse.c",
+        "patchSetId": 4
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2024-09-24T19:03:41Z",
+      "side": 0,
+      "message": "The include path is the ffmpeg root and the current directory. Now that these files have been moved to a subdirectory, they can no longer reference `libavcodec/` via the current directory. There is a `Makefile` in `libavcodec/opus/` that adds `libavcodec/` to the include path, but I don\u0027t see a good way to update our `gn` to match.\n\nMy understanding is that our include paths are configured here: https://source.chromium.org/chromium/chromium/src/+/main:third_party/ffmpeg/BUILD.gn;l\u003d210;drc\u003d91903c28af60a732a051c343b496e1188eec9b05\n\nUnfortunately this issue may spread if FFmpeg continues to move files into subdirectories.",
+      "parentUuid": "3dc74636_aa91efb2",
       "revId": "d4258358c7672ae3ccaac0ffb16c5169bbff273c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
