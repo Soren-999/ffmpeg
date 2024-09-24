@@ -36,6 +36,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b23cba4f_9454deaa",
+        "filename": "libavcodec/aac/aacdec.c",
+        "patchSetId": 4
+      },
+      "lineNbr": 1040,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2024-09-24T19:05:45Z",
+      "side": 0,
+      "message": "Acknowledged",
+      "parentUuid": "31ac6480_68ed7538",
+      "revId": "d4258358c7672ae3ccaac0ffb16c5169bbff273c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3dc74636_aa91efb2",
@@ -71,6 +89,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "824b8bf1_6ca85fa2",
+        "filename": "libavcodec/opus/parse.c",
+        "patchSetId": 4
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2024-09-24T19:05:45Z",
+      "side": 0,
+      "message": "Ah, that makes sense. I\u0027m surprised we haven\u0027t hit this issue before the stuff in platform specific directories. Probably worth upstreaming this patch and moving the blocks with the libavutil above?",
+      "parentUuid": "9240b1ed_28bb4b83",
+      "revId": "d4258358c7672ae3ccaac0ffb16c5169bbff273c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "085b9381_1f7f579a",
@@ -84,6 +120,24 @@
       "writtenOn": "2024-09-24T18:55:53Z",
       "side": 0,
       "message": "Ditto.",
+      "revId": "d4258358c7672ae3ccaac0ffb16c5169bbff273c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "76520e22_c692cae6",
+        "filename": "libavcodec/opus/parser.c",
+        "patchSetId": 4
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2024-09-24T19:05:45Z",
+      "side": 0,
+      "message": "Acknowledged",
+      "parentUuid": "085b9381_1f7f579a",
       "revId": "d4258358c7672ae3ccaac0ffb16c5169bbff273c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
