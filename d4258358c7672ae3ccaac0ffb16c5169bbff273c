@@ -109,6 +109,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "489d5095_ed8237a0",
+        "filename": "libavcodec/opus/parse.c",
+        "patchSetId": 4
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2024-09-24T20:09:30Z",
+      "side": 0,
+      "message": "Looks like this may be a political topic, as the same was already attempted with libavcodec/bsf/ and was reverted: https://patchwork.ffmpeg.org/project/ffmpeg/patch/20240409211334.138302-1-andrew@ziglang.org/#84671",
+      "parentUuid": "824b8bf1_6ca85fa2",
+      "revId": "d4258358c7672ae3ccaac0ffb16c5169bbff273c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "085b9381_1f7f579a",
         "filename": "libavcodec/opus/parser.c",
         "patchSetId": 4
