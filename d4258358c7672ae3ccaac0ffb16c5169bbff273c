@@ -143,6 +143,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "14ce0c45_24c7de70",
+        "filename": "libavcodec/opus/parse.c",
+        "patchSetId": 4
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 3395304
+      },
+      "writtenOn": "2024-09-27T14:42:05Z",
+      "side": 0,
+      "message": "FYI\n\nSimilar to `opus/parse.c`, if we specify `hevc/parse.c` in `ffmpeg_generated.gni`, an error will occur during `gn args out\\Default`, indicating that there are two files with the same name.\n\nI\u0027m afraid we may encounter similar errors later.\n\nIs there any way we can fix this error?",
+      "parentUuid": "7bdea173_bd28bfff",
+      "revId": "d4258358c7672ae3ccaac0ffb16c5169bbff273c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "085b9381_1f7f579a",
