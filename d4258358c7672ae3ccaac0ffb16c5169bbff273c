@@ -163,6 +163,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "6c084fdb_26f58669",
+        "filename": "libavcodec/opus/parse.c",
+        "patchSetId": 4
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1120879
+      },
+      "writtenOn": "2024-10-01T21:01:16Z",
+      "side": 0,
+      "message": "Is this the \"duplicate basename\" issue on macOS? If so, that\u0027s what the autorename files are about. If not, I am unsure what the issue is.",
+      "parentUuid": "14ce0c45_24c7de70",
+      "revId": "d4258358c7672ae3ccaac0ffb16c5169bbff273c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "085b9381_1f7f579a",
         "filename": "libavcodec/opus/parser.c",
         "patchSetId": 4
