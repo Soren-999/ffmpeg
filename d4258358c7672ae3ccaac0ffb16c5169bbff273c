@@ -181,6 +181,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "f49758b3_f5752180",
+        "filename": "libavcodec/opus/parse.c",
+        "patchSetId": 4
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 3395304
+      },
+      "writtenOn": "2024-10-02T12:57:16Z",
+      "side": 0,
+      "message": "@Dan\n\nThanks to your guidance, I have managed to solve the problem I was having.",
+      "parentUuid": "6c084fdb_26f58669",
+      "revId": "d4258358c7672ae3ccaac0ffb16c5169bbff273c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "085b9381_1f7f579a",
         "filename": "libavcodec/opus/parser.c",
         "patchSetId": 4
