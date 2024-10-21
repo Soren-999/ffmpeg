@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1fa3f645_aabf3cd4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1390636
+      },
+      "writtenOn": "2024-10-21T23:36:06Z",
+      "side": 1,
+      "message": "without this change, I get this compilation error\n\n```\n../../third_party/ffmpeg/libavcodec/decode.c:1469:60: error: implicit conversion from enumeration type \u0027const enum AVPacketSideDataType\u0027 to different enumeration type \u0027enum AVFrameSideDataType\u0027 [-Werror,-Wenum-conversion]\n 1469 |         const enum AVFrameSideDataType type_pkt   \u003d map[i].packet;\n      |                                        ~~~~~~~~     ~~~~~~~^~~~~~\n../../third_party/ffmpeg/libavcodec/decode.c:1474:58: error: implicit conversion from enumeration type \u0027const enum AVFrameSideDataType\u0027 to different enumeration type \u0027enum AVPacketSideDataType\u0027 [-Werror,-Wenum-conversion]\n 1474 |         sd_pkt \u003d packet_side_data_get(sd_src, nb_sd_src, type_pkt);\n      | \n ```",
+      "revId": "e9290424777c0f9226d678e8861920be4f281f95",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
