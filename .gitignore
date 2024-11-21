@@ -14,6 +14,7 @@
 *.lib
 *.pc
 *.pdb
+*.pyc
 *.so
 *.so.*
 *.swp
@@ -43,3 +44,13 @@
 /tools/python/__pycache__/
 /libavcodec/vulkan/*.c
 /libavfilter/vulkan/*.c
+
+# Chromium stuff.
+/build.*
+/chromium/binaries/Chrome
+/*.props
+/*.sln
+*.target.mk
+/*.targets
+/*.vcxproj*
+/*.xml

@@ -1215,6 +1215,10 @@ typedef struct AVStreamGroup {
 
 struct AVCodecParserContext *av_stream_get_parser(const AVStream *s);
 
+// Chromium: We use the internal field first_dts vvv
+int64_t    av_stream_get_first_dts(const AVStream *st);
+// Chromium: We use the internal field first_dts ^^^
+
 #define AV_PROGRAM_RUNNING 1
 
 /**
@@ -1474,6 +1478,11 @@ typedef struct AVFormatContext {
 #define AVFMT_FLAG_SHORTEST   0x100000 ///< Stop muxing when the shortest stream stops.
 #endif
 #define AVFMT_FLAG_AUTO_BSF   0x200000 ///< Add bitstream filters as requested by the muxer
+
+// Chromium: Flag to experimentally disable H.264 parsing for demuxing.
+// TODO(crbug.com/355485812): Remove after M132 if H.264 parsers can be removed
+// from the build configurations.
+#define AVFMT_FLAG_NOH264PARSE 0x400000
 
     /**
      * Maximum number of bytes read from input in order to determine stream

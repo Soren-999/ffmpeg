@@ -1672,6 +1672,8 @@ static int64_t get_frag_time(AVFormatContext *s, AVStream *dst_st,
     // to fragments that referenced this stream in the sidx
     if (sc->has_sidx) {
         frag_stream_info = get_frag_stream_info(frag_index, index, sc->id);
+        if (!frag_stream_info)
+            return AV_NOPTS_VALUE;
         if (frag_stream_info->sidx_pts != AV_NOPTS_VALUE)
             return frag_stream_info->sidx_pts;
         if (frag_stream_info->first_tfra_pts != AV_NOPTS_VALUE)
@@ -2401,10 +2403,19 @@ static int mov_read_wave(MOVContext *c, AVIOContext *pb, MOVAtom atom)
                 atom.size += 8;
             } else if (!st->codecpar->extradata_size) {
 #define ALAC_EXTRADATA_SIZE 36
+#if 0  // Chromium: Always use av_realloc() for |extradata|. https://crbug.com/721872
                 st->codecpar->extradata = av_mallocz(ALAC_EXTRADATA_SIZE + AV_INPUT_BUFFER_PADDING_SIZE);
                 if (!st->codecpar->extradata)
                     return AVERROR(ENOMEM);
                 st->codecpar->extradata_size = ALAC_EXTRADATA_SIZE;
+#else
+                st->codecpar->extradata_size = ALAC_EXTRADATA_SIZE;
+                if ((ret = av_reallocp(&st->codecpar->extradata, st->codecpar->extradata_size + AV_INPUT_BUFFER_PADDING_SIZE)) < 0) {
+                    st->codecpar->extradata_size = 0;
+                    return ret;
+                }
+                memset(st->codecpar->extradata, 0, st->codecpar->extradata_size + AV_INPUT_BUFFER_PADDING_SIZE);
+#endif
                 AV_WB32(st->codecpar->extradata    , ALAC_EXTRADATA_SIZE);
                 AV_WB32(st->codecpar->extradata + 4, MKTAG('a','l','a','c'));
                 AV_WB64(st->codecpar->extradata + 12, buffer);
@@ -3205,9 +3216,17 @@ static int mov_read_stsd(MOVContext *c, AVIOContext *pb, MOVAtom atom)
     av_freep(&st->codecpar->extradata);
     st->codecpar->extradata_size = sc->extradata_size[0];
     if (sc->extradata_size[0]) {
+#if 0  // Chromium: Always use av_realloc() for |extradata|. https://crbug.com/721872
         st->codecpar->extradata = av_mallocz(sc->extradata_size[0] + AV_INPUT_BUFFER_PADDING_SIZE);
         if (!st->codecpar->extradata)
             return AVERROR(ENOMEM);
+#else
+        // No need to zero the buffer since we are copying into it.
+        if ((ret = av_reallocp(&st->codecpar->extradata, st->codecpar->extradata_size + AV_INPUT_BUFFER_PADDING_SIZE)) < 0) {
+            st->codecpar->extradata_size = 0;
+            return ret;
+        }
+#endif
         memcpy(st->codecpar->extradata, sc->extradata[0], sc->extradata_size[0]);
     }
 
@@ -10933,7 +10952,7 @@ static int mov_seek_fragment(AVFormatContext *s, AVStream *st, int64_t timestamp
     MOVContext *mov = s->priv_data;
     int index;
 
-    if (!mov->frag_index.complete)
+    if (!mov->frag_index.complete || mov->frag_index.nb_items == 0)
         return 0;
 
     index = search_frag_timestamp(s, &mov->frag_index, st, timestamp);
@@ -11074,9 +11093,9 @@ static int64_t mov_get_skip_samples(AVStream *st, int sample)
         return 0;
 
     /* compute skip samples according to stream start_pad, seek ts and first ts */
-    off = av_rescale_q(ts - first_ts, st->time_base,
+    off = av_rescale_q(av_sat_sub64(ts, first_ts), st->time_base,
                        (AVRational){1, st->codecpar->sample_rate});
-    return FFMAX(sc->start_pad - off, 0);
+    return FFMAX(av_sat_sub64(sc->start_pad, off), 0);
 }
 
 static int mov_read_seek(AVFormatContext *s, int stream_index, int64_t sample_time, int flags)

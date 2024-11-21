@@ -247,7 +247,12 @@ static int decode_registered_user_data(H2645SEI *h, GetByteContext *gb,
 
         provider_oriented_code = bytestream2_get_byteu(gb);
         if (provider_oriented_code == aom_grain_provider_oriented_code) {
-            return ff_aom_parse_film_grain_sets(&h->aom_film_grain,
+            if (!h->aom_film_grain) {
+                h->aom_film_grain = av_mallocz(sizeof(*h->aom_film_grain));
+                if (!h->aom_film_grain)
+                    return AVERROR(ENOMEM);
+            }
+            return ff_aom_parse_film_grain_sets(h->aom_film_grain,
                                                 gb->buffer,
                                                 bytestream2_get_bytes_left(gb));
         }
@@ -904,9 +909,11 @@ FF_ENABLE_DEPRECATION_WARNINGS
     }
 
 #if CONFIG_HEVC_SEI
-    ret = ff_aom_attach_film_grain_sets(&sei->aom_film_grain, frame);
-    if (ret < 0)
-        return ret;
+    if (sei->aom_film_grain) {
+        ret = ff_aom_attach_film_grain_sets(sei->aom_film_grain, frame);
+        if (ret < 0)
+            return ret;
+    }
 #endif
 
     return 0;
@@ -935,5 +942,5 @@ void ff_h2645_sei_reset(H2645SEI *s)
     s->content_light.present = 0;
 
     ff_refstruct_unref(&s->film_grain_characteristics);
-    ff_aom_uninit_film_grain_params(&s->aom_film_grain);
+    av_freep(&s->aom_film_grain);
 }

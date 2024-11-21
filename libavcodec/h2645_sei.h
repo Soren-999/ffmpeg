@@ -141,7 +141,7 @@ typedef struct H2645SEI {
     AVFilmGrainAFGS1Params aom_film_grain;
 
     // Dynamic allocations due to large size.
-    H2645SEIFilmGrainCharacteristics *film_grain_characteristics;
+    H2645SEIFilmGrainCharacteristics* film_grain_characteristics;
 } H2645SEI;
 
 enum {
