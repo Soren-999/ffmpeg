@@ -50,6 +50,23 @@
       "message": "I can\u0027t be sure this is something we\u0027d take, but I would think that if we were to support this target, that you should probably land the generation scripts first.",
       "revId": "2f20092b23ee344d6649f42a46a8aa5aa88ebb1d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3f4dc560_38c85227",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2024-12-18T20:39:24Z",
+      "side": 1,
+      "message": "Sorry, we don\u0027t accept new platforms to ffmpeg that Chrome doesn\u0027t build for. We have to regenerate this every milestone, so in order for a new platform to be added it must be one that Chrome ships on.\n\nYou should reuse the existing linux or profile.",
+      "revId": "2f20092b23ee344d6649f42a46a8aa5aa88ebb1d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
