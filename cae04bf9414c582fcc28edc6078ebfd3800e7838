@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fa809876_a32bdecc",
+        "filename": "libavcodec/Makefile",
+        "patchSetId": 1
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1130490
+      },
+      "writtenOn": "2025-01-14T18:18:02Z",
+      "side": 0,
+      "message": "this dep isn\u0027t in ToT right now, even though all the files are -- it was added in the new upstream.  i added a patch to remove it, since we don\u0027t seem to need it.",
+      "range": {
+        "startLine": 113,
+        "startChar": 65,
+        "endLine": 113,
+        "endChar": 79
+      },
+      "revId": "cae04bf9414c582fcc28edc6078ebfd3800e7838",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
