@@ -68,6 +68,41 @@
       "parentUuid": "71ecce23_04712480",
       "revId": "0f04975fc64bbf8914e3a306a7d13a47cc73c426",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4af7fd64_baeccd57",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2025-01-15T20:45:11Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "c441a09a_49aaa808",
+      "revId": "0f04975fc64bbf8914e3a306a7d13a47cc73c426",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "54498765_5cb31040",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2025-01-15T20:45:11Z",
+      "side": 1,
+      "message": "Needs one more +1 from Googler account to satisfy 2 party control",
+      "revId": "0f04975fc64bbf8914e3a306a7d13a47cc73c426",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
