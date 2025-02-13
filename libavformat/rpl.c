@@ -118,6 +118,7 @@ static int rpl_read_header(AVFormatContext *s)
     AVIOContext *pb = s->pb;
     RPLContext *rpl = s->priv_data;
     AVStream *vst = NULL, *ast = NULL;
+    char *a = NULL;
     int64_t total_audio_size;
     int error = 0;
     const char *endptr;
