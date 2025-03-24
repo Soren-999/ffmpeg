@@ -1130,3 +1130,19 @@ Date:   Thu Feb 20 13:00:16 2025 +0100
 Affects:
     libavcodec/hevc/hevcdec.c
 
+------------------------------------------------------------------
+commit 7b5f1bb4b862a1de0596a0d8cd45598195a40764
+Author: Thomas Guilbert <tguilbert@chromium.org>
+Date:   Mon Mar 24 21:25:27 2025 +0000
+
+    Remove AVCodecConfig forward declaration
+
+    An upstream change removed "avcodec.h" includes, forward declaring
+    `enum AVCodecConfig` instead. The forward declaration of enums breaks
+    the Chromium windows build.
+
+    This commit undoes that change, fixing the build.
+
+Affects:
+    libavcodec/codec_internal.h
+
