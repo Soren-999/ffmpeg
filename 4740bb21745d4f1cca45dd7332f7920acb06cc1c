@@ -50,6 +50,24 @@
       "message": "Does the patch which changed this clean revert? This seems like the kind of thing we\u0027d want to fix upstream. What\u0027s the build error exactly?",
       "revId": "4740bb21745d4f1cca45dd7332f7920acb06cc1c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "40e81e1b_70af44d4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2025-03-25T01:08:21Z",
+      "side": 1,
+      "message": "It\u0027s a small change that could be reverted directly yes.\n\nExact error:\n```\nIn file included from ../../third_party/ffmpeg/libavcodec/mpegaudiodec_fixed.c:27:\n../../third_party/ffmpeg/libavcodec\\codec_internal.h(104,6): \n  error: forward references to \u0027enum\u0027 types are a Microsoft extension \n  [-Werror,-Wmicrosoft-enum-forward-reference]\n  104 | enum AVCodecConfig;\n```\n\nAre you suggesting to revert the patch locally, and upstream the revert too?",
+      "parentUuid": "57b9520e_76b80d3d",
+      "revId": "4740bb21745d4f1cca45dd7332f7920acb06cc1c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
