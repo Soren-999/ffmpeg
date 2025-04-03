@@ -34,6 +34,24 @@
       "parentUuid": "cf9e6858_eee7e958",
       "revId": "3f3a97fc3003315646f693682bd324c22a1b151e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "96e6e9f2_8e193a45",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2025-04-03T20:24:47Z",
+      "side": 1,
+      "message": "Ah, I missed that. The copy_config.sh is just for manual backup, the copy usually happens in the python script these days:\nhttps://source.chromium.org/chromium/chromium/src/+/main:media/ffmpeg/scripts/robo_build.py;l\u003d85;drc\u003d3bea459bb6e661bff7abdc86375f534c8dc42cca",
+      "parentUuid": "76bbe3ff_cb787495",
+      "revId": "3f3a97fc3003315646f693682bd324c22a1b151e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
