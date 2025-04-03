@@ -28,6 +28,7 @@ for os in android linux linux-noasm mac win; do
          TO="chromium/config/$target/ios/"
          if [ ! -d $TO ]; then mkdir -p $TO; fi
          cp -v -r $FROM/* $TO
+         cp -v -r $TO/arm64 $TO/arm64e
        fi
     fi
   done
