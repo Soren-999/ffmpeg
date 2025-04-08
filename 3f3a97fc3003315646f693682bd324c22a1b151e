@@ -70,6 +70,24 @@
       "parentUuid": "96e6e9f2_8e193a45",
       "revId": "3f3a97fc3003315646f693682bd324c22a1b151e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7ae141dd_268207bf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2025-04-08T00:36:24Z",
+      "side": 1,
+      "message": "I will try to land https://chromium-review.googlesource.com/c/chromium/src/+/6394939 ASAP.\n\nAfter that, we could attempt another mini-roll to confirm the scripts work as intended.",
+      "parentUuid": "4b7fac27_424b9212",
+      "revId": "3f3a97fc3003315646f693682bd324c22a1b151e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
