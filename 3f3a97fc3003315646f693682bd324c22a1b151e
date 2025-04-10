@@ -88,6 +88,24 @@
       "parentUuid": "4b7fac27_424b9212",
       "revId": "3f3a97fc3003315646f693682bd324c22a1b151e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5265d5a1_71d68936",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2025-04-10T21:18:24Z",
+      "side": 1,
+      "message": "That CL has landed, FYI. If you land your robosushi changes I can attempt to roll again.",
+      "parentUuid": "7ae141dd_268207bf",
+      "revId": "3f3a97fc3003315646f693682bd324c22a1b151e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
