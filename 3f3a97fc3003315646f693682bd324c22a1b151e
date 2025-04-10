@@ -124,6 +124,24 @@
       "parentUuid": "5265d5a1_71d68936",
       "revId": "3f3a97fc3003315646f693682bd324c22a1b151e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6ea7cb25_3efb69de",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2025-04-10T21:57:49Z",
+      "side": 1,
+      "message": "If that happens to work, it does seem more simple, but I don\u0027t \"grok\" it well enough to understand the potential downsides.\n\nWe can always try that, and update robosushi later if needed (e.g. if the configs diverge).",
+      "parentUuid": "d0b532cb_e54866ae",
+      "revId": "3f3a97fc3003315646f693682bd324c22a1b151e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
