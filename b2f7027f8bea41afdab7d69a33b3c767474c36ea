@@ -33,6 +33,24 @@
       "message": "Still doesn\u0027t seem to satisfy approvals, adding Frank\u0027s Google account. The ffmpeg repo confuses me.",
       "revId": "b2f7027f8bea41afdab7d69a33b3c767474c36ea",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dc7932a2_eb0f527e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1123071
+      },
+      "writtenOn": "2025-04-23T23:46:16Z",
+      "side": 1,
+      "message": "Ugh, I did this from my linux box and it didn\u0027t have new auth enabled. I had it on my macbook.",
+      "parentUuid": "c27bbd07_e90bf83c",
+      "revId": "b2f7027f8bea41afdab7d69a33b3c767474c36ea",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
