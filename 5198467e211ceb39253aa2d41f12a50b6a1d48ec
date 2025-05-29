@@ -69,6 +69,24 @@
       "parentUuid": "85e3501b_382cca0f",
       "revId": "5198467e211ceb39253aa2d41f12a50b6a1d48ec",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8897a66d_652fb46c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2025-05-29T16:28:35Z",
+      "side": 1,
+      "message": "It looks like https://source.chromium.org/chromium/chromium/src/+/main:build/linux/sysroot_scripts/install-sysroot.py still doesn\u0027t support riscv -- We\u0027d also need CQ bots for it before we could accept support.",
+      "parentUuid": "8b92037d_86edde4a",
+      "revId": "5198467e211ceb39253aa2d41f12a50b6a1d48ec",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ],
   "submitRequirementResults": [
