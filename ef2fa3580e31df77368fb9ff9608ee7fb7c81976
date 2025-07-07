@@ -52,6 +52,24 @@
       "parentUuid": "b21660e8_96558aab",
       "revId": "ef2fa3580e31df77368fb9ff9608ee7fb7c81976",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a553b176_d18eedb3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2025-07-07T16:58:52Z",
+      "side": 1,
+      "message": "We\u0027re still missing a CQ bot for riscv, so there\u0027s no guarantee this doesn\u0027t break on a roll. I\u0027m okay landing this now that the sysroot is available with the caveat that we won\u0027t fix breakages and will disable riscv again if ffmpeg fails during the merge process.",
+      "parentUuid": "e2c4c1b2_8635c5f5",
+      "revId": "ef2fa3580e31df77368fb9ff9608ee7fb7c81976",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
