@@ -157,6 +157,23 @@
       "parentUuid": "e308ca70_cccdbd46",
       "revId": "ef2fa3580e31df77368fb9ff9608ee7fb7c81976",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "40d348c2_e7ad023d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1587747
+      },
+      "writtenOn": "2025-07-09T00:42:21Z",
+      "side": 1,
+      "message": "Hi, could anyone submit this? Thanks.\nI don\u0027t have permission to submit it.",
+      "revId": "ef2fa3580e31df77368fb9ff9608ee7fb7c81976",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
