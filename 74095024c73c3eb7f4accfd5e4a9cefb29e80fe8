@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2c53eee8_69d12b60",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2025-07-15T17:36:48Z",
+      "side": 1,
+      "message": "Thanks for review!",
+      "revId": "74095024c73c3eb7f4accfd5e4a9cefb29e80fe8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8aa6080c_acc210b8",
@@ -37,6 +54,54 @@
       "writtenOn": "2025-07-15T00:06:35Z",
       "side": 1,
       "message": "Bringing attention to this change. I don\u0027t know that we care about it, it just seems like the only functional flag change in this roll.",
+      "range": {
+        "startLine": 319,
+        "startChar": 0,
+        "endLine": 319,
+        "endChar": 19
+      },
+      "revId": "74095024c73c3eb7f4accfd5e4a9cefb29e80fe8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "498b0cfb_d50543dc",
+        "filename": "chromium/config/Chrome/android/arm-neon/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 319,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2025-07-15T17:36:48Z",
+      "side": 1,
+      "message": "Doesn\u0027t seem to matter for anything we use: https://source.chromium.org/search?q\u003dHAVE_GLOB%20-f:debug%20-file:config.h%20-file:config.asm\u0026sq\u003d\u0026ss\u003dchromium",
+      "parentUuid": "8aa6080c_acc210b8",
+      "range": {
+        "startLine": 319,
+        "startChar": 0,
+        "endLine": 319,
+        "endChar": 19
+      },
+      "revId": "74095024c73c3eb7f4accfd5e4a9cefb29e80fe8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "78d4871d_39f8d265",
+        "filename": "chromium/config/Chrome/android/arm-neon/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 319,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2025-07-15T17:36:48Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "8bde26b9_525fe992",
       "range": {
         "startLine": 319,
         "startChar": 0,
