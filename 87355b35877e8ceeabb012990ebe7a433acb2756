@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c00bd947_732e1bb4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2025-07-18T05:11:58Z",
+      "side": 1,
+      "message": "I get \"invalid id\" when I try to open the bug, is it internal only?",
+      "revId": "87355b35877e8ceeabb012990ebe7a433acb2756",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
