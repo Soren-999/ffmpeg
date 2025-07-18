@@ -16,6 +16,24 @@
       "message": "I get \"invalid id\" when I try to open the bug, is it internal only?",
       "revId": "87355b35877e8ceeabb012990ebe7a433acb2756",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "68f1c6d6_454cd757",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2025-07-18T21:19:37Z",
+      "side": 1,
+      "message": "It doesn\u0027t appear to be a google-only bug, so I\u0027m not sure what this fix is in reference to.",
+      "parentUuid": "c00bd947_732e1bb4",
+      "revId": "87355b35877e8ceeabb012990ebe7a433acb2756",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
