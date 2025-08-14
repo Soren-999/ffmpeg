@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9f631952_241b6893",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002182
+      },
+      "writtenOn": "2025-08-14T15:32:51Z",
+      "side": 1,
+      "message": "I haven\u0027t reviewed this for long time. Defer to Frank for the proper review.",
+      "revId": "1cd652827f59f4d3e1b44ab61df3fff8907a019d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
