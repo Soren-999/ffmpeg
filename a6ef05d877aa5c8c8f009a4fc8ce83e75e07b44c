@@ -16,6 +16,24 @@
       "message": "@Eugene who did the most recent ffmpeg roll: It looks like the patches to copy these configs landed back in july, was there a problem copying them?",
       "revId": "a6ef05d877aa5c8c8f009a4fc8ce83e75e07b44c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a8c1ccd0_987fefb7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1390636
+      },
+      "writtenOn": "2025-08-19T18:24:07Z",
+      "side": 1,
+      "message": "no, but they appeared as untracked files and I removed them, since Chromium doesn\u0027t run on riscv64. Or so I thought",
+      "parentUuid": "9ae13d8b_54b239c9",
+      "revId": "a6ef05d877aa5c8c8f009a4fc8ce83e75e07b44c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
