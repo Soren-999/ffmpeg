@@ -69,6 +69,23 @@
       "parentUuid": "ebce11db_cf361e92",
       "revId": "a6ef05d877aa5c8c8f009a4fc8ce83e75e07b44c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e4dfe6cd_9f9187e8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1267885
+      },
+      "writtenOn": "2025-08-20T01:13:00Z",
+      "side": 1,
+      "message": "Something\u0027s funky with the permissions on this repo, I think you need +1s from Thomas and Dale, who are the only two that link their @google and @chromium accounts. We\u0027re trying to figure out what to do about it.",
+      "revId": "a6ef05d877aa5c8c8f009a4fc8ce83e75e07b44c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
