@@ -86,6 +86,24 @@
       "message": "Something\u0027s funky with the permissions on this repo, I think you need +1s from Thomas and Dale, who are the only two that link their @google and @chromium accounts. We\u0027re trying to figure out what to do about it.",
       "revId": "a6ef05d877aa5c8c8f009a4fc8ce83e75e07b44c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cb8ff688_712fc3b6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1587747
+      },
+      "writtenOn": "2025-08-20T01:55:16Z",
+      "side": 1,
+      "message": "Sorry, I thought that was fixed in https://chromium-review.googlesource.com/c/chromium/third_party/ffmpeg/+/6848890 .",
+      "parentUuid": "e4dfe6cd_9f9187e8",
+      "revId": "a6ef05d877aa5c8c8f009a4fc8ce83e75e07b44c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
