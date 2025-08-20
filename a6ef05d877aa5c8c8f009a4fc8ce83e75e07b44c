@@ -51,6 +51,24 @@
       "message": "Hi @tmathmeyer@google.com @ezemtsov@google.com, could you vote CR+1 using your google account? Thanks! The review-enforcement requires that.",
       "revId": "a6ef05d877aa5c8c8f009a4fc8ce83e75e07b44c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9af58063_bc705335",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1390636
+      },
+      "writtenOn": "2025-08-20T01:12:18Z",
+      "side": 1,
+      "message": "my Google account can\u0027t vote. I don\u0027t know why",
+      "parentUuid": "ebce11db_cf361e92",
+      "revId": "a6ef05d877aa5c8c8f009a4fc8ce83e75e07b44c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
