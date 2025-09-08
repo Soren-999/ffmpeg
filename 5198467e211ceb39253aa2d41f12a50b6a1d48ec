@@ -87,6 +87,24 @@
       "parentUuid": "8b92037d_86edde4a",
       "revId": "5198467e211ceb39253aa2d41f12a50b6a1d48ec",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "58fa6ac4_b234bc55",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1589462
+      },
+      "writtenOn": "2025-09-08T03:02:30Z",
+      "side": 1,
+      "message": "\u003e It looks like https://source.chromium.org/chromium/chromium/src/+/main:build/linux/sysroot_scripts/install-sysroot.py still doesn\u0027t support riscv -- We\u0027d also need CQ bots for it before we could accept support.\n\nHi,\n\nI am not sure, but it seems now it support riscv64? Could you confirm it in your free time again?\n\nBTW, I can confirm that building Chromium on riscv64 is mainly blocked this patch and another [one](https://chromium-review.googlesource.com/c/chromium/src/+/4935120). I have followed these two patches to build Chromium almost from 114 to 140 with Debian Chromium\u0027s release. And this is one [block](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug\u003d1030895#64) for qt6-webengine also. \n\nThanks for your consideration.",
+      "parentUuid": "8897a66d_652fb46c",
+      "revId": "5198467e211ceb39253aa2d41f12a50b6a1d48ec",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ],
   "submitRequirementResults": [
