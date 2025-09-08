@@ -123,6 +123,24 @@
       "parentUuid": "58fa6ac4_b234bc55",
       "revId": "5198467e211ceb39253aa2d41f12a50b6a1d48ec",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9ef60714_1a69cfd3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1589462
+      },
+      "writtenOn": "2025-09-08T13:20:35Z",
+      "side": 1,
+      "message": "\u003e riscv support for ffmpeg has already been merged in another CL. In 140, there are partial support(the config files are not copied but generated gn has riscv support). The config files part should land in 141.\n\nAh, that is great news, thank you.:)",
+      "parentUuid": "4193a00f_0c2b4c42",
+      "revId": "5198467e211ceb39253aa2d41f12a50b6a1d48ec",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ],
   "submitRequirementResults": [
