@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ecc23937_c51348b0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1323871
+      },
+      "writtenOn": "2025-10-09T01:53:57Z",
+      "side": 1,
+      "message": "Eugene, PTAL.\n\n`git diff origin/master configure | grep \u0027\\+.*\\[autodetect\\]\u0027` returns empty.",
+      "revId": "0e6193ba952805943871d8bd870f2678e4cf974d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
