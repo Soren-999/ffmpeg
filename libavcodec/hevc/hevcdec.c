@@ -3345,9 +3345,10 @@ static int hevc_frame_start(HEVCContext *s, HEVCLayerContext *l,
     else
         s->cur_frame->f->flags &= ~AV_FRAME_FLAG_KEY;
 
-    s->cur_frame->needs_fg = ((s->sei.common.film_grain_characteristics &&
-                               s->sei.common.film_grain_characteristics->present) ||
-                              s->sei.common.aom_film_grain.enable) &&
+    s->cur_frame->needs_fg =
+        ((s->sei.common.film_grain_characteristics &&
+          s->sei.common.film_grain_characteristics->present) ||
+          s->sei.common.aom_film_grain.enable) &&
         !(s->avctx->export_side_data & AV_CODEC_EXPORT_DATA_FILM_GRAIN) &&
         !s->avctx->hwaccel;
 
@@ -3360,9 +3361,10 @@ static int hevc_frame_start(HEVCContext *s, HEVCLayerContext *l,
          !ff_h274_film_grain_params_supported(s->sei.common.film_grain_characteristics->model_id,
                                               s->cur_frame->f->format) ||
          !av_film_grain_params_select(s->cur_frame->f))) {
-        av_log_once(s->avctx, AV_LOG_WARNING, AV_LOG_DEBUG, &s->film_grain_warning_shown,
-                    "Unsupported film grain parameters. Ignoring film grain.\n");
-        s->cur_frame->needs_fg = 0;
+      av_log_once(s->avctx, AV_LOG_WARNING, AV_LOG_DEBUG,
+                  &s->film_grain_warning_shown,
+                  "Unsupported film grain parameters. Ignoring film grain.\n");
+      s->cur_frame->needs_fg = 0;
     }
 
     if (s->cur_frame->needs_fg) {

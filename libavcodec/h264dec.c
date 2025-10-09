@@ -25,7 +25,7 @@
  * @author Michael Niedermayer <michaelni@gmx.at>
  */
 
-#define UNCHECKED_BITSTREAM_READER 1
+// #define UNCHECKED_BITSTREAM_READER 1  // Chromium: Required for security.
 
 #include "config_components.h"
 
@@ -609,7 +609,9 @@ static int decode_nal_units(H264Context *h, AVBufferRef *buf_ref,
     }
 
     ret = ff_h2645_packet_split(&h->pkt, buf, buf_size, avctx, h->nal_length_size,
-                                avctx->codec_id, !!h->is_avc * H2645_FLAG_IS_NALFF);
+                                avctx->codec_id,
+                                ((!!h->is_avc * H2645_FLAG_IS_NALFF) |
+                                 (!UNCHECKED_BITSTREAM_READER * H2645_FLAG_SMALL_PADDING)));
     if (ret < 0) {
         av_log(avctx, AV_LOG_ERROR,
                "Error splitting the input into NAL units.\n");

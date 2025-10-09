@@ -15,6 +15,7 @@
 *.lib
 *.pc
 *.pdb
+*.pyc
 *.so
 *.so.*
 *.swp
@@ -46,3 +47,13 @@
 /libavfilter/vulkan/*.c
 /.*/
 !/.forgejo/
+
+# Chromium stuff.
+/build.*
+/chromium/binaries/Chrome
+/*.props
+/*.sln
+*.target.mk
+/*.targets
+/*.vcxproj*
+/*.xml

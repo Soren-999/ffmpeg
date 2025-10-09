@@ -2415,10 +2415,19 @@ static int mov_read_wave(MOVContext *c, AVIOContext *pb, MOVAtom atom)
                 atom.size += 8;
             } else if (!st->codecpar->extradata_size) {
 #define ALAC_EXTRADATA_SIZE 36
+#if 0  // Chromium: Always use av_realloc() for |extradata|. https://crbug.com/721872
                 st->codecpar->extradata = av_mallocz(ALAC_EXTRADATA_SIZE + AV_INPUT_BUFFER_PADDING_SIZE);
                 if (!st->codecpar->extradata)
                     return AVERROR(ENOMEM);
                 st->codecpar->extradata_size = ALAC_EXTRADATA_SIZE;
+#else
+                st->codecpar->extradata_size = ALAC_EXTRADATA_SIZE;
+                if ((ret = av_reallocp(&st->codecpar->extradata, st->codecpar->extradata_size + AV_INPUT_BUFFER_PADDING_SIZE)) < 0) {
+                    st->codecpar->extradata_size = 0;
+                    return ret;
+                }
+                memset(st->codecpar->extradata, 0, st->codecpar->extradata_size + AV_INPUT_BUFFER_PADDING_SIZE);
+#endif
                 AV_WB32(st->codecpar->extradata    , ALAC_EXTRADATA_SIZE);
                 AV_WB32(st->codecpar->extradata + 4, MKTAG('a','l','a','c'));
                 AV_WB64(st->codecpar->extradata + 12, buffer);
@@ -3198,9 +3207,17 @@ static int mov_read_stsd(MOVContext *c, AVIOContext *pb, MOVAtom atom)
     av_freep(&st->codecpar->extradata);
     st->codecpar->extradata_size = sc->extradata_size[0];
     if (sc->extradata_size[0]) {
+#if 0  // Chromium: Always use av_realloc() for |extradata|. https://crbug.com/721872
         st->codecpar->extradata = av_mallocz(sc->extradata_size[0] + AV_INPUT_BUFFER_PADDING_SIZE);
         if (!st->codecpar->extradata)
             return AVERROR(ENOMEM);
+#else
+        // No need to zero the buffer since we are copying into it.
+        if ((ret = av_reallocp(&st->codecpar->extradata, st->codecpar->extradata_size + AV_INPUT_BUFFER_PADDING_SIZE)) < 0) {
+            st->codecpar->extradata_size = 0;
+            return ret;
+        }
+#endif
         memcpy(st->codecpar->extradata, sc->extradata[0], sc->extradata_size[0]);
     }
 
@@ -5124,6 +5141,12 @@ static int sanity_checks(void *log_obj, MOVStreamContext *sc, int index)
         return 1;
     }
 
+    if (sc->tts_count) {
+        av_log(log_obj, AV_LOG_ERROR, "stream %d, TRUN atom in TRAK, broken header\n",
+               index);
+        return 1;
+    }
+
     if (sc->stsc_count && sc->stsc_data[ sc->stsc_count - 1 ].first > sc->chunk_count) {
         av_log(log_obj, AV_LOG_ERROR, "stream %d, contradictionary STSC and STCO\n",
                index);
@@ -5237,7 +5260,11 @@ static int mov_read_trak(MOVContext *c, AVIOContext *pb, MOVAtom atom)
                 continue;
             stts_constant = 0;
         }
-        if (stts_constant)
+        /**
+         * Chromium: sc->tts_count can be 0 if there are no samples, even if we
+         * have stts.  In this case, ignore it.
+         */
+        if (stts_constant && sc->tts_count > 0)
             av_reduce(&st->r_frame_rate.num, &st->r_frame_rate.den,
                       sc->time_scale, sc->tts_data[0].duration, INT_MAX);
 #endif
@@ -5893,9 +5920,11 @@ static int mov_read_trun(MOVContext *c, AVIOContext *pb, MOVAtom atom)
                 sti->index_entries + index_entry_pos,
                 sizeof(*sti->index_entries) *
                 (sti->nb_index_entries - index_entry_pos));
-        memmove(sc->tts_data + index_entry_pos + entries,
-                sc->tts_data + index_entry_pos,
-                sizeof(*sc->tts_data) * (sc->tts_count - index_entry_pos));
+        if (sc->tts_count >= index_entry_pos) {
+            memmove(sc->tts_data + index_entry_pos + entries,
+                    sc->tts_data + index_entry_pos,
+                    sizeof(*sc->tts_data) * (sc->tts_count - index_entry_pos));
+        }
         if (index_entry_pos < sc->current_sample) {
             sc->current_sample += entries;
         }
@@ -10808,18 +10837,21 @@ static int mov_read_header(AVFormatContext *s)
 
                 for (j = 0; j < FF_DVDCLUT_CLUT_LEN; j++)
                     dvdsub_clut[j] = AV_RB32(st->codecpar->extradata + j * 4);
-
+#if CONFIG_DVDVIDEO_DEMUXER
                 err = ff_dvdclut_yuv_to_rgb(dvdsub_clut, FF_DVDCLUT_CLUT_SIZE);
                 if (err < 0)
                     return err;
+#endif
 
                 av_freep(&st->codecpar->extradata);
                 st->codecpar->extradata_size = 0;
 
+#if CONFIG_DVDVIDEO_DEMUXER
                 err = ff_dvdclut_palette_extradata_cat(dvdsub_clut, FF_DVDCLUT_CLUT_SIZE,
                                                        st->codecpar);
                 if (err < 0)
                     return err;
+#endif
             }
         }
         if (mov->handbrake_version &&
@@ -11331,7 +11363,7 @@ static int mov_seek_fragment(AVFormatContext *s, AVStream *st, int64_t timestamp
     MOVContext *mov = s->priv_data;
     int index;
 
-    if (!mov->frag_index.complete)
+    if (!mov->frag_index.complete || mov->frag_index.nb_items == 0)
         return 0;
 
     index = search_frag_timestamp(s, &mov->frag_index, st, timestamp);
@@ -11473,9 +11505,9 @@ static int64_t mov_get_skip_samples(AVStream *st, int sample)
         return 0;
 
     /* compute skip samples according to stream start_pad, seek ts and first ts */
-    off = av_rescale_q(ts - first_ts, st->time_base,
+    off = av_rescale_q(av_sat_sub64(ts, first_ts), st->time_base,
                        (AVRational){1, st->codecpar->sample_rate});
-    return FFMAX(sc->start_pad - off, 0);
+    return FFMAX(av_sat_sub64(sc->start_pad, off), 0);
 }
 
 static int mov_read_seek(AVFormatContext *s, int stream_index, int64_t sample_time, int flags)

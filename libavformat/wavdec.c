@@ -75,7 +75,7 @@ static const AVOption demux_options[] = {
 #if CONFIG_WAV_DEMUXER
     { "ignore_length", "Ignore length", OFFSET(ignore_length), AV_OPT_TYPE_BOOL, { .i64 = 0 }, 0, 1, DEC },
 #endif
-    { "max_size",      "max size of single packet", OFFSET(max_size), AV_OPT_TYPE_INT, { .i64 = 0 }, 0, 1 << 22, DEC },
+    { "max_size",      "max size of single packet", OFFSET(max_size), AV_OPT_TYPE_INT, { .i64 = 4096 }, 1024, 1 << 22, DEC },
     { NULL },
 };
 
@@ -89,6 +89,7 @@ static void set_max_size(AVStream *st, WAVDemuxContext *wav)
 
 static void set_spdif(AVFormatContext *s, WAVDemuxContext *wav)
 {
+#if CONFIG_SPDIF_DEMUXER
     if (CONFIG_SPDIF_DEMUXER && s->streams[0]->codecpar->codec_tag == 1) {
         enum AVCodecID codec;
         int len = 1<<16;
@@ -116,6 +117,7 @@ static void set_spdif(AVFormatContext *s, WAVDemuxContext *wav)
         if (ret < 0)
             av_log(s, AV_LOG_WARNING, "Cannot check for SPDIF\n");
     }
+#endif
 }
 
 #if CONFIG_WAV_DEMUXER
@@ -712,8 +714,10 @@ static int wav_read_packet(AVFormatContext *s, AVPacket *pkt)
     WAVDemuxContext *wav = s->priv_data;
     AVStream *st = s->streams[0];
 
+#if CONFIG_SPDIF_DEMUXER
     if (CONFIG_SPDIF_DEMUXER && wav->spdif == 1)
         return ff_spdif_read_packet(s, pkt);
+#endif
 
     if (wav->smv_data_ofs > 0) {
         int64_t audio_dts, video_dts;
@@ -768,9 +772,11 @@ smv_out:
     if (wav->ignore_length)
         left = INT_MAX;
     if (left <= 0) {
+#if CONFIG_W64_DEMUXER
         if (CONFIG_W64_DEMUXER && wav->w64)
             left = find_guid(s->pb, ff_w64_guid_data) - 24;
         else
+#endif
             left = find_tag(wav, s->pb, MKTAG('d', 'a', 't', 'a'));
         if (left < 0) {
             wav->audio_eof = 1;
