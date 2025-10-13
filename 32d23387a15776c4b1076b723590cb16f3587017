@@ -63,6 +63,23 @@
       },
       "revId": "32d23387a15776c4b1076b723590cb16f3587017",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "82a34fb9_2d422eca",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2025-10-13T19:33:18Z",
+      "side": 1,
+      "message": "There\u0027s a config missing if we\u0027re seeing all these minuses I think? Which one is it? Maybe the RISCV one?",
+      "revId": "32d23387a15776c4b1076b723590cb16f3587017",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ],
   "submitRequirementResults": [
