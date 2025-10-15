@@ -1130,3 +1130,11 @@ Date:   Thu Feb 20 13:00:16 2025 +0100
 Affects:
     libavcodec/hevc/hevcdec.c
 
+------------------------------------------------------------------
+commit 05205f220f0b0f958ee1458b425228aa5e7778eb
+Author: Ted Meyer <tmathmeyer@chromium.org>
+Date:   Tue Oct 14 18:04:39 2025 -0700
+
+    Handle integer overflow in flac decoder
+
+    Bug: 40275888
