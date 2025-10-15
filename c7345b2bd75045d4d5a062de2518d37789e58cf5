@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "51a0e344_21f4e278",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2025-10-15T17:34:46Z",
+      "side": 1,
+      "message": "lgtm, but I\u0027d send it upstream first since they might suggest instead that you check something about the index entries being added and trigger an error instead of saturating here.",
+      "revId": "c7345b2bd75045d4d5a062de2518d37789e58cf5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
