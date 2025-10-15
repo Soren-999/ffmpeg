@@ -44,10 +44,17 @@ typedef struct FLACDecContext {
 
 static void reset_index_position(int64_t metadata_head_size, AVStream *st)
 {
+    int64_t max_int = ~((uint64_t)1 << 63);
     FFStream *const sti = ffstream(st);
     /* the real seek index offset should be the size of metadata blocks with the offset in the frame blocks */
-    for (int i = 0; i < sti->nb_index_entries; i++)
-        sti->index_entries[i].pos += metadata_head_size;
+    for (int i = 0; i < sti->nb_index_entries; i++) {
+        int64_t pos = sti->index_entries[i].pos;
+        if (pos > 0 && max_int - pos < metadata_head_size) {
+            sti->index_entries[i].pos = max_int;
+        } else {
+            sti->index_entries[i].pos += metadata_head_size;
+        }
+    }
 }
 
 static const uint16_t sr_table[16] = {
