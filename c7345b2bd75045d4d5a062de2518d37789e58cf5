@@ -16,6 +16,24 @@
       "message": "lgtm, but I\u0027d send it upstream first since they might suggest instead that you check something about the index entries being added and trigger an error instead of saturating here.",
       "revId": "c7345b2bd75045d4d5a062de2518d37789e58cf5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3c9e77fe_481644c6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2025-11-12T18:40:43Z",
+      "side": 1,
+      "message": "Apparently my git-send-mail thing got stuck in limbo (maybe some sort of DMARC issue??). I\u0027ve sent it upstream here: https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/20900\n\nThis isn\u0027t a big security issue, so I\u0027ll just close this CL and we can wait for the roll to get it.",
+      "parentUuid": "51a0e344_21f4e278",
+      "revId": "c7345b2bd75045d4d5a062de2518d37789e58cf5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
