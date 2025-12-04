@@ -41,6 +41,23 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d7c09154_10e43a79",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2025-12-04T04:29:08Z",
+      "side": 1,
+      "message": "You might be better served to upstream this crash fix (just switch it to the version I mentioned). There\u0027s no ability to do an OOB read or write, since the deref is always 0 - we can probably just wait to submit it upstream and then have the next roller just pick it up automatically.",
+      "revId": "3b3dbbf1c8586fb221a5715fccb1f109cfcb124b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1b9d64b7_0964a512",
