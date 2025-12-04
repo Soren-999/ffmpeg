@@ -4810,7 +4810,7 @@ static void mov_build_index(MOVContext *mov, AVStream *st)
                      keyframe = 1;
                 if (keyframe)
                     distance = 0;
-                sample_size = sc->stsz_sample_size > 0 ? sc->stsz_sample_size : sc->sample_sizes[current_sample];
+                sample_size = sc->stsz_sample_size > 0 ? sc->stsz_sample_size : (sc->sample_sizes != NULL ? sc->sample_sizes[current_sample] : 0);
                 if (current_offset > INT64_MAX - sample_size) {
                     av_log(mov->fc, AV_LOG_ERROR, "Current offset %"PRId64" or sample size %u is too large\n",
                            current_offset,

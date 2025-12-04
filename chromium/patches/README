@@ -1141,3 +1141,17 @@ Date:   Wed Nov 12 01:19:43 2025 +0000
 Affects:
     libavcodec/opus/parser.c
 
+------------------------------------------------------------------
+commit 503d4a3eced5fef4da55cfdd64cbb44c429ecc25
+Author: Jordan Bayles <jophba@chromium.org>
+Date:   Thu Dec 4 22:02:34 2025 +0000
+
+    [Fuzzer] Fix Null-dereference READ in mov_build_index
+
+    This patch fixes a fuzzer bug caused by dereferencing a null
+    sample size set.
+
+    Bug: 463545625
+
+Affects:
+    libavformat/mov.c
