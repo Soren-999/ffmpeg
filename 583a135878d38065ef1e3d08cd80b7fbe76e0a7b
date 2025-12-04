@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c3503cc0_3897b48c",
+        "filename": "libavformat/id3v2.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 284,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2025-12-04T04:26:50Z",
+      "side": 0,
+      "message": "This is afaik the source of the issue:\n\nLooking at all the returns in decode_str:\n257: return ret; // ret is checked to be \u003c 0\n274: return AVERROR_INVALIDDATA;\n286: *dst\u003dNULL; return 0;\n322: return AVERROR(ENOMEM);\n326: return 0; // avio_close_dyn_buf _should have_ set *dst.\n\nThis one sets *dst to NULL, but returns success.\n\nthen in read_ttag:\n```\n    if (decode_str(s, pb, encoding, \u0026dst, \u0026taglen) \u003c 0) {\n        av_log(s, AV_LOG_ERROR, \"Error reading frame %s, skipped\\n\", key);\n        return;\n    }\n\n    if (...){ // fuzzer makes this condition false\n        ...\n    } else if (!(strcmp(key, \"TXXX\") \u0026\u0026 strcmp(key, \"TXX\"))) {  // and this one\n        ....\n    } else if (!*dst)\n        av_freep(\u0026dst);\n```\n\nthe `dst` var in read_ttag is now NULL, and it gets deref\u0027d anyway. The condition should be: `} else if (dst \u0026\u0026 !*dst)` like it is on line 440",
+      "range": {
+        "startLine": 284,
+        "startChar": 12,
+        "endLine": 284,
+        "endChar": 24
+      },
+      "revId": "583a135878d38065ef1e3d08cd80b7fbe76e0a7b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eea531fa_25dda90b",
+        "filename": "libavformat/id3v2.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 364,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2025-12-04T04:26:50Z",
+      "side": 0,
+      "message": "`else if (dst \u0026\u0026 !*dst)` - see previous comment.",
+      "range": {
+        "startLine": 364,
+        "startChar": 6,
+        "endLine": 364,
+        "endChar": 21
+      },
+      "revId": "583a135878d38065ef1e3d08cd80b7fbe76e0a7b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "087c9287_fd0c3873",
+        "filename": "libavformat/id3v2.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 441,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2025-12-04T04:26:50Z",
+      "side": 0,
+      "message": "Keep this.",
+      "range": {
+        "startLine": 440,
+        "startChar": 4,
+        "endLine": 441,
+        "endChar": 23
+      },
+      "revId": "583a135878d38065ef1e3d08cd80b7fbe76e0a7b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
