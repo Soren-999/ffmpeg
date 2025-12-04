@@ -231,16 +231,20 @@ static void free_geobtag(void *obj)
 }
 
 /**
- * Decode characters to UTF-8 according to encoding type. The decoded buffer is
- * always null terminated. Stop reading when either *maxread bytes are read from
- * pb or U+0000 character is found.
+ * Decode characters to UTF-8 according to encoding type. Stop reading when
+ * either *maxread bytes are read from pb or the U+0000 character is found.
+ *
+ * NOTE: `dst` is only modified if decoding succeeded, and may be NULL even in
+ * a successful decode if there is no decoded data (such as an empty BOM). If
+ * non-NULL, the decoder buffer is always NUL terminated.
  *
  * @param dst Pointer where the address of the buffer with the decoded bytes is
  * stored. Buffer must be freed by caller.
  * @param maxread Pointer to maximum number of characters to read from the
  * AVIOContext. After execution the value is decremented by the number of bytes
  * actually read.
- * @returns 0 if no error occurred, dst is uninitialized on error
+ * @returns 0 if decoding succeeded, otherwise a strictly negative value
+ * containing an error code.
  */
 static int decode_str(AVFormatContext *s, AVIOContext *pb, int encoding,
                       uint8_t **dst, int *maxread)
@@ -287,7 +291,6 @@ static int decode_str(AVFormatContext *s, AVIOContext *pb, int encoding,
         default:
             av_log(s, AV_LOG_ERROR, "Incorrect BOM value: 0x%x\n", bom);
             ffio_free_dyn_buf(&dynbuf);
-            *dst = NULL;
             *maxread = left;
             return AVERROR_INVALIDDATA;
         }
@@ -316,12 +319,21 @@ static int decode_str(AVFormatContext *s, AVIOContext *pb, int encoding,
     if (ch)
         avio_w8(dynbuf, 0);
 
-    dynsize = avio_close_dyn_buf(dynbuf, dst);
+    uint8_t* dyn_dst = NULL;
+    dynsize = avio_close_dyn_buf(dynbuf, &dyn_dst);
     if (dynsize <= 0) {
-        av_freep(dst);
         return AVERROR(ENOMEM);
     }
     *maxread = left;
+
+    // In order to provide a sane contract, ensure that we don't return a buffer
+    // that just contains a NUL -- otherwise callers have to check both that the
+    // buffer is not NULL, and that the buffer is not [NUL], even on a
+    // "successful" decode.
+    if (dyn_dst[0] == '\0')
+        av_freep(&dyn_dst);
+    else
+        *dst = dyn_dst;
 
     return 0;
 }
@@ -332,7 +344,7 @@ static int decode_str(AVFormatContext *s, AVIOContext *pb, int encoding,
 static void read_ttag(AVFormatContext *s, AVIOContext *pb, int taglen,
                       AVDictionary **metadata, const char *key)
 {
-    uint8_t *dst;
+    uint8_t *dst = NULL;
     int encoding, dict_flags = AV_DICT_DONT_OVERWRITE | AV_DICT_DONT_STRDUP_VAL;
     unsigned genre;
 
@@ -361,8 +373,7 @@ static void read_ttag(AVFormatContext *s, AVIOContext *pb, int taglen,
             return;
         }
         dict_flags |= AV_DICT_DONT_STRDUP_KEY;
-    } else if (!*dst)
-        av_freep(&dst);
+    }
 
     if (dst)
         av_dict_set(metadata, key, dst, dict_flags);
@@ -373,7 +384,7 @@ static void read_uslt(AVFormatContext *s, AVIOContext *pb, int taglen,
 {
     uint8_t lang[4];
     uint8_t *descriptor = NULL; // 'Content descriptor'
-    uint8_t *text;
+    uint8_t *text = NULL;
     char *key;
     int encoding;
     int ok = 0;
@@ -421,7 +432,7 @@ static void read_comment(AVFormatContext *s, AVIOContext *pb, int taglen,
                       AVDictionary **metadata)
 {
     const char *key = "comment";
-    uint8_t *dst;
+    uint8_t *dst = NULL;
     int encoding, dict_flags = AV_DICT_DONT_OVERWRITE | AV_DICT_DONT_STRDUP_VAL;
     av_unused int language;
 
@@ -436,9 +447,6 @@ static void read_comment(AVFormatContext *s, AVIOContext *pb, int taglen,
         av_log(s, AV_LOG_ERROR, "Error reading comment frame, skipped\n");
         return;
     }
-
-    if (dst && !*dst)
-        av_freep(&dst);
 
     if (dst) {
         key = (const char *) dst;

@@ -1141,3 +1141,27 @@ Date:   Wed Nov 12 01:19:43 2025 +0000
 Affects:
     libavcodec/opus/parser.c
 
+------------------------------------------------------------------
+commit 19ce128a3993ac0f37008f62ef51464983656dc1 (HEAD -> fix-decode-str)
+Author: Jordan Bayles <jophba@chromium.org>
+Date:   Thu Dec 4 00:42:17 2025 +0000
+
+    [Fuzzer] Fix decode_str function contract crash
+
+    This patch fixes a valid fuzzing crash found in read_ttag.
+
+    The crux of the issue is that the decode_str() function may set the `dst`
+    buffer to `NULL` even if the function call succeeded and it has an output
+    value of `0`. The function contract specific in the function level
+    comment is inaccurate, as `dst` may or may not be initialized on error,
+    and also may or may not be initialized on success -- and thus is not
+    "always null terminated".
+
+    This patch resolves the crash by changing callers to not assume `dst` is
+    populated, as well as cleaning up some of the conventions around how
+    this memory is set and accessed.
+
+    Bug: 463499108
+
+Affects:
+    libavformat/id3v2.c
