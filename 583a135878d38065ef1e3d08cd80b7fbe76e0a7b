@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "5246e7fb_c3ee9051",
+        "filename": "libavformat/id3v2.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 284,
+      "author": {
+        "id": 1323871
+      },
+      "writtenOn": "2025-12-04T22:24:24Z",
+      "side": 0,
+      "message": "I agree. That is the minimally scoped fix for the crash.\n\nI think it is part of a larger problem where this function is messy in how it represents the returned object, since it essentially has two returns: a bool and the out parameter, and both of the following return values are possible:\n\n1. true, output is `NULL`\n\n2. true, output is not `NULL`, but is `NUL` (and thus is functionally `NULL` as an empty string, but the caller is responsible for freeing the memory, which is a single element array containing NUL (e.g. `[\u0027\\0\u0027]`). \n\nSo this crash is essentially due to the fact that this function is incredibly sloppy. There is *zero* meaningful difference between `(true, NULL)` and `(true, NUL)` but the caller is supposed to know and adequately handle both cases, which it fails to do consistently.",
+      "parentUuid": "c3503cc0_3897b48c",
+      "range": {
+        "startLine": 284,
+        "startChar": 12,
+        "endLine": 284,
+        "endChar": 24
+      },
+      "revId": "583a135878d38065ef1e3d08cd80b7fbe76e0a7b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "eea531fa_25dda90b",
         "filename": "libavformat/id3v2.c",
         "patchSetId": 1
@@ -60,6 +84,30 @@
       "writtenOn": "2025-12-04T04:26:50Z",
       "side": 0,
       "message": "Keep this.",
+      "range": {
+        "startLine": 440,
+        "startChar": 4,
+        "endLine": 441,
+        "endChar": 23
+      },
+      "revId": "583a135878d38065ef1e3d08cd80b7fbe76e0a7b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "22524f30_40daad3c",
+        "filename": "libavformat/id3v2.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 441,
+      "author": {
+        "id": 1323871
+      },
+      "writtenOn": "2025-12-04T22:24:24Z",
+      "side": 0,
+      "message": "Agreed -- I think upstream though the function should *never* return `[\u0027\\0\u0027]` and should instead free the memory there and return `NULL` instead of returning `NULL` or `NUL` and having this annoying check everywhere.",
+      "parentUuid": "087c9287_fd0c3873",
       "range": {
         "startLine": 440,
         "startChar": 4,

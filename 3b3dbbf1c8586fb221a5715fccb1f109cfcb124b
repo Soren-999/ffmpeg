@@ -58,6 +58,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b365eb32_d864be23",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1323871
+      },
+      "writtenOn": "2025-12-04T22:24:24Z",
+      "side": 1,
+      "message": "That makes sense",
+      "parentUuid": "d7c09154_10e43a79",
+      "revId": "3b3dbbf1c8586fb221a5715fccb1f109cfcb124b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1b9d64b7_0964a512",
@@ -71,6 +89,30 @@
       "writtenOn": "2025-12-04T04:26:50Z",
       "side": 1,
       "message": "remove, keep smallest diff possible for ffmpeg patches, it can end up with merge troubles later.",
+      "range": {
+        "startLine": 387,
+        "startChar": 4,
+        "endLine": 387,
+        "endChar": 25
+      },
+      "revId": "3b3dbbf1c8586fb221a5715fccb1f109cfcb124b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "45fdd91b_aabf48e2",
+        "filename": "libavformat/id3v2.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 387,
+      "author": {
+        "id": 1323871
+      },
+      "writtenOn": "2025-12-04T22:24:24Z",
+      "side": 1,
+      "message": "Good point. I am going to rework this fix to be the most minimally scoped possible and leave the actual cleanup / fix for upstream.",
+      "parentUuid": "1b9d64b7_0964a512",
       "range": {
         "startLine": 387,
         "startChar": 4,
