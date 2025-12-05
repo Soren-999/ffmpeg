@@ -1142,9 +1142,22 @@ Affects:
     libavcodec/opus/parser.c
 
 ------------------------------------------------------------------
-commit 217460bc58366eba2236783ba6d1a1695fd27759
+commit 88ee3d4f3cc2bcdda43ef16b11b3a5b6cc4e288d
+Author: Zhao Zhili <quinkblack@foxmail.com>
+Date:   Tue Nov 25 13:00:34 2025 +0800
+
+    avformat/mov: fix crash when stsz_sample_size is zero and sample_sizes is null
+
+    Co-Authored-by: James Almer <jamrial@gmail.com>
+    Signed-off-by: Zhao Zhili <zhilizhao@tencent.com>
+
+Affects:
+    libavformat/mov.c
+
+------------------------------------------------------------------
+commit 8797aa93d37a0ef0653dfc2069ea001dfe0595da
 Author: Jordan Bayles <jophba@chromium.org>
-Date:   Thu Dec 4 19:41:34 2025 +0000
+Date:   Thu Dec 4 19:44:53 2025 +0000
 
     [Fuzzer] Fix crash in read_ttag method
 
@@ -1159,3 +1172,11 @@ Date:   Thu Dec 4 19:41:34 2025 +0000
     https://chromium-review.googlesource.com/c/chromium/third_party/ffmpeg/+/7226199
 
     Bug: 463499108
+    Change-Id: Ied148d0b3ecacf8b002f511002cfe9955b83cb81
+    Reviewed-on: https://chromium-review.googlesource.com/c/chromium/third_party/ffmpeg/+/7227506
+    Reviewed-by: Syed AbuTalib <lowkey@google.com>
+    Reviewed-by: Ted (Chromium) Meyer <tmathmeyer@chromium.org>
+
+Affects:
+    libavformat/id3v2.c
+
