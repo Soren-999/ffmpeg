@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "34bd705a_c1c5258b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2025-12-05T23:49:17Z",
+      "side": 1,
+      "message": "I take it that this can be abandoned post: https://chromium-review.googlesource.com/c/chromium/third_party/ffmpeg/+/7234435",
+      "revId": "c78a29853b25352d5f70a09583ead518fff46f4c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bb07359e_d0587c6a",
+        "filename": "libavformat/id3v2.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 351,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2025-12-05T23:49:17Z",
+      "side": 1,
+      "message": "I suppose it\u0027s worth aligning the \u0026\u0026... but this formatting is already... something.",
+      "range": {
+        "startLine": 351,
+        "startChar": 8,
+        "endLine": 351,
+        "endChar": 14
+      },
+      "revId": "c78a29853b25352d5f70a09583ead518fff46f4c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
