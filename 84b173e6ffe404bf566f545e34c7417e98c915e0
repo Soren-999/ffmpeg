@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4ff9582a_e561aec7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2025-12-05T23:49:44Z",
+      "side": 1,
+      "message": "Can this one be abandoned considering https://chromium-review.googlesource.com/c/chromium/third_party/ffmpeg/+/7234435 as well?",
+      "revId": "84b173e6ffe404bf566f545e34c7417e98c915e0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
