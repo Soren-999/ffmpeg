@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "18fcc707_268a6d7b",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 4749,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2025-12-05T00:30:15Z",
+      "side": 1,
+      "message": "NOTE: sample_count being zero should trigger an early return here.",
+      "revId": "8fde5c6b594a36177b27d58d38496a416f77aa0d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2c8c1f80_bd1bf742",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 4813,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2025-12-05T00:30:15Z",
+      "side": 1,
+      "message": "Is `sample_size \u003d 0` really the right fix here? It looks like this specific situation _should_ be gated by https://ffmpeg.org/doxygen/trunk/mov_8c_source.html#l05163\n\nWhen sc-\u003esample_count is non-zero, sc-\u003esample_sizes must be non-null. I don\u0027t know what callpath the fuzzer took to bypass the sanity checks function, but I think the right move is probably to just add ` || !sc-\u003esample_sizes)` to the condition on line 4749.",
+      "range": {
+        "startLine": 4813,
+        "startChar": 143,
+        "endLine": 4813,
+        "endChar": 144
+      },
+      "revId": "8fde5c6b594a36177b27d58d38496a416f77aa0d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ade30862_357142f3",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 4813,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2025-12-05T00:30:15Z",
+      "side": 1,
+      "message": "they typically don\u0027t do explicit null checks in conditions in ffmpeg:\n`(sc-\u003esample_sizes ? sc-\u003esample_sizes[current_sample] : 0)`",
+      "range": {
+        "startLine": 4813,
+        "startChar": 80,
+        "endLine": 4813,
+        "endChar": 146
+      },
+      "revId": "8fde5c6b594a36177b27d58d38496a416f77aa0d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
