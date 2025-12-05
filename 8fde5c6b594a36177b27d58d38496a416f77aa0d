@@ -86,6 +86,54 @@
       },
       "revId": "8fde5c6b594a36177b27d58d38496a416f77aa0d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "af252395_c8befd0b",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 4813,
+      "author": {
+        "id": 1323871
+      },
+      "writtenOn": "2025-12-05T19:33:05Z",
+      "side": 1,
+      "message": "I think let\u0027s do this targeted fix since it is very unlikely to ruin things even if we do roll later.",
+      "parentUuid": "f3b1912f_7fe8d68f",
+      "range": {
+        "startLine": 4813,
+        "startChar": 143,
+        "endLine": 4813,
+        "endChar": 144
+      },
+      "revId": "8fde5c6b594a36177b27d58d38496a416f77aa0d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6e29b5de_d821e25f",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 4813,
+      "author": {
+        "id": 1323871
+      },
+      "writtenOn": "2025-12-05T19:33:05Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "ade30862_357142f3",
+      "range": {
+        "startLine": 4813,
+        "startChar": 80,
+        "endLine": 4813,
+        "endChar": 146
+      },
+      "revId": "8fde5c6b594a36177b27d58d38496a416f77aa0d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
