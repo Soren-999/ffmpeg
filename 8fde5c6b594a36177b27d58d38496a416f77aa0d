@@ -62,6 +62,30 @@
       },
       "revId": "8fde5c6b594a36177b27d58d38496a416f77aa0d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f3b1912f_7fe8d68f",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 4813,
+      "author": {
+        "id": 1323871
+      },
+      "writtenOn": "2025-12-05T01:13:45Z",
+      "side": 1,
+      "message": "I think updating the conditional on 4749 is a good fix.\n\nCompared to the FFmpeg link you sent, the sanity checks method in our roll does not do the same thing:\n\n```\n    if ((sc-\u003echunk_count \u0026\u0026 (!sc-\u003estts_count || !sc-\u003estsc_count ||\n                            (!sc-\u003esample_size \u0026\u0026 !sc-\u003esample_count))) ||\n        (!sc-\u003echunk_count \u0026\u0026 sc-\u003esample_count)) {\n        av_log(log_obj, AV_LOG_ERROR, \"stream %d, missing mandatory atoms, broken header\\n\",\n               index);\n        return 1;\n    }\n```\n\nSo there is no enforcement, as far as I can tell, that `sc-\u003esample_sizes` is ever checked.\n\nhttps://source.chromium.org/chromium/chromium/src/+/main:third_party/ffmpeg/libavformat/mov.c;drc\u003d71b8313894d194fe5ec6b786f118b5b235280e63;l\u003d5140\n\nI think this was fixed upstream so we just need to roll again to take the updated version.",
+      "parentUuid": "2c8c1f80_bd1bf742",
+      "range": {
+        "startLine": 4813,
+        "startChar": 143,
+        "endLine": 4813,
+        "endChar": 144
+      },
+      "revId": "8fde5c6b594a36177b27d58d38496a416f77aa0d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
