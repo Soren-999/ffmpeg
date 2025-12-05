@@ -1141,3 +1141,19 @@ Date:   Wed Nov 12 01:19:43 2025 +0000
 Affects:
     libavcodec/opus/parser.c
 
+------------------------------------------------------------------
+commit 955c6b67705012b71446a9ad17d0aaa3bbf6b47e
+Author: Jordan Bayles <jophba@chromium.org>
+Date:   Thu Dec 4 23:52:57 2025 +0000
+
+    [Fuzzer] Fix Null-dereference READ in audio_decoder_fuzzer
+
+    This patch fixes a relatively cryptic fuzzer crash caused by an AV
+    issue attempting to call sscanf() on `dst` in the read_ttag() method.
+    An if check is added.
+
+    Bug: 463772281
+
+Affects:
+    libavformat/id3v2.c
+
