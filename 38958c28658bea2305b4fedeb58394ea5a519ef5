@@ -22,6 +22,30 @@
       },
       "revId": "38958c28658bea2305b4fedeb58394ea5a519ef5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "52bd6122_89dff640",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 4749,
+      "author": {
+        "id": 1323871
+      },
+      "writtenOn": "2025-12-05T21:34:47Z",
+      "side": 1,
+      "message": "My understanding is that that you can either provide `stsz_sample_size` if all of the samples share the same size, or you can provide a `sample_sizes` array if each sample is a different size.\n\nThis is borne out both with the sanity check code and with the crashing line that this fix is for:\n\nThe crash:\n```cpp\nsample_size \u003d \nsc-\u003estsz_sample_size \u003e 0 ? sc-\u003estsz_sample_size : sc-\u003esample_sizes[current_sample];\n```\n\nThe sanity check fix:\n```cpp\nsc-\u003esample_count \u0026\u0026 \n(!sc-\u003echunk_count || (!sc-\u003esample_size \u0026\u0026 !sc-\u003esample_sizes))\n```\n\nSince sanity check *fails* if this conditional is true, we can see what the valid case is by negating and applying De Morgan\u0027s law (shoutout to my undergrad logic professor):\n\n```\n!sc-\u003esample_count || \n(sc-\u003echunk_count \u0026\u0026 (sc-\u003esample_size || sc-\u003esample_sizes))\n```\n\nWhich means that `sc` is valid IFF (1) sample count is not provided, or (2) if sample count is provided, you must have either (2a) sample size or (2b) sample sizes be populated. Which means that having a valid sample count and a NULL sample_sizes array is a valid case, as long as a `sample_size` value is provided.\n\nI don\u0027t fully understand the relationship between `stsz_sample_size` and `sample_size` but that\u0027s definitely out of scope for this particular crash.",
+      "parentUuid": "b03bd349_449c86e8",
+      "range": {
+        "startLine": 4749,
+        "startChar": 34,
+        "endLine": 4749,
+        "endChar": 55
+      },
+      "revId": "38958c28658bea2305b4fedeb58394ea5a519ef5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
