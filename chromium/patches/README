@@ -1168,16 +1168,27 @@ Affects:
     libavformat/id3v2.c
 
 ------------------------------------------------------------------
-commit 503d4a3eced5fef4da55cfdd64cbb44c429ecc25
+commit cb403aa2e357c968bc7ce5bdf31685250699902d
 Author: Jordan Bayles <jophba@chromium.org>
-Date:   Thu Dec 4 22:02:34 2025 +0000
+Date:   Thu Dec 4 23:52:57 2025 +0000
 
-    [Fuzzer] Fix Null-dereference READ in mov_build_index
+    [Fuzzer] Fix Null-dereference READ in audio_decoder_fuzzer
 
-    This patch fixes a fuzzer bug caused by dereferencing a null
-    sample size set.
+    This patch fixes a relatively cryptic fuzzer crash caused by an AV
+    issue attempting to call sscanf() on `dst` in the read_ttag() method.
+    An if check is added.
 
-    Bug: 463545625
+    Bug: 463772281
+
+Affects:
+    libavformat/id3v2.c
+
+------------------------------------------------------------------
+commit 2fdadeb4777557ff346dafa80b9e402cebdb2746
+Author: Jordan Bayles <jophba@chromium.org>
+Date:   Fri Dec 5 19:31:00 2025 +0000
+
+    apply code review feedback
 
 Affects:
     libavformat/mov.c
