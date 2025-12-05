@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b03bd349_449c86e8",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 4749,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2025-12-05T21:25:48Z",
+      "side": 1,
+      "message": "Does something fail without this part of the check? My understanding (based on the ffmpeg sanity check code only, so take it with a grain of salt) was that `sc-\u003esamples_sizes` _must_ always be non-null when `sc-\u003esample_count` is non-zero. Therefore even when `sc-\u003estsz_sample_size` is non-zero, this should still early return if `sc-\u003esample_sizes` is null, and we shouldn\u0027t need this half of the check.",
+      "range": {
+        "startLine": 4749,
+        "startChar": 34,
+        "endLine": 4749,
+        "endChar": 55
+      },
+      "revId": "38958c28658bea2305b4fedeb58394ea5a519ef5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
