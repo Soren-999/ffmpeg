@@ -33,6 +33,24 @@
       "message": "Is this rewrite required? also you have `CONFIG_D3D12_INTRA_REFRESH` twice.",
       "revId": "007b81a1781cdcddda57b8c8f90a12c33ca55afb",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4e0f6d78_2565ce75",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1150472
+      },
+      "writtenOn": "2025-12-11T00:47:16Z",
+      "side": 1,
+      "message": "The `config_flag_changes.txt` is not an input into the build. It\u0027s just a file rewritten by a script each roll, listing all changes to config flags in `.h` files.\n\nThis helps catch flags being flipped inadvertently, e.g.:\n\n```\n+ CONFIG_FOO 1\n+ CONFIG_BAR 0\n- CONFIG_FOO 0\n- CONFIG_BAR 1\n```\n\nMeans that Foo went from 0-\u003e1, and Bar went from 1-\u003e0.\n\nHaving a flag twice is not bad in and of itself, it just means it was added with a 0 somewhere and added with a 1 somewhere else.",
+      "parentUuid": "b83a2323_de8a3d58",
+      "revId": "007b81a1781cdcddda57b8c8f90a12c33ca55afb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
