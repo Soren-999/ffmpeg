@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b5519e92_ee064bc9",
+        "filename": "chromium/config/Chrome/win/ia32/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 715,
+      "author": {
+        "id": 3611030
+      },
+      "writtenOn": "2025-12-11T00:36:19Z",
+      "side": 1,
+      "message": "Is this supposed to be 1?",
+      "revId": "007b81a1781cdcddda57b8c8f90a12c33ca55afb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b83a2323_de8a3d58",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 3611030
+      },
+      "writtenOn": "2025-12-11T00:36:19Z",
+      "side": 1,
+      "message": "Is this rewrite required? also you have `CONFIG_D3D12_INTRA_REFRESH` twice.",
+      "revId": "007b81a1781cdcddda57b8c8f90a12c33ca55afb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
