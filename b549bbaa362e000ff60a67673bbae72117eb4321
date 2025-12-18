@@ -52,6 +52,24 @@
       "parentUuid": "de1bd24f_0452fdd8",
       "revId": "b549bbaa362e000ff60a67673bbae72117eb4321",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fefa176c_cec7513c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2025-12-18T20:57:17Z",
+      "side": 1,
+      "message": "I looked at the fuzzer report and it only lists 144+, so it must be a new regression. Otherwise it should show other other impacted versions.",
+      "parentUuid": "78d9c1ca_8527900d",
+      "revId": "b549bbaa362e000ff60a67673bbae72117eb4321",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
