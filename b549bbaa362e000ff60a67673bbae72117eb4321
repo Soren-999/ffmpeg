@@ -34,6 +34,24 @@
       "parentUuid": "2cfcc2d0_4e8c8273",
       "revId": "b549bbaa362e000ff60a67673bbae72117eb4321",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "78d9c1ca_8527900d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1323871
+      },
+      "writtenOn": "2025-12-18T19:31:57Z",
+      "side": 1,
+      "message": "It\u0027s hard to tell exactly how new it is, but I have a suspicion that it\u0027s just something the fuzzer finally found.\n\nI haven\u0027t sent it upstream yet -- that\u0027s next I think.",
+      "parentUuid": "de1bd24f_0452fdd8",
+      "revId": "b549bbaa362e000ff60a67673bbae72117eb4321",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
