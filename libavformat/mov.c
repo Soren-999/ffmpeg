@@ -3116,6 +3116,7 @@ int ff_mov_read_stsd_entries(MOVContext *c, AVIOContext *pb, int entries)
     st = c->fc->streams[c->fc->nb_streams-1];
     sc = st->priv_data;
 
+    sc->stsd_count = 0;
     for (pseudo_stream_id = 0;
          pseudo_stream_id < entries && !pb->eof_reached;
          pseudo_stream_id++) {
