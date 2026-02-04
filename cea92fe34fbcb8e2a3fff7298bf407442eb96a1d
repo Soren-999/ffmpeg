@@ -52,6 +52,24 @@
       "parentUuid": "00aa88a3_01e46710",
       "revId": "cea92fe34fbcb8e2a3fff7298bf407442eb96a1d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3706e2b0_dee1c3a4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2026-02-04T20:43:03Z",
+      "side": 1,
+      "message": "As discussed it seems more correct to put this in the fail block.",
+      "parentUuid": "ae21a565_2ef8c2d3",
+      "revId": "cea92fe34fbcb8e2a3fff7298bf407442eb96a1d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
