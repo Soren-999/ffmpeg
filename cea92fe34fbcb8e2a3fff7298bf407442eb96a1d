@@ -34,6 +34,24 @@
       "parentUuid": "4c906e88_2834e853",
       "revId": "cea92fe34fbcb8e2a3fff7298bf407442eb96a1d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ae21a565_2ef8c2d3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2026-02-04T18:58:39Z",
+      "side": 1,
+      "message": "\u003eif you have multiple stsd boxes\n\nThis is the function that parses multiple stsd boxes, it just isn\u0027t zeroing out the memory allocated for the MOVStreamContext struct first. Thats why the original crash in the linked bugs isn\u0027t deterministic - _usually_ stsd_count starts at zero, but sometimes it starts at some other value when it gets placed on top of some previously freed/reallocated memory location.",
+      "parentUuid": "00aa88a3_01e46710",
+      "revId": "cea92fe34fbcb8e2a3fff7298bf407442eb96a1d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
