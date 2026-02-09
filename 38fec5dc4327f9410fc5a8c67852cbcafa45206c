@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a4ab8322_eeceaaee",
+        "filename": "libavformat/mov.c",
+        "patchSetId": 4
+      },
+      "lineNbr": 8057,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2026-02-09T17:32:24Z",
+      "side": 1,
+      "message": "Looks like they use `unsigned int` in the struct, so just add this to the line above?",
+      "revId": "38fec5dc4327f9410fc5a8c67852cbcafa45206c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
