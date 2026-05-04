@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a9b4df93_0115cbf6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1255015
+      },
+      "writtenOn": "2026-05-04T22:40:50Z",
+      "side": 1,
+      "message": "I usually don\u0027t mark these Fixed until the roll lands, otherwise it won\u0027t respect rollbacks and stuff like that.",
+      "revId": "81b8ac6f8dc1b3c4f902b1a55edde7ef61408e7b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
