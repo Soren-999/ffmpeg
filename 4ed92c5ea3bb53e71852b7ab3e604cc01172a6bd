@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1c0c38d1_775e7f09",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2026-05-04T21:03:30Z",
+      "side": 1,
+      "message": "Since we\u0027re not supposed to git push anymore, trying this way and crossing my fingers we don\u0027t get merge conflicts later.",
+      "revId": "4ed92c5ea3bb53e71852b7ab3e604cc01172a6bd",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
