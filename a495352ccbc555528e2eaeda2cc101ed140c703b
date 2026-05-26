@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3f5e8250_03d9eca8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002174
+      },
+      "writtenOn": "2026-05-26T22:51:11Z",
+      "side": 1,
+      "message": "See https://chromium-review.git.corp.google.com/c/chromium/src/+/7875299 for the usage.",
+      "revId": "a495352ccbc555528e2eaeda2cc101ed140c703b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
