@@ -1,0 +1,13 @@
+license_approval {
+  # Path to the license file, relative to this directory.
+  license_path: "LICENSE"
+
+  # SPDX ID, or ID provided by license classifier (go/lican).
+  id: "lgpl-2.1"
+
+  # The bug ID for tracking (just the number).
+  bug: 520201156
+
+  # Relevant info for maintainers / context of approval.
+  note: "Retroactive approval for shipped dependency"
+}
